@@ -1,4 +1,4 @@
-# Remotion (Skills) — rank #35 overall
+# Remotion (Skills) — rank #37 overall
 
 - **ID:** `remotion` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

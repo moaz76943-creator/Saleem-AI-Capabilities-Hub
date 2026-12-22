@@ -2912,6 +2912,214 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "postiz",
+   "name": "Postiz (social media scheduling)",
+   "type": "Application",
+   "category": "social-scheduling",
+   "version": "UNKNOWN",
+   "domains": [
+    "marketing",
+    "reels"
+   ],
+   "description": "Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.",
+   "official_url": "https://github.com/gitroomhq/postiz-app",
+   "source_repository": "https://github.com/gitroomhq/postiz-app",
+   "license": "AGPL-3.0 (LICENSE file verified 2026-12-22; 44,323 stars; updated 2026-12-22)",
+   "commercial_rights": "allowed for own use (AGPL-3.0: network-service copyleft if offered to others; hosted cloud is paid, excluded)",
+   "required_permissions": "HIGH: stores OAuth tokens for connected social accounts and posts as you - audit before connecting any real account; needs Postgres+Redis",
+   "hardware_requirements": "self-hosted server stack (Next.js+Postgres+Redis); footprint unmeasured on 4vCPU/8GB",
+   "dependencies": [
+    "node",
+    "postgres",
+    "redis"
+   ],
+   "installation_method": "UNKNOWN - audit compose/images and pin versions first; isolated test with throwaway accounts only, never identity accounts before security review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: requires DB stack + social OAuth accounts. Next: isolated compose audit, resource measurement, dry-run scheduling to a throwaway account.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "holds social account tokens = breach impact is account takeover",
+    "AGPL copyleft",
+    "platform API quotas/approvals per network still apply",
+    "cloud version paid - excluded by owner rule"
+   ],
+   "primary_alternative": "native platform schedulers (current method)",
+   "secondary_alternative": "manual posting",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "evaluating unified scheduling IF token-storage audit passes"
+   ],
+   "when_not_to_use": [
+    "connecting identity accounts before security audit",
+    "paying for cloud/hosted plan"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "umami",
+   "name": "Umami (privacy-first web analytics)",
+   "type": "Application",
+   "category": "web-analytics",
+   "version": "UNKNOWN",
+   "domains": [
+    "marketing",
+    "research"
+   ],
+   "description": "Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.",
+   "official_url": "https://github.com/umami-software/umami",
+   "source_repository": "https://github.com/umami-software/umami",
+   "license": "MIT (LICENSE file verified 2026-12-22; 40,978 stars; updated 2026-12-22)",
+   "commercial_rights": "allowed (MIT)",
+   "required_permissions": "own server + database; tracking script on own sites only",
+   "hardware_requirements": "Node + Postgres/MySQL; footprint unmeasured",
+   "dependencies": [
+    "node",
+    "postgres or mysql"
+   ],
+   "installation_method": "UNKNOWN - audit and pin version; isolated test instance first",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: needs DB + a site to instrument. Next: isolated install, measure RAM, verify no external calls.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "only measures sites we control (not platform-native Reel metrics)",
+    "cloud paid - excluded"
+   ],
+   "primary_alternative": "platform-native analytics (current)",
+   "secondary_alternative": "Plausible (AGPL, not yet registered)",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "landing/store page analytics without cookies"
+   ],
+   "when_not_to_use": [
+    "expecting social-platform metrics",
+    "paid cloud plan"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "listmonk",
+   "name": "listmonk (newsletter/mailing list manager)",
+   "type": "Application",
+   "category": "email-marketing",
+   "version": "UNKNOWN",
+   "domains": [
+    "marketing",
+    "monetization"
+   ],
+   "description": "Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.",
+   "official_url": "https://github.com/knadh/listmonk",
+   "source_repository": "https://github.com/knadh/listmonk",
+   "license": "AGPL-3.0 (LICENSE file verified 2026-12-22; 24,803 stars; updated 2026-12-22)",
+   "commercial_rights": "allowed for own use (AGPL-3.0 network copyleft if offered as service)",
+   "required_permissions": "own server + Postgres + SMTP credentials; holds subscriber emails = personal data, protect accordingly",
+   "hardware_requirements": "single binary + Postgres; footprint unmeasured",
+   "dependencies": [
+    "postgres",
+    "smtp server"
+   ],
+   "installation_method": "UNKNOWN - verify release checksum/signature and pin version before running any binary; isolated test first",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: binary not run (unverified code rule) and no SMTP/list yet. Next: checksum-verified isolated install, import synthetic list, test send to own inbox.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "deliverability depends on own SMTP/domain reputation",
+    "subscriber data protection duty",
+    "no built-in sending service"
+   ],
+   "primary_alternative": "none registered (no newsletter yet)",
+   "secondary_alternative": "Mautic (GPL marketing automation, heavier PHP stack, documented not registered)",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "owned-audience newsletter if a list exists"
+   ],
+   "when_not_to_use": [
+    "cold outreach lists (spam/reputation/legal risk)",
+    "running unverified binary"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"
