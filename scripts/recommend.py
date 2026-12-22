@@ -38,6 +38,7 @@ def main():
         score=(c["quality_score"] or 40)+match*15+kw*3+(10 if c["current_status"] in ("APPROVED","RECOMMENDED") else 0)
         if "audio" in domains and c["type"] not in ("AI Model","Tool"): score-=30
         if "audio" in domains and "audio" not in c["domains"]: score-=20
+        if "audio" in domains and "audio" in c["domains"] and c["type"]=="AI Model": score+=40
         if domains and match==0 and kw==0: continue
         scored.append((score,c,match))
     scored.sort(key=lambda x:-x[0])

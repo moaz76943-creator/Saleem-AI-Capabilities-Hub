@@ -272,9 +272,8 @@
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
-    "video",
     "reels",
-    "audio",
+    "video",
     "animation"
    ],
    "id": "ffmpeg",
