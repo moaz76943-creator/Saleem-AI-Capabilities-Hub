@@ -13,6 +13,6 @@
 - **Known limitations:** installs third-party code/instructions - security review required per skill
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Test results:** MIT documented; not run - npx fetch-and-execute needs script audit first per owner security gate. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

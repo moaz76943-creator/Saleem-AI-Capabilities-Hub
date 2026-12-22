@@ -1,4 +1,4 @@
-# Language Data Audit — rank #1 overall
+# Language Data Audit — rank #3 overall
 
 - **ID:** `language-data-audit` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 88
 - **Domains:** language-learning, applications, images · **Evidence:** TESTED · **Last verified:** 2026-12-22

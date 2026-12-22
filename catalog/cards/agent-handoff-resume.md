@@ -1,4 +1,4 @@
-# Agent Handoff & Resume — rank #2 overall
+# Agent Handoff & Resume — rank #4 overall
 
 - **ID:** `agent-handoff-resume` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 86
 - **Domains:** shared, productivity, engineering · **Evidence:** TESTED · **Last verified:** 2026-12-22

@@ -1,6 +1,6 @@
-# Agent Skills specification — rank #4 overall
+# Agent Skills specification — rank #2 overall
 
-- **ID:** `agent-skills-spec` · **Type:** Documentation and Knowledge System · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `agent-skills-spec` · **Type:** Documentation and Knowledge System · **Status:** TESTED · **Score:** 88
 - **Domains:** shared, engineering, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 - **Official source:** https://agentskills.io/specification
@@ -13,6 +13,6 @@
 - **Known limitations:** none recorded
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Test results:** Our 3 skills conform; validator enforces name/description/500-line rules. Apache-2.0 spec. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
