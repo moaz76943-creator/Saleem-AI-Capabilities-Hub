@@ -2284,6 +2284,284 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "6.3.4 (PyPI, tested)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android (via port/embedding - verify)"
+   ],
+   "required_permissions": "none beyond local Python process; no network in scheduler core (verify deps on install)",
+   "hardware_requirements": "CPU-only, tiny (16MB venv incl. Python deps)",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "pip install fsrs==6.3.4 in isolated venv (tested); pin version + hash for production",
+   "usage_examples": "Scheduler().review_card(Card(), Rating.Good) -> (card, log); card.due = next review",
+   "test_results": "2026-12-22 isolated venv: fsrs 6.3.4 installed and run. Sequence Good,Good,Again,Good,Easy,Good gave intervals 0.007d,2d,0.007d,1d,4d,10d (Again correctly resets, Easy extends); stability 11.821, difficulty 6.479. 10k fresh-card reviews in 24.2s (~2.4ms each). No A/B against current in-app repetition yet, hence TESTED not APPROVED.",
+   "quality_score": 85,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (small pure-Python scheduler; still pin version)",
+   "known_limitations": [
+    "default parameters not personalized without review-history optimizer",
+    "Python only - Android needs port (fsrs-rs / Kotlin ports exist, unverified here)",
+    "schedules reviews only; no content/TTS/UI"
+   ],
+   "primary_alternative": "fsrs4anki / Anki built-in FSRS (same algorithm, app-bound)",
+   "secondary_alternative": "SM-2 style fixed intervals (simpler, less adaptive)",
+   "offline_alternative": "itself (fully offline)",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "adaptive repetition scheduling for language apps/datasets",
+    "replacing fixed-interval repetition after A/B test"
+   ],
+   "when_not_to_use": [
+    "claiming learning gains without measured retention A/B"
+   ],
+   "maintenance_status": "active (open-spaced-repetition org; fsrs4anki 4,172 stars)",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "language-learning",
+    "productivity",
+    "applications"
+   ],
+   "id": "py-fsrs",
+   "name": "py-fsrs (FSRS scheduler)",
+   "type": "Library",
+   "category": "spaced-repetition",
+   "description": "Python implementation of FSRS (Free Spaced Repetition Scheduler): schedules flashcard reviews from stability/difficulty memory model; same algorithm family Anki adopted.",
+   "official_url": "https://github.com/open-spaced-repetition/py-fsrs",
+   "source_repository": "https://github.com/open-spaced-repetition/py-fsrs",
+   "license": "MIT (LICENSE file verified 2026-12-22; 550 stars, repo updated 2026-12-20)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "MUSE": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (functional test only)"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "code allowed (MIT); each model package license must be checked before commercial use",
+   "output_rights": "yours (verify model terms)",
+   "usage_limits": "unlimited local after model download",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "network only to download model packages; translation itself offline. Audit model sources/checksums.",
+   "hardware_requirements": "CPU-only feasible; models ~100MB per pair (verify); heavy deps (verify)",
+   "dependencies": [
+    "python3",
+    "translation model packages"
+   ],
+   "installation_method": "UNKNOWN - audit deps and model licenses before any install; isolated venv only",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: heavy deps + per-model license audit pending. Next: isolated install, one de->ar/en pair, quality sample vs current translation route.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "quality below large cloud MT, esp. Arabic pairs (unverified)",
+    "model licenses vary",
+    "large dependency footprint"
+   ],
+   "primary_alternative": "LibreTranslate (AGPL-3.0 verified 2026-12-22, 18,110 stars; self-hosted API over Argos models)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself (fully offline after models)",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "offline/private translation fallback",
+    "bulk dataset translation drafts with human audit"
+   ],
+   "when_not_to_use": [
+    "publishing translations without native review",
+    "commercial use before model-license check"
+   ],
+   "maintenance_status": "active (188 open issues)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "research",
+    "productivity"
+   ],
+   "id": "argos-translate",
+   "name": "Argos Translate",
+   "type": "Library",
+   "category": "offline-translation",
+   "description": "Open-source offline machine translation library (Python, OpenNMT-based); downloadable language-pair models run fully locally.",
+   "official_url": "https://github.com/argosopentech/argos-translate",
+   "source_repository": "https://github.com/argosopentech/argos-translate",
+   "license": "MIT code (LICENSE verified 2026-12-22; 6,750 stars, updated 2026-12-22); model packages have separate licenses - verify per pair",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "code allowed (MIT); data CC-BY-SA - commercial allowed with attribution/share-alike, verify per use",
+   "output_rights": "CC-BY-SA for extracted Wiktionary data",
+   "usage_limits": "unlimited local; dump download large",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "network to fetch dumps/extracts; local parsing only",
+   "hardware_requirements": "CPU-only; full dumps are GB-scale, Kaikki per-language extracts smaller (verify)",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "UNKNOWN - prefer Kaikki ready extract over full dump; verify checksum/source",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested. Next: fetch German Kaikki extract sample, check article/plural/IPA coverage for A1-B1 wordlist vs current data.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "data quality varies by language/entry",
+    "CC-BY-SA obligations on redistributed data",
+    "no Arabic translations guaranteed for German entries"
+   ],
+   "primary_alternative": "Tatoeba sentence data (CC-BY, 909-star repo, updated 2026-12-18) for example sentences",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "downloaded extract (offline after fetch)",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "German noun article/plural/IPA enrichment",
+    "language dataset building with attribution"
+   ],
+   "when_not_to_use": [
+    "redistributing data without CC-BY-SA compliance",
+    "treating entries as native-reviewed"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "research",
+    "datasets"
+   ],
+   "id": "wiktextract",
+   "name": "Wiktextract / Kaikki",
+   "type": "Tool",
+   "category": "dictionary-data",
+   "description": "Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.",
+   "official_url": "https://github.com/tatuylonen/wiktextract",
+   "source_repository": "https://github.com/tatuylonen/wiktextract",
+   "license": "MIT code (LICENSE verified 2026-12-22; 1,318 stars, updated 2026-12-20); Wiktionary data CC-BY-SA/GFDL - attribution + share-alike for data",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "UNKNOWN until license verified",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "self-hosted (assumed, verify)",
+   "supported_platforms": [
+    "Linux (self-hosted web app)"
+   ],
+   "required_permissions": "local web server + database; dictionary lookups may call external services (verify)",
+   "hardware_requirements": "CPU-only small server (verify)",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "UNKNOWN - do not install before license + dependency audit",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested; license unverified is the blocker. Next: confirm license from repo/org, then isolated run with a German sample text.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "license unverified",
+    "desktop/web reading tool, not a mobile repetition app",
+    "dictionary sources/quality vary"
+   ],
+   "primary_alternative": "py-fsrs based custom repetition (tested here)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "reading-practice workflow reference",
+    "vocabulary tracking design ideas"
+   ],
+   "when_not_to_use": [
+    "any install/redistribution before license verification"
+   ],
+   "maintenance_status": "active (228 open issues)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "applications"
+   ],
+   "id": "lute-v3",
+   "name": "Lute v3 (Learning Using Texts)",
+   "type": "Application",
+   "category": "reading-based-learning",
+   "description": "Self-hosted reading-based language learning app: import texts, click words for dictionary lookup, track known/learning vocabulary.",
+   "official_url": "https://github.com/LuteOrg/lute-v3",
+   "source_repository": "https://github.com/LuteOrg/lute-v3",
+   "license": "UNKNOWN - no root LICENSE found 2026-12-22 (only vendored dayjs LICENSE); verify before any use (1,674 stars, updated 2026-12-21)",
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

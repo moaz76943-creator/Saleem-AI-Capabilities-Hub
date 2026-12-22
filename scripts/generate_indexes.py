@@ -64,7 +64,7 @@ for d in sorted({x for c in caps for x in c["domains"]}):
     body=[f"# Best in {d} — مرتب من الأفضل للأقل\n"]
     for i,c in enumerate(items,1):
         s=c["quality_score"] if c["quality_score"] is not None else "unscored"
-        body.append(f"{i}. **[{c['id']}](../cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
+        body.append(f"{i}. **[{c['id']}](../../catalog/cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
     os.makedirs(os.path.join(ROOT,"domains",d),exist_ok=True)
     open(os.path.join(ROOT,"domains",d,"RANKING.md"),"w",encoding="utf-8").write("\n".join(body)+"\n")
 print(f"generated {len(_sorted)} cards + rankings")
