@@ -2634,6 +2634,285 @@
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
    }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "resvg-js",
+   "name": "@resvg/resvg-js (resvg SVG renderer)",
+   "type": "Library",
+   "category": "svg-rendering",
+   "version": "2.6.2 (npm, tested)",
+   "domains": [
+    "images",
+    "design",
+    "reels"
+   ],
+   "description": "Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.",
+   "official_url": "https://github.com/thx/resvg-js",
+   "source_repository": "https://github.com/thx/resvg-js",
+   "license": "MPL-2.0 (LICENSE file verified 2026-12-22; 2,024 stars; core linebender/resvg 4,289 stars)",
+   "commercial_rights": "allowed (MPL-2.0 file-level copyleft; using the library in commercial output is fine, modified MPL files stay MPL)",
+   "required_permissions": "none beyond local Node process; prebuilt native binary via npm - pin version and verify platform build",
+   "hardware_requirements": "CPU-only, light (part of 34MB combined test install with sharp)",
+   "dependencies": [
+    "node>=18",
+    "prebuilt napi binary via npm"
+   ],
+   "installation_method": "npm install @resvg/resvg-js@2.6.2 in isolated folder (tested); pin version + lockfile for production",
+   "usage_examples": "new Resvg(svg,{font:{fontFiles:[...],loadSystemFonts:false}}).render().asPng()",
+   "test_results": "2026-12-22 isolated install + A/B vs sharp 0.35.6 on same 1080x540 SVG with diacritized Arabic (Noto Sans Arabic): both shaped Arabic/RTL/diacritics correctly on visual inspection. Warm 1080x1920 renders sub-second for both in a noisy shared-CPU env (resvg 465-1671ms, sharp 95-965ms) - no decisive speed winner claimed. resvg advantage: explicit font files = identical output across machines.",
+   "quality_score": 84,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own test render only; native prebuilt binary - pin version, audit before production)",
+   "known_limitations": [
+    "SVG input only; no raster editing/compositing (pair with sharp/ffmpeg)",
+    "some SVG features unsupported by resvg (check filters/foreignObject)",
+    "native binary per platform"
+   ],
+   "primary_alternative": "sharp (TESTED 86; raster ops + SVG via librsvg/pango, system-font dependent)",
+   "secondary_alternative": "ffmpeg drawtext / Manim text (video-side)",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "Reel covers/thumbnails from SVG templates with Arabic text",
+    "deterministic infographic frames where font must not drift"
+   ],
+   "when_not_to_use": [
+    "photo editing",
+    "claiming speed superiority without same-machine benchmark"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (one A/B render, visually inspected)"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "satori",
+   "name": "Satori (HTML/CSS to SVG)",
+   "type": "Library",
+   "category": "og-image-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "images",
+    "design",
+    "marketing"
+   ],
+   "description": "Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.",
+   "official_url": "https://github.com/vercel/satori",
+   "source_repository": "https://github.com/vercel/satori",
+   "license": "MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars)",
+   "commercial_rights": "allowed (MPL-2.0 file-level copyleft)",
+   "required_permissions": "UNKNOWN - audit deps before install; fonts must be supplied as files",
+   "hardware_requirements": "CPU-only (verify footprint on install)",
+   "dependencies": [
+    "node",
+    "font files (woff/ttf/otf)"
+   ],
+   "installation_method": "UNKNOWN - audit before install; isolated only. Arabic shaping/RTL correctness must be tested first - complex-script support is the known risk.",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: Arabic shaping/RTL unverified. Next: isolated install, render diacritized Arabic cover, visual compare vs resvg-js TESTED baseline.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "subset of CSS (flexbox-centric); no full browser layout",
+    "Arabic/complex-script shaping unverified - do not use for Arabic covers until tested"
+   ],
+   "primary_alternative": "hand-written SVG + resvg-js (TESTED 84)",
+   "secondary_alternative": "sharp composite of pre-rendered text",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "HTML-template social/cover images IF Arabic test passes"
+   ],
+   "when_not_to_use": [
+    "Arabic text before shaping test",
+    "full web-page screenshots"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (verify model terms)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "rembg",
+   "name": "rembg (background removal)",
+   "type": "Tool",
+   "category": "image-segmentation",
+   "version": "UNKNOWN",
+   "domains": [
+    "images",
+    "design",
+    "reels"
+   ],
+   "description": "Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.",
+   "official_url": "https://github.com/danielgatis/rembg",
+   "source_repository": "https://github.com/danielgatis/rembg",
+   "license": "MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use",
+   "commercial_rights": "code allowed (MIT); each model weights license must be checked before commercial use",
+   "required_permissions": "network to download model weights on first use; audit download source/checksums; inference local",
+   "hardware_requirements": "CPU-only feasible but slow/heavy (onnxruntime + model 40-170MB class - verify); test on 4vCPU budget before adoption",
+   "dependencies": [
+    "python3",
+    "onnxruntime",
+    "model weights download"
+   ],
+   "installation_method": "UNKNOWN - audit model licenses/sizes and pin versions before any install; isolated venv only",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: model-license + CPU-cost audit pending. Next: pick one permissively-licensed model, isolated install, time one 1080x1920 cutout, inspect edges.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "model weights licenses vary; some models non-commercial",
+    "heavy deps; CPU inference may be slow",
+    "edge quality on hair/fine detail unverified"
+   ],
+   "primary_alternative": "manual masking in design tool",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "thumbnail/design cutouts if a permissive model passes CPU test"
+   ],
+   "when_not_to_use": [
+    "commercial output before model-license check",
+    "bulk processing before CPU timing"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "fabric-js",
+   "name": "Fabric.js (canvas editor library)",
+   "type": "Programming Library",
+   "category": "canvas-design",
+   "version": "UNKNOWN",
+   "domains": [
+    "images",
+    "design",
+    "applications"
+   ],
+   "description": "Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.",
+   "official_url": "https://github.com/fabricjs/fabric.js",
+   "source_repository": "https://github.com/fabricjs/fabric.js",
+   "license": "MIT (LICENSE file verified 2026-12-22; 31,598 stars)",
+   "commercial_rights": "allowed (MIT)",
+   "required_permissions": "browser canvas; Node use needs native canvas deps - audit before install",
+   "hardware_requirements": "light in browser; Node native deps heavier (verify)",
+   "dependencies": [
+    "browser or node-canvas (native)"
+   ],
+   "installation_method": "UNKNOWN - browser-first; audit before install, pin version",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: overlaps Konva (TESTED 80) already registered. Next only if a template-editor need beats Konva: import test + Arabic text object render.",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "overlaps Konva; adopting both needs justification",
+    "Node-side rendering needs native canvas",
+    "Arabic text editing/shaping in canvas unverified"
+   ],
+   "primary_alternative": "Konva (TESTED 80, already registered)",
+   "secondary_alternative": "resvg-js SVG templates (TESTED 84) for non-interactive rendering",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "interactive design-template editor if Konva proves insufficient"
+   ],
+   "when_not_to_use": [
+    "headless batch rendering (use resvg-js/sharp)"
+   ],
+   "maintenance_status": "active",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

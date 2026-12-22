@@ -1,0 +1,18 @@
+# rembg (background removal) — rank #34 overall
+
+- **ID:** `rembg` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** images, design, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **What it solves:** Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
+- **Official source:** https://github.com/danielgatis/rembg
+- **License:** MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use · **Commercial rights:** code allowed (MIT); each model weights license must be checked before commercial use · **Output rights:** yours (verify model terms)
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
+- **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only feasible but slow/heavy (onnxruntime + model 40-170MB class - verify); test on 4vCPU budget before adoption
+- **Install:** UNKNOWN - audit model licenses/sizes and pin versions before any install; isolated venv only
+- **Recommended for:** thumbnail/design cutouts if a permissive model passes CPU test
+- **Avoid when:** commercial output before model-license check; bulk processing before CPU timing
+- **Known limitations:** model weights licenses vary; some models non-commercial; heavy deps; CPU inference may be slow; edge quality on hair/fine detail unverified
+- **Alternatives:** primary=manual masking in design tool · secondary=UNKNOWN · offline=itself after model download
+- **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
+- **Test results:** Not tested: model-license + CPU-cost audit pending. Next: pick one permissively-licensed model, isolated install, time one 1080x1920 cutout, inspect edges. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
