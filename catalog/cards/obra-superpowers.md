@@ -1,6 +1,6 @@
-# Superpowers (obra) — rank #24 overall
+# Superpowers (obra) — rank #28 overall
 
-- **ID:** `obra-superpowers` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `obra-superpowers` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored
 - **Domains:** engineering, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
 - **Official source:** https://github.com/obra/superpowers
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** none recorded

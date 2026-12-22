@@ -16,6 +16,11 @@ def main():
         cid=c.get("id","?")
         if cid in seen: errors.append(f"duplicate id {cid}")
         seen.add(cid)
+        cmd=c.get("installation_method","")
+        if "scripts/install_skill.py " in cmd and (not c.get("local_path") or f"install_skill.py {cid} " not in cmd):
+            errors.append(f"{cid}: unrelated skill installer")
+        if c.get("score_breakdown") and sum(c["score_breakdown"]) != c["quality_score"]:
+            errors.append(f"{cid}: score mismatch")
         for f in REQUIRED:
             if f not in c: errors.append(f"{cid}: missing field {f}")
         if c.get("current_status") not in STATUSES: errors.append(f"{cid}: bad status {c.get('current_status')}")

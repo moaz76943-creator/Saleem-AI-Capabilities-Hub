@@ -15,3 +15,4 @@
 - **tweenjs** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/CreateJS/TweenJS)
 - **vercel-skills-cli** [Tool/UNDER_REVIEW/unscored] Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://skills.sh)
 - **voicetut-tts** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching. (license: Apache-2.0 (model card); cost: FREE_OPEN_SOURCE_LOCAL; evidence: UNVERIFIED; https://huggingface.co/oaattia/VoiceTut-TTS)
+- **wan22-ti2v-5b** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video (license: Apache-2.0; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)

@@ -1,6 +1,6 @@
-# Blender — rank #18 overall
+# Blender — rank #22 overall
 
-- **ID:** `blender` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `blender` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored
 - **Domains:** animation, video, images, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** 3D modeling, animation, simulation, rendering; Python scripting.
 - **Official source:** https://www.blender.org
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU render possible, GPU strongly preferred for Cycles
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** heavy on 4vCPU/8GB without GPU; classify separately for such environments

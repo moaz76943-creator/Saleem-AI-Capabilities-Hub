@@ -1,6 +1,6 @@
-# agy-fast — rank #15 overall
+# agy-fast — rank #19 overall
 
-- **ID:** `agy-fast` · **Type:** Plugin · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `agy-fast` · **Type:** Plugin · **Status:** QUARANTINED · **Score:** unscored
 - **Domains:** productivity, shared, engineering · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** MCP accelerator plugin for Google Antigravity claiming large token/turn reductions. Vendor claims only, unverified.
 - **Official source:** https://github.com/INK-Q/agy-fast
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** quota claims unverified; intercepts agent traffic - security review mandatory
