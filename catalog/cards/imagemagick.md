@@ -1,4 +1,4 @@
-# ImageMagick — rank #7 overall
+# ImageMagick — rank #9 overall
 
 - **ID:** `imagemagick` · **Type:** Tool · **Status:** TESTED · **Score:** 84
 - **Domains:** reels, video, images, applications · **Evidence:** TESTED · **Last verified:** 2026-12-22
@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://imagemagick.org/license/ for ImageMagick 7 CLI
-- **Example:** magick source.png overlay.png -composite -resize 270x480 phone.png
 - **Recommended for:** تركيب الصور ومعاينة الهاتف · composite and resize a phone preview
 - **Avoid when:** Tested PNG only. Review crop and contrast separately.
 - **Known limitations:** Tested PNG only. Review crop and contrast separately.

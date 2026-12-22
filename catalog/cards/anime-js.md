@@ -1,4 +1,4 @@
-# Anime.js — rank #13 overall
+# Anime.js — rank #15 overall
 
 - **ID:** `anime-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 82
 - **Domains:** animation, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

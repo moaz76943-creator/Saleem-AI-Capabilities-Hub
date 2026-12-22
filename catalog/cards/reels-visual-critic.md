@@ -1,4 +1,4 @@
-# Reels Visual Critic — rank #8 overall
+# Reels Visual Critic — rank #10 overall
 
 - **ID:** `reels-visual-critic` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 84
 - **Domains:** reels, video, shared · **Evidence:** TESTED · **Last verified:** 2026-12-22

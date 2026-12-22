@@ -1,4 +1,4 @@
-# libass — rank #14 overall
+# libass — rank #18 overall
 
 - **ID:** `libass` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
 - **Domains:** reels, video, subtitles · **Evidence:** TESTED · **Last verified:** 2026-12-22
@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://github.com/libass/libass for FFmpeg with --enable-libass and DejaVu Sans
-- **Example:** ffmpeg -i input.mp4 -vf subtitles=ar.srt captioned.mp4
 - **Recommended for:** توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
 - **Avoid when:** Checked on/off timing only. Review shaping and line breaks visually.
 - **Known limitations:** Checked on/off timing only. Review shaping and line breaks visually.

@@ -23,7 +23,7 @@ indexes={
  "BEST_FOR_LANGUAGE_LEARNING.md":("Best for Language Learning",[c for c in caps if "language-learning" in c["domains"]]),
  "BEST_FOR_ADVERTISING.md":("Best for Advertising",[c for c in caps if "advertising" in c["domains"] or "marketing" in c["domains"]]),
  "BEST_FOR_MONETIZATION.md":("Best for Monetization",[c for c in caps if "monetization" in c["domains"]]),
- "BEST_FOR_CPU_ONLY.md":("Best for CPU Only",[c for c in caps if c["cost_classification"]=="FREE_OPEN_SOURCE_LOCAL" and c["current_status"]!="REJECTED"]),
+ "BEST_FOR_CPU_ONLY.md":("Best for CPU Only",[c for c in caps if c["cost_classification"]=="FREE_OPEN_SOURCE_LOCAL" and c.get("cpu_only_supported") is True and c["current_status"] not in ("REJECTED","QUARANTINED","DEPRECATED")]),
  "NEW_DISCOVERIES.md":("New Discoveries",[c for c in caps if c["current_status"] in ("DISCOVERED","UNDER_REVIEW")]),
  "WEEKLY_HIGHLIGHTS.md":("Weekly Highlights",approved),
 }
@@ -36,6 +36,11 @@ print(f"generated {len(indexes)} indexes from {len(caps)} capabilities")
 def _rank(c): return (-(c["quality_score"] if c["quality_score"] is not None else -1), c["id"])
 _sorted=sorted(caps,key=_rank)
 os.makedirs(os.path.join(ROOT,"catalog","cards"),exist_ok=True)
+with open(os.path.join(ROOT,"catalog","TINY_INDEX.md"),"w",encoding="utf-8") as out:
+    print("# TINY INDEX — فهرس سريع للوكلاء", file=out)
+    for c in _sorted:
+        score = c["quality_score"] if c["quality_score"] is not None else "unscored"
+        print(f"- {c['id']} [{c['type']}/{c['current_status']}/{score}] {','.join(c['domains'])} -> catalog/cards/{c['id']}.md",file=out)
 for i,c in enumerate(_sorted,1):
     score=c["quality_score"] if c["quality_score"] is not None else "unscored (not tested yet - no invented score)"
     card=(f"# {c['name']} — rank #{i} overall\n\n"

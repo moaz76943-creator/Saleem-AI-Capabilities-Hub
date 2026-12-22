@@ -1,4 +1,4 @@
-# Pillow — rank #6 overall
+# Pillow — rank #7 overall
 
 - **ID:** `pillow` · **Type:** Programming Library · **Status:** TESTED · **Score:** 85
 - **Domains:** images, applications, reels, language-learning · **Evidence:** TESTED · **Last verified:** 2026-12-22
@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://pillow.readthedocs.io/en/stable/about.html for Python 3 with Pillow and WebP support
-- **Example:** python3 benchmarks/video_cpu.py
 - **Recommended for:** تحويل الصور للتطبيق وضبط المقاسات · lossless WebP thumbnails 256/512
 - **Avoid when:** Lossless WebP tested on RGB. No claim of smaller files.
 - **Known limitations:** Lossless WebP tested on RGB. No claim of smaller files.

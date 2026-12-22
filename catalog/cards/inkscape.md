@@ -1,4 +1,4 @@
-# Inkscape — rank #12 overall
+# Inkscape — rank #16 overall
 
 - **ID:** `inkscape` · **Type:** Tool · **Status:** TESTED · **Score:** 81
 - **Domains:** reels, video, animation, images, design · **Evidence:** TESTED · **Last verified:** 2026-12-22
@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://inkscape.org/ for Inkscape CLI
-- **Example:** inkscape art.svg --export-filename=overlay.png
 - **Recommended for:** رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
 - **Avoid when:** Tested a basic vector shape. Font and GTK warnings in headless mode.
 - **Known limitations:** Tested a basic vector shape. Font and GTK warnings in headless mode.
