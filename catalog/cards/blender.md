@@ -1,4 +1,4 @@
-# Blender — rank #27 overall
+# Blender — rank #29 overall
 
 - **ID:** `blender` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, video, images, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

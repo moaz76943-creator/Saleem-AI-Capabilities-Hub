@@ -1,4 +1,4 @@
-# libass — rank #18 overall
+# libass — rank #19 overall
 
 - **ID:** `libass` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
 - **Domains:** reels, video, subtitles · **Evidence:** TESTED · **Last verified:** 2026-12-22

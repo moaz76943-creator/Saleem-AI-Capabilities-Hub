@@ -5,8 +5,10 @@
 3. **[three-js](../../catalog/cards/three-js.md)** [Programming Library/TESTED/84] WebGL/WebGPU 3D in the browser; procedural scenes and motion.
 4. **[anime-js](../../catalog/cards/anime-js.md)** [Programming Library/TESTED/82] Lightweight JavaScript animation engine for DOM/SVG/objects.
 5. **[inkscape](../../catalog/cards/inkscape.md)** [Tool/TESTED/81] رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
-6. **[anthropics-skills](../../catalog/cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
-7. **[blender](../../catalog/cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
-8. **[fabric-js](../../catalog/cards/fabric-js.md)** [Programming Library/UNDER_REVIEW/unscored] Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
-9. **[rembg](../../catalog/cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
-10. **[satori](../../catalog/cards/satori.md)** [Library/UNDER_REVIEW/unscored] Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.
+6. **[gsap](../../catalog/cards/gsap.md)** [Library/TESTED/80] JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
+7. **[anthropics-skills](../../catalog/cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
+8. **[blender](../../catalog/cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
+9. **[fabric-js](../../catalog/cards/fabric-js.md)** [Programming Library/UNDER_REVIEW/unscored] Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
+10. **[pixijs](../../catalog/cards/pixijs.md)** [Library/UNDER_REVIEW/unscored] HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
+11. **[rembg](../../catalog/cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
+12. **[satori](../../catalog/cards/satori.md)** [Library/UNDER_REVIEW/unscored] Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.

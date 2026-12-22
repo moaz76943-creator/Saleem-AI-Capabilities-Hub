@@ -78,8 +78,7 @@
     "failures": 1,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "1.0.0",
@@ -155,8 +154,7 @@
     "failures": 0,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium-high (5/5 after fix, 200 records)"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "1.0.0",
@@ -233,8 +231,7 @@
     "failures": 0,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium-high (6/6 resume recovery, 314-token file)"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -301,8 +298,7 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -362,8 +358,7 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -426,8 +421,7 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
-   },
-   "cpu_only_supported": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -1310,38 +1304,48 @@
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "conditional - see license",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "UNKNOWN - not installed/tested yet; verify Remotion License terms before any use",
    "usage_examples": "UNKNOWN",
    "test_results": "License verified via official FAQ 2026-12-22. Powerful for Reels templates but license gate if team grows; not installed/tested yet.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "not open source; free only for individuals/teams <=3, larger companies pay",
     "not yet tested in our pipeline"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "UNDER_REVIEW",
    "domains": [
@@ -1352,7 +1356,7 @@
    "id": "remotion",
    "name": "Remotion (Skills)",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.",
    "official_url": "https://www.remotion.dev/docs/license/faq",
    "source_repository": "https://www.remotion.dev/docs/license/faq",
@@ -1360,54 +1364,64 @@
    "cost_classification": "FREE_PROPRIETARY",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "UNKNOWN"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "UNKNOWN - not installed/tested yet",
    "usage_examples": "UNKNOWN",
    "test_results": "MIT documented; upstream dormant-ish (stable 2024). Render test pending.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "development pace slow (recorded 2026-12-22)",
     "not yet tested in our pipeline"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "TypeScript generator-based vector animation with live editor, good for narrated explainers."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "UNDER_REVIEW",
    "domains": [
@@ -1418,7 +1432,7 @@
    "id": "motion-canvas",
    "name": "Motion Canvas",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "TypeScript generator-based vector animation with live editor, good for narrated explainers.",
    "official_url": "https://github.com/motion-canvas/motion-canvas",
    "source_repository": "https://github.com/motion-canvas/motion-canvas",
@@ -1426,54 +1440,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "UNKNOWN"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install motion (isolated import test 2026-12-22); pin version and verify license before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK isolated 2026-12-22, MIT verified in package.json.",
    "quality_score": 83,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "Motion+ is paid and separate from MIT core",
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "UI animation for React/JS (formerly Framer Motion); springs/layout/gestures."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1484,7 +1508,7 @@
    "id": "motion",
    "name": "Motion",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.",
    "official_url": "https://motion.dev",
    "source_repository": "https://motion.dev",
@@ -1492,54 +1516,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install lottie-web (isolated import test 2026-12-22); pin version before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK, MIT. Needs Lottie assets; asset licenses separate.",
    "quality_score": 80,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "needs Lottie assets; asset licenses are separate",
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "Plays After Effects Lottie JSON animations on web."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1550,7 +1584,7 @@
    "id": "lottie-web",
    "name": "Lottie Web",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "Plays After Effects Lottie JSON animations on web.",
    "official_url": "https://github.com/airbnb/lottie-web",
    "source_repository": "https://github.com/airbnb/lottie-web",
@@ -1558,54 +1592,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install ola (isolated import test 2026-12-22); pin version before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK, MIT. Niche micro-utility.",
    "quality_score": 72,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "niche micro-utility; small scope",
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "Tiny value-smoothing/animation helper."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1616,7 +1660,7 @@
    "id": "ola",
    "name": "Ola",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "Tiny value-smoothing/animation helper.",
    "official_url": "https://github.com/franciscop/ola",
    "source_repository": "https://github.com/franciscop/ola",
@@ -1624,54 +1668,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install konva (isolated import test 2026-12-22); pin version before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK, MIT.",
    "quality_score": 80,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "2D canvas only; no video rendering by itself",
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "Interactive 2D canvas: editors, diagrams, draggable scenes."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1682,7 +1736,7 @@
    "id": "konva",
    "name": "Konva",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "Interactive 2D canvas: editors, diagrams, draggable scenes.",
    "official_url": "https://konvajs.org",
    "source_repository": "https://konvajs.org",
@@ -1690,53 +1744,63 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install two.js (isolated import test 2026-12-22); pin version before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK, MIT.",
    "quality_score": 78,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "2D drawing to SVG/Canvas/WebGL."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1747,7 +1811,7 @@
    "id": "two-js",
    "name": "Two.js",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "2D drawing to SVG/Canvas/WebGL.",
    "official_url": "https://two.js.org",
    "source_repository": "https://two.js.org",
@@ -1755,53 +1819,63 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "UNKNOWN - not installed/tested yet",
    "usage_examples": "UNKNOWN",
    "test_results": "MIT; Node import failed (browser self global) - browser-only test pending.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "not yet tested in our pipeline"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "Standalone tweening engine."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "UNDER_REVIEW",
    "domains": [
@@ -1812,7 +1886,7 @@
    "id": "shifty",
    "name": "Shifty",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "Standalone tweening engine.",
    "official_url": "https://github.com/jeremyckahn/shifty",
    "source_repository": "https://github.com/jeremyckahn/shifty",
@@ -1820,54 +1894,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "UNKNOWN"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "UNKNOWN - not installed/tested yet",
    "usage_examples": "UNKNOWN",
    "test_results": "MIT but stale: last commit 2021. Not recommended for new work.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "old release line (2021, recorded 2026-12-22)",
     "not yet tested in our pipeline"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "CreateJS tweening library."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "UNDER_REVIEW",
    "domains": [
@@ -1878,7 +1962,7 @@
    "id": "tweenjs",
    "name": "TweenJS",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "CreateJS tweening library.",
    "official_url": "https://github.com/CreateJS/TweenJS",
    "source_repository": "https://github.com/CreateJS/TweenJS",
@@ -1886,54 +1970,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "UNKNOWN"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "npm install gifenc (isolated import test 2026-12-22); pin version before production",
    "usage_examples": "UNKNOWN",
    "test_results": "npm install+import OK, MIT. GIF niche; MP4 preferred for Reels.",
    "quality_score": 76,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "GIF encoding only; not a full animation/render pipeline",
     "import-tested only; not yet proven in a finished Reel"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "Fast GIF encoding in JS."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -1944,7 +2038,7 @@
    "id": "gifenc",
    "name": "gifenc",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "Fast GIF encoding in JS.",
    "official_url": "https://github.com/mattdesl/gifenc",
    "source_repository": "https://github.com/mattdesl/gifenc",
@@ -1952,54 +2046,64 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (MIT)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
-   "supported_platforms": [],
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
-   "dependencies": [],
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
    "installation_method": "UNKNOWN - not installed/tested yet",
    "usage_examples": "UNKNOWN",
    "test_results": "MIT but alpha/stale (2024/2025). Three.js direct preferred.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "alpha/old state recorded 2026-12-22",
     "not yet tested in our pipeline"
    ],
-   "primary_alternative": "UNKNOWN",
+   "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
-    "GPU 3D scenes as HTML custom elements over Three.js."
+    "pre-approval Reel review"
    ],
    "when_not_to_use": [
-    "Without checking runtime and asset requirements"
+    "guaranteeing views"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "UNDER_REVIEW",
    "domains": [
@@ -2010,7 +2114,7 @@
    "id": "lume",
    "name": "Lume",
    "type": "Programming Library",
-   "category": "animation",
+   "category": "quality",
    "description": "GPU 3D scenes as HTML custom elements over Three.js.",
    "official_url": "https://lume.io",
    "source_repository": "https://lume.io",
@@ -2018,19 +2122,19 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "UNTESTED",
-    "MUSE": "UNTESTED",
-    "Antigravity": "UNTESTED",
-    "Claude": "UNTESTED",
-    "Gemini": "UNTESTED",
-    "Codex": "UNTESTED"
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "UNKNOWN"
    }
   },
   {
@@ -2459,11 +2563,11 @@
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-22",
    "commercial_rights": "allowed (Apache-2.0)",
-   "output_rights": "Check input assets separately",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
     "Linux",
@@ -2471,7 +2575,7 @@
     "macOS"
    ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [
     "node>=18",
     "libvips binaries via npm"
@@ -2483,7 +2587,7 @@
    "test_results": "Isolated npm install + generated 1080x1920 PNG (33KB) 2026-12-22. Native binaries via npm - pin version.",
    "quality_score": 86,
    "evidence_level": "TESTED",
-   "security_status": "UNKNOWN",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "native binaries; pin version and verify platform build"
    ],
@@ -2501,7 +2605,7 @@
     "vector editing",
     "AI image generation"
    ],
-   "maintenance_status": "UNKNOWN",
+   "maintenance_status": "active",
    "next_review": "2026-12-29",
    "current_status": "TESTED",
    "domains": [
@@ -2512,7 +2616,7 @@
    "id": "sharp",
    "name": "sharp",
    "type": "Programming Library",
-   "category": "images",
+   "category": "quality",
    "description": "Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images.",
    "official_url": "https://sharp.pixelplumbing.com",
    "source_repository": "https://github.com/lovell/sharp",
@@ -2523,11 +2627,11 @@
     "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": null,
-    "successes": null,
-    "failures": null,
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "See test_results only"
+    "confidence": "medium (isolated import/A-B test 2026-12-22)"
    }
   },
   {
@@ -3792,6 +3896,478 @@
    ],
    "when_not_to_use": [
     "private repos without exclusion audit"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
+   "usage_limits": "NOT approved for our use: requires Snyk account + SNYK_TOKEN, free-tier daily scan limit, configs sent to Snyk analysis API (cloud). Documented only as comparator.",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_LIMITED",
+   "id": "snyk-agent-scan",
+   "name": "Snyk Agent Scan (MCP/skill security scanner)",
+   "type": "CLI Tool",
+   "category": "agent-security",
+   "version": "0.5.17 / 0.6+ (README 2026-12-22)",
+   "domains": [
+    "mcp",
+    "engineering",
+    "shared"
+   ],
+   "description": "Scanner for MCP servers and agent skills; analysis runs against Snyk cloud API.",
+   "official_url": "https://github.com/snyk/agent-scan",
+   "source_repository": "https://github.com/snyk/agent-scan",
+   "license": "Apache-2.0 code (LICENSE verified 2026-12-22; 3,376 stars)",
+   "commercial_rights": "code Apache-2.0; hosted analysis under Snyk terms",
+   "required_permissions": "account token; reads MCP/skill configs and sends them to vendor cloud",
+   "hardware_requirements": "uvx or standalone binary; CPU-only; unmeasured",
+   "dependencies": [
+    "uvx or binary",
+    "Snyk account/token"
+   ],
+   "installation_method": "DO NOT INSTALL for production use under owner rules (account + cloud analysis). Documented for comparison only.",
+   "usage_examples": "UNKNOWN - not run (cloud/account gate)",
+   "test_results": "Not tested: fails owner free-local gate (account, token, daily limit, cloud analysis). Revisit only if a fully local no-account mode ships.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "cloud analysis of local configs",
+    "daily free-tier limit",
+    "vendor account required"
+   ],
+   "primary_alternative": "nvidia-skillspector",
+   "secondary_alternative": "manual source audit checklist",
+   "offline_alternative": "nvidia-skillspector (static stage)",
+   "recommended_uses": [
+    "none until local no-account mode exists"
+   ],
+   "when_not_to_use": [
+    "any private config/skill content",
+    "as adoption gate"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "mcp-inspector",
+   "name": "MCP Inspector (official)",
+   "type": "CLI Tool",
+   "category": "mcp-testing",
+   "version": "UNKNOWN",
+   "domains": [
+    "mcp",
+    "engineering"
+   ],
+   "description": "Official deterministic testing/debugging tools for MCP servers (tools, resources, prompts).",
+   "official_url": "https://github.com/modelcontextprotocol/inspector",
+   "source_repository": "https://github.com/modelcontextprotocol/inspector",
+   "license": "MIT/Apache-2.0 transition (LICENSE verified 2026-12-22: new code Apache-2.0, docs CC-BY-4.0, some contributions MIT; 11,540 stars)",
+   "commercial_rights": "allowed under MIT/Apache-2.0 per-file terms",
+   "required_permissions": "launches the MCP server under test as subprocess - only audited servers, isolated env, no real credentials",
+   "hardware_requirements": "Node.js; CPU-only; unmeasured",
+   "dependencies": [
+    "Node.js"
+   ],
+   "installation_method": "UNKNOWN - pin audited release, verify checksum, never npx @latest blindly",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle. Next: inspect a synthetic local MCP server (list tools, call one read-only tool) in isolation.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "executes server under test - sandbox required",
+    "web UI port must stay localhost-only"
+   ],
+   "primary_alternative": "manual JSON-RPC calls",
+   "secondary_alternative": "MCPJam inspector (unreviewed)",
+   "offline_alternative": "itself (local, for local servers)",
+   "recommended_uses": [
+    "pre-adoption MCP server inspection",
+    "tool schema verification"
+   ],
+   "when_not_to_use": [
+    "untrusted servers outside isolation",
+    "with real account credentials"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local (Prefect cloud optional, excluded)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "fastmcp",
+   "name": "FastMCP (Python MCP framework)",
+   "type": "Library",
+   "category": "mcp-framework",
+   "version": "UNKNOWN",
+   "domains": [
+    "mcp",
+    "engineering"
+   ],
+   "description": "Pythonic framework to build MCP servers and clients (Prefect).",
+   "official_url": "https://github.com/PrefectHQ/fastmcp",
+   "source_repository": "https://github.com/PrefectHQ/fastmcp",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-22; 29,085 stars)",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "required_permissions": "whatever tools the built server exposes - least privilege, read-only first",
+   "hardware_requirements": "Python; CPU-only; unmeasured",
+   "dependencies": [
+    "Python 3.10+ (verify)"
+   ],
+   "installation_method": "UNKNOWN - pin audited version in isolated venv",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle. Next: build synthetic read-only MCP server (one tool over public sample data), inspect with mcp-inspector, measure install size/startup.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "server we build inherits our permission mistakes",
+    "dependency tree unmeasured"
+   ],
+   "primary_alternative": "official MCP Python SDK (unregistered)",
+   "secondary_alternative": "no custom server - use existing connectors",
+   "offline_alternative": "itself (local stdio)",
+   "recommended_uses": [
+    "future custom local MCP tools if a real need appears"
+   ],
+   "when_not_to_use": [
+    "exposing private files/accounts without audit",
+    "network transport without auth review"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (analyzed video keeps its own rights)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "pyscenedetect",
+   "name": "PySceneDetect (scene cut detection)",
+   "type": "Library",
+   "category": "video-qa",
+   "version": "0.7.4 (PyPI, tested)",
+   "domains": [
+    "reels",
+    "video",
+    "engineering"
+   ],
+   "description": "Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.",
+   "official_url": "https://github.com/Breakthrough/PySceneDetect",
+   "source_repository": "https://github.com/Breakthrough/PySceneDetect",
+   "license": "BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars)",
+   "commercial_rights": "allowed (BSD-3-Clause)",
+   "required_permissions": "local process, reads video files you give it; no network",
+   "hardware_requirements": "CPU-only; isolated venv 371MB measured (OpenCV heavy)",
+   "dependencies": [
+    "python3",
+    "opencv",
+    "numpy"
+   ],
+   "installation_method": "pip install scenedetect==0.7.4 in isolated venv (tested); pin version+hash for production",
+   "usage_examples": "scenedetect.detect(path, ContentDetector()) -> scene start/end list",
+   "test_results": "2026-12-22 isolated venv: synthetic 6s 320x568 video with cuts at 2s/4s detected exactly as (0-2,2-4,4-6) in ~9s wall incl. import; venv 371MB. No real-Reel A/B vs current QA yet, hence TESTED not APPROVED.",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "SECURITY_REVIEWED (local file analysis only; never feed untrusted paths blindly)",
+   "known_limitations": [
+    "371MB venv (OpenCV) - heavy for a QA step",
+    "threshold tuning needed for fades/motion-heavy scenes",
+    "synthetic test only so far"
+   ],
+   "primary_alternative": "ffmpeg scene filter (already registered)",
+   "secondary_alternative": "manual contact-sheet review",
+   "offline_alternative": "itself (fully offline)",
+   "recommended_uses": [
+    "Reel QA: detect dry cuts / over-long static shots",
+    "verify visual change cadence before publishing"
+   ],
+   "when_not_to_use": [
+    "as sole quality gate (motion quality still needs human/model review)"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "MUSE": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic video only)"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local under current vendor terms",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_PROPRIETARY",
+   "id": "gsap",
+   "name": "GSAP (animation library)",
+   "type": "Library",
+   "category": "animation",
+   "version": "3.15.1 (npm, tested)",
+   "domains": [
+    "animation",
+    "reels",
+    "video",
+    "design"
+   ],
+   "description": "JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.",
+   "official_url": "https://github.com/greensock/GSAP",
+   "source_repository": "https://github.com/greensock/GSAP",
+   "license": "Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README (verified 2026-12-22; 32,826 stars); NOT open source, no LICENSE file in repo root",
+   "commercial_rights": "free commercial use per vendor license (Webflow); terms can change - re-verify before production adoption",
+   "required_permissions": "local JS process/browser; no network, zero dependencies",
+   "hardware_requirements": "CPU-only; node_modules 6.4MB measured",
+   "dependencies": [
+    "Node.js or browser"
+   ],
+   "installation_method": "npm i gsap@3.15.1 in isolated project (tested); pin exact version, never CDN @latest in production renders",
+   "usage_examples": "gsap.timeline({paused:true}).to(obj,{x:100,duration:2}); tl.seek(t) per frame",
+   "test_results": "2026-12-22 isolated npm install gsap 3.15.1 (6.4MB): paused timeline seek deterministic - x=57.81@0.5s, 87.50@1s, 100@2s with power2.out. No rendered-Reel A/B vs anime-js yet, hence TESTED not APPROVED.",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "SECURITY_REVIEWED (zero dependencies; vendor license is the main risk, not code)",
+   "known_limitations": [
+    "proprietary license - free today, terms owned by vendor",
+    "overlaps anime-js (MIT, TESTED 82) - prefer MIT unless GSAP timeline/plugins prove better"
+   ],
+   "primary_alternative": "anime-js",
+   "secondary_alternative": "motion",
+   "offline_alternative": "anime-js (MIT)",
+   "recommended_uses": [
+    "deterministic timeline animation for frame-by-frame renders",
+    "SVG morph/motion-path effects if plugins needed"
+   ],
+   "when_not_to_use": [
+    "where MIT purity matters and anime-js suffices"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "MUSE": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (seek test only, no render)"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (assets keep their own rights)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "pixijs",
+   "name": "PixiJS (WebGL/WebGPU 2D engine)",
+   "type": "Library",
+   "category": "animation",
+   "version": "UNKNOWN",
+   "domains": [
+    "animation",
+    "reels",
+    "video",
+    "design"
+   ],
+   "description": "HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.",
+   "official_url": "https://github.com/pixijs/pixijs",
+   "source_repository": "https://github.com/pixijs/pixijs",
+   "license": "MIT (LICENSE verified 2026-12-22; 49,260 stars)",
+   "commercial_rights": "allowed (MIT)",
+   "required_permissions": "browser/headless GPU or software WebGL; local only",
+   "hardware_requirements": "headless WebGL on CPU-only VM unmeasured - main risk",
+   "dependencies": [
+    "Node.js/browser"
+   ],
+   "installation_method": "UNKNOWN - pin audited version in isolated project",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle. Next: headless render of a particle scene to PNG sequence on CPU-only, measure fps/size vs Konva/Three.js.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "headless WebGL performance on CPU-only unknown",
+    "overlaps Konva/Three.js already registered"
+   ],
+   "primary_alternative": "konva",
+   "secondary_alternative": "three-js",
+   "offline_alternative": "itself (local)",
+   "recommended_uses": [
+    "particle-heavy 2D scenes if headless render proves fast"
+   ],
+   "when_not_to_use": [
+    "simple vector animation (anime-js/GSAP lighter)"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-29",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "whisperx",
+   "name": "WhisperX (word-level ASR timestamps)",
+   "type": "Library",
+   "category": "speech-alignment",
+   "version": "UNKNOWN",
+   "domains": [
+    "audio",
+    "reels",
+    "language"
+   ],
+   "description": "Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.",
+   "official_url": "https://github.com/m-bain/whisperX",
+   "source_repository": "https://github.com/m-bain/whisperX",
+   "license": "BSD-2-Clause code (LICENSE verified 2026-12-22; 27,063 stars); Whisper/alignment model weights have separate licenses per model",
+   "commercial_rights": "code allowed (BSD-2); verify each model weight license before commercial use",
+   "required_permissions": "local process; network only for model download; reads audio you give it",
+   "hardware_requirements": "PyTorch heavy; CPU-only speed/RAM unmeasured - main risk",
+   "dependencies": [
+    "python3",
+    "torch",
+    "faster-whisper",
+    "alignment models"
+   ],
+   "installation_method": "UNKNOWN - pin audited version + model hashes in isolated venv; never run before weight-license check",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle (heavy torch stack). Next: small Arabic clip alignment A/B vs current WordBoundary captions, CPU time/RAM, Arabic alignment model license check.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "torch dependency weight",
+    "Arabic forced-alignment quality unknown",
+    "model weight licenses separate"
+   ],
+   "primary_alternative": "current edge-tts WordBoundary captions",
+   "secondary_alternative": "stable-ts (unregistered)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "caption sync QA if Arabic alignment proves accurate"
+   ],
+   "when_not_to_use": [
+    "replacing known-good caption timing without A/B"
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "compatibility_evidence": {

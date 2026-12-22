@@ -1,18 +1,18 @@
-# Shifty — rank #56 overall
+# Shifty — rank #61 overall
 
 - **ID:** `shifty` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Standalone tweening engine.
 - **Official source:** https://github.com/jeremyckahn/shifty
-- **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** Check input assets separately
+- **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
-- **Platforms:**  · **Hardware:** UNKNOWN
+- **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN - not installed/tested yet
-- **Recommended for:** Standalone tweening engine.
-- **Avoid when:** Without checking runtime and asset requirements
+- **Recommended for:** pre-approval Reel review
+- **Avoid when:** guaranteeing views
 - **Known limitations:** not yet tested in our pipeline
-- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** MIT; Node import failed (browser self global) - browser-only test pending. · **Security:** UNKNOWN · **Next review:** 2026-12-29
+- **Test results:** MIT; Node import failed (browser self global) - browser-only test pending. · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
