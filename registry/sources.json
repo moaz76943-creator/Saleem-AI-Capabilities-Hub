@@ -1,0 +1,77 @@
+{
+ "updated": "2026-12-22",
+ "sources": [
+  {
+   "name": "Agent Skills specification",
+   "url": "https://agentskills.io/specification",
+   "license": "Apache-2.0 (specification)",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "SKILL.md format, progressive disclosure"
+  },
+  {
+   "name": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "license": "per-skill LICENSE.txt (mostly Apache-2.0; some source-available)",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "reference examples only; nothing copied in batch 1"
+  },
+  {
+   "name": "vercel-labs/skills (skills CLI)",
+   "url": "https://github.com/vercel-labs/skills",
+   "license": "MIT",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "optional installer route; audit before use"
+  },
+  {
+   "name": "vercel-labs/agent-skills",
+   "url": "https://github.com/vercel-labs/agent-skills",
+   "license": "MIT (README)",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "candidate source for web/React skills, under review"
+  },
+  {
+   "name": "Google Antigravity Agent skills docs",
+   "url": "https://jaykv.github.io/docs/antigravity/skills/",
+   "license": "UNKNOWN (docs mirror)",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "install paths .agents/skills and ~/.gemini/config/skills"
+  },
+  {
+   "name": "OpenAI Codex skills docs (via checked guides)",
+   "url": "https://skillalmanac.com/learn/codex-skills-explained",
+   "license": "UNKNOWN",
+   "status": "DOCUMENTED",
+   "checked": "2026-12-22",
+   "use": "install paths .agents/skills, $name invocation"
+  },
+  {
+   "name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "license": "MIT",
+   "status": "DISCOVERED",
+   "checked": "2026-12-22",
+   "use": "candidate workflow skills; not adopted, needs A/B test"
+  },
+  {
+   "name": "factory-toolkit-registry (existing, Saleem)",
+   "url": "https://github.com/moaz76943-creator/factory-toolkit-registry",
+   "license": "private project",
+   "status": "VERIFIED",
+   "checked": "2026-12-22",
+   "use": "tool archive, different purpose - not a skills library; not duplicated"
+  },
+  {
+   "name": "Reels-Master-Factory (existing, Saleem)",
+   "url": "https://github.com/moaz76943-creator/Reels-Master-Factory",
+   "license": "public project",
+   "status": "VERIFIED",
+   "checked": "2026-12-22",
+   "use": "Reels factory system, different purpose; STOP order respected, untouched"
+  }
+ ]
+}

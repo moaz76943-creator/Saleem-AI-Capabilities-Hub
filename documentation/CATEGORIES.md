@@ -1,0 +1,3 @@
+# خريطة الأقسام (تطوير تدريجي حسب المشاكل والعائد، لا دفعة واحدة)
+skills/: shared, reels, applications, language-learning, images, audio, research, marketing, advertising, monetization, analytics, automation, engineering, design, quality, security, project-management.
+أولويات لاحقة مرشحة بعد الدفعة الأولى: نطق/تشكيل عربي ومزامنة ترجمة (reels/audio)، ASO وإعلانات دون إنفاق (marketing)، فحص طلب حقيقي وخدمات قابلة للبيع (monetization)، بحث/تحقق مصادر (research)، Android/Compose وRTL وأداء (applications)، صور تعليمية وحقوق أصول (images). كل قسم يبدأ بمشكلة حقيقية واحدة ومهارة مختبرة، لا بملء مجلدات.

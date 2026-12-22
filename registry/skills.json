@@ -1,0 +1,116 @@
+{
+ "library": "Saleem-AI-Capabilities-Hub",
+ "version": "0.1.0",
+ "updated": "2026-12-22",
+ "skills": [
+  {
+   "id": "reels-visual-critic",
+   "name": "reels-visual-critic",
+   "category": "reels",
+   "path": "skills/reels/reels-visual-critic",
+   "description": "Measured + viewer-perspective critique of a Reel: hook, static/fake motion, repetition, pacing, phone readability.",
+   "version": "1.0.0",
+   "source": "original (Saleem projects experience)",
+   "license": "MIT (original content of this repository)",
+   "status": "APPROVED",
+   "compatibility": [
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "dependencies": [
+    "python3>=3.10",
+    "ffmpeg/ffprobe (analyzer only)"
+   ],
+   "last_tested": "2026-12-22",
+   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
+   "known_limitations": [
+    "cannot detect music/beauty/pronunciation (UNKNOWN)",
+    "motion threshold is heuristic"
+   ],
+   "fallback": "manual checklist in SKILL.md without the script",
+   "recommended_for": [
+    "pre-approval Reel review",
+    "comparing cuts"
+   ],
+   "avoid_when": [
+    "guaranteeing views",
+    "replacing human viewing"
+   ]
+  },
+  {
+   "id": "language-data-audit",
+   "name": "language-data-audit",
+   "category": "language-learning",
+   "path": "skills/language-learning/language-data-audit",
+   "description": "Read-only audit of language datasets and image/translation links; proves source unchanged by hash.",
+   "version": "1.0.0",
+   "source": "original (Saleem projects experience)",
+   "license": "MIT (original content of this repository)",
+   "status": "APPROVED",
+   "compatibility": [
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "dependencies": [
+    "python3>=3.10 stdlib"
+   ],
+   "last_tested": "2026-12-22",
+   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
+   "known_limitations": [
+    "does not judge translation meaning",
+    "field names configurable, defaults assumed"
+   ],
+   "fallback": "manual sampling + spreadsheet filters",
+   "recommended_for": [
+    "pre-import/merge dataset checks"
+   ],
+   "avoid_when": [
+    "auto-fixing data",
+    "claiming native review"
+   ]
+  },
+  {
+   "id": "agent-handoff-resume",
+   "name": "agent-handoff-resume",
+   "category": "shared",
+   "path": "skills/shared/agent-handoff-resume",
+   "description": "Compact resume file + validator for handoff between models/accounts/chats; blocks secret patterns and missing next step.",
+   "version": "1.0.0",
+   "source": "original (Saleem projects experience)",
+   "license": "MIT (original content of this repository)",
+   "status": "APPROVED",
+   "compatibility": [
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "dependencies": [
+    "python3>=3.10 stdlib (validator)"
+   ],
+   "last_tested": "2026-12-22",
+   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
+   "known_limitations": [
+    "token estimate is chars/4 approximation",
+    "section check is keyword-based"
+   ],
+   "fallback": "template alone, reviewed by eye",
+   "recommended_for": [
+    "session end",
+    "model/account switch",
+    "quota running out"
+   ],
+   "avoid_when": [
+    "storing secrets",
+    "replacing project files"
+   ]
+  }
+ ]
+}

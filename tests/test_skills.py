@@ -1,0 +1,66 @@
+import json, os, subprocess, sys, tempfile, unittest
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,os.path.join(ROOT,"skills/language-learning/language-data-audit/scripts"))
+sys.path.insert(0,os.path.join(ROOT,"skills/shared/agent-handoff-resume/scripts"))
+sys.path.insert(0,os.path.join(ROOT,"skills/reels/reels-visual-critic/scripts"))
+import audit_language_data as ald, handoff_check as hc
+
+class LanguageAudit(unittest.TestCase):
+    def test_seeded_errors_and_readonly(self):
+        recs=[{"id":"1","word":"Haus","translation":"house","image":"haus.webp","related_ids":["2"]},
+              {"id":"1","word":"Haus","translation":"Haus","image":"missing.webp","related_ids":["99"]},
+              {"id":"2","word":"","translation":"","image":"","related_ids":[]}]
+        with tempfile.TemporaryDirectory() as d:
+            p=os.path.join(d,"data.json"); json.dump(recs,open(p,"w"))
+            open(os.path.join(d,"haus.webp"),"w").close()
+            r=ald.audit(p,images_dir=d,banned=["forbidden"])
+            kinds=set(r["issue_counts"])
+            self.assertTrue(r["source_unchanged"])
+            for k in ["duplicate_id","duplicate_word","missing_field","translation_equals_source",
+                      "broken_image_ref","broken_relation_ref"]:
+                self.assertIn(k,kinds)
+    def test_clean_data(self):
+        recs=[{"id":"1","word":"Haus","translation":"house"}]
+        with tempfile.TemporaryDirectory() as d:
+            p=os.path.join(d,"d.json"); json.dump(recs,open(p,"w"))
+            self.assertEqual(ald.audit(p)["issues"],[])
+
+class Handoff(unittest.TestCase):
+    def test_good_and_bad(self):
+        good=("# RESUME x 2026-12-22\n## Goal\ng\n## Current state\ns\n## Done (with evidence)\nd\n"
+              "## Decisions and constraints\nc\n## Blockers (owner)\nnone\n## Next step (one)\nrun the tests\n"
+              "## How to verify\npytest\n## Key files\nREADME.md\n"+"detail "*40)
+        bad="# notes\nsome progress happened, continue later\n"
+        with tempfile.TemporaryDirectory() as d:
+            g=os.path.join(d,"g.md"); open(g,"w").write(good)
+            b=os.path.join(d,"b.md"); open(b,"w").write(bad)
+            self.assertTrue(hc.check(g)["ok"],hc.check(g))
+            self.assertFalse(hc.check(b)["ok"])
+    def test_secret_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=os.path.join(d,"r.md"); open(p,"w").write("2026-12-22 api_key = abcdefgh12345678\n")
+            self.assertIn("possible_secret_pattern",hc.check(p)["issues"])
+
+class ReelsAnalyzer(unittest.TestCase):
+    def make(self,d,name,src):
+        p=os.path.join(d,name)
+        subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i",src,"-f","lavfi","-i",
+                        "sine=frequency=440:duration=6","-shortest","-c:v","libx264","-pix_fmt","yuv420p",p],
+                       check=True)
+        return p
+    def test_static_vs_moving(self):
+        import analyze_reel as ar
+        with tempfile.TemporaryDirectory() as d:
+            static=self.make(d,"s.mp4","color=c=blue:s=270x480:r=30:d=6")
+            moving=self.make(d,"m.mp4","testsrc2=s=270x480:r=30:d=6")
+            rs,rm=ar.analyze(static),ar.analyze(moving)
+            self.assertIn("static_segment_over_2.5s",rs["red_lines"])
+            self.assertNotIn("static_segment_over_2.5s",rm["red_lines"])
+            self.assertGreater(max(rm["motion_per_0.5s"]),max(rs["motion_per_0.5s"]))
+
+class Library(unittest.TestCase):
+    def test_validate(self):
+        r=subprocess.run([sys.executable,os.path.join(ROOT,"scripts/validate_library.py")],
+                         capture_output=True,text=True)
+        self.assertEqual(r.returncode,0,r.stdout+r.stderr)
+if __name__=="__main__": unittest.main()

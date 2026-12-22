@@ -1,0 +1,6 @@
+# Best MCP Servers
+
+مولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. 
+
+- **mcp-for-blender** [MCP Server/DISCOVERED/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports). (license: GPL-3.0 (from 2.4.0, verify); cost: FREE_OPEN_SOURCE_LOCAL; evidence: UNVERIFIED; https://github.com/ahujasid/mcp-for-blender)
+- **sculta** [MCP Server/DISCOVERED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified. (license: UNKNOWN - verify before use; cost: UNKNOWN; evidence: UNVERIFIED; https://github.com/wrong-nebula/sculta)
