@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** scripts/install_skill.py language-data-audit --platform <p> --apply
+- **Example:** UNKNOWN
 - **Recommended for:** pre-import/merge checks
 - **Avoid when:** auto-fixing data
 - **Known limitations:** does not judge translation meaning

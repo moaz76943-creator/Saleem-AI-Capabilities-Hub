@@ -1,18 +1,19 @@
-# Motion — rank #8 overall
+# Motion — rank #10 overall
 
 - **ID:** `motion` · **Type:** Programming Library · **Status:** TESTED · **Score:** 83
 - **Domains:** animation, reels, video · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
 - **Official source:** https://motion.dev
-- **License:** MIT (core; Motion+ paid separate) · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License:** MIT (core; Motion+ paid separate) · **Commercial rights:** allowed (MIT) · **Output rights:** Check input assets separately
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
-- **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
-- **Install:** scripts/install_skill.py reels-visual-critic --platform <p> --apply
-- **Recommended for:** pre-approval Reel review
-- **Avoid when:** guaranteeing views
-- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far
-- **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
+- **Platforms:**  · **Hardware:** UNKNOWN
+- **Install:** See upstream: https://motion.dev
+- **Example:** UNKNOWN
+- **Recommended for:** UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
+- **Avoid when:** Without checking runtime and asset requirements
+- **Known limitations:** npm install+import OK isolated 2026-12-22, MIT verified in package.json.
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** npm install+import OK isolated 2026-12-22, MIT verified in package.json. · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
+- **Test results:** npm install+import OK isolated 2026-12-22, MIT verified in package.json. · **Security:** UNKNOWN · **Next review:** 2026-12-29
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

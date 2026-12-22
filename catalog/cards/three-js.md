@@ -1,4 +1,4 @@
-# Three.js — rank #7 overall
+# Three.js — rank #9 overall
 
 - **ID:** `three-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 84
 - **Domains:** animation, video, design, applications · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Web, Linux, Windows · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** none recorded

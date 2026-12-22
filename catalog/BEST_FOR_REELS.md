@@ -4,9 +4,13 @@
 
 - **ffmpeg** [Tool/TESTED/90] Video/audio processing, rendering, filters, analysis. Core of reels-visual-critic analyzer. (license: LGPL-2.1+ / GPL depending on build configuration - verify your build; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://ffmpeg.org)
 - **manim** [Programming Library/TESTED/85] Programmatic mathematical/explainer animation in Python. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://www.manim.community)
+- **pillow** [Programming Library/TESTED/85] تحويل الصور للتطبيق وضبط المقاسات · lossless WebP thumbnails 256/512 (license: MIT-CMU; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://pillow.readthedocs.io/en/stable/about.html)
+- **imagemagick** [Tool/TESTED/84] تركيب الصور ومعاينة الهاتف · composite and resize a phone preview (license: ImageMagick License; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://imagemagick.org/license/)
 - **reels-visual-critic** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; skills/reels/reels-visual-critic)
 - **motion** [Programming Library/TESTED/83] UI animation for React/JS (formerly Framer Motion); springs/layout/gestures. (license: MIT (core; Motion+ paid separate); cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://motion.dev)
+- **inkscape** [Tool/TESTED/81] رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays (license: GPL-2.0-or-later; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://inkscape.org/)
 - **konva** [Programming Library/TESTED/80] Interactive 2D canvas: editors, diagrams, draggable scenes. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://konvajs.org)
+- **libass** [Programming Library/TESTED/80] توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg (license: ISC; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://github.com/libass/libass)
 - **lottie-web** [Programming Library/TESTED/80] Plays After Effects Lottie JSON animations on web. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://github.com/airbnb/lottie-web)
 - **two-js** [Programming Library/TESTED/78] 2D drawing to SVG/Canvas/WebGL. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://two.js.org)
 - **gifenc** [Programming Library/TESTED/76] Fast GIF encoding in JS. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://github.com/mattdesl/gifenc)
@@ -22,3 +26,4 @@
 - **shifty** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/jeremyckahn/shifty)
 - **tweenjs** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/CreateJS/TweenJS)
 - **voicetut-tts** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching. (license: Apache-2.0 (model card); cost: FREE_OPEN_SOURCE_LOCAL; evidence: UNVERIFIED; https://huggingface.co/oaattia/VoiceTut-TTS)
+- **wan22-ti2v-5b** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video (license: Apache-2.0; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)

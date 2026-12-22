@@ -1,6 +1,6 @@
-# Orkas VideoStudio — rank #25 overall
+# Orkas VideoStudio — rank #29 overall
 
-- **ID:** `orkas-videostudio` · **Type:** Tool · **Status:** SECURITY_REVIEWED · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `orkas-videostudio` · **Type:** Tool · **Status:** SECURITY_REVIEWED · **Score:** unscored
 - **Domains:** video, reels, animation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
 - **Official source:** https://github.com/Orkas-AI/Orkas-VideoStudio
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** narration/caption quality and Arabic support unknown

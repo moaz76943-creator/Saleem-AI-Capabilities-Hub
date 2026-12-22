@@ -16,6 +16,9 @@ A public, optional, shared library of tested AI capabilities. It is not a contro
 - Every model may use, reject, adapt or improve any resource. Nothing here is mandatory.
 - No private project data, secrets, accounts or internal plans in this public repository, ever.
 
-## State (2026-12-22)
-21 registered capabilities: 3 original skills APPROVED within tested scope (84–88/100, A/B evidence in `benchmarks/`), 17 documented/discovered candidates under review with no invented scores, 1 rejected. Daily discovery log in `daily-log/`. Categories and domains are indexes over one central registry - tool files are never duplicated across folders.
+## أدوات الفيديو على المعالج
+ابحث بالأمر `python3 scripts/recommend.py "ترجمة عربية" --cpu-only` أو افتح [فهرس المعالج](catalog/BEST_FOR_CPU_ONLY.md).
+راجع [التجربة والدرجات](benchmarks/VIDEO_CPU.md) و[الفهرس المختصر](catalog/TINY_INDEX.md) لمعرفة حالة كل مورد.
+تعني TESTED نجاح تجربة محددة. لا تفترض التوافق مع كل منصة.
+
 Original content: MIT (see LICENSE). Referenced third-party resources keep their own licenses.

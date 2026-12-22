@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** scripts/install_skill.py agent-handoff-resume --platform <p> --apply
+- **Example:** UNKNOWN
 - **Recommended for:** session end; model switch
 - **Avoid when:** storing secrets
 - **Known limitations:** token estimate approximate

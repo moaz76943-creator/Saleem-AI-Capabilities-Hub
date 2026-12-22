@@ -1,6 +1,6 @@
-# Sculta — rank #27 overall
+# Sculta — rank #31 overall
 
-- **ID:** `sculta` · **Type:** MCP Server · **Status:** SECURITY_REVIEWED · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `sculta` · **Type:** MCP Server · **Status:** SECURITY_REVIEWED · **Score:** unscored
 - **Domains:** animation, video, reels, engineering · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
 - **Official source:** https://github.com/wrong-nebula/sculta
@@ -8,6 +8,7 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN
+- **Example:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
 - **Known limitations:** new project, license/security/test unverified; B-rep CAD focus may not fit explainer animation
