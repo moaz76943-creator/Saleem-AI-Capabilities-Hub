@@ -35,6 +35,10 @@ def audit(path, images_dir=None, banned=(), id_f="id", word_f="word",
         img=str(r.get(image_f,"")).strip()
         if img and images_dir and not os.path.exists(os.path.join(images_dir,img)):
             add("broken_image_ref",rid,img)
+        if "image_id" in r and not str(r.get("image_id","")).strip():
+            add("missing_field",rid,"image_id")
+        if r.get("related_id") not in (None,"") and str(r.get("related_id")) not in idset:
+            add("broken_relation_ref",rid,str(r.get("related_id")))
         rel=r.get(rel_f) or []
         if isinstance(rel,str): rel=[x.strip() for x in rel.split(";") if x.strip()]
         for target in rel:

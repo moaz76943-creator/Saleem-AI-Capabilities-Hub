@@ -1,6 +1,6 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
- "version": "0.3.0",
+ "version": "0.4.0",
  "updated": "2026-12-22",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
@@ -19,8 +19,8 @@
     "Gemini",
     "Codex"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [
     "python3",
     "ffmpeg"
@@ -38,8 +38,8 @@
    "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "checklist in SKILL.md",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
     "pre-approval Reel review"
    ],
@@ -62,7 +62,23 @@
    "official_url": "skills/reels/reels-visual-critic",
    "source_repository": "this repository",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "skills/reels/reels-visual-critic",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 6,
+    "successes": 6,
+    "failures": 0,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (synthetic+seeded tests)"
+   }
   },
   {
    "version": "1.0.0",
@@ -80,8 +96,8 @@
     "Gemini",
     "Codex"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [
     "python3 stdlib"
    ],
@@ -97,8 +113,8 @@
    "primary_alternative": "manual sampling",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "itself (fully offline)",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
     "pre-import/merge checks"
    ],
@@ -121,7 +137,24 @@
    "official_url": "skills/language-learning/language-data-audit",
    "source_repository": "this repository",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "skills/language-learning/language-data-audit",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 6,
+    "successes": 6,
+    "failures": 0,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (synthetic+seeded tests)"
+   }
   },
   {
    "version": "1.0.0",
@@ -139,8 +172,8 @@
     "Gemini",
     "Codex"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [
     "python3 stdlib"
    ],
@@ -156,8 +189,8 @@
    "primary_alternative": "plain notes",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "template alone",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
     "session end",
     "model switch"
@@ -181,7 +214,24 @@
    "official_url": "skills/shared/agent-handoff-resume",
    "source_repository": "this repository",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "skills/shared/agent-handoff-resume",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 6,
+    "successes": 6,
+    "failures": 0,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (synthetic+seeded tests)"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -196,7 +246,7 @@
     "macOS",
     "Android/Termux"
    ],
-   "required_permissions": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
    "installation_method": "UNKNOWN",
@@ -211,8 +261,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [
     "render/export",
     "frame analysis"
@@ -235,7 +285,21 @@
    "official_url": "https://ffmpeg.org",
    "source_repository": "https://github.com/FFmpeg/FFmpeg",
    "license": "LGPL-2.1+ / GPL depending on build configuration - verify your build",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -249,7 +313,7 @@
     "Windows",
     "macOS"
    ],
-   "required_permissions": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU rendering; can be slow at high resolution",
    "dependencies": [],
    "installation_method": "UNKNOWN",
@@ -262,8 +326,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -282,7 +346,20 @@
    "official_url": "https://www.manim.community",
    "source_repository": "https://github.com/ManimCommunity/manim",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -296,7 +373,7 @@
     "Windows",
     "macOS"
    ],
-   "required_permissions": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU render possible, GPU strongly preferred for Cycles",
    "dependencies": [],
    "installation_method": "UNKNOWN",
@@ -311,8 +388,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -332,7 +409,20 @@
    "official_url": "https://www.blender.org",
    "source_repository": "https://github.com/blender/blender",
    "license": "GPL-3.0-or-later",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -346,8 +436,8 @@
     "Linux",
     "Windows"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -359,8 +449,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -380,7 +470,20 @@
    "official_url": "https://threejs.org",
    "source_repository": "https://github.com/mrdoob/three.js",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED",
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -392,8 +495,8 @@
    "supported_platforms": [
     "Web"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -405,8 +508,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -425,7 +528,18 @@
    "official_url": "https://animejs.com",
    "source_repository": "https://github.com/juliangarnier/anime",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -441,8 +555,8 @@
     "Gemini CLI",
     "MUSE"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -454,8 +568,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -474,7 +588,22 @@
    "official_url": "https://agentskills.io/specification",
    "source_repository": "https://github.com/agentskills/agentskills",
    "license": "Apache-2.0 (specification)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Claude": "DOCUMENTED",
+    "Codex": "DOCUMENTED",
+    "Antigravity": "DOCUMENTED",
+    "Gemini CLI": "DOCUMENTED",
+    "MUSE": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -488,8 +617,8 @@
     "Windows",
     "macOS"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -503,8 +632,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -522,7 +651,20 @@
    "official_url": "https://skills.sh",
    "source_repository": "https://github.com/vercel-labs/skills",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -534,8 +676,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -549,8 +691,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -569,7 +711,18 @@
    "official_url": "https://github.com/anthropics/skills",
    "source_repository": "https://github.com/anthropics/skills",
    "license": "per-skill (mostly Apache-2.0; document skills source-available)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -581,8 +734,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -594,8 +747,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -613,7 +766,18 @@
    "official_url": "https://github.com/obra/superpowers",
    "source_repository": "https://github.com/obra/superpowers",
    "license": "MIT",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -625,8 +789,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -641,8 +805,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -662,7 +826,18 @@
    "official_url": "https://github.com/wrong-nebula/sculta",
    "source_repository": "https://github.com/wrong-nebula/sculta",
    "license": "UNKNOWN - verify before use",
-   "cost_classification": "UNKNOWN"
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -674,8 +849,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -690,8 +865,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -710,7 +885,18 @@
    "official_url": "https://github.com/INK-Q/agy-fast",
    "source_repository": "https://github.com/INK-Q/agy-fast",
    "license": "UNKNOWN - verify before use",
-   "cost_classification": "UNKNOWN"
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -722,8 +908,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -737,8 +923,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -757,7 +943,18 @@
    "official_url": "https://github.com/kajisho5/ffmpeg-skill",
    "source_repository": "https://github.com/kajisho5/ffmpeg-skill",
    "license": "UNKNOWN - verify before use",
-   "cost_classification": "UNKNOWN"
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -769,8 +966,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -784,8 +981,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -804,7 +1001,18 @@
    "official_url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
    "source_repository": "https://github.com/Orkas-AI/Orkas-VideoStudio",
    "license": "UNKNOWN - verify before use",
-   "cost_classification": "UNKNOWN"
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -816,7 +1024,7 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "GGUF; CPU/GPU claims to verify on 4vCPU/8GB",
    "dependencies": [],
    "installation_method": "UNKNOWN",
@@ -832,8 +1040,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -852,7 +1060,18 @@
    "official_url": "https://huggingface.co/audarai/Audar-TTS-V1-Flash",
    "source_repository": "https://huggingface.co/audarai/Audar-TTS-V1-Flash",
    "license": "AudarAI Open License v1.0 (claimed commercial use allowed - verify)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -864,8 +1083,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -880,8 +1099,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -899,7 +1118,18 @@
    "official_url": "https://huggingface.co/oaattia/VoiceTut-TTS",
    "source_repository": "https://github.com/MohammedAly22/VoiceTuT-TTS",
    "license": "Apache-2.0 (model card)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -911,8 +1141,8 @@
    "supported_platforms": [
     "Windows"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -927,8 +1157,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -946,7 +1176,18 @@
    "official_url": "https://github.com/riadassoum/Fasih",
    "source_repository": "https://github.com/riadassoum/Fasih",
    "license": "GPL-3.0 code; some voice packs personal/non-commercial only",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Windows": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -958,8 +1199,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -974,8 +1215,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -994,7 +1235,18 @@
    "official_url": "https://github.com/ahujasid/mcp-for-blender",
    "source_repository": "https://github.com/ahujasid/mcp-for-blender",
    "license": "GPL-3.0 (from 2.4.0, verify)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -1006,8 +1258,8 @@
    "supported_platforms": [
     "UNKNOWN"
    ],
-   "required_permissions": "UNKNOWN",
-   "hardware_requirements": "UNKNOWN",
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
@@ -1021,8 +1273,8 @@
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
    "offline_alternative": "UNKNOWN",
-   "fallback_instructions": "UNKNOWN",
-   "rollback_instructions": "UNKNOWN",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
    "recommended_uses": [],
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
@@ -1039,7 +1291,19 @@
    "official_url": "UNKNOWN",
    "source_repository": "UNKNOWN",
    "license": "Apache-2.0 (variants)",
-   "cost_classification": "FREE_OPEN_SOURCE_LOCAL"
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "UNKNOWN": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
- ]
+ ],
+ "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"
 }

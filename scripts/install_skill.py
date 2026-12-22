@@ -14,6 +14,12 @@ a=ap.parse_args()
 reg=json.load(open(os.path.join(ROOT,"registry/skills.json"),encoding="utf-8"))
 match=[s for s in reg["skills"] if s["id"]==a.skill]
 if not match: sys.exit(f"unknown skill {a.skill}; see registry/skills.json")
+caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json"),encoding="utf-8"))["capabilities"]
+cap=[c for c in caps if c["id"]==a.skill]
+if cap and cap[0]["current_status"] in ("REJECTED","QUARANTINED"):
+    sys.exit(f"REFUSED: {a.skill} is {cap[0]['current_status']} - normal install path is blocked. See catalog/cards/{a.skill}.md")
+if cap and cap[0]["current_status"] not in ("APPROVED","RECOMMENDED","TESTED"):
+    print(f"WARNING: {a.skill} status={cap[0]['current_status']} (not approved/tested) - install only for isolated trial")
 src=os.path.join(ROOT,match[0]["path"]); dst=os.path.join(TARGETS[a.platform],a.skill)
 print(f"{'COPY' if a.apply else 'DRY-RUN'} {src} -> {dst}")
 if a.apply:

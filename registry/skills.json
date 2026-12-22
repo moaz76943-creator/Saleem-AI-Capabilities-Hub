@@ -1,116 +1,102 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
- "version": "0.1.0",
- "updated": "2026-12-22",
+ "generated_from": "registry/capabilities.json",
+ "note": "GENERATED FILE - do not edit; edit registry/capabilities.json and rerun scripts/generate_indexes.py",
  "skills": [
   {
    "id": "reels-visual-critic",
    "name": "reels-visual-critic",
-   "category": "reels",
    "path": "skills/reels/reels-visual-critic",
-   "description": "Measured + viewer-perspective critique of a Reel: hook, static/fake motion, repetition, pacing, phone readability.",
-   "version": "1.0.0",
-   "source": "original (Saleem projects experience)",
-   "license": "MIT (original content of this repository)",
    "status": "APPROVED",
+   "score": 84,
+   "license": "MIT",
+   "description": "Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.",
    "compatibility": [
+    "Linux",
     "MUSE",
     "Antigravity",
     "Claude",
     "Gemini",
     "Codex"
    ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
    "dependencies": [
-    "python3>=3.10",
-    "ffmpeg/ffprobe (analyzer only)"
+    "python3",
+    "ffmpeg"
    ],
-   "last_tested": "2026-12-22",
-   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
-   "known_limitations": [
-    "cannot detect music/beauty/pronunciation (UNKNOWN)",
-    "motion threshold is heuristic"
-   ],
-   "fallback": "manual checklist in SKILL.md without the script",
-   "recommended_for": [
-    "pre-approval Reel review",
-    "comparing cuts"
-   ],
-   "avoid_when": [
-    "guaranteeing views",
-    "replacing human viewing"
-   ]
+   "fallback": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback": "Remove installed copy / pin previous version; library never auto-updates production."
   },
   {
    "id": "language-data-audit",
    "name": "language-data-audit",
-   "category": "language-learning",
    "path": "skills/language-learning/language-data-audit",
-   "description": "Read-only audit of language datasets and image/translation links; proves source unchanged by hash.",
-   "version": "1.0.0",
-   "source": "original (Saleem projects experience)",
-   "license": "MIT (original content of this repository)",
    "status": "APPROVED",
+   "score": 88,
+   "license": "MIT",
+   "description": "Read-only audit of language datasets and image/translation links, hash-proven unchanged.",
    "compatibility": [
+    "Linux",
+    "Windows",
     "MUSE",
     "Antigravity",
     "Claude",
     "Gemini",
     "Codex"
    ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
    "dependencies": [
-    "python3>=3.10 stdlib"
+    "python3 stdlib"
    ],
-   "last_tested": "2026-12-22",
-   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
-   "known_limitations": [
-    "does not judge translation meaning",
-    "field names configurable, defaults assumed"
-   ],
-   "fallback": "manual sampling + spreadsheet filters",
-   "recommended_for": [
-    "pre-import/merge dataset checks"
-   ],
-   "avoid_when": [
-    "auto-fixing data",
-    "claiming native review"
-   ]
+   "fallback": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback": "Remove installed copy / pin previous version; library never auto-updates production."
   },
   {
    "id": "agent-handoff-resume",
    "name": "agent-handoff-resume",
-   "category": "shared",
    "path": "skills/shared/agent-handoff-resume",
-   "description": "Compact resume file + validator for handoff between models/accounts/chats; blocks secret patterns and missing next step.",
-   "version": "1.0.0",
-   "source": "original (Saleem projects experience)",
-   "license": "MIT (original content of this repository)",
    "status": "APPROVED",
+   "score": 86,
+   "license": "MIT",
+   "description": "Compact resume file + validator for handoff between models/accounts/chats.",
    "compatibility": [
+    "Linux",
+    "Windows",
     "MUSE",
     "Antigravity",
     "Claude",
     "Gemini",
     "Codex"
    ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
    "dependencies": [
-    "python3>=3.10 stdlib (validator)"
+    "python3 stdlib"
    ],
-   "last_tested": "2026-12-22",
-   "benchmark_results": "benchmarks/RESULTS-2026-12-22.md",
-   "known_limitations": [
-    "token estimate is chars/4 approximation",
-    "section check is keyword-based"
-   ],
-   "fallback": "template alone, reviewed by eye",
-   "recommended_for": [
-    "session end",
-    "model/account switch",
-    "quota running out"
-   ],
-   "avoid_when": [
-    "storing secrets",
-    "replacing project files"
-   ]
+   "fallback": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback": "Remove installed copy / pin previous version; library never auto-updates production."
   }
  ]
 }

@@ -1,0 +1,22 @@
+# TINY INDEX — فهرس صغير جداً للوكلاء (اقرأ هذا فقط أولاً)
+- language-data-audit [Agent Skill/APPROVED/88] language-learning,applications,images -> catalog/cards/language-data-audit.md
+- agent-handoff-resume [Agent Skill/APPROVED/86] shared,productivity,engineering -> catalog/cards/agent-handoff-resume.md
+- reels-visual-critic [Agent Skill/APPROVED/84] reels,video,shared -> catalog/cards/reels-visual-critic.md
+- ffmpeg [Tool/UNDER_REVIEW/unscored] video,reels,audio,animation -> catalog/cards/ffmpeg.md
+- manim [Programming Library/UNDER_REVIEW/unscored] animation,video,reels -> catalog/cards/manim.md
+- blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
+- three-js [Programming Library/UNDER_REVIEW/unscored] animation,video,design,applications -> catalog/cards/three-js.md
+- anime-js [Programming Library/UNDER_REVIEW/unscored] animation,video,design -> catalog/cards/anime-js.md
+- agent-skills-spec [Documentation and Knowledge System/UNDER_REVIEW/unscored] shared,engineering,productivity -> catalog/cards/agent-skills-spec.md
+- vercel-skills-cli [Tool/UNDER_REVIEW/unscored] shared,engineering -> catalog/cards/vercel-skills-cli.md
+- anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
+- obra-superpowers [Agent Skill/DISCOVERED/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
+- sculta [MCP Server/DISCOVERED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
+- agy-fast [Plugin/DISCOVERED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
+- ffmpeg-skill [Agent Skill/DISCOVERED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
+- orkas-videostudio [Tool/DISCOVERED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
+- audar-tts [AI Model/DISCOVERED/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
+- voicetut-tts [AI Model/DISCOVERED/unscored] audio,reels -> catalog/cards/voicetut-tts.md
+- fasih [Tool/DISCOVERED/unscored] audio,language-learning -> catalog/cards/fasih.md
+- mcp-for-blender [MCP Server/DISCOVERED/unscored] animation,video,reels -> catalog/cards/mcp-for-blender.md
+- tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md

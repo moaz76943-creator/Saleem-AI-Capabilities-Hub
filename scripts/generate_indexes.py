@@ -68,3 +68,15 @@ for d in sorted({x for c in caps for x in c["domains"]}):
     os.makedirs(os.path.join(ROOT,"domains",d),exist_ok=True)
     open(os.path.join(ROOT,"domains",d,"RANKING.md"),"w",encoding="utf-8").write("\n".join(body)+"\n")
 print(f"generated {len(_sorted)} cards + rankings")
+
+# --- registry/skills.json generated from capabilities.json (single source of truth) ---
+_skills=[c for c in caps if c["type"]=="Agent Skill" and c.get("local_path")]
+_out={"library":"Saleem-AI-Capabilities-Hub","generated_from":"registry/capabilities.json",
+ "note":"GENERATED FILE - do not edit; edit registry/capabilities.json and rerun scripts/generate_indexes.py",
+ "skills":[{"id":c["id"],"name":c["id"],"path":c["local_path"],"status":c["current_status"],
+   "score":c["quality_score"],"license":c["license"],"description":c["description"],
+   "compatibility":c["supported_platforms"],"compatibility_evidence":c.get("compatibility_evidence",{}),
+   "dependencies":c["dependencies"],"fallback":c["fallback_instructions"],
+   "rollback":c["rollback_instructions"]} for c in _skills]}
+open(os.path.join(ROOT,"registry","skills.json"),"w",encoding="utf-8").write(json.dumps(_out,ensure_ascii=False,indent=1)+"\n")
+print(f"generated registry/skills.json from capabilities ({len(_skills)} skills)")
