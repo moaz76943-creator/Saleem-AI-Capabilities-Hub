@@ -2562,6 +2562,78 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "node>=18",
+    "libvips binaries via npm"
+   ],
+   "installation_method": "npm install sharp (pin version)",
+   "usage_examples": [
+    "node sharp resize/composite to 1080x1920"
+   ],
+   "test_results": "Isolated npm install + generated 1080x1920 PNG (33KB) 2026-12-22. Native binaries via npm - pin version.",
+   "quality_score": 86,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "native binaries; pin version and verify platform build"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "ImageMagick (verify license)",
+   "offline_alternative": "itself (fully offline)",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "Reel covers",
+    "thumbnails",
+    "dataset image normalization"
+   ],
+   "when_not_to_use": [
+    "vector editing",
+    "AI image generation"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "images",
+    "design",
+    "reels"
+   ],
+   "id": "sharp",
+   "name": "sharp",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images.",
+   "official_url": "https://sharp.pixelplumbing.com",
+   "source_repository": "https://github.com/lovell/sharp",
+   "license": "Apache-2.0 (package.json verified)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

@@ -1,4 +1,4 @@
-# Lottie Web — rank #12 overall
+# Lottie Web — rank #13 overall
 
 - **ID:** `lottie-web` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
 - **Domains:** animation, reels, video · **Evidence:** TESTED · **Last verified:** 2026-12-22

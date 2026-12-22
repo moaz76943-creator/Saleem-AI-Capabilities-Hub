@@ -1,4 +1,4 @@
-# Tiny Voca — rank #34 overall
+# Tiny Voca — rank #35 overall
 
 - **ID:** `tiny-voca` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio · **Evidence:** TESTED · **Last verified:** 2026-12-22

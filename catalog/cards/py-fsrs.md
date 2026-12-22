@@ -1,4 +1,4 @@
-# py-fsrs (FSRS scheduler) — rank #6 overall
+# py-fsrs (FSRS scheduler) — rank #7 overall
 
 - **ID:** `py-fsrs` · **Type:** Library · **Status:** TESTED · **Score:** 85
 - **Domains:** language-learning, productivity, applications · **Evidence:** TESTED · **Last verified:** 2026-12-22

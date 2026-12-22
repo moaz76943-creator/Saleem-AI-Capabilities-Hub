@@ -3,6 +3,7 @@
 مولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. 
 
 - **ffmpeg** [Tool/TESTED/90] Video/audio processing, rendering, filters, analysis. Core of reels-visual-critic analyzer. (license: LGPL-2.1+ / GPL depending on build configuration - verify your build; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://ffmpeg.org)
+- **sharp** [Programming Library/TESTED/86] Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images. (license: Apache-2.0 (package.json verified); cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://sharp.pixelplumbing.com)
 - **manim** [Programming Library/TESTED/85] Programmatic mathematical/explainer animation in Python. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://www.manim.community)
 - **reels-visual-critic** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing. (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; skills/reels/reels-visual-critic)
 - **motion** [Programming Library/TESTED/83] UI animation for React/JS (formerly Framer Motion); springs/layout/gestures. (license: MIT (core; Motion+ paid separate); cost: FREE_OPEN_SOURCE_LOCAL; evidence: TESTED; https://motion.dev)
