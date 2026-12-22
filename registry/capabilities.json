@@ -3384,6 +3384,268 @@
         "time_saved": "UNKNOWN",
         "confidence": "UNKNOWN"
       }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-22",
+      "output_rights": "yours (extracted third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-29",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "trafilatura",
+      "name": "Trafilatura (web text extraction)",
+      "type": "Library",
+      "category": "web-extraction",
+      "version": "2.4.0 (PyPI, tested)",
+      "domains": [
+        "research",
+        "productivity",
+        "reels"
+      ],
+      "description": "Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.",
+      "official_url": "https://github.com/adbar/trafilatura",
+      "source_repository": "https://github.com/adbar/trafilatura",
+      "license": "Apache-2.0 (LICENSE file verified 2026-12-22; 7,364 stars)",
+      "commercial_rights": "allowed (Apache-2.0); extracted content copyright separate",
+      "required_permissions": "local Python process; network only when fetching URLs you give it",
+      "hardware_requirements": "CPU-only, 45MB venv measured",
+      "dependencies": [
+        "python3"
+      ],
+      "installation_method": "pip install trafilatura==2.4.0 in isolated venv (tested); pin version+hash for production",
+      "usage_examples": "trafilatura.extract(html) -> main text; CLI for URLs/sitemaps/feeds",
+      "test_results": "2026-12-22 isolated venv: trafilatura 2.4.0 extracted clean main text from synthetic EN and Arabic articles (nav/footer stripped, Arabic intact) in 0.003s; venv 45MB. No real-web A/B vs current fetch yet, hence TESTED not APPROVED.",
+      "quality_score": 84,
+      "evidence_level": "TESTED",
+      "current_status": "TESTED",
+      "security_status": "SECURITY_REVIEWED (local extraction; fetching arbitrary URLs = SSRF/robots care, never feed private URLs)",
+      "known_limitations": [
+        "extraction quality varies by site layout",
+        "no JS rendering (pair with a browser/crawler when needed)"
+      ],
+      "primary_alternative": "current browser fetch tools",
+      "secondary_alternative": "Crawl4AI (JS-heavy pages, heavier)",
+      "offline_alternative": "itself on saved HTML (fully offline extraction)",
+      "recommended_uses": [
+        "research source cleanup",
+        "corpus building for language/reels fact-checking"
+      ],
+      "when_not_to_use": [
+        "paywalled/private content, ignoring robots/terms"
+      ],
+      "maintenance_status": "active (updated 2026-12-22)",
+      "compatibility_evidence": {
+        "Linux": "VERIFIED",
+        "MUSE": "VERIFIED"
+      },
+      "usage_stats": {
+        "tests_run": 1,
+        "successes": 1,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "medium (synthetic pages only)"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-22",
+      "output_rights": "yours (extracted third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-29",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "searxng",
+      "name": "SearXNG (self-hosted metasearch)",
+      "type": "Application",
+      "category": "metasearch",
+      "version": "UNKNOWN",
+      "domains": [
+        "research",
+        "productivity"
+      ],
+      "description": "Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.",
+      "official_url": "https://github.com/searxng/searxng",
+      "source_repository": "https://github.com/searxng/searxng",
+      "license": "AGPL-3.0 (LICENSE file verified 2026-12-22; 40,745 stars)",
+      "commercial_rights": "allowed under AGPL-3.0 (network copyleft if modified+hosted)",
+      "required_permissions": "own server/container; outbound queries to upstream engines (they see queries, rate limits/CAPTCHAs possible)",
+      "hardware_requirements": "Python service/container; unmeasured",
+      "dependencies": [
+        "python3 or docker"
+      ],
+      "installation_method": "UNKNOWN - pin audited release/image digest, private instance only, never public open instance",
+      "usage_examples": "UNKNOWN",
+      "test_results": "Not tested this cycle. Next: isolated private instance, JSON API query test, upstream block/rate behavior.",
+      "quality_score": null,
+      "evidence_level": "UNVERIFIED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "upstream engines may block/rate-limit datacenter IPs",
+        "AGPL obligations if modified and offered as service"
+      ],
+      "primary_alternative": "current web search tools",
+      "secondary_alternative": "RustXNG (newer, AGPL, unverified)",
+      "offline_alternative": "none (needs upstream engines)",
+      "recommended_uses": [
+        "private multi-engine research queries without per-query API cost"
+      ],
+      "when_not_to_use": [
+        "public open instance (abuse), evading engine terms"
+      ],
+      "maintenance_status": "active (updated 2026-12-22)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-22",
+      "output_rights": "yours (extracted third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-29",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "crawl4ai",
+      "name": "Crawl4AI (LLM-friendly crawler)",
+      "type": "Library",
+      "category": "web-crawling",
+      "version": "UNKNOWN",
+      "domains": [
+        "research",
+        "productivity"
+      ],
+      "description": "Open-source crawler/scraper producing LLM-ready markdown with Playwright JS rendering; self-hostable. Hosted Cloud credits are a separate paid/credit service = excluded.",
+      "official_url": "https://github.com/unclecode/crawl4ai",
+      "source_repository": "https://github.com/unclecode/crawl4ai",
+      "license": "Apache-2.0 (LICENSE file verified 2026-12-22; 89,304 stars); Cloud service excluded",
+      "commercial_rights": "allowed (Apache-2.0) for self-hosted code; scraped content rights separate",
+      "required_permissions": "local process + headless browser; network to target sites (robots/terms care)",
+      "hardware_requirements": "Playwright/Chromium heavy; unmeasured on 4vCPU/8GB",
+      "dependencies": [
+        "python3",
+        "playwright/chromium"
+      ],
+      "installation_method": "UNKNOWN - audit deps/scripts first, pin version, isolated venv, no Cloud API key",
+      "usage_examples": "UNKNOWN",
+      "test_results": "Not tested this cycle (heavy browser deps). Next: isolated install size/RAM measure, one public page markdown vs trafilatura.",
+      "quality_score": null,
+      "evidence_level": "UNVERIFIED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "heavy dependencies",
+        "anti-bot/terms risks on some sites",
+        "Cloud upsell - never enable billing/credits"
+      ],
+      "primary_alternative": "trafilatura (light, no JS)",
+      "secondary_alternative": "current browser tools",
+      "offline_alternative": "trafilatura on saved HTML",
+      "recommended_uses": [
+        "JS-rendered pages needing clean markdown for research"
+      ],
+      "when_not_to_use": [
+        "sites forbidding scraping, private/paywalled content"
+      ],
+      "maintenance_status": "active (updated 2026-12-22)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-22",
+      "output_rights": "yours (extracted third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-29",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "meilisearch",
+      "name": "Meilisearch (self-hosted search engine)",
+      "type": "Application",
+      "category": "search-engine",
+      "version": "UNKNOWN",
+      "domains": [
+        "research",
+        "applications",
+        "productivity"
+      ],
+      "description": "Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.",
+      "official_url": "https://github.com/meilisearch/meilisearch",
+      "source_repository": "https://github.com/meilisearch/meilisearch",
+      "license": "MIT core + OpenLDAP (heed) + BUSL-1.1 EE parts excluded (LICENSE verified 2026-12-22; 60,284 stars)",
+      "commercial_rights": "allowed for MIT core; EE/BUSL features excluded, hosted Cloud paid excluded",
+      "required_permissions": "own server process + data dir; API keys must be protected",
+      "hardware_requirements": "single Rust binary; unmeasured",
+      "dependencies": [
+        "none (binary) or docker"
+      ],
+      "installation_method": "UNKNOWN - pin audited release, verify checksum, bind localhost, set master key",
+      "usage_examples": "UNKNOWN",
+      "test_results": "Not tested this cycle. Next: isolated binary, index synthetic Arabic/German dataset, typo/Arabic tokenization check, RAM measure.",
+      "quality_score": null,
+      "evidence_level": "UNVERIFIED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "EE features BUSL - do not depend on them",
+        "Arabic morphology/tokenization unmeasured"
+      ],
+      "primary_alternative": "SQLite FTS5 (embedded, zero server)",
+      "secondary_alternative": "Typesense (GPL, unverified)",
+      "offline_alternative": "itself (self-hosted, offline capable)",
+      "recommended_uses": [
+        "search over own datasets/catalogs/apps"
+      ],
+      "when_not_to_use": [
+        "exposing without API key, EE-dependent designs"
+      ],
+      "maintenance_status": "active (updated 2026-12-22)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
     }
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

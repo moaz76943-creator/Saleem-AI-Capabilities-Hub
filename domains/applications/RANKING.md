@@ -6,4 +6,5 @@
 4. **[fabric-js](../../catalog/cards/fabric-js.md)** [Programming Library/UNDER_REVIEW/unscored] Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
 5. **[lute-v3](../../catalog/cards/lute-v3.md)** [Application/UNDER_REVIEW/unscored] Self-hosted reading-based language learning app: import texts, click words for dictionary lookup, track known/learning vocabulary.
 6. **[maestro](../../catalog/cards/maestro.md)** [Tool/UNDER_REVIEW/unscored] Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
-7. **[mobile-mcp](../../catalog/cards/mobile-mcp.md)** [MCP Server/UNDER_REVIEW/unscored] MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
+7. **[meilisearch](../../catalog/cards/meilisearch.md)** [Application/UNDER_REVIEW/unscored] Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.
+8. **[mobile-mcp](../../catalog/cards/mobile-mcp.md)** [MCP Server/UNDER_REVIEW/unscored] MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
