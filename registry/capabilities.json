@@ -913,7 +913,7 @@
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
-   "test_results": "LICENSE verified MIT. 41 FFmpeg tools execute commands - command audit pending before install.",
+   "test_results": "MIT + strong SECURITY.md, but the npm package failed our environment execution-risk check on 2026-12-22 and was NOT extracted/run. Quarantined until owner explicitly approves processing it.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
    "security_status": "UNDER_REVIEW",
@@ -929,7 +929,7 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "SECURITY_REVIEWED",
+   "current_status": "QUARANTINED",
    "domains": [
     "video",
     "reels",

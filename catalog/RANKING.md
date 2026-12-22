@@ -21,7 +21,7 @@
 17. **[audar-tts](cards/audar-tts.md)** [AI Model/UNDER_REVIEW/unscored] Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
 18. **[blender](cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
 19. **[fasih](cards/fasih.md)** [Tool/UNDER_REVIEW/unscored] Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
-20. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/SECURITY_REVIEWED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
+20. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/QUARANTINED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
 21. **[lume](cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
 22. **[mcp-for-blender](cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
 23. **[motion-canvas](cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.

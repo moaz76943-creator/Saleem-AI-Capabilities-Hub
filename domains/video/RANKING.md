@@ -12,7 +12,7 @@
 10. **[gifenc](../cards/gifenc.md)** [Programming Library/TESTED/76] Fast GIF encoding in JS.
 11. **[ola](../cards/ola.md)** [Programming Library/TESTED/72] Tiny value-smoothing/animation helper.
 12. **[blender](../cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
-13. **[ffmpeg-skill](../cards/ffmpeg-skill.md)** [Agent Skill/SECURITY_REVIEWED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
+13. **[ffmpeg-skill](../cards/ffmpeg-skill.md)** [Agent Skill/QUARANTINED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
 14. **[lume](../cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
 15. **[mcp-for-blender](../cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
 16. **[motion-canvas](../cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
