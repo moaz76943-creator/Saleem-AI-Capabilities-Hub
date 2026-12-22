@@ -9,17 +9,28 @@
 5. **[manim](cards/manim.md)** [Programming Library/TESTED/85] Programmatic mathematical/explainer animation in Python.
 6. **[reels-visual-critic](cards/reels-visual-critic.md)** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
 7. **[three-js](cards/three-js.md)** [Programming Library/TESTED/84] WebGL/WebGPU 3D in the browser; procedural scenes and motion.
-8. **[anime-js](cards/anime-js.md)** [Programming Library/TESTED/82] Lightweight JavaScript animation engine for DOM/SVG/objects.
-9. **[agy-fast](cards/agy-fast.md)** [Plugin/QUARANTINED/unscored] MCP accelerator plugin for Google Antigravity claiming large token/turn reductions. Vendor claims only, unverified.
-10. **[anthropics-skills](cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
-11. **[audar-tts](cards/audar-tts.md)** [AI Model/UNDER_REVIEW/unscored] Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
-12. **[blender](cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
-13. **[fasih](cards/fasih.md)** [Tool/UNDER_REVIEW/unscored] Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
-14. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/SECURITY_REVIEWED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
-15. **[mcp-for-blender](cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
-16. **[obra-superpowers](cards/obra-superpowers.md)** [Agent Skill/UNDER_REVIEW/unscored] Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
-17. **[orkas-videostudio](cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-18. **[sculta](cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-19. **[tiny-voca](cards/tiny-voca.md)** [AI Model/REJECTED/unscored] Small Arabic TTS family. Recorded to prevent rediscovery: rejected for our Reels use by owner decision after quality judgment.
-20. **[vercel-skills-cli](cards/vercel-skills-cli.md)** [Tool/UNDER_REVIEW/unscored] Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
-21. **[voicetut-tts](cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
+8. **[motion](cards/motion.md)** [Programming Library/TESTED/83] UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
+9. **[anime-js](cards/anime-js.md)** [Programming Library/TESTED/82] Lightweight JavaScript animation engine for DOM/SVG/objects.
+10. **[konva](cards/konva.md)** [Programming Library/TESTED/80] Interactive 2D canvas: editors, diagrams, draggable scenes.
+11. **[lottie-web](cards/lottie-web.md)** [Programming Library/TESTED/80] Plays After Effects Lottie JSON animations on web.
+12. **[two-js](cards/two-js.md)** [Programming Library/TESTED/78] 2D drawing to SVG/Canvas/WebGL.
+13. **[gifenc](cards/gifenc.md)** [Programming Library/TESTED/76] Fast GIF encoding in JS.
+14. **[ola](cards/ola.md)** [Programming Library/TESTED/72] Tiny value-smoothing/animation helper.
+15. **[agy-fast](cards/agy-fast.md)** [Plugin/QUARANTINED/unscored] MCP accelerator plugin for Google Antigravity claiming large token/turn reductions. Vendor claims only, unverified.
+16. **[anthropics-skills](cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
+17. **[audar-tts](cards/audar-tts.md)** [AI Model/UNDER_REVIEW/unscored] Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
+18. **[blender](cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
+19. **[fasih](cards/fasih.md)** [Tool/UNDER_REVIEW/unscored] Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
+20. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/SECURITY_REVIEWED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
+21. **[lume](cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
+22. **[mcp-for-blender](cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
+23. **[motion-canvas](cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
+24. **[obra-superpowers](cards/obra-superpowers.md)** [Agent Skill/UNDER_REVIEW/unscored] Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
+25. **[orkas-videostudio](cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+26. **[remotion](cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
+27. **[sculta](cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
+28. **[shifty](cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
+29. **[tiny-voca](cards/tiny-voca.md)** [AI Model/REJECTED/unscored] Small Arabic TTS family. Recorded to prevent rediscovery: rejected for our Reels use by owner decision after quality judgment.
+30. **[tweenjs](cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
+31. **[vercel-skills-cli](cards/vercel-skills-cli.md)** [Tool/UNDER_REVIEW/unscored] Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
+32. **[voicetut-tts](cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.

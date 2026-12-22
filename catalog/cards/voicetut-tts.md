@@ -1,4 +1,4 @@
-# VoiceTut-TTS — rank #21 overall
+# VoiceTut-TTS — rank #32 overall
 
 - **ID:** `voicetut-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

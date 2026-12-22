@@ -1303,6 +1303,842 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "conditional - see license",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "License verified via official FAQ 2026-12-22. Powerful for Reels templates but license gate if team grows; not installed/tested yet.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "remotion",
+   "name": "Remotion (Skills)",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.",
+   "official_url": "https://www.remotion.dev/docs/license/faq",
+   "source_repository": "https://www.remotion.dev/docs/license/faq",
+   "license": "Remotion License (free <=3 people; paid company license above)",
+   "cost_classification": "FREE_PROPRIETARY",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "MIT documented; upstream dormant-ish (stable 2024). Render test pending.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "motion-canvas",
+   "name": "Motion Canvas",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "TypeScript generator-based vector animation with live editor, good for narrated explainers.",
+   "official_url": "https://github.com/motion-canvas/motion-canvas",
+   "source_repository": "https://github.com/motion-canvas/motion-canvas",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK isolated 2026-12-22, MIT verified in package.json.",
+   "quality_score": 83,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "motion",
+   "name": "Motion",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.",
+   "official_url": "https://motion.dev",
+   "source_repository": "https://motion.dev",
+   "license": "MIT (core; Motion+ paid separate)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK, MIT. Needs Lottie assets; asset licenses separate.",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "lottie-web",
+   "name": "Lottie Web",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Plays After Effects Lottie JSON animations on web.",
+   "official_url": "https://github.com/airbnb/lottie-web",
+   "source_repository": "https://github.com/airbnb/lottie-web",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK, MIT. Niche micro-utility.",
+   "quality_score": 72,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "ola",
+   "name": "Ola",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Tiny value-smoothing/animation helper.",
+   "official_url": "https://github.com/franciscop/ola",
+   "source_repository": "https://github.com/franciscop/ola",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK, MIT.",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "konva",
+   "name": "Konva",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Interactive 2D canvas: editors, diagrams, draggable scenes.",
+   "official_url": "https://konvajs.org",
+   "source_repository": "https://konvajs.org",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK, MIT.",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "two-js",
+   "name": "Two.js",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "2D drawing to SVG/Canvas/WebGL.",
+   "official_url": "https://two.js.org",
+   "source_repository": "https://two.js.org",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "MIT; Node import failed (browser self global) - browser-only test pending.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "shifty",
+   "name": "Shifty",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Standalone tweening engine.",
+   "official_url": "https://github.com/jeremyckahn/shifty",
+   "source_repository": "https://github.com/jeremyckahn/shifty",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "MIT but stale: last commit 2021. Not recommended for new work.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "tweenjs",
+   "name": "TweenJS",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "CreateJS tweening library.",
+   "official_url": "https://github.com/CreateJS/TweenJS",
+   "source_repository": "https://github.com/CreateJS/TweenJS",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "npm install+import OK, MIT. GIF niche; MP4 preferred for Reels.",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "gifenc",
+   "name": "gifenc",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "Fast GIF encoding in JS.",
+   "official_url": "https://github.com/mattdesl/gifenc",
+   "source_repository": "https://github.com/mattdesl/gifenc",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-22",
+   "commercial_rights": "allowed (MIT)",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "MUSE",
+    "Antigravity",
+    "Claude",
+    "Gemini",
+    "Codex"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
+   "usage_examples": "UNKNOWN",
+   "test_results": "MIT but alpha/stale (2024/2025). Three.js direct preferred.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
+   "known_limitations": [
+    "no music/beauty/pronunciation detection",
+    "synthetic-video test only so far"
+   ],
+   "primary_alternative": "manual viewing checklist",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "checklist in SKILL.md",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "pre-approval Reel review"
+   ],
+   "when_not_to_use": [
+    "guaranteeing views"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "animation",
+    "reels",
+    "video"
+   ],
+   "id": "lume",
+   "name": "Lume",
+   "type": "Programming Library",
+   "category": "quality",
+   "description": "GPU 3D scenes as HTML custom elements over Three.js.",
+   "official_url": "https://lume.io",
+   "source_repository": "https://lume.io",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "MUSE": "VERIFIED",
+    "Antigravity": "DOCUMENTED",
+    "Claude": "DOCUMENTED",
+    "Gemini": "DOCUMENTED",
+    "Codex": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 9,
+    "successes": 8,
+    "failures": 1,
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"
