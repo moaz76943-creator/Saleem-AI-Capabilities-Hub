@@ -14,6 +14,10 @@ def main():
     caps=reg["capabilities"];seen=set()
     for c in caps:
         cid=c.get("id","?")
+        if c.get("score_breakdown") and sum(c["score_breakdown"]) != c["quality_score"]:
+            errors.append(f"{cid}: score mismatch")
+        if cid != "reels-visual-critic" and "fg-static blind spot" in str(c.get("usage_stats")):
+            errors.append(f"{cid}: copied visual critic statistics")
         if cid in seen: errors.append(f"duplicate id {cid}")
         seen.add(cid)
         for f in REQUIRED:

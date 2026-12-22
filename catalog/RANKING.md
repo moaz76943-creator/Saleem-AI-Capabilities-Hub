@@ -8,55 +8,60 @@
 4. **[agent-handoff-resume](cards/agent-handoff-resume.md)** [Agent Skill/APPROVED/86] Compact resume file + validator for handoff between models/accounts/chats.
 5. **[sharp](cards/sharp.md)** [Programming Library/TESTED/86] Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images.
 6. **[manim](cards/manim.md)** [Programming Library/TESTED/85] Programmatic mathematical/explainer animation in Python.
-7. **[py-fsrs](cards/py-fsrs.md)** [Library/TESTED/85] Python implementation of FSRS (Free Spaced Repetition Scheduler): schedules flashcard reviews from stability/difficulty memory model; same algorithm family Anki adopted.
-8. **[reels-visual-critic](cards/reels-visual-critic.md)** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
-9. **[resvg-js](cards/resvg-js.md)** [Library/TESTED/84] Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.
-10. **[three-js](cards/three-js.md)** [Programming Library/TESTED/84] WebGL/WebGPU 3D in the browser; procedural scenes and motion.
-11. **[trafilatura](cards/trafilatura.md)** [Library/TESTED/84] Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.
-12. **[motion](cards/motion.md)** [Programming Library/TESTED/83] UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
-13. **[anime-js](cards/anime-js.md)** [Programming Library/TESTED/82] Lightweight JavaScript animation engine for DOM/SVG/objects.
-14. **[konva](cards/konva.md)** [Programming Library/TESTED/80] Interactive 2D canvas: editors, diagrams, draggable scenes.
-15. **[lottie-web](cards/lottie-web.md)** [Programming Library/TESTED/80] Plays After Effects Lottie JSON animations on web.
-16. **[two-js](cards/two-js.md)** [Programming Library/TESTED/78] 2D drawing to SVG/Canvas/WebGL.
-17. **[gifenc](cards/gifenc.md)** [Programming Library/TESTED/76] Fast GIF encoding in JS.
-18. **[ola](cards/ola.md)** [Programming Library/TESTED/72] Tiny value-smoothing/animation helper.
-19. **[agy-fast](cards/agy-fast.md)** [Plugin/QUARANTINED/unscored] MCP accelerator plugin for Google Antigravity claiming large token/turn reductions. Vendor claims only, unverified.
-20. **[anthropics-skills](cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
-21. **[argos-translate](cards/argos-translate.md)** [Library/UNDER_REVIEW/unscored] Open-source offline machine translation library (Python, OpenNMT-based); downloadable language-pair models run fully locally.
-22. **[audar-tts](cards/audar-tts.md)** [AI Model/UNDER_REVIEW/unscored] Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
-23. **[blender](cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
-24. **[code2prompt](cards/code2prompt.md)** [CLI Tool/UNDER_REVIEW/unscored] Rust CLI converting a codebase into a single LLM prompt with source tree, templating and token counting.
-25. **[crawl4ai](cards/crawl4ai.md)** [Library/UNDER_REVIEW/unscored] Open-source crawler/scraper producing LLM-ready markdown with Playwright JS rendering; self-hostable. Hosted Cloud credits are a separate paid/credit service = excluded.
-26. **[docling](cards/docling.md)** [Library/UNDER_REVIEW/unscored] Parses PDF/DOCX/PPTX/XLSX/HTML/images into structured documents/Markdown/JSON with layout and table understanding; model weights have separate licenses to verify per model.
-27. **[fabric-js](cards/fabric-js.md)** [Programming Library/UNDER_REVIEW/unscored] Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
-28. **[fasih](cards/fasih.md)** [Tool/UNDER_REVIEW/unscored] Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
-29. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/QUARANTINED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
-30. **[invoiceplane](cards/invoiceplane.md)** [Application/UNDER_REVIEW/unscored] Lightweight self-hosted invoicing/clients/payments app (PHP + MySQL/MariaDB) for freelance/service income records.
-31. **[lago](cards/lago.md)** [Application/UNDER_REVIEW/unscored] Self-hosted metering/pricing/billing/invoicing for software/AI products; cloud version paid and excluded.
-32. **[listmonk](cards/listmonk.md)** [Application/UNDER_REVIEW/unscored] Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
-33. **[lume](cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
-34. **[lute-v3](cards/lute-v3.md)** [Application/UNDER_REVIEW/unscored] Self-hosted reading-based language learning app: import texts, click words for dictionary lookup, track known/learning vocabulary.
-35. **[maestro](cards/maestro.md)** [Tool/UNDER_REVIEW/unscored] Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
-36. **[markitdown](cards/markitdown.md)** [Library/UNDER_REVIEW/unscored] Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
-37. **[mcp-for-blender](cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
-38. **[medusa](cards/medusa.md)** [Application/UNDER_REVIEW/unscored] Self-hosted headless commerce platform (Node/TypeScript + Postgres) for own storefront/digital products; needs own hosting and a payment provider.
-39. **[meilisearch](cards/meilisearch.md)** [Application/UNDER_REVIEW/unscored] Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.
-40. **[mobile-mcp](cards/mobile-mcp.md)** [MCP Server/UNDER_REVIEW/unscored] MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
-41. **[motion-canvas](cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
-42. **[obra-superpowers](cards/obra-superpowers.md)** [Agent Skill/UNDER_REVIEW/unscored] Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
-43. **[orkas-videostudio](cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-44. **[polar](cards/polar.md)** [Application/UNDER_REVIEW/unscored] Open-source billing/subscriptions platform for software/digital products; hosted Polar service charges fees and pays via Stripe - hosted route is NOT free, only self-hosting the code is.
-45. **[postiz](cards/postiz.md)** [Application/UNDER_REVIEW/unscored] Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
-46. **[rembg](cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
-47. **[remotion](cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
-48. **[repomix](cards/repomix.md)** [CLI Tool/UNDER_REVIEW/unscored] Packs a repository into a single AI-friendly file with token counting, gitignore awareness, secretlint checks and optional tree-sitter compression.
-49. **[satori](cards/satori.md)** [Library/UNDER_REVIEW/unscored] Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.
-50. **[sculta](cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-51. **[searxng](cards/searxng.md)** [Application/UNDER_REVIEW/unscored] Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.
-52. **[shifty](cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
-53. **[tiny-voca](cards/tiny-voca.md)** [AI Model/REJECTED/unscored] Small Arabic TTS family. Recorded to prevent rediscovery: rejected for our Reels use by owner decision after quality judgment.
-54. **[tweenjs](cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
-55. **[umami](cards/umami.md)** [Application/UNDER_REVIEW/unscored] Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.
-56. **[vercel-skills-cli](cards/vercel-skills-cli.md)** [Tool/UNDER_REVIEW/unscored] Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
-57. **[voicetut-tts](cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
-58. **[wiktextract](cards/wiktextract.md)** [Tool/UNDER_REVIEW/unscored] Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
+7. **[pillow](cards/pillow.md)** [Programming Library/TESTED/85] تحويل الصور للتطبيق وضبط المقاسات · lossless WebP thumbnails 256/512
+8. **[py-fsrs](cards/py-fsrs.md)** [Library/TESTED/85] Python implementation of FSRS (Free Spaced Repetition Scheduler): schedules flashcard reviews from stability/difficulty memory model; same algorithm family Anki adopted.
+9. **[imagemagick](cards/imagemagick.md)** [Tool/TESTED/84] تركيب الصور ومعاينة الهاتف · composite and resize a phone preview
+10. **[reels-visual-critic](cards/reels-visual-critic.md)** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
+11. **[resvg-js](cards/resvg-js.md)** [Library/TESTED/84] Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.
+12. **[three-js](cards/three-js.md)** [Programming Library/TESTED/84] WebGL/WebGPU 3D in the browser; procedural scenes and motion.
+13. **[trafilatura](cards/trafilatura.md)** [Library/TESTED/84] Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.
+14. **[motion](cards/motion.md)** [Programming Library/TESTED/83] UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
+15. **[anime-js](cards/anime-js.md)** [Programming Library/TESTED/82] Lightweight JavaScript animation engine for DOM/SVG/objects.
+16. **[inkscape](cards/inkscape.md)** [Tool/TESTED/81] رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
+17. **[konva](cards/konva.md)** [Programming Library/TESTED/80] Interactive 2D canvas: editors, diagrams, draggable scenes.
+18. **[libass](cards/libass.md)** [Programming Library/TESTED/80] توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
+19. **[lottie-web](cards/lottie-web.md)** [Programming Library/TESTED/80] Plays After Effects Lottie JSON animations on web.
+20. **[two-js](cards/two-js.md)** [Programming Library/TESTED/78] 2D drawing to SVG/Canvas/WebGL.
+21. **[gifenc](cards/gifenc.md)** [Programming Library/TESTED/76] Fast GIF encoding in JS.
+22. **[ola](cards/ola.md)** [Programming Library/TESTED/72] Tiny value-smoothing/animation helper.
+23. **[agy-fast](cards/agy-fast.md)** [Plugin/QUARANTINED/unscored] MCP accelerator plugin for Google Antigravity claiming large token/turn reductions. Vendor claims only, unverified.
+24. **[anthropics-skills](cards/anthropics-skills.md)** [Agent Skill/UNDER_REVIEW/unscored] Reference/example skills; per-skill licenses, some source-available - check each folder.
+25. **[argos-translate](cards/argos-translate.md)** [Library/UNDER_REVIEW/unscored] Open-source offline machine translation library (Python, OpenNMT-based); downloadable language-pair models run fully locally.
+26. **[audar-tts](cards/audar-tts.md)** [AI Model/UNDER_REVIEW/unscored] Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
+27. **[blender](cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
+28. **[code2prompt](cards/code2prompt.md)** [CLI Tool/UNDER_REVIEW/unscored] Rust CLI converting a codebase into a single LLM prompt with source tree, templating and token counting.
+29. **[crawl4ai](cards/crawl4ai.md)** [Library/UNDER_REVIEW/unscored] Open-source crawler/scraper producing LLM-ready markdown with Playwright JS rendering; self-hostable. Hosted Cloud credits are a separate paid/credit service = excluded.
+30. **[docling](cards/docling.md)** [Library/UNDER_REVIEW/unscored] Parses PDF/DOCX/PPTX/XLSX/HTML/images into structured documents/Markdown/JSON with layout and table understanding; model weights have separate licenses to verify per model.
+31. **[fabric-js](cards/fabric-js.md)** [Programming Library/UNDER_REVIEW/unscored] Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
+32. **[fasih](cards/fasih.md)** [Tool/UNDER_REVIEW/unscored] Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
+33. **[ffmpeg-skill](cards/ffmpeg-skill.md)** [Agent Skill/QUARANTINED/unscored] Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
+34. **[invoiceplane](cards/invoiceplane.md)** [Application/UNDER_REVIEW/unscored] Lightweight self-hosted invoicing/clients/payments app (PHP + MySQL/MariaDB) for freelance/service income records.
+35. **[lago](cards/lago.md)** [Application/UNDER_REVIEW/unscored] Self-hosted metering/pricing/billing/invoicing for software/AI products; cloud version paid and excluded.
+36. **[listmonk](cards/listmonk.md)** [Application/UNDER_REVIEW/unscored] Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
+37. **[lume](cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
+38. **[lute-v3](cards/lute-v3.md)** [Application/UNDER_REVIEW/unscored] Self-hosted reading-based language learning app: import texts, click words for dictionary lookup, track known/learning vocabulary.
+39. **[maestro](cards/maestro.md)** [Tool/UNDER_REVIEW/unscored] Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
+40. **[markitdown](cards/markitdown.md)** [Library/UNDER_REVIEW/unscored] Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
+41. **[mcp-for-blender](cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
+42. **[medusa](cards/medusa.md)** [Application/UNDER_REVIEW/unscored] Self-hosted headless commerce platform (Node/TypeScript + Postgres) for own storefront/digital products; needs own hosting and a payment provider.
+43. **[meilisearch](cards/meilisearch.md)** [Application/UNDER_REVIEW/unscored] Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.
+44. **[mobile-mcp](cards/mobile-mcp.md)** [MCP Server/UNDER_REVIEW/unscored] MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
+45. **[motion-canvas](cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
+46. **[obra-superpowers](cards/obra-superpowers.md)** [Agent Skill/UNDER_REVIEW/unscored] Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
+47. **[orkas-videostudio](cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+48. **[polar](cards/polar.md)** [Application/UNDER_REVIEW/unscored] Open-source billing/subscriptions platform for software/digital products; hosted Polar service charges fees and pays via Stripe - hosted route is NOT free, only self-hosting the code is.
+49. **[postiz](cards/postiz.md)** [Application/UNDER_REVIEW/unscored] Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
+50. **[rembg](cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
+51. **[remotion](cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
+52. **[repomix](cards/repomix.md)** [CLI Tool/UNDER_REVIEW/unscored] Packs a repository into a single AI-friendly file with token counting, gitignore awareness, secretlint checks and optional tree-sitter compression.
+53. **[satori](cards/satori.md)** [Library/UNDER_REVIEW/unscored] Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.
+54. **[sculta](cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
+55. **[searxng](cards/searxng.md)** [Application/UNDER_REVIEW/unscored] Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.
+56. **[shifty](cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
+57. **[tiny-voca](cards/tiny-voca.md)** [AI Model/REJECTED/unscored] Small Arabic TTS family. Recorded to prevent rediscovery: rejected for our Reels use by owner decision after quality judgment.
+58. **[tweenjs](cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
+59. **[umami](cards/umami.md)** [Application/UNDER_REVIEW/unscored] Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.
+60. **[vercel-skills-cli](cards/vercel-skills-cli.md)** [Tool/UNDER_REVIEW/unscored] Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
+61. **[voicetut-tts](cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
+62. **[wan22-ti2v-5b](cards/wan22-ti2v-5b.md)** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video
+63. **[wiktextract](cards/wiktextract.md)** [Tool/UNDER_REVIEW/unscored] Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
