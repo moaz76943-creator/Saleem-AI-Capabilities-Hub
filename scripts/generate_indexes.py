@@ -31,3 +31,40 @@ os.makedirs(os.path.join(ROOT,"catalog"),exist_ok=True)
 for fn,(title,items) in indexes.items():
     open(os.path.join(ROOT,"catalog",fn),"w",encoding="utf-8").write(render(title,items))
 print(f"generated {len(indexes)} indexes from {len(caps)} capabilities")
+
+# --- cards + rankings (best to least, unscored last) ---
+def _rank(c): return (-(c["quality_score"] if c["quality_score"] is not None else -1), c["id"])
+_sorted=sorted(caps,key=_rank)
+os.makedirs(os.path.join(ROOT,"catalog","cards"),exist_ok=True)
+for i,c in enumerate(_sorted,1):
+    score=c["quality_score"] if c["quality_score"] is not None else "unscored (not tested yet - no invented score)"
+    card=(f"# {c['name']} — rank #{i} overall\n\n"
+      f"- **ID:** `{c['id']}` · **Type:** {c['type']} · **Status:** {c['current_status']} · **Score:** {score}\n"
+      f"- **Domains:** {', '.join(c['domains'])} · **Evidence:** {c['evidence_level']} · **Last verified:** {c['last_verified']}\n"
+      f"- **What it solves:** {c['description']}\n- **Official source:** {c['official_url']}\n"
+      f"- **License:** {c['license']} · **Commercial rights:** {c['commercial_rights']} · **Output rights:** {c['output_rights']}\n"
+      f"- **Cost:** {c['cost_classification']} · **Limits:** {c['usage_limits']}\n"
+      f"- **Platforms:** {', '.join(c['supported_platforms'])} · **Hardware:** {c['hardware_requirements']}\n"
+      f"- **Install:** {c['installation_method']}\n"
+      f"- **Recommended for:** {'; '.join(c['recommended_uses']) or 'UNKNOWN'}\n"
+      f"- **Avoid when:** {'; '.join(c['when_not_to_use']) or 'UNKNOWN'}\n"
+      f"- **Known limitations:** {'; '.join(c['known_limitations']) or 'none recorded'}\n"
+      f"- **Alternatives:** primary={c['primary_alternative']} · secondary={c['secondary_alternative']} · offline={c['offline_alternative']}\n"
+      f"- **Fallback:** {c['fallback_instructions']} · **Rollback:** {c['rollback_instructions']}\n"
+      f"- **Test results:** {c['test_results']} · **Security:** {c['security_status']} · **Next review:** {c['next_review']}\n\n"
+      "Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.\n")
+    open(os.path.join(ROOT,"catalog","cards",c["id"]+".md"),"w",encoding="utf-8").write(card)
+_lines=["# RANKING — كل القدرات مرتبة من الأفضل للأقل\n","الترتيب بالدرجة المختبرة فعلياً؛ غير المختبر آخراً بلا درجة مخترعة.\n"]
+for i,c in enumerate(_sorted,1):
+    s=c["quality_score"] if c["quality_score"] is not None else "unscored"
+    _lines.append(f"{i}. **[{c['id']}](cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
+open(os.path.join(ROOT,"catalog","RANKING.md"),"w",encoding="utf-8").write("\n".join(_lines)+"\n")
+for d in sorted({x for c in caps for x in c["domains"]}):
+    items=sorted([c for c in caps if d in c["domains"]],key=_rank)
+    body=[f"# Best in {d} — مرتب من الأفضل للأقل\n"]
+    for i,c in enumerate(items,1):
+        s=c["quality_score"] if c["quality_score"] is not None else "unscored"
+        body.append(f"{i}. **[{c['id']}](../cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
+    os.makedirs(os.path.join(ROOT,"domains",d),exist_ok=True)
+    open(os.path.join(ROOT,"domains",d,"RANKING.md"),"w",encoding="utf-8").write("\n".join(body)+"\n")
+print(f"generated {len(_sorted)} cards + rankings")

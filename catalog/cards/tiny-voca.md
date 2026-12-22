@@ -1,0 +1,18 @@
+# Tiny Voca — rank #19 overall
+
+- **ID:** `tiny-voca` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** audio · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **What it solves:** Small Arabic TTS family. Recorded to prevent rediscovery: rejected for our Reels use by owner decision after quality judgment.
+- **Official source:** UNKNOWN
+- **License:** Apache-2.0 (variants) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** UNKNOWN · **Hardware:** UNKNOWN
+- **Install:** UNKNOWN
+- **Recommended for:** UNKNOWN
+- **Avoid when:** UNKNOWN
+- **Known limitations:** owner-rejected for Reels; do not re-propose without new evidence
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

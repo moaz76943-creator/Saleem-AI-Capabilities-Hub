@@ -1,0 +1,18 @@
+# Reels Visual Critic — rank #3 overall
+
+- **ID:** `reels-visual-critic` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 84
+- **Domains:** reels, video, shared · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **What it solves:** Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
+- **Official source:** skills/reels/reels-visual-critic
+- **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN
+- **Install:** scripts/install_skill.py reels-visual-critic --platform <p> --apply
+- **Recommended for:** pre-approval Reel review
+- **Avoid when:** guaranteeing views
+- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far
+- **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

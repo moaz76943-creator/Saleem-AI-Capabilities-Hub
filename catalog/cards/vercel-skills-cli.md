@@ -1,0 +1,18 @@
+# Vercel skills CLI — rank #20 overall
+
+- **ID:** `vercel-skills-cli` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** shared, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **What it solves:** Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
+- **Official source:** https://skills.sh
+- **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Linux, Windows, macOS · **Hardware:** UNKNOWN
+- **Install:** UNKNOWN
+- **Recommended for:** UNKNOWN
+- **Avoid when:** UNKNOWN
+- **Known limitations:** installs third-party code/instructions - security review required per skill
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

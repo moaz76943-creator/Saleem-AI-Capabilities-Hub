@@ -1,0 +1,18 @@
+# FFmpeg — rank #11 overall
+
+- **ID:** `ffmpeg` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** video, reels, audio, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **What it solves:** Video/audio processing, rendering, filters, analysis. Core of reels-visual-critic analyzer.
+- **Official source:** https://ffmpeg.org
+- **License:** LGPL-2.1+ / GPL depending on build configuration - verify your build · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
+- **Install:** UNKNOWN
+- **Recommended for:** render/export; frame analysis
+- **Avoid when:** UNKNOWN
+- **Known limitations:** license depends on enabled components
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,0 +1,18 @@
+# Agent Skills specification — rank #4 overall
+
+- **ID:** `agent-skills-spec` · **Type:** Documentation and Knowledge System · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** shared, engineering, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **What it solves:** Open SKILL.md format with progressive disclosure, adopted across agent platforms.
+- **Official source:** https://agentskills.io/specification
+- **License:** Apache-2.0 (specification) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Claude, Codex, Antigravity, Gemini CLI, MUSE · **Hardware:** UNKNOWN
+- **Install:** UNKNOWN
+- **Recommended for:** UNKNOWN
+- **Avoid when:** UNKNOWN
+- **Known limitations:** none recorded
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

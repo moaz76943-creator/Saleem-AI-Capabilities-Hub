@@ -1,0 +1,18 @@
+# Agent Handoff & Resume — rank #2 overall
+
+- **ID:** `agent-handoff-resume` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 86
+- **Domains:** shared, productivity, engineering · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **What it solves:** Compact resume file + validator for handoff between models/accounts/chats.
+- **Official source:** skills/shared/agent-handoff-resume
+- **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Linux, Windows, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN
+- **Install:** scripts/install_skill.py agent-handoff-resume --platform <p> --apply
+- **Recommended for:** session end; model switch
+- **Avoid when:** storing secrets
+- **Known limitations:** token estimate approximate
+- **Alternatives:** primary=plain notes · secondary=UNKNOWN · offline=template alone
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code) · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,0 +1,18 @@
+# Fasih — rank #10 overall
+
+- **ID:** `fasih` · **Type:** Tool · **Status:** DISCOVERED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** audio, language-learning · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **What it solves:** Arabic-first TTS (RHVoice-based) with automatic diacritization and many Arabic voices; Windows/NVDA oriented.
+- **Official source:** https://github.com/riadassoum/Fasih
+- **License:** GPL-3.0 code; some voice packs personal/non-commercial only · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
+- **Platforms:** Windows · **Hardware:** UNKNOWN
+- **Install:** UNKNOWN
+- **Recommended for:** UNKNOWN
+- **Avoid when:** UNKNOWN
+- **Known limitations:** per-voice terms differ - commercial use blocked for some voices; Linux path unknown
+- **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
+- **Fallback:** UNKNOWN · **Rollback:** UNKNOWN
+- **Test results:** UNKNOWN · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
