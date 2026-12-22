@@ -1,4 +1,4 @@
-# Reels Visual Critic — rank #8 overall
+# Reels Visual Critic — rank #6 overall
 
 - **ID:** `reels-visual-critic` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 84
 - **Domains:** reels, video, shared · **Evidence:** TESTED · **Last verified:** 2026-12-22
@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** scripts/install_skill.py reels-visual-critic --platform <p> --apply
-- **Example:** UNKNOWN
 - **Recommended for:** pre-approval Reel review
 - **Avoid when:** guaranteeing views
 - **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far

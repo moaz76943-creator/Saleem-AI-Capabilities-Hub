@@ -8,11 +8,10 @@ import argparse, json, os, re, sys
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KEYWORDS={
  "reels":["ريلز","فيديو","reel","video","hook","هوك","حركة","motion","animation","أنيميشن","مشهد","scene"],
- "subtitles":["ترجمة عربية","ترجمة الفيديو","ترجمة للفيديو","subtitle","srt","libass"],
  "audio":["صوت","نطق","voice","tts","audio","ترجمة صوتية","subtitle","تشكيل"],
  "language-learning":["لغة","لغات","language","dataset","بيانات","ترجمة","vocabulary","مفردات"],
  "applications":["تطبيق","app","android","أندرويد","ui","واجهة"],
- "images":["webp","svg","overlay","تصغير","صورة","صور","image","design","تصميم"],
+ "images":["صورة","صور","image","design","تصميم"],
  "marketing":["إعلان","تسويق","ads","marketing","حملة"],
  "monetization":["دخل","ربح","income","monetization","بيع"],
  "research":["بحث","research","تحقق","verify","مصادر"],
@@ -31,16 +30,13 @@ def main():
     scored=[]
     for c in caps:
         if c["current_status"] in ("REJECTED","QUARANTINED","DEPRECATED"): continue
-        if a.free_only and c["cost_classification"] in ("PAID","TRIAL_ONLY","UNKNOWN"): continue
-        if a.cpu_only and c.get("cpu_only_supported") is not True: continue
+        if a.free_only and c["cost_classification"] in ("PAID","TRIAL_ONLY"): continue
         if a.platform and a.platform not in c["supported_platforms"]: continue
         if a.offline and c["cost_classification"] not in ("FREE_OPEN_SOURCE_LOCAL","FREE_PROPRIETARY"): continue
         match=len(domains & set(c["domains"]))
         kw=sum(1 for w in re.split(r"\W+",text) if len(w)>3 and w in (c["description"]+" "+c["id"]).lower())
         score=(c["quality_score"] or 40)+match*15+kw*3+(10 if c["current_status"] in ("APPROVED","RECOMMENDED") else 0)
-        if c["id"].lower() == text.strip(): score+=100
-        if "subtitles" in domains and "subtitles" in c["domains"]: score+=40
-        if match==0 and kw==0 and c["id"].lower()!=text.strip(): continue
+        if domains and match==0 and kw==0: continue
         scored.append((score,c,match))
     scored.sort(key=lambda x:-x[0])
     if not scored: print("No matching capability. Record this gap; do not force a weak tool.");return 0

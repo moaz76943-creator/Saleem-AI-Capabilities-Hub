@@ -8,7 +8,6 @@
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
 - **Install:** UNKNOWN
-- **Example:** UNKNOWN
 - **Recommended for:** render/export; frame analysis
 - **Avoid when:** UNKNOWN
 - **Known limitations:** license depends on enabled components

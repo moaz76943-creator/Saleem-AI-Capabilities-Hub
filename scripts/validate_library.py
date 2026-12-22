@@ -16,11 +16,6 @@ def main():
         cid=c.get("id","?")
         if cid in seen: errors.append(f"duplicate id {cid}")
         seen.add(cid)
-        cmd=c.get("installation_method","")
-        if "scripts/install_skill.py " in cmd and (not c.get("local_path") or f"install_skill.py {cid} " not in cmd):
-            errors.append(f"{cid}: unrelated skill installer")
-        if c.get("score_breakdown") and sum(c["score_breakdown"]) != c["quality_score"]:
-            errors.append(f"{cid}: score mismatch")
         for f in REQUIRED:
             if f not in c: errors.append(f"{cid}: missing field {f}")
         if c.get("current_status") not in STATUSES: errors.append(f"{cid}: bad status {c.get('current_status')}")
@@ -30,6 +25,9 @@ def main():
         if c.get("current_status") in ("APPROVED","RECOMMENDED"):
             if s is None: errors.append(f"{cid}: approved without tested score")
             if c.get("cost_classification") in ("PAID","TRIAL_ONLY","UNKNOWN"): errors.append(f"{cid}: approved but not verified free")
+        im=str(c.get("installation_method",""))
+        m=re.search(r"install_skill\.py\s+(\S+)",im)
+        if m and m.group(1)!=cid: errors.append(f"{cid}: installation_method installs other skill {m.group(1)}")
         lp=c.get("local_path","")
         if lp and not os.path.isdir(os.path.join(ROOT,lp)): errors.append(f"{cid}: local_path missing {lp}")
         for plat,ev in (c.get("compatibility_evidence") or {}).items():

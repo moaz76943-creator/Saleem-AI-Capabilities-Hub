@@ -1,38 +1,22 @@
-# TINY INDEX — فهرس سريع للوكلاء
-- ffmpeg [Tool/TESTED/90] video,reels,audio,animation -> catalog/cards/ffmpeg.md
-- agent-skills-spec [Documentation and Knowledge System/TESTED/88] shared,engineering,productivity -> catalog/cards/agent-skills-spec.md
+# TINY INDEX — فهرس صغير جداً للوكلاء (اقرأ هذا فقط أولاً)
 - language-data-audit [Agent Skill/APPROVED/88] language-learning,applications,images -> catalog/cards/language-data-audit.md
 - agent-handoff-resume [Agent Skill/APPROVED/86] shared,productivity,engineering -> catalog/cards/agent-handoff-resume.md
-- manim [Programming Library/TESTED/85] animation,video,reels -> catalog/cards/manim.md
-- pillow [Programming Library/TESTED/85] images,applications,reels,language-learning -> catalog/cards/pillow.md
-- imagemagick [Tool/TESTED/84] reels,video,images,applications -> catalog/cards/imagemagick.md
 - reels-visual-critic [Agent Skill/APPROVED/84] reels,video,shared -> catalog/cards/reels-visual-critic.md
-- three-js [Programming Library/TESTED/84] animation,video,design,applications -> catalog/cards/three-js.md
-- motion [Programming Library/TESTED/83] animation,reels,video -> catalog/cards/motion.md
-- anime-js [Programming Library/TESTED/82] animation,video,design -> catalog/cards/anime-js.md
-- inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
-- konva [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/konva.md
-- libass [Programming Library/TESTED/80] reels,video,subtitles -> catalog/cards/libass.md
-- lottie-web [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/lottie-web.md
-- two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
-- gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
-- ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
-- agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
-- anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
-- audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
+- ffmpeg [Tool/UNDER_REVIEW/unscored] video,reels,audio,animation -> catalog/cards/ffmpeg.md
+- manim [Programming Library/UNDER_REVIEW/unscored] animation,video,reels -> catalog/cards/manim.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
-- fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
-- ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
-- lume [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/lume.md
-- mcp-for-blender [MCP Server/UNDER_REVIEW/unscored] animation,video,reels -> catalog/cards/mcp-for-blender.md
-- motion-canvas [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/motion-canvas.md
-- obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
-- orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
-- remotion [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/remotion.md
-- sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
-- shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
-- tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
-- tweenjs [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/tweenjs.md
+- three-js [Programming Library/UNDER_REVIEW/unscored] animation,video,design,applications -> catalog/cards/three-js.md
+- anime-js [Programming Library/UNDER_REVIEW/unscored] animation,video,design -> catalog/cards/anime-js.md
+- agent-skills-spec [Documentation and Knowledge System/UNDER_REVIEW/unscored] shared,engineering,productivity -> catalog/cards/agent-skills-spec.md
 - vercel-skills-cli [Tool/UNDER_REVIEW/unscored] shared,engineering -> catalog/cards/vercel-skills-cli.md
-- voicetut-tts [AI Model/UNDER_REVIEW/unscored] audio,reels -> catalog/cards/voicetut-tts.md
-- wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation -> catalog/cards/wan22-ti2v-5b.md
+- anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
+- obra-superpowers [Agent Skill/DISCOVERED/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
+- sculta [MCP Server/DISCOVERED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
+- agy-fast [Plugin/DISCOVERED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
+- ffmpeg-skill [Agent Skill/DISCOVERED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
+- orkas-videostudio [Tool/DISCOVERED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
+- audar-tts [AI Model/DISCOVERED/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
+- voicetut-tts [AI Model/DISCOVERED/unscored] audio,reels -> catalog/cards/voicetut-tts.md
+- fasih [Tool/DISCOVERED/unscored] audio,language-learning -> catalog/cards/fasih.md
+- mcp-for-blender [MCP Server/DISCOVERED/unscored] animation,video,reels -> catalog/cards/mcp-for-blender.md
+- tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
