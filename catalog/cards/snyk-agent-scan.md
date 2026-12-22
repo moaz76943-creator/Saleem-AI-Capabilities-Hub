@@ -1,4 +1,4 @@
-# Snyk Agent Scan (MCP/skill security scanner) — rank #62 overall
+# Snyk Agent Scan (MCP/skill security scanner) — rank #64 overall
 
 - **ID:** `snyk-agent-scan` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering, shared · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

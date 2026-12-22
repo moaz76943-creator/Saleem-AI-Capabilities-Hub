@@ -16,6 +16,6 @@ A public, optional, shared library of tested AI capabilities. It is not a contro
 - Every model may use, reject, adapt or improve any resource. Nothing here is mandatory.
 - No private project data, secrets, accounts or internal plans in this public repository, ever.
 
-## State (2026-12-22)
-70 registered capabilities: 3 original skills APPROVED within tested scope (84–88/100, A/B evidence in `benchmarks/`), 21 TESTED with scores, 40 UNDER_REVIEW, 1 DISCOVERED and 2 SECURITY_REVIEWED unscored (no invented scores), 2 QUARANTINED, 1 REJECTED. Daily discovery log in `daily-log/`.
+## State (2026-12-23)
+73 registered capabilities: 3 original skills APPROVED within tested scope (84–88/100, A/B evidence in `benchmarks/`), 21 TESTED with scores, 42 UNDER_REVIEW, 1 DISCOVERED and 2 SECURITY_REVIEWED unscored (no invented scores), 2 QUARANTINED, 2 REJECTED. Daily discovery log in `daily-log/`.
 Original content: MIT (see LICENSE). Referenced third-party resources keep their own licenses.

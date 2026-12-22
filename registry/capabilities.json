@@ -1,7 +1,7 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
  "version": "0.4.0",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
   {
@@ -4761,6 +4761,210 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "unverified"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "habibi-tts",
+   "name": "Habibi-TTS (Arabic dialectal TTS, MSA specialized model)",
+   "type": "Model",
+   "category": "arabic-tts",
+   "version": "UNKNOWN",
+   "domains": [
+    "audio",
+    "reels",
+    "language-learning"
+   ],
+   "description": "F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.",
+   "official_url": "https://github.com/SWivid/Habibi-TTS",
+   "source_repository": "https://github.com/SWivid/Habibi-TTS",
+   "license": "MIT code (LICENSE verified 2026-12-23; 404 stars); specialized ALG/EGY/IRQ/MAR/MSA model weights Apache-2.0 per official README/PyPI; Unified/SAU/UAE weights CC-BY-NC-SA-4.0 (non-commercial, excluded)",
+   "commercial_rights": "MSA specialized weights Apache-2.0 per official README - re-verify exact checkpoint card + hash before any commercial/monetized use; Unified model NOT commercial",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "dependencies": [
+    "python3",
+    "torch",
+    "habibi-tts (PyPI)",
+    "vocos vocoder"
+   ],
+   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle (heavy torch stack, no unaudited install). Next: isolated MSA-specialized run on one diacritized Arabic sentence vs current voice, CPU time/RAM, human pronunciation/tashkeel judgment before any score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "zero-shot reference conditioning = voice-cloning risk: only own/consented/licensed reference voices, never clone others",
+    "CPU-only latency unknown",
+    "dialect/MSA pronunciation and diacritic accuracy unproven locally",
+    "license split per checkpoint - wrong checkpoint breaks commercial gate"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+   ],
+   "when_not_to_use": [
+    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "cloning any voice without documented consent",
+    "replacing approved voice without human listening A/B"
+   ],
+   "maintenance_status": "active (404 stars at check 2026-12-23)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "whisper-cpp",
+   "name": "whisper.cpp (local Whisper ASR, C/C++)",
+   "type": "Library",
+   "category": "speech-recognition",
+   "version": "UNKNOWN",
+   "domains": [
+    "audio",
+    "reels",
+    "language"
+   ],
+   "description": "C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.",
+   "official_url": "https://github.com/ggml-org/whisper.cpp",
+   "source_repository": "https://github.com/ggml-org/whisper.cpp",
+   "license": "MIT code (LICENSE verified 2026-12-23; 56,376 stars); ggml Whisper model weights keep upstream Whisper MIT terms - verify exact model file before commercial use",
+   "commercial_rights": "allowed (MIT code); verify pinned model file license/hash",
+   "required_permissions": "local process; network only for pinned model download; reads audio you give it",
+   "hardware_requirements": "CPU-first by design; model size choice drives RAM/speed - Arabic accuracy per size unmeasured locally",
+   "dependencies": [
+    "C/C++ toolchain or pinned release binary",
+    "ggml model file"
+   ],
+   "installation_method": "UNKNOWN - build pinned release from audited source or verify release checksums; never curl|bash or unpinned binaries",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested this cycle (no unaudited build/binary). Next: pinned build + small/base model on a short Arabic clip, WER + word-timing vs whisperx/current captions, CPU time/RAM.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "Arabic WER/timestamp quality per model size unknown locally",
+    "word-level alignment less precise than forced aligners",
+    "build toolchain or binary provenance must be audited"
+   ],
+   "primary_alternative": "whisperx (UNDER_REVIEW, torch-heavy)",
+   "secondary_alternative": "current edge-tts WordBoundary captions",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "lightweight local Arabic transcription QA if accuracy proves out"
+   ],
+   "when_not_to_use": [
+    "trusting timestamps for karaoke sync without A/B against known timing"
+   ],
+   "maintenance_status": "active (56,376 stars at check 2026-12-23)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "nipponjo-tts-arabic",
+   "name": "nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights",
+   "type": "Model",
+   "category": "arabic-tts",
+   "version": "UNKNOWN",
+   "domains": [
+    "audio",
+    "reels"
+   ],
+   "description": "Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.",
+   "official_url": "https://github.com/nipponjo/tts_arabic",
+   "source_repository": "https://github.com/nipponjo/tts_arabic",
+   "license": "MIT code (LICENSE verified 2026-12-23; 48 stars) BUT model weights CC BY-NC 4.0 non-commercial only (official HF model card + downstream Nutuq card, checked 2026-12-23)",
+   "commercial_rights": "NOT allowed for commercial/monetized use (CC BY-NC 4.0 weights) - hard gate failure",
+   "required_permissions": "local process; model download",
+   "hardware_requirements": "light ONNX CPU (Mixer-TTS ~14MB + Vocos ~59MB class) - irrelevant given license gate",
+   "dependencies": [
+    "python3",
+    "onnxruntime"
+   ],
+   "installation_method": "DO NOT INSTALL for monetized work; revisit only if weights are relicensed commercially by the author",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested: license gate fails before testing. No score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "non-commercial weights",
+    "multi-speaker data partly XTTS-v2-synthesized (provenance caution)"
+   ],
+   "primary_alternative": "habibi-tts MSA specialized (Apache-2.0 weights, UNDER_REVIEW)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "current approved Arabic voice",
+   "recommended_uses": [
+    "none for monetized work; reference only"
+   ],
+   "when_not_to_use": [
+    "any monetized/commercial Arabic voiceover"
+   ],
+   "maintenance_status": "active (48 stars at check 2026-12-23)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
    }
   }
  ],

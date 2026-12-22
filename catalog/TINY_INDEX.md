@@ -35,6 +35,7 @@
 - fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
 - fastmcp [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/fastmcp.md
 - ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
+- habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/habibi-tts.md
 - invoiceplane [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/invoiceplane.md
 - lago [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/lago.md
 - listmonk [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/listmonk.md
@@ -48,6 +49,7 @@
 - meilisearch [Application/UNDER_REVIEW/unscored] research,applications,productivity -> catalog/cards/meilisearch.md
 - mobile-mcp [MCP Server/UNDER_REVIEW/unscored] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - motion-canvas [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/motion-canvas.md
+- nipponjo-tts-arabic [Model/REJECTED/unscored] audio,reels -> catalog/cards/nipponjo-tts-arabic.md
 - obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
@@ -67,5 +69,6 @@
 - vercel-skills-cli [Tool/UNDER_REVIEW/unscored] shared,engineering -> catalog/cards/vercel-skills-cli.md
 - voicetut-tts [AI Model/UNDER_REVIEW/unscored] audio,reels -> catalog/cards/voicetut-tts.md
 - wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation -> catalog/cards/wan22-ti2v-5b.md
+- whisper-cpp [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisper-cpp.md
 - whisperx [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisperx.md
 - wiktextract [Tool/UNDER_REVIEW/unscored] language-learning,research,datasets -> catalog/cards/wiktextract.md
