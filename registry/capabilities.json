@@ -7430,6 +7430,339 @@
         "time_saved": "UNKNOWN",
         "confidence": "UNKNOWN"
       }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "auto-editor",
+      "name": "auto-editor (automatic silence/loudness cutting)",
+      "type": "Tool",
+      "category": "video-editing",
+      "version": "UNKNOWN (pin release + checksum before use)",
+      "domains": [
+        "reels",
+        "video",
+        "animation"
+      ],
+      "description": "Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.",
+      "official_url": "https://github.com/WyattBlue/auto-editor",
+      "source_repository": "https://github.com/WyattBlue/auto-editor",
+      "license": "Unlicense / public domain (LICENSE verified 2026-12-23)",
+      "commercial_rights": "allowed (public domain)",
+      "required_permissions": "LOW local files only; verify binary checksum; no network needed",
+      "hardware_requirements": "single binary + ffmpeg; CPU-only; unmeasured",
+      "dependencies": [
+        "ffmpeg"
+      ],
+      "installation_method": "UNKNOWN - pinned release binary with checksum, isolated; never curl-pipe-shell",
+      "usage_examples": "auto-cut long silences from voiceover before caption sync, keeping margin",
+      "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: pinned binary on synthetic voice+silence clip vs ffmpeg silenceremove, measure cut accuracy and Arabic sentence integrity.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "aggressive cuts can clip sentence starts/ends - margin tuning mandatory",
+        "threshold depends on recording noise floor"
+      ],
+      "primary_alternative": "ffmpeg silenceremove (registered ffmpeg)",
+      "secondary_alternative": "manual edit",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "silence removal pre-pass for Reels voiceover"
+      ],
+      "when_not_to_use": [
+        "blind auto-cut without listening to joins"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "ffmpeg-normalize",
+      "name": "ffmpeg-normalize (EBU R128 loudness normalization)",
+      "type": "Tool",
+      "category": "audio",
+      "version": "1.36.0 (tested 2026-12-23)",
+      "domains": [
+        "reels",
+        "video",
+        "audio"
+      ],
+      "description": "Python wrapper around ffmpeg loudnorm for batch EBU R128 normalization. 1,554 stars 2026-12-23. Relevant to -14 LUFS Reels target.",
+      "official_url": "https://github.com/slhck/ffmpeg-normalize",
+      "source_repository": "https://github.com/slhck/ffmpeg-normalize",
+      "license": "MIT (LICENSE.md verified 2026-12-23)",
+      "commercial_rights": "allowed (MIT)",
+      "required_permissions": "LOW local files; spawns ffmpeg subprocess only",
+      "hardware_requirements": "Python + ffmpeg; CPU-only; venv 20MB shared with pysubs2 in test",
+      "dependencies": [
+        "ffmpeg",
+        "python"
+      ],
+      "installation_method": "pip install ffmpeg-normalize==1.36.0 in isolated venv (tested)",
+      "usage_examples": "ffmpeg-normalize voice.wav -t -14 -o voice_norm.wav",
+      "test_results": "TESTED narrow 2026-12-23: isolated venv, synthetic quiet sine normalized to target -14, measured input_i=-14.05 LUFS via ffmpeg loudnorm analysis. No score (synthetic tone, not speech).",
+      "quality_score": null,
+      "evidence_level": "TESTED_NARROW",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "linear mode can fall back to dynamic on extreme inputs (observed warning)",
+        "speech LUFS/true-peak still needs listening check"
+      ],
+      "primary_alternative": "ffmpeg loudnorm two-pass manual (registered ffmpeg)",
+      "secondary_alternative": "ffmpeg dynaudnorm",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "batch -14 LUFS normalization of Reels voiceover"
+      ],
+      "when_not_to_use": [
+        "as substitute for listening QA"
+      ],
+      "maintenance_status": "active (updated 2026-12-20)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "pysubs2",
+      "name": "pysubs2 (subtitle file editing, ASS karaoke)",
+      "type": "Library",
+      "category": "subtitles",
+      "version": "1.8.1 (tested 2026-12-23)",
+      "domains": [
+        "reels",
+        "video",
+        "subtitles"
+      ],
+      "description": "Python library editing ASS/SRT/WebVTT/TTML subtitles incl. karaoke tags. 472 stars 2026-12-23. Relevant to RTL karaoke captions with libass.",
+      "official_url": "https://github.com/tkarabela/pysubs2",
+      "source_repository": "https://github.com/tkarabela/pysubs2",
+      "license": "MIT (LICENSE.txt verified 2026-12-23)",
+      "commercial_rights": "allowed (MIT)",
+      "required_permissions": "LOW pure local file parsing",
+      "hardware_requirements": "pure Python; negligible CPU",
+      "dependencies": [
+        "python"
+      ],
+      "installation_method": "pip install pysubs2==1.8.1 in isolated venv (tested)",
+      "usage_examples": "build .ass with {\\k} karaoke timing per word, render via libass/ffmpeg",
+      "test_results": "TESTED narrow 2026-12-23: isolated venv, ASS with Arabic diacritized karaoke tags round-tripped exactly (2 events, timings and text preserved). No score (narrow scope).",
+      "quality_score": null,
+      "evidence_level": "TESTED_NARROW",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "does not render - libass/ffmpeg still required",
+        "RTL shaping depends on renderer/font, not this library"
+      ],
+      "primary_alternative": "hand-written ASS generation (current)",
+      "secondary_alternative": "ffmpeg subtitles filter",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "programmatic ASS karaoke caption generation"
+      ],
+      "when_not_to_use": [
+        "expecting rendering or shaping from it"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "faster-whisper",
+      "name": "faster-whisper (CTranslate2 Whisper ASR)",
+      "type": "Library",
+      "category": "speech-recognition",
+      "version": "UNKNOWN (pin before use)",
+      "domains": [
+        "reels",
+        "video",
+        "audio",
+        "language"
+      ],
+      "description": "Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.",
+      "official_url": "https://github.com/SYSTRAN/faster-whisper",
+      "source_repository": "https://github.com/SYSTRAN/faster-whisper",
+      "license": "MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use",
+      "commercial_rights": "code allowed (MIT); weights UNVERIFIED per-model",
+      "required_permissions": "MEDIUM downloads model weights from HF - pin model+revision, offline after; local audio only",
+      "hardware_requirements": "CPU int8 feasible claimed; RAM/time per model unmeasured here",
+      "dependencies": [
+        "ctranslate2",
+        "tokenizers",
+        "onnxruntime (VAD)"
+      ],
+      "installation_method": "UNKNOWN - pinned pip version in isolated venv, model revision pinned with checksum",
+      "usage_examples": "word-level timestamps for Arabic voiceover caption sync",
+      "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: tiny/base model on short Arabic clip vs whisper-cpp/whisperx, WER + word timing + CPU time.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "Arabic accuracy per model size unmeasured",
+        "weights download = supply-chain surface, pin revision"
+      ],
+      "primary_alternative": "whisper-cpp (registered)",
+      "secondary_alternative": "whisperx (registered)",
+      "offline_alternative": "itself after model download",
+      "recommended_uses": [
+        "lightweight word-timestamp sync if Arabic test passes"
+      ],
+      "when_not_to_use": [
+        "commercial use before weights license verified"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (third-party content keeps its own copyright)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "moviepy",
+      "name": "moviepy (Python video editing)",
+      "type": "Library",
+      "category": "video-editing",
+      "version": "2.2.0 (pyproject verified 2026-12-23)",
+      "domains": [
+        "reels",
+        "video",
+        "animation"
+      ],
+      "description": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
+      "official_url": "https://github.com/Zulko/moviepy",
+      "source_repository": "https://github.com/Zulko/moviepy",
+      "license": "MIT (LICENCE.txt + pyproject verified 2026-12-23)",
+      "commercial_rights": "allowed (MIT); bundled ffmpeg binary license separate",
+      "required_permissions": "MEDIUM imageio-ffmpeg may download binary - pin/audit; local files",
+      "hardware_requirements": "Python+numpy+opencv; CPU-only; unmeasured",
+      "dependencies": [
+        "numpy",
+        "pillow",
+        "imageio",
+        "imageio-ffmpeg",
+        "opencv-python-headless"
+      ],
+      "installation_method": "UNKNOWN - pinned version isolated, system ffmpeg preferred over downloaded binary",
+      "usage_examples": "programmatic compositing where ffmpeg filtergraphs get unwieldy",
+      "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: isolated render of 5s 1080x1920 synthetic vs ffmpeg baseline, time/RAM.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "slower than raw ffmpeg for simple cuts",
+        "opencv dependency weight"
+      ],
+      "primary_alternative": "ffmpeg filtergraphs (registered, current)",
+      "secondary_alternative": "remotion/motion-canvas (registered)",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "complex compositing prototypes"
+      ],
+      "when_not_to_use": [
+        "simple cuts/trims where ffmpeg is faster and audited"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "tests_run": 0,
+        "successes": 0,
+        "failures": 0,
+        "time_saved": "UNKNOWN",
+        "confidence": "UNKNOWN"
+      }
     }
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

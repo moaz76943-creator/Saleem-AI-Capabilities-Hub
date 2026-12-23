@@ -1,4 +1,4 @@
-# Wiktextract / Kaikki — rank #109 overall
+# Wiktextract / Kaikki — rank #114 overall
 
 - **ID:** `wiktextract` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research, datasets · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

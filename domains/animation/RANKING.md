@@ -12,14 +12,16 @@
 10. **[two-js](../../catalog/cards/two-js.md)** [Programming Library/TESTED/78] 2D drawing to SVG/Canvas/WebGL.
 11. **[gifenc](../../catalog/cards/gifenc.md)** [Programming Library/TESTED/76] Fast GIF encoding in JS.
 12. **[ola](../../catalog/cards/ola.md)** [Programming Library/TESTED/72] Tiny value-smoothing/animation helper.
-13. **[blender](../../catalog/cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
-14. **[lume](../../catalog/cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
-15. **[mcp-for-blender](../../catalog/cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
-16. **[motion-canvas](../../catalog/cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
-17. **[orkas-videostudio](../../catalog/cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-18. **[pixijs](../../catalog/cards/pixijs.md)** [Library/UNDER_REVIEW/unscored] HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
-19. **[remotion](../../catalog/cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
-20. **[sculta](../../catalog/cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-21. **[shifty](../../catalog/cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
-22. **[tweenjs](../../catalog/cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
-23. **[wan22-ti2v-5b](../../catalog/cards/wan22-ti2v-5b.md)** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video
+13. **[auto-editor](../../catalog/cards/auto-editor.md)** [Tool/UNDER_REVIEW/unscored] Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.
+14. **[blender](../../catalog/cards/blender.md)** [Tool/UNDER_REVIEW/unscored] 3D modeling, animation, simulation, rendering; Python scripting.
+15. **[lume](../../catalog/cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
+16. **[mcp-for-blender](../../catalog/cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
+17. **[motion-canvas](../../catalog/cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
+18. **[moviepy](../../catalog/cards/moviepy.md)** [Library/UNDER_REVIEW/unscored] Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
+19. **[orkas-videostudio](../../catalog/cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+20. **[pixijs](../../catalog/cards/pixijs.md)** [Library/UNDER_REVIEW/unscored] HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
+21. **[remotion](../../catalog/cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
+22. **[sculta](../../catalog/cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
+23. **[shifty](../../catalog/cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
+24. **[tweenjs](../../catalog/cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
+25. **[wan22-ti2v-5b](../../catalog/cards/wan22-ti2v-5b.md)** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video

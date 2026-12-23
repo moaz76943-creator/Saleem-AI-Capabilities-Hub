@@ -1,4 +1,4 @@
-# PixiJS (WebGL/WebGPU 2D engine) — rank #80 overall
+# PixiJS (WebGL/WebGPU 2D engine) — rank #84 overall
 
 - **ID:** `pixijs` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

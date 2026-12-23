@@ -1,4 +1,4 @@
-# Lute v3 (Learning Using Texts) — rank #58 overall
+# Lute v3 (Learning Using Texts) — rank #61 overall
 
 - **ID:** `lute-v3` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, applications · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

@@ -1,4 +1,4 @@
-# Shifty — rank #92 overall
+# Shifty — rank #97 overall
 
 - **ID:** `shifty` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

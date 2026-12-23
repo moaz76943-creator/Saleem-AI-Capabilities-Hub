@@ -32,6 +32,7 @@
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/archivebox.md
 - argos-translate [Library/UNDER_REVIEW/unscored] language-learning,research,productivity -> catalog/cards/argos-translate.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
+- auto-editor [Tool/UNDER_REVIEW/unscored] reels,video,animation -> catalog/cards/auto-editor.md
 - beancount [Library/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/beancount.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
 - btcpay-server [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/btcpay-server.md
@@ -43,7 +44,9 @@
 - docling [Library/UNDER_REVIEW/unscored] productivity,research,language -> catalog/cards/docling.md
 - fabric-js [Programming Library/UNDER_REVIEW/unscored] images,design,applications -> catalog/cards/fabric-js.md
 - fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
+- faster-whisper [Library/UNDER_REVIEW/unscored] reels,video,audio,language -> catalog/cards/faster-whisper.md
 - fastmcp [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/fastmcp.md
+- ffmpeg-normalize [Tool/UNDER_REVIEW/unscored] reels,video,audio -> catalog/cards/ffmpeg-normalize.md
 - ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
 - genanki [Library/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/genanki.md
 - habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/habibi-tts.md
@@ -72,6 +75,7 @@
 - mixpost [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/mixpost.md
 - mobile-mcp [MCP Server/UNDER_REVIEW/unscored] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - motion-canvas [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/motion-canvas.md
+- moviepy [Library/UNDER_REVIEW/unscored] reels,video,animation -> catalog/cards/moviepy.md
 - nipponjo-tts-arabic [Model/REJECTED/unscored] audio,reels -> catalog/cards/nipponjo-tts-arabic.md
 - obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
@@ -81,6 +85,7 @@
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
 - polar [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/polar.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/postiz.md
+- pysubs2 [Library/UNDER_REVIEW/unscored] reels,video,subtitles -> catalog/cards/pysubs2.md
 - qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md
 - rembg [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/rembg.md
 - remotion [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/remotion.md
