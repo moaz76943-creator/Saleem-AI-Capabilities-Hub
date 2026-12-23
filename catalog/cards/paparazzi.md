@@ -1,4 +1,4 @@
-# Paparazzi (Android screen rendering without device) — rank #65 overall
+# Paparazzi (Android screen rendering without device) — rank #68 overall
 
 - **ID:** `paparazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

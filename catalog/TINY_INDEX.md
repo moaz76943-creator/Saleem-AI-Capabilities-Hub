@@ -23,13 +23,16 @@
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
+- actual-budget [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/actual-budget.md
 - agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
 - arabic-reshaper-bidi [Library/UNDER_REVIEW/unscored] images,design,reels,language-learning -> catalog/cards/arabic-reshaper-bidi.md
 - argos-translate [Library/UNDER_REVIEW/unscored] language-learning,research,productivity -> catalog/cards/argos-translate.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
+- beancount [Library/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/beancount.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
+- btcpay-server [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/btcpay-server.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - code2prompt [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/code2prompt.md
 - crawl4ai [Library/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/crawl4ai.md
@@ -71,6 +74,7 @@
 - remotion [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/remotion.md
 - repomix [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/repomix.md
 - roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/roborazzi.md
+- saleor [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/saleor.md
 - satori [Library/UNDER_REVIEW/unscored] images,design,marketing -> catalog/cards/satori.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md
@@ -82,6 +86,7 @@
 - tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
 - tweenjs [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/tweenjs.md
 - umami [Application/UNDER_REVIEW/unscored] marketing,research -> catalog/cards/umami.md
+- vendure [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/vendure.md
 - vercel-skills-cli [Tool/UNDER_REVIEW/unscored] shared,engineering -> catalog/cards/vercel-skills-cli.md
 - voicetut-tts [AI Model/UNDER_REVIEW/unscored] audio,reels -> catalog/cards/voicetut-tts.md
 - vtracer [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/vtracer.md

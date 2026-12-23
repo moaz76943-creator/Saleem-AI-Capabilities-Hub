@@ -6178,6 +6178,309 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "BSD-3: commercial use allowed, keep notices, no endorsement",
+   "output_rights": "Store/catalog/order data are yours",
+   "usage_limits": "self-hosted, no quotas; payment gateways still charge their own fees and need merchant accounts/KYC (owner step)",
+   "supported_platforms": [
+    "Linux (Python/Django + PostgreSQL + Redis)"
+   ],
+   "required_permissions": "HIGH: customer/order/payment-adjacent data; never store card data - use gateway tokens only",
+   "hardware_requirements": "Django+Postgres+Redis+dashboard; heavyweight for 4vCPU/8GB shared VM, footprint unmeasured",
+   "dependencies": [
+    "python",
+    "postgresql",
+    "redis",
+    "payment-gateway"
+   ],
+   "installation_method": "UNKNOWN - pin release images+checksums and audit compose before any deploy",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23: full stack too heavy for a light cycle. Medusa (registered) stays first candidate; Saleor only if Medusa fails a measured requirement.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavyweight vs Medusa for a small digital store",
+    "GraphQL-only API = more integration work",
+    "cloud/paid Saleor offerings excluded - self-host only"
+   ],
+   "primary_alternative": "medusa (registered)",
+   "secondary_alternative": "marketplace platforms (current)",
+   "offline_alternative": "manual orders + invoiceplane (registered)",
+   "fallback_instructions": "Stay on marketplaces/manual until a store is justified by real orders.",
+   "rollback_instructions": "Export catalog/orders, stop stack, revoke gateway keys.",
+   "recommended_uses": [
+    "own storefront ONLY after proven order volume"
+   ],
+   "when_not_to_use": [
+    "before first real orders",
+    "storing card data"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "monetization"
+   ],
+   "id": "saleor",
+   "name": "Saleor (headless commerce API)",
+   "type": "Application",
+   "category": "headless-commerce",
+   "description": "Headless commerce API (Python/Django, GraphQL): catalog, checkout, orders, payments. Heavier alternative to Medusa for an own digital-goods store.",
+   "official_url": "https://github.com/saleor/saleor",
+   "source_repository": "https://github.com/saleor/saleor",
+   "license": "BSD-3-Clause (LICENSE verified 2026-12-23; 23,677 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "GPLv3 own use allowed; distributing modified code triggers copyleft; paid VCL excluded by owner free-only rule",
+   "output_rights": "Store/order data are yours",
+   "usage_limits": "self-hosted Community edition, no quotas; some features may be commercial-only - verify per feature before relying",
+   "supported_platforms": [
+    "Linux (Node.js + PostgreSQL/MySQL)"
+   ],
+   "required_permissions": "HIGH: customer/order data; gateway tokens only, never card data",
+   "hardware_requirements": "Node+NestJS+DB; footprint unmeasured",
+   "dependencies": [
+    "nodejs",
+    "postgresql",
+    "payment-gateway"
+   ],
+   "installation_method": "UNKNOWN - pin version, audit plugins (some commercial) before install",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23. Ranked below Medusa/Saleor due to dual-license feature-gating risk.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "dual license: useful features may sit in paid edition",
+    "plugin licenses vary - check each"
+   ],
+   "primary_alternative": "medusa (registered)",
+   "secondary_alternative": "saleor (registered)",
+   "offline_alternative": "manual orders",
+   "fallback_instructions": "Prefer Medusa/Saleor unless Vendure proves a measured advantage under GPL terms.",
+   "rollback_instructions": "Export data, stop stack, revoke keys.",
+   "recommended_uses": [
+    "TypeScript-native store if GPL terms acceptable"
+   ],
+   "when_not_to_use": [
+    "if a needed feature is commercial-only"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "monetization"
+   ],
+   "id": "vendure",
+   "name": "Vendure (headless commerce)",
+   "type": "Application",
+   "category": "headless-commerce",
+   "description": "Headless commerce platform (TypeScript/NestJS/GraphQL). Community edition GPLv3; commercial license sold separately.",
+   "official_url": "https://github.com/vendurehq/vendure",
+   "source_repository": "https://github.com/vendurehq/vendure",
+   "license": "Dual: GPLv3 Community OR paid Vendure Commercial License (LICENSE.md verified 2026-12-23; 8,664 stars; updated 2026-12-22)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT: commercial use allowed",
+   "output_rights": "Invoices/keys are yours; custody is yours alone",
+   "usage_limits": "self-hosted, no processor fees; on-chain/Lightning network fees apply; needs a Bitcoin node (pruned possible) = disk/bandwidth",
+   "supported_platforms": [
+    "Linux (Docker, .NET)"
+   ],
+   "required_permissions": "CRITICAL: wallet seeds/keys = money custody; hot wallet risk; legal/tax treatment of crypto income in Jordan unverified",
+   "hardware_requirements": "Docker stack + Bitcoin node; heavy for shared 4vCPU/8GB VM, unmeasured",
+   "dependencies": [
+    "docker",
+    "bitcoin-node"
+   ],
+   "installation_method": "UNKNOWN - audit btcpayserver-docker, pin images+checksums; never on production VM with real funds without owner decision",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23 and not planned: no evidence buyers want BTC payment; custody/legal risks outweigh.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "buyer demand for BTC payment unproven",
+    "self-custody = irreversible loss risk",
+    "Jordan crypto/tax rules unverified"
+   ],
+   "primary_alternative": "marketplace/platform payouts (current)",
+   "secondary_alternative": "polar/lago (registered)",
+   "offline_alternative": "manual invoicing",
+   "fallback_instructions": "Do not deploy without proven buyer demand + owner legal/tax decision.",
+   "rollback_instructions": "Sweep funds to cold wallet, revoke API keys, stop stack.",
+   "recommended_uses": [
+    "only if a real buyer insists on BTC"
+   ],
+   "when_not_to_use": [
+    "speculative deployment",
+    "holding meaningful funds hot"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "monetization"
+   ],
+   "id": "btcpay-server",
+   "name": "BTCPay Server (Bitcoin payments)",
+   "type": "Application",
+   "category": "payment-processor",
+   "description": "Self-hosted Bitcoin/Lightning payment processor: invoices, point of sale, no intermediary fees. Only useful if buyers actually pay in BTC.",
+   "official_url": "https://github.com/btcpayserver/btcpayserver",
+   "source_repository": "https://github.com/btcpayserver/btcpayserver",
+   "license": "MIT (LICENSE verified 2026-12-23; 7,987 stars; updated 2026-12-22)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT: commercial use allowed",
+   "output_rights": "Budget data are yours; local-first, exportable",
+   "usage_limits": "self-hosted sync server free; bank-sync integrations (GoCardless/SimpleFIN) are paid/regional and excluded - manual/CSV import only",
+   "supported_platforms": [
+    "Linux (Node.js server)",
+    "Web",
+    "Desktop"
+   ],
+   "required_permissions": "HIGH: full financial picture; self-host only, strong auth, backups; never connect bank credentials to third parties",
+   "hardware_requirements": "Node server, light; unmeasured",
+   "dependencies": [
+    "nodejs"
+   ],
+   "installation_method": "UNKNOWN - pin server image/version+checksum, audit before deploy",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23. Firefly III (AGPL, PHP, 25,555 stars) noted as heavier alternative, not registered to avoid duplicate.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "bank sync paid/regional - manual entry",
+    "personal-finance focus, not business invoicing"
+   ],
+   "primary_alternative": "beancount (registered, text ledger)",
+   "secondary_alternative": "spreadsheet (current)",
+   "offline_alternative": "beancount",
+   "fallback_instructions": "Beancount/spreadsheet until volume justifies a UI.",
+   "rollback_instructions": "Export budget, stop server, delete data.",
+   "recommended_uses": [
+    "visual income/expense tracking once revenue exists"
+   ],
+   "when_not_to_use": [
+    "storing bank credentials",
+    "before any revenue to track"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "monetization",
+    "productivity"
+   ],
+   "id": "actual-budget",
+   "name": "Actual Budget (local-first finance)",
+   "type": "Application",
+   "category": "personal-finance",
+   "description": "Local-first budgeting/finance app with self-hostable sync server. Tracks income/expenses across channels in one ledger UI.",
+   "official_url": "https://github.com/actualbudget/actual",
+   "source_repository": "https://github.com/actualbudget/actual",
+   "license": "MIT (LICENSE.txt verified 2026-12-23; 30,995 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "GPL own use; copyleft on distribution of modified code; ledger data are yours",
+   "output_rights": "Ledger files/reports are yours",
+   "usage_limits": "local CLI/library, no quotas, offline",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: reads/writes local text files only; ledger itself is sensitive financial data - keep private, never in public repo",
+   "hardware_requirements": "Python only, negligible",
+   "dependencies": [
+    "python"
+   ],
+   "installation_method": "pip install beancount==3.2.3 in isolated venv (tested); pin version",
+   "usage_examples": "bean-check ledger.beancount; loader.load_file + realization for balances",
+   "test_results": "TESTED light 2026-12-23: beancount 3.2.3 in throwaway venv; synthetic ledger (open Cash/Income, 50 USD service sale, balance assertion) passed bean-check, loader returned 4 entries 0 errors, Assets:Cash balance 50.00 USD. Venv deleted. Narrow scope = no score yet.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "text syntax learning curve",
+    "no invoicing/UI (Fava web UI exists, GPL, untested)",
+    "multi-currency/FX needs care"
+   ],
+   "primary_alternative": "spreadsheet (current)",
+   "secondary_alternative": "actual-budget (registered)",
+   "offline_alternative": "itself (fully offline)",
+   "fallback_instructions": "Ledger is plain text: readable without the tool, zero lock-in.",
+   "rollback_instructions": "Delete venv; ledger files remain plain text.",
+   "recommended_uses": [
+    "auditable income/fee/payout ledger from first dollar",
+    "agent-maintained books with balance assertions"
+   ],
+   "when_not_to_use": [
+    "publishing real ledger data",
+    "as invoicing system"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "monetization",
+    "productivity"
+   ],
+   "id": "beancount",
+   "name": "Beancount (double-entry text accounting)",
+   "type": "Library",
+   "category": "accounting-ledger",
+   "description": "Double-entry accounting from plain-text files (Python). Version-controllable ledger for service/store income, fees, payouts - no server, no database.",
+   "official_url": "https://github.com/beancount/beancount",
+   "source_repository": "https://github.com/beancount/beancount",
+   "license": "GPL-2.0 (COPYING verified 2026-12-23; 6,329 stars; updated 2026-12-22)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

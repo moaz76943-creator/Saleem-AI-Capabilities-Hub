@@ -1,4 +1,4 @@
-# code2prompt (codebase to LLM prompt) — rank #33 overall
+# code2prompt (codebase to LLM prompt) — rank #36 overall
 
 - **ID:** `code2prompt` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
