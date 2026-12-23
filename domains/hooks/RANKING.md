@@ -12,3 +12,4 @@
 8. **[youtube-transcript-api (captions fetcher)](../../catalog/cards/youtube-transcript-api.md)** (`youtube-transcript-api`) [TESTED/80] ترخيص: MIT — وظيفته هنا: جلب ترجمات/كابشن بتوقيت لتحليل الهوك والبنية، مقتطفات فقط
 9. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** (`imagehash`) [TESTED/78] ترخيص: BSD-2-Clause — وظيفته هنا: قياس تغيّر المعنى البصري أول ثانيتين بمسافة pHash؛ قرب الصفر = هوك جامد خطر
 10. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط
+11. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** (`youtube-agent-skill`) [TESTED/76] ترخيص: MIT — وظيفته هنا: ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها

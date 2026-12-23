@@ -8,7 +8,7 @@
 
 1. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** [TESTED/78] — 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
 2. **[SVGO (SVG optimizer)](../../catalog/cards/svgo.md)** [TESTED/78] — Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
-3. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** [UNDER_REVIEW/unscored] — Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
+3. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** [TESTED/76] — ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها
 
 ## كيف تختار
 

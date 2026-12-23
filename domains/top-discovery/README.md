@@ -8,7 +8,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — أساس قياس
 2. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** [TESTED/78] — اكتشاف مواضيع بمشاهدات
-3. **[HyperFrames](../../catalog/cards/hyperframes.md)** [TESTED/70] — مرشح صانعة حديثة
+3. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** [TESTED/76] — ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها
 
 ## كيف تختار
 

@@ -44,6 +44,7 @@
 - price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
 - vtracer [Tool/TESTED/76] images,design,reels -> catalog/cards/vtracer.md
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
+- youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md

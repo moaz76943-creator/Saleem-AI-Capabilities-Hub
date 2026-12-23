@@ -1,4 +1,4 @@
-# HunyuanVideo — rank #189 overall
+# HunyuanVideo — rank #190 overall
 
 - **ID:** `hunyuan-video` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# Higgsfield Previz to Film — rank #86 overall
+# Higgsfield Previz to Film — rank #87 overall
 
 - **ID:** `higgsfield-previz-to-film` · **Type:** Agent Skill · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, simulation, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# detekt (Kotlin static analysis) — rank #119 overall
+# detekt (Kotlin static analysis) — rank #120 overall
 
 - **ID:** `detekt` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, productivity, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
