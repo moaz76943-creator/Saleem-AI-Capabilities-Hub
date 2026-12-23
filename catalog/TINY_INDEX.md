@@ -28,12 +28,14 @@
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
 - arabic-reshaper-bidi [Library/UNDER_REVIEW/unscored] images,design,reels,language-learning -> catalog/cards/arabic-reshaper-bidi.md
+- archivebox [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/archivebox.md
 - argos-translate [Library/UNDER_REVIEW/unscored] language-learning,research,productivity -> catalog/cards/argos-translate.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
 - beancount [Library/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/beancount.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
 - btcpay-server [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/btcpay-server.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
+- changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/changedetection-io.md
 - code2prompt [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/code2prompt.md
 - crawl4ai [Library/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/crawl4ai.md
 - detekt [Tool/UNDER_REVIEW/unscored] applications,android,productivity -> catalog/cards/detekt.md
@@ -59,6 +61,7 @@
 - mcp-inspector [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - medusa [Application/UNDER_REVIEW/unscored] monetization,marketing -> catalog/cards/medusa.md
 - meilisearch [Application/UNDER_REVIEW/unscored] research,applications,productivity -> catalog/cards/meilisearch.md
+- miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
 - mixpost [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/mixpost.md
 - mobile-mcp [MCP Server/UNDER_REVIEW/unscored] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - motion-canvas [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/motion-canvas.md
@@ -70,6 +73,7 @@
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
 - polar [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/polar.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/postiz.md
+- qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md
 - rembg [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/rembg.md
 - remotion [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/remotion.md
 - repomix [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/repomix.md
@@ -95,3 +99,4 @@
 - whisperx [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisperx.md
 - wiktextract [Tool/UNDER_REVIEW/unscored] language-learning,research,datasets -> catalog/cards/wiktextract.md
 - wordfreq [Library/UNDER_REVIEW/unscored] language-learning,research -> catalog/cards/wordfreq.md
+- yt-dlp [Tool/UNDER_REVIEW/unscored] research,reels-video -> catalog/cards/yt-dlp.md

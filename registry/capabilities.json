@@ -6481,6 +6481,315 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": ""
+  },
+  {
+   "version": "2026.12.12 (local, verified)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Public domain code; downloaded media/captions keep their own copyright - research/fair-use only, never republish others content",
+   "output_rights": "Metadata you extract is factual; media belongs to its owners",
+   "usage_limits": "local CLI, no quotas; site rate limits/ToS apply - keep request rate human-like",
+   "supported_platforms": [
+    "Linux (Python/binary)"
+   ],
+   "required_permissions": "MEDIUM: network to target sites, writes local files; cookies-from-browser option touches browser profiles - avoid unless explicitly needed, never share cookies",
+   "hardware_requirements": "Python only, negligible for metadata/captions",
+   "dependencies": [
+    "python",
+    "ffmpeg (optional, merging)"
+   ],
+   "installation_method": "pinned release binary or pip install yt-dlp==<version> in isolated env; update deliberately (extractors break as sites change)",
+   "usage_examples": "yt-dlp --dump-json --skip-download <url>; yt-dlp --write-auto-subs --sub-lang ar,en --skip-download <url>",
+   "test_results": "IN USE + light test 2026-12-23: local 2026.12.12 binary verified (--version, extractor list); already the base of the YouTube tools-research pipeline (metadata/captions excerpts). No score yet (no A/B vs alternative).",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "extractor breakage as sites change; needs regular updates",
+    "downloading may violate site ToS - metadata/captions research use only",
+    "copyrighted media never republished"
+   ],
+   "primary_alternative": "browser search/open (current for pages)",
+   "secondary_alternative": "trafilatura (registered, articles)",
+   "offline_alternative": "none",
+   "fallback_instructions": "Fall back to browser search + page text; captions via site UI.",
+   "rollback_instructions": "Delete binary/venv; extracted JSON/text files remain.",
+   "recommended_uses": [
+    "YouTube/Facebook tools research: titles, descriptions, captions excerpts token-cheap",
+    "competitor/trend metadata scans"
+   ],
+   "when_not_to_use": [
+    "republishing downloaded media",
+    "bulk scraping against site ToS/rate limits",
+    "cookie extraction from user browser without explicit order"
+   ],
+   "maintenance_status": "very active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "reels-video"
+   ],
+   "id": "yt-dlp",
+   "name": "yt-dlp (video/audio metadata + captions downloader)",
+   "type": "Tool",
+   "category": "media-research-extraction",
+   "description": "Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).",
+   "official_url": "https://github.com/yt-dlp/yt-dlp",
+   "source_repository": "https://github.com/yt-dlp/yt-dlp",
+   "license": "Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 code; SaaS plan exists but self-hosted is fully free - never activate paid plan",
+   "output_rights": "Diffs/alerts are yours",
+   "usage_limits": "self-hosted, no quotas; poll intervals must respect target sites",
+   "supported_platforms": [
+    "Linux (Python/Docker)"
+   ],
+   "required_permissions": "MEDIUM: outbound network to watched sites, local datastore; notification channels hold credentials - keep private, never in public repo",
+   "hardware_requirements": "light Python service; headless Chrome fetcher heavier if enabled",
+   "dependencies": [
+    "python",
+    "(optional) playwright/chrome"
+   ],
+   "installation_method": "pip/Docker pinned version in isolated env; not installed yet - audit deps first",
+   "usage_examples": "watch a pricing/license page, alert on text diff",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "JS-heavy pages need browser fetcher (heavier)",
+    "alert noise tuning needed",
+    "SaaS upsell in UI - stay self-hosted"
+   ],
+   "primary_alternative": "manual re-checks / cron + trafilatura diff (current)",
+   "secondary_alternative": "miniflux RSS (registered)",
+   "offline_alternative": "none",
+   "fallback_instructions": "Cron fetch + text diff with trafilatura.",
+   "rollback_instructions": "Stop service, delete datastore; watch list is exportable text/JSON.",
+   "recommended_uses": [
+    "monitor license/pricing/quota changes of registered tools",
+    "competitor/store page change alerts"
+   ],
+   "when_not_to_use": [
+    "high-frequency polling of third-party sites",
+    "storing notification credentials in public files"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "changedetection-io",
+   "name": "changedetection.io (website change monitoring)",
+   "type": "Service",
+   "category": "web-monitoring",
+   "description": "Self-hosted website change detection: watch pages (price, restock, policy, competitor, license/pricing pages) with diffs and notifications; optional headless browser fetch.",
+   "official_url": "https://github.com/dgtlmoon/changedetection.io",
+   "source_repository": "https://github.com/dgtlmoon/changedetection.io",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 36,600 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT code; archived content keeps its copyright - private evidence use",
+   "output_rights": "Snapshots for private reference; do not republish archived content",
+   "usage_limits": "self-hosted, no quotas; disk grows with snapshots",
+   "supported_platforms": [
+    "Linux (Python/Docker)"
+   ],
+   "required_permissions": "HIGH-ish: runs headless browser + wget + yt-dlp on arbitrary URLs, large local writes; isolate, never feed it private/account URLs",
+   "hardware_requirements": "moderate: Chromium + disk for snapshots",
+   "dependencies": [
+    "python",
+    "chromium",
+    "wget",
+    "yt-dlp"
+   ],
+   "installation_method": "Docker/pip pinned; not installed - heavy, audit first",
+   "usage_examples": "archive a source page before citing it; snapshot competitor page",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy dependency stack",
+    "disk usage",
+    "archiving logged-in pages risks leaking session data into snapshots"
+   ],
+   "primary_alternative": "save page text/PDF manually (current)",
+   "secondary_alternative": "trafilatura extraction (registered)",
+   "offline_alternative": "itself (snapshots offline)",
+   "fallback_instructions": "Manual text/PDF saves in workspace.",
+   "rollback_instructions": "Stop service; snapshots are plain files, delete archive dir.",
+   "recommended_uses": [
+    "evidence snapshots of sources/licenses/prices",
+    "offline research library"
+   ],
+   "when_not_to_use": [
+    "archiving private/account pages",
+    "publishing snapshots of others content"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "archivebox",
+   "name": "ArchiveBox (self-hosted web archiving)",
+   "type": "Service",
+   "category": "web-archiving",
+   "description": "Self-hosted web archiving: save URLs as HTML/PDF/screenshot/WARC/media snapshots for evidence and offline reference.",
+   "official_url": "https://github.com/ArchiveBox/ArchiveBox",
+   "source_repository": "https://github.com/ArchiveBox/ArchiveBox",
+   "license": "MIT (LICENSE verified 2026-12-23; 29,245 stars; updated 2026-12-22)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 code; cloud offering exists - local self-host only, never paid cloud",
+   "output_rights": "Your vectors/data are yours",
+   "usage_limits": "self-hosted, no quotas; RAM scales with vectors (in-memory HNSW)",
+   "supported_platforms": [
+    "Linux (Rust binary/Docker)"
+   ],
+   "required_permissions": "LOW-MEDIUM: local service port, local data dir; bind localhost only",
+   "hardware_requirements": "RAM-heavy at scale; small collections fine on 4vCPU/8GB",
+   "dependencies": [
+    "(binary)",
+    "embedding model separate - license checked separately"
+   ],
+   "installation_method": "pinned binary/Docker; not installed - test with small synthetic collection first",
+   "usage_examples": "semantic search over research notes; dedupe candidate tools by embedding",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "needs an embedding model (separate license/cost gate)",
+    "overkill until corpus is large",
+    "RAM at scale"
+   ],
+   "primary_alternative": "ripgrep + registry search script (current)",
+   "secondary_alternative": "meilisearch (registered, keyword)",
+   "offline_alternative": "itself (local)",
+   "fallback_instructions": "Keyword search (meilisearch/ripgrep) remains primary until semantic gap is measured.",
+   "rollback_instructions": "Stop service, delete data dir; source documents untouched.",
+   "recommended_uses": [
+    "semantic dedupe/search over growing research corpus"
+   ],
+   "when_not_to_use": [
+    "small corpora keyword search already handles",
+    "paid cloud"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "qdrant",
+   "name": "Qdrant (vector search engine)",
+   "type": "Service",
+   "category": "vector-search",
+   "description": "Rust vector database/search engine: embeddings similarity, hybrid search, filtering - local semantic search over notes/research/datasets.",
+   "official_url": "https://github.com/qdrant/qdrant",
+   "source_repository": "https://github.com/qdrant/qdrant",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 36,152 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 code; hosted service exists - self-host only",
+   "output_rights": "Feed data yours",
+   "usage_limits": "self-hosted, no quotas; poll politely",
+   "supported_platforms": [
+    "Linux (Go binary + PostgreSQL)"
+   ],
+   "required_permissions": "MEDIUM: outbound feed fetching, local DB; credentials private",
+   "hardware_requirements": "light Go service + Postgres",
+   "dependencies": [
+    "postgresql"
+   ],
+   "installation_method": "pinned binary + local Postgres; not installed",
+   "usage_examples": "follow tool release feeds, Arabic/German learning blogs, competitor blogs",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "needs PostgreSQL",
+    "many platforms killed RSS (YouTube channels still expose feeds)"
+   ],
+   "primary_alternative": "manual checks (current)",
+   "secondary_alternative": "changedetection-io (registered)",
+   "offline_alternative": "none",
+   "fallback_instructions": "Manual/cron checks.",
+   "rollback_instructions": "Stop service, drop DB; OPML export keeps feed list.",
+   "recommended_uses": [
+    "release/news monitoring for registered tools",
+    "learning-content feeds"
+   ],
+   "when_not_to_use": [
+    "storing credentials publicly"
+   ],
+   "maintenance_status": "active (v2 repo)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "miniflux",
+   "name": "Miniflux (RSS feed reader)",
+   "type": "Service",
+   "category": "feed-monitoring",
+   "description": "Minimalist self-hosted RSS/Atom reader (Go + PostgreSQL): follow blogs, releases, channels as feeds instead of manual checking.",
+   "official_url": "https://github.com/miniflux/v2",
+   "source_repository": "https://github.com/miniflux/v2",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

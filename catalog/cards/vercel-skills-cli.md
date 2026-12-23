@@ -1,4 +1,4 @@
-# Vercel skills CLI — rank #89 overall
+# Vercel skills CLI — rank #93 overall
 
 - **ID:** `vercel-skills-cli` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** shared, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
