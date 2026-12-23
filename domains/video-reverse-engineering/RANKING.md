@@ -4,7 +4,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.
 2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** (`reels-visual-critic`) [APPROVED/84] ترخيص: MIT — وظيفته هنا: نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.
-3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/80] ترخيص: BSD-3-Clause — وظيفته هنا: تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.
+3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.
 4. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى.
 5. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك فيديو ناجح بنيوياً
 6. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص.

@@ -33,7 +33,8 @@
    "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
    "known_limitations": [
     "no music/beauty/pronunciation detection",
-    "synthetic-video test only so far"
+    "synthetic-video test only so far",
+    "cut offset -0.5s found 2026-12-23 and fixed (i+1)*0.5; retest pending"
    ],
    "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
@@ -5105,7 +5106,7 @@
    "installation_method": "pip install scenedetect==0.7.4 in isolated venv (tested); pin version+hash for production",
    "usage_examples": "scenedetect -i reel.mp4 detect-content list-scenes (مجرّب venv معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated venv: synthetic 6s 320x568 video with cuts at 2s/4s detected exactly as (0-2,2-4,4-6) in ~9s wall incl. import; venv 371MB. No real-Reel A/B vs current QA yet, hence TESTED not APPROVED.",
-   "quality_score": 80,
+   "quality_score": 82,
    "evidence_level": "TESTED",
    "current_status": "TESTED",
    "security_status": "SECURITY_REVIEWED (local file analysis only; never feed untrusted paths blindly)",
@@ -8628,7 +8629,7 @@
    "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
    "usage_examples": "sqlite-utils insert retention.db retention retention.csv --csv",
    "test_results": "TESTED 2026-12-23: retention CSV 62 rows imported+queried (2s/10s/30s + biggest drop -17.5pt at 2s) in 5.5s. Retention analysis on platform exports.",
-   "quality_score": 82,
+   "quality_score": 84,
    "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
@@ -13379,7 +13380,7 @@
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-23",
-   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "commercial_rights": "MIT code; generated content depends on paid API providers by default",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
@@ -13391,7 +13392,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "git clone + pip install -r requirements.txt; needs LLM/stock API keys by default - not proven free/local",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,
@@ -13754,7 +13755,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "pip install transformers + torch; model weights license separate",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,

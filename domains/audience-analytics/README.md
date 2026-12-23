@@ -6,7 +6,7 @@
 
 ## أفضل 3
 
-1. **[sqlite-utils (SQLite CLI/Python)](../../catalog/cards/sqlite-utils.md)** [TESTED/82] — تحليل احتفاظ: استيراد تصدير المنصة وحساب نقطة الخروج بـSQL
+1. **[sqlite-utils (SQLite CLI/Python)](../../catalog/cards/sqlite-utils.md)** [TESTED/84] — تحليل احتفاظ: استيراد تصدير المنصة وحساب نقطة الخروج بـSQL
 2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — روابط قصيرة بنطاقنا مع إحصاء زيارات؛ تتبع نقر الحملات والعروض.
 
 ## كيف تختار

@@ -8,7 +8,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.
 2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.
-3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** [TESTED/80] — تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.
+3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** [TESTED/82] — تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.
 
 ## كيف تختار
 

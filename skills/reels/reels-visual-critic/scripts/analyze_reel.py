@@ -31,7 +31,7 @@ def analyze(path, static_threshold=1.0):
         if val>=static_threshold and start is not None:
             static.append({"from_s":round(start*0.5,1),"to_s":round(i*0.5,1),
                            "length_s":round((i-start)*0.5,1)}); start=None
-    cuts=[round(i*0.5,1) for i,v in enumerate(m) if v>25]
+    cuts=[round((i+1)*0.5,1) for i,v in enumerate(m) if v>25]
     hook=m[:6]
     red=[]
     if info["duration_s"]<25: red.append("duration_below_25s")

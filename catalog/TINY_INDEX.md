@@ -11,18 +11,18 @@
 - imagemagick [Tool/TESTED/84] reels,video,images,applications -> catalog/cards/imagemagick.md
 - reels-visual-critic [Agent Skill/APPROVED/84] reels,video,shared,quality-gates,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/reels-visual-critic.md
 - resvg-js [Library/TESTED/84] images,design,reels -> catalog/cards/resvg-js.md
+- sqlite-utils [Tool/TESTED/84] productivity,research,language-learning,audience-analytics,simulation -> catalog/cards/sqlite-utils.md
 - three-js [Programming Library/TESTED/84] animation,video,design,applications -> catalog/cards/three-js.md
 - trafilatura [Library/TESTED/84] research,productivity,reels -> catalog/cards/trafilatura.md
 - motion [Programming Library/TESTED/83] animation,reels,video,hooks,transitions,motion-graphics -> catalog/cards/motion.md
 - anime-js [Programming Library/TESTED/82] animation,video,design,transitions,motion-graphics,design-styles -> catalog/cards/anime-js.md
-- sqlite-utils [Tool/TESTED/82] productivity,research,language-learning,audience-analytics,simulation -> catalog/cards/sqlite-utils.md
+- pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
 - gsap [Library/TESTED/80] animation,reels,video,design,hooks,ready-templates,transitions,viral-reels-makers,motion-graphics,design-styles -> catalog/cards/gsap.md
 - konva [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/konva.md
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
 - lottie-web [Programming Library/TESTED/80] animation,reels,video,ready-templates,transitions,motion-graphics -> catalog/cards/lottie-web.md
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
-- pyscenedetect [Library/TESTED/80] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md

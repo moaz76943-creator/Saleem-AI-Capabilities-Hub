@@ -4,8 +4,8 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.
 2. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** (`auto-editor`) [TESTED/84] ترخيص: Unlicense / public domain — وظيفته هنا: قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية.
-3. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.
-4. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/80] ترخيص: BSD-3-Clause — وظيفته هنا: كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.
+3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.
+4. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.
 5. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL داخل المونتاج
 6. **[ffmpeg-normalize (EBU R128 loudness normalization)](../../catalog/cards/ffmpeg-normalize.md)** (`ffmpeg-normalize`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات.
 7. **[pysubs2 (subtitle file editing, ASS karaoke)](../../catalog/cards/pysubs2.md)** (`pysubs2`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحرير ترجمات ASS/SRT مع وسوم كاراوكي؛ لبناء كابشن عربي كلمة-كلمة.

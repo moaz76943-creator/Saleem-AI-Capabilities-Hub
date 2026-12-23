@@ -10,12 +10,12 @@
 6. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/84] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
 7. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
 8. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: Lightweight JavaScript animation engine for DOM/SVG/objects.
-9. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
-10. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
-11. **[Konva](../../catalog/cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Interactive 2D canvas: editors, diagrams, draggable scenes.
-12. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
-13. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Plays After Effects Lottie JSON animations on web.
-14. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/80] ترخيص: BSD-3-Clause — وظيفته هنا: Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
+9. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
+10. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
+11. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
+12. **[Konva](../../catalog/cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Interactive 2D canvas: editors, diagrams, draggable scenes.
+13. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
+14. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Plays After Effects Lottie JSON animations on web.
 15. **[Two.js](../../catalog/cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — وظيفته هنا: 2D drawing to SVG/Canvas/WebGL.
 16. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).
 17. **[gifenc](../../catalog/cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Fast GIF encoding in JS.

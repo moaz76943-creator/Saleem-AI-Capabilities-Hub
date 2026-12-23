@@ -5,8 +5,8 @@
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: رندر بروكسي ومقارنة متغيرات
 2. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** (`auto-editor`) [TESTED/84] ترخيص: Unlicense / public domain — وظيفته هنا: قص صمت قابل للقياس
 3. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** (`reels-visual-critic`) [APPROVED/84] ترخيص: MIT — وظيفته هنا: نقد بصري قبل/بعد
-4. **[sqlite-utils (SQLite CLI/Python)](../../catalog/cards/sqlite-utils.md)** (`sqlite-utils`) [TESTED/82] ترخيص: Apache-2.0 — وظيفته هنا: بيانات عينة واستعلام
-5. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/80] ترخيص: BSD-3-Clause — وظيفته هنا: كشف مشاهد في عينة
+4. **[sqlite-utils (SQLite CLI/Python)](../../catalog/cards/sqlite-utils.md)** (`sqlite-utils`) [TESTED/84] ترخيص: Apache-2.0 — وظيفته هنا: بيانات عينة واستعلام
+5. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: كشف مشاهد في عينة
 6. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات موضوع حقيقية للعينة
 7. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL للتجربة
 8. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات

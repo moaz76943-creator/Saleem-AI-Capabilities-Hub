@@ -14,18 +14,18 @@
 10. **[ImageMagick](cards/imagemagick.md)** (`imagemagick`) [TESTED/84] ترخيص: ImageMagick License — تركيب الصور ومعاينة الهاتف · composite and resize a phone preview
 11. **[Reels Visual Critic](cards/reels-visual-critic.md)** (`reels-visual-critic`) [APPROVED/84] ترخيص: MIT — Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
 12. **[@resvg/resvg-js (resvg SVG renderer)](cards/resvg-js.md)** (`resvg-js`) [TESTED/84] ترخيص: MPL-2.0 — Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.
-13. **[Three.js](cards/three-js.md)** (`three-js`) [TESTED/84] ترخيص: MIT — WebGL/WebGPU 3D in the browser; procedural scenes and motion.
-14. **[Trafilatura (web text extraction)](cards/trafilatura.md)** (`trafilatura`) [TESTED/84] ترخيص: Apache-2.0 — Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.
-15. **[Motion](cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
-16. **[Anime.js](cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — Lightweight JavaScript animation engine for DOM/SVG/objects.
-17. **[sqlite-utils (SQLite CLI/Python)](cards/sqlite-utils.md)** (`sqlite-utils`) [TESTED/82] ترخيص: Apache-2.0 — CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.
-18. **[Inkscape](cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
-19. **[GSAP (animation library)](cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
-20. **[Konva](cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — Interactive 2D canvas: editors, diagrams, draggable scenes.
-21. **[libass](cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
-22. **[Lottie Web](cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — Plays After Effects Lottie JSON animations on web.
-23. **[MarkItDown (documents to Markdown)](cards/markitdown.md)** (`markitdown`) [TESTED/80] ترخيص: MIT — Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
-24. **[PySceneDetect (scene cut detection)](cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/80] ترخيص: BSD-3-Clause — Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
+13. **[sqlite-utils (SQLite CLI/Python)](cards/sqlite-utils.md)** (`sqlite-utils`) [TESTED/84] ترخيص: Apache-2.0 — CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.
+14. **[Three.js](cards/three-js.md)** (`three-js`) [TESTED/84] ترخيص: MIT — WebGL/WebGPU 3D in the browser; procedural scenes and motion.
+15. **[Trafilatura (web text extraction)](cards/trafilatura.md)** (`trafilatura`) [TESTED/84] ترخيص: Apache-2.0 — Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.
+16. **[Motion](cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
+17. **[Anime.js](cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — Lightweight JavaScript animation engine for DOM/SVG/objects.
+18. **[PySceneDetect (scene cut detection)](cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
+19. **[Inkscape](cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
+20. **[GSAP (animation library)](cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
+21. **[Konva](cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — Interactive 2D canvas: editors, diagrams, draggable scenes.
+22. **[libass](cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
+23. **[Lottie Web](cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — Plays After Effects Lottie JSON animations on web.
+24. **[MarkItDown (documents to Markdown)](cards/markitdown.md)** (`markitdown`) [TESTED/80] ترخيص: MIT — Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
 25. **[Two.js](cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — 2D drawing to SVG/Canvas/WebGL.
 26. **[yt-dlp (video/audio metadata + captions downloader)](cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).
 27. **[gifenc](cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — Fast GIF encoding in JS.

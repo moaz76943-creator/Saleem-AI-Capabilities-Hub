@@ -11,7 +11,7 @@
 - **Install:** scripts/install_skill.py reels-visual-critic --platform <p> --apply
 - **Recommended for:** pre-approval Reel review
 - **Avoid when:** guaranteeing views
-- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far
+- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far; cut offset -0.5s found 2026-12-23 and fixed (i+1)*0.5; retest pending
 - **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
