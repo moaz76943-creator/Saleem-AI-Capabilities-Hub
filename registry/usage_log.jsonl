@@ -20,3 +20,4 @@
 {"date": "2026-12-23", "id": "genanki", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "golden tests editing+reverse-engineering PASS"}
 {"date": "2026-12-23", "id": "yt-dlp", "result": "success", "note": "metadata/captions research cycles (documented)"}
+{"date": "2026-12-23", "id": "imagehash", "result": "success", "note": "isolated synthetic pHash A/B vs SSIM 2026-12-23 hooks cycle"}

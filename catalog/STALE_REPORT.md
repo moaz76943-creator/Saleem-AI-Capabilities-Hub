@@ -6,7 +6,7 @@
 
 - لا خاملة موثقة حالياً.
 
-## نشاط غير موثق UNKNOWN (61)
+## نشاط غير موثق UNKNOWN (60)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
@@ -18,7 +18,6 @@
 - anime-js [TESTED]
 - agent-skills-spec [TESTED]
 - vercel-skills-cli [DEPRECATED]
-- anthropics-skills [UNDER_REVIEW]
 - obra-superpowers [DEPRECATED]
 - sculta [SECURITY_REVIEWED]
 - agy-fast [QUARANTINED]

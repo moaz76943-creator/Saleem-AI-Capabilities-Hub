@@ -111,3 +111,12 @@ class DomainPages(unittest.TestCase):
         for gone in ("reels-video","skills","datasets","subtitles","advertising","security","analytics"):
             self.assertNotIn(gone,domains)
             self.assertFalse(os.path.isdir(os.path.join(ROOT,"domains",gone)),gone)
+class GithubStarsTopics(unittest.TestCase):
+    def test_every_domain_has_explicit_topics(self):
+        # 2026-12-23: bare "hooks" searched React/git hooks (0/15 relevant)
+        sys.path.insert(0,os.path.join(ROOT,"scripts"))
+        import github_stars as gs
+        caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json")))["capabilities"]
+        for d in {d for c in caps for d in c["domains"]}:
+            self.assertIn(d,gs.TOPICS,d)
+        self.assertNotIn("hooks",gs.TOPICS["hooks"])

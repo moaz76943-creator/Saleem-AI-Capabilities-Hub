@@ -16,7 +16,17 @@ TOPICS={"image-generation":["text-to-image","image-generation","stable-diffusion
 "quota-tokens":["tokenizer","llm-router"],"backup-recovery":["backup"],
 "localization":["i18n","localization"],"voice-generation":["text-to-speech","tts"],"reels":["short-video"],"audio":["text-to-speech","arabic-tts"],
 "research":["search-engine"],"engineering":["code-review"],"mcp":["mcp-server"],
-"language-learning":["spaced-repetition"],"monetization":["ecommerce"],"marketing":["marketing-automation"]}
+"language-learning":["spaced-repetition"],"monetization":["ecommerce"],"marketing":["marketing-automation"],
+# 2026-12-23 hooks cycle: bare domain names pollute search (hooks -> React/git
+# hooks, 0/15 relevant). Every registry domain gets explicit video/product
+# topics so hourly discovery searches the intended field.
+"hooks":["video-analysis","scene-detection","thumbnail"],"ready-templates":["video-template","remotion"],
+"transitions":["video-transition","glsl-transition"],"sfx-clean":["sound-effects","audio"],
+"ai-models":["llm","text-to-speech"],"arabic-voice":["arabic-tts","text-to-speech"],
+"applications":["android"],"android":["android"],"animation":["animation","motion-graphics"],
+"automation":["workflow-automation"],"design":["design-tools"],"images":["image-processing"],
+"language":["arabic","nlp"],"productivity":["note-taking"],"shared":["agent-skills"],
+"video":["video-editing","video-processing"]}
 def parse(data):
     out=[]
     for r in data.get("items",[]):

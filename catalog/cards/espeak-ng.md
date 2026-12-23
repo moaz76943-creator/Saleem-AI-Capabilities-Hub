@@ -1,4 +1,4 @@
-# eSpeak NG (formant speech synthesizer) — rank #63 overall
+# eSpeak NG (formant speech synthesizer) — rank #64 overall
 
 - **ID:** `espeak-ng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, quality-gates, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

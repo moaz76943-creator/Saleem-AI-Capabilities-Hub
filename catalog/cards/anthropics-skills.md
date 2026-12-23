@@ -1,7 +1,7 @@
-# Anthropic Skills (reference) — rank #90 overall
+# Anthropic Skills (reference) — rank #145 overall
 
-- **ID:** `anthropics-skills` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** shared, engineering, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **ID:** `anthropics-skills` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** shared, engineering, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Reference/example skills; per-skill licenses, some source-available - check each folder.
 - **Official source:** https://github.com/anthropics/skills
 - **License:** per-skill (mostly Apache-2.0; document skills source-available) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
@@ -11,10 +11,10 @@
 - **Install:** UNKNOWN
 - **Recommended for:** UNKNOWN
 - **Avoid when:** UNKNOWN
-- **Known limitations:** no repo-wide license; verify per skill before commercial use
+- **Known limitations:** no repo-wide license; verify per skill before commercial use; QUARANTINED 2026-12-23: no repo-wide license; per-skill verification required before any use
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** Per-skill licenses; each skill must be license+security checked individually before install. None installed. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
-- **Last activity:** UNKNOWN · **Example:** UNKNOWN
+- **Test results:** RESOLVED 2026-12-23 QUARANTINED: GitHub API shows no repo-wide license (license=None, 211,089 stars, pushed 2026-12-22); per-skill licenses, document skills source-available; commercial_rights UNKNOWN; zero usage/tests recorded. Quarantined until a named skill is individually license+security verified; do not install wholesale. · **Security:** QUARANTINED · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

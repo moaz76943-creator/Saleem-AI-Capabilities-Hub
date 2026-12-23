@@ -46,6 +46,7 @@
 - gl-transitions [Library/UNDER_REVIEW/unscored] transitions,editing,reels,animation -> catalog/cards/gl-transitions.md
 - multilingual-e5-small [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/multilingual-e5-small.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
+- imagehash [Library/UNDER_REVIEW/unscored] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
 - opencut [Application/UNDER_REVIEW/unscored] ready-templates,editing,reels -> catalog/cards/opencut.md
 - pysubs2 [Library/UNDER_REVIEW/unscored] reels,video,editing -> catalog/cards/pysubs2.md
@@ -88,7 +89,6 @@
 - voicestudio [Application/UNDER_REVIEW/unscored] voice-generation,audio,reels -> catalog/cards/voicestudio.md
 - maestro [Tool/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
-- anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - camel-tools [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/changedetection-io.md
@@ -143,6 +143,7 @@
 - argos-translate [Library/QUARANTINED/unscored] language-learning,research,productivity,localization -> catalog/cards/argos-translate.md
 - agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
+- anthropics-skills [Agent Skill/QUARANTINED/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
 - ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
 - lute-v3 [Application/QUARANTINED/unscored] language-learning,applications -> catalog/cards/lute-v3.md
 - arabic-reshaper-bidi [Library/REJECTED/unscored] images,design,reels,language-learning,arabic-assets -> catalog/cards/arabic-reshaper-bidi.md
