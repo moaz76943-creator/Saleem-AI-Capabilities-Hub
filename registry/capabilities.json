@@ -4570,7 +4570,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
    "usage_limits": "NOT approved for our use: requires Snyk account + SNYK_TOKEN, free-tier daily scan limit, configs sent to Snyk analysis API (cloud). Documented only as comparator.",
    "supported_platforms": [
@@ -4608,12 +4608,13 @@
    "test_results": "Not tested: fails owner free-local gate (account, token, daily limit, cloud analysis). Revisit only if a fully local no-account mode ships.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "cloud analysis of local configs",
     "daily free-tier limit",
-    "vendor account required"
+    "vendor account required",
+    "Resolved 2026-12-23: cloud analysis + account/token, FREE_LIMITED; local SkillSpector preferred."
    ],
    "primary_alternative": "nvidia-skillspector",
    "secondary_alternative": "manual source audit checklist",
@@ -6872,7 +6873,8 @@
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "presentation-form hack: breaks search/copy, diacritics (tashkeel) placement imperfect - prefer libraqm/HarfBuzz shaping where available",
-    "mixed numbers/Latin need care"
+    "mixed numbers/Latin need care",
+    "Resolved 2026-12-23: breaks Arabic with raqm and deletes tashkeel (consultation 11); do not use where raqm/Chromium exists."
    ],
    "primary_alternative": "Pillow with libraqm (proper shaping)",
    "secondary_alternative": "resvg/harfbuzz text layout",
@@ -6888,7 +6890,7 @@
    ],
    "maintenance_status": "maintained (updated 2026-12-17)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "REJECTED",
    "domains": [
     "images",
     "design",
@@ -7597,7 +7599,8 @@
    "known_limitations": [
     "text syntax learning curve",
     "no invoicing/UI (Fava web UI exists, GPL, untested)",
-    "multi-currency/FX needs care"
+    "multi-currency/FX needs care",
+    "Resolved 2026-12-23: zero current need at $0 income; revisit when real accounting exists."
    ],
    "primary_alternative": "spreadsheet (current)",
    "secondary_alternative": "actual-budget (registered)",
@@ -7614,7 +7617,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "monetization",
     "productivity"
@@ -8110,7 +8113,8 @@
    "known_limitations": [
     "AGPL embedding limits",
     "Electron weight",
-    "sync conflicts need discipline"
+    "sync conflicts need discipline",
+    "Resolved 2026-12-23: zero current need; existing notes/memory cover us, heavy sync stack."
    ],
    "primary_alternative": "plain Markdown files in workspace (current)",
    "secondary_alternative": "none registered",
@@ -8126,7 +8130,7 @@
    ],
    "maintenance_status": "very active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "productivity"
    ],
@@ -11375,6 +11379,773 @@
    },
    "domain_notes": {
     "voice-generation": "عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "voicestudio",
+   "name": "VoiceStudio (debpalash)",
+   "type": "Application",
+   "category": "voice-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels"
+   ],
+   "description": "Fully-local voice studio: cloning, design, dubbing, dictation, transcription; 646 languages claimed",
+   "official_url": "https://github.com/debpalash/VoiceStudio",
+   "source_repository": "https://github.com/debpalash/VoiceStudio",
+   "license": "AGPL-3.0 app; default OmniVoice weights CC-BY-NC",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local process + microphone/reference audio you supply; network for model downloads",
+   "hardware_requirements": "Electron desktop; CPU unmeasured on 4vCPU/8GB",
+   "dependencies": [
+    "electron",
+    "python/fastapi"
+   ],
+   "installation_method": "audit release/installer + model manager licenses in isolated env; pin version; disable default NC engine for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "DEFAULT OmniVoice weights CC-BY-NC: monetized output FORBIDDEN",
+    "AGPL app: external only, never embed closed app",
+    "CPU speed/RAM unmeasured; Electron+FastAPI heavy",
+    "paid Pro/Cloud exist; free AGPL app only"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "trial dubbing/cloning workflow ONLY with separately licensed commercial engines (e.g. SILMA/Habibi MSA)",
+   "when_not_to_use": "monetized Reels with default OmniVoice weights; embedding in app",
+   "maintenance_status": "134,422 stars, pushed 2026-12-23 (GitHub API)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0",
+    "weights": "default OmniVoice CC-BY-NC NON-COMMERCIAL; per-engine check required",
+    "data": "UNKNOWN",
+    "audio": "default engine output non-commercial; per-engine",
+    "fonts": "UNKNOWN",
+    "service": "local/self-hosted only"
+   },
+   "domain_priority": {
+    "voice-generation": 68,
+    "audio": 60,
+    "reels": 55
+   },
+   "domain_notes": {
+    "voice-generation": "استوديو صوت محلي استنساخ/دبلجة؛ الافتراضي OmniVoice غير تجاري ممنوع للربح، فقط بمحركات مرخصة منفصلة.",
+    "audio": "دبلجة وتفريغ محلي؛ فحص ترخيص كل محرك قبل أي استخدام مدفوع.",
+    "reels": "سير عمل دبلجة محتمل؛ لا صوت افتراضي للريلزات المربحة."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "weknora",
+   "name": "WeKnora (Tencent)",
+   "type": "Application",
+   "category": "research",
+   "version": "UNKNOWN",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "description": "LLM knowledge platform: documents to queryable RAG, reasoning agent, self-maintaining wiki",
+   "official_url": "https://github.com/Tencent/WeKnora",
+   "source_repository": "https://github.com/Tencent/WeKnora",
+   "license": "MIT (third-party components keep own licenses)",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "self-hosted; document store + LLM provider keys if cloud model chosen",
+   "hardware_requirements": "Docker stack; RAM unmeasured on 4vCPU/8GB",
+   "dependencies": [
+    "docker",
+    "go",
+    "vector db"
+   ],
+   "installation_method": "isolated Docker trial with synthetic docs only; pin images; local/free model only",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy stack (Docker/DB/vector store); 0.x fast-changing",
+    "needs LLM API keys or local models; model licenses separate",
+    "enterprise document scope may exceed our need"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "trial knowledge base over our docs/lessons if lighter search proves insufficient",
+   "when_not_to_use": "replacing current files/memory without measured superiority; private docs to external LLM",
+   "maintenance_status": "39,895 stars, pushed 2026-12-23 (GitHub API)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT except listed third-party components",
+    "weights": "per chosen LLM/embedding model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local/self-hosted only"
+   },
+   "domain_priority": {
+    "research": 70,
+    "productivity": 62
+   },
+   "domain_notes": {
+    "research": "منصة معرفة RAG على مستنداتنا من Tencent؛ ثقيلة وتحتاج نموذجاً مرخصاً منفصلاً.",
+    "productivity": "قاعدة معرفة ووكي ذاتي؛ تجربة فقط إن قصّر بحثنا الحالي."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "openwhispr",
+   "name": "OpenWhispr",
+   "type": "Application",
+   "category": "productivity",
+   "version": "UNKNOWN",
+   "domains": [
+    "productivity",
+    "audio"
+   ],
+   "description": "Local voice-to-text dictation (Parakeet/Whisper) + meeting transcription; BYOK cloud optional",
+   "official_url": "https://github.com/OpenWhispr/openwhispr",
+   "source_repository": "https://github.com/OpenWhispr/openwhispr",
+   "license": "MIT",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "microphone + global hotkey; local models; network only optional BYOK (avoid)",
+   "hardware_requirements": "desktop CPU; model RAM unmeasured",
+   "dependencies": [
+    "electron",
+    "whisper/parakeet models"
+   ],
+   "installation_method": "isolated install, local model only, Arabic WER test on 10 sentences",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "desktop app; Arabic dictation quality unmeasured",
+    "paid cloud exists; local free only",
+    "microphone/hotkey permissions"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "trial Arabic/English dictation for Saleem notes and scripts, local models only",
+   "when_not_to_use": "sending private audio to paid cloud; replacing ASR gates untested",
+   "maintenance_status": "13,993 stars, pushed 2026-12-23 (GitHub API)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "per Whisper/Parakeet model; check each",
+    "data": "UNKNOWN",
+    "audio": "your audio",
+    "fonts": "UNKNOWN",
+    "service": "local/self-hosted only"
+   },
+   "domain_priority": {
+    "productivity": 74,
+    "audio": 66
+   },
+   "domain_notes": {
+    "productivity": "إملاء صوتي محلي MIT؛ جودة العربية غير مقاسة بعد.",
+    "audio": "تفريغ اجتماعات/ملاحظات محلياً؛ السحابي المدفوع خارج الاستخدام."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "rea-reverse-engineer-anything",
+   "name": "REA: Reverse Engineer Anything (morluto/rea)",
+   "type": "MCP Server",
+   "category": "engineering",
+   "version": "UNKNOWN",
+   "domains": [
+    "engineering",
+    "mcp",
+    "video-reverse-engineering"
+   ],
+   "description": "MCP/CLI for lawful reverse engineering of binaries, Electron/JS, .NET, websites with evidence",
+   "official_url": "https://github.com/morluto/rea",
+   "source_repository": "https://github.com/morluto/rea",
+   "license": "MIT",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "HIGH: filesystem/process inspection of target; isolated env only",
+   "hardware_requirements": "Node 22+; CPU local; decompilers extra",
+   "dependencies": [
+    "node",
+    "ghidra/hopper optional"
+   ],
+   "installation_method": "audit npm package + setup script first; isolated env; own/authorized target only; pin version",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "HIGH permission: inspects binaries/apps; lawful authorization required",
+    "npm setup script + decompilers (Ghidra/Hopper) need audit",
+    "star count unusually high (508,360) - judge by code, not stars",
+    "never copy protected content/code; structural learning only"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "lawful analysis of our own apps / authorized targets in isolated env",
+   "when_not_to_use": "unauthorized targets; running setup un-audited; cloning protected software",
+   "maintenance_status": "508,360 stars, pushed 2026-12-23 (GitHub API); stars treated as weak signal",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; agent model separate"
+   },
+   "domain_priority": {
+    "engineering": 72,
+    "mcp": 68,
+    "video-reverse-engineering": 58
+   },
+   "domain_notes": {
+    "engineering": "هندسة عكسية قانونية عبر MCP؛ صلاحيات عالية وتدقيق قبل أي تشغيل.",
+    "mcp": "خادم MCP لتحليل التطبيقات؛ عزل كامل وهدف مأذون فقط.",
+    "video-reverse-engineering": "تحليل بنية برامج لا فيديو؛ تعلم بنيوي قانوني فقط."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "PAID",
+   "id": "open-higgsfield",
+   "name": "Open Higgsfield (synvia-corp)",
+   "type": "Application",
+   "category": "video-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "video-generation",
+    "image-generation"
+   ],
+   "description": "MIT studio UI over 240+ models via paid provider API keys",
+   "official_url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "source_repository": "https://github.com/synvia-corp/Open-Higgsfield",
+   "license": "MIT UI; generation paid per provider",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "generation requires paid API keys (VideoRouter/OpenRouter/Vercel) - not truly free",
+    "very new (created 2026-12-04), 392 stars",
+    "trademark confusion with Higgsfield"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "none for our free pipeline",
+   "when_not_to_use": "any use expecting free generation",
+   "maintenance_status": "392 stars, pushed 2026-12-15",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "per provider model; paid service",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "PAID API keys required"
+   },
+   "domain_priority": {
+    "video-generation": 10,
+    "image-generation": 10
+   },
+   "domain_notes": {
+    "video-generation": "واجهة MIT لكن التوليد مدفوع بمفاتيح مزودين؛ مرفوض لشرط المجانية.",
+    "image-generation": "واجهة MIT لكن التوليد مدفوع؛ مرفوض."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "PAID",
+   "id": "openseo",
+   "name": "OpenSEO (every-app/open-seo)",
+   "type": "Application",
+   "category": "marketing",
+   "version": "UNKNOWN",
+   "domains": [
+    "marketing",
+    "audience-analytics"
+   ],
+   "description": "SEO suite alternative to Semrush/Ahrefs with MCP",
+   "official_url": "https://github.com/every-app/open-seo",
+   "source_repository": "https://github.com/every-app/open-seo",
+   "license": "MIT code; DataForSEO data paid per query",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "search data paid (DataForSEO key required); hosted $10/mo",
+    "not truly free in our use"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "none until a free data source exists",
+   "when_not_to_use": "paying for SEO data at $0 income",
+   "maintenance_status": "31,207 stars, pushed 2026-12-21",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "DataForSEO PAID per query",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "hosted paid; self-host still needs paid data"
+   },
+   "domain_priority": {
+    "marketing": 15,
+    "audience-analytics": 10
+   },
+   "domain_notes": {
+    "marketing": "كود MIT لكن بيانات البحث مدفوعة؛ مرفوض حالياً.",
+    "audience-analytics": "بيانات SEO مدفوعة؛ لا مجانية فعلية."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "openproject",
+   "name": "OpenProject (opf)",
+   "type": "Application",
+   "category": "productivity",
+   "version": "UNKNOWN",
+   "domains": [
+    "productivity"
+   ],
+   "description": "Project/portfolio management, Gantt, boards",
+   "official_url": "https://github.com/opf/openproject",
+   "source_repository": "https://github.com/opf/openproject",
+   "license": "GPL-3.0; paid Enterprise add-ons",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy Ruby/Postgres stack",
+    "zero current need: goals/tracking already cover us",
+    "paid Enterprise features"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "none now",
+   "when_not_to_use": "adding heavy PM server at $0 income",
+   "maintenance_status": "18,547 stars, pushed 2026-12-23",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "GPL-3.0",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "self-hosted Community; Enterprise paid"
+   },
+   "domain_priority": {
+    "productivity": 10
+   },
+   "domain_notes": {
+    "productivity": "إدارة مشاريع ثقيلة بلا حاجة حالية؛ مرفوض قيمة صفر الآن."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "cal-diy",
+   "name": "Cal.diy (calcom)",
+   "type": "Application",
+   "category": "automation",
+   "version": "UNKNOWN",
+   "domains": [
+    "automation",
+    "publishing-scheduling"
+   ],
+   "description": "Self-hosted scheduling/booking pages, MIT community edition of Cal.com",
+   "official_url": "https://github.com/calcom/cal.diy",
+   "source_repository": "https://github.com/calcom/cal.diy",
+   "license": "MIT",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "README recommends personal non-production use",
+    "heavy Node/Postgres; no current booking need",
+    "commercial Cal.com closed-source separate"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "revisit only if client booking becomes real need",
+   "when_not_to_use": "production booking now",
+   "maintenance_status": "51,053 stars, pushed 2026-11-13",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "self-hosted only"
+   },
+   "domain_priority": {
+    "automation": 12,
+    "publishing-scheduling": 8
+   },
+   "domain_notes": {
+    "automation": "جدولة MIT لكن تحذير غير إنتاجي وبلا حاجة حالية؛ مؤجل/مرفوض.",
+    "publishing-scheduling": "حجز مواعيد لا نشر محتوى؛ بلا حاجة الآن."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "chatwoot",
+   "name": "Chatwoot",
+   "type": "Application",
+   "category": "automation",
+   "version": "UNKNOWN",
+   "domains": [
+    "automation",
+    "marketing"
+   ],
+   "description": "Omnichannel customer support inbox",
+   "official_url": "https://github.com/chatwoot/chatwoot",
+   "source_repository": "https://github.com/chatwoot/chatwoot",
+   "license": "MIT core; enterprise/ paid license",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy Rails/Postgres/Redis (4+ cores/8GB prod)",
+    "zero clients/support volume now",
+    "enterprise features paid"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "revisit when paying clients exist",
+   "when_not_to_use": "self-hosting support desk at $0/no clients",
+   "maintenance_status": "41,839 stars, pushed 2026-12-23",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT outside enterprise/",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "self-hosted Community; enterprise paid"
+   },
+   "domain_priority": {
+    "automation": 12,
+    "marketing": 10
+   },
+   "domain_notes": {
+    "automation": "دعم عملاء ثقيل وبلا عملاء حالياً؛ مرفوض الآن.",
+    "marketing": "صندوق دعم؛ قيمة صفر قبل أول عميل."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "per license_layers",
+   "usage_limits": "see known_limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_LIMITED",
+   "id": "cap-screen-recorder",
+   "name": "Cap (CapSoftware)",
+   "type": "Application",
+   "category": "video",
+   "version": "UNKNOWN",
+   "domains": [
+    "video",
+    "editing"
+   ],
+   "description": "Screen/camera recorder, Loom alternative, self-hostable",
+   "official_url": "https://github.com/CapSoftware/Cap",
+   "source_repository": "https://github.com/CapSoftware/Cap",
+   "license": "AGPL-3.0 core, MIT capture crates; commercial desktop license paid",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local/self-hosted; see limitations",
+   "hardware_requirements": "unmeasured; not adopted",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-23 from Facebook video review",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "commercial desktop use requires paid license ($29/yr+)",
+    "free tier personal use only",
+    "no screen-recording need in Reels pipeline; OBS/ffmpeg cover"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": "none now",
+   "when_not_to_use": "commercial recording on free tier",
+   "maintenance_status": "27,016 stars, pushed 2026-12-23",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 + MIT crates",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "hosted paid tiers; self-host AGPL"
+   },
+   "domain_priority": {
+    "video": 12,
+    "editing": 10
+   },
+   "domain_notes": {
+    "video": "مسجل شاشة؛ الاستخدام التجاري للمكتبي مدفوع وبلا حاجة حالية.",
+    "editing": "تسجيل وتحرير خفيف؛ مدفوع تجارياً فمرفوض."
    }
   }
  ],

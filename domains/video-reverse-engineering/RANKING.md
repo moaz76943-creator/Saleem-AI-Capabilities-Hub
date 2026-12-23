@@ -11,3 +11,4 @@
 7. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
 8. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.
 9. **[WhisperX (word-level ASR timestamps)](../../catalog/cards/whisperx.md)** (`whisperx`) [UNDER_REVIEW/unscored] ترخيص: BSD-2-Clause code — وظيفته هنا: محاذاة قسرية بتوقيت كلمات أدق، لكنه ثقيل (torch) على CPU.
+10. **[REA: Reverse Engineer Anything (morluto/rea)](../../catalog/cards/rea-reverse-engineer-anything.md)** (`rea-reverse-engineer-anything`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحليل بنية برامج لا فيديو؛ تعلم بنيوي قانوني فقط.
