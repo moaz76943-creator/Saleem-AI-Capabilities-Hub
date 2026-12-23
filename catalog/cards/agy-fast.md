@@ -1,4 +1,4 @@
-# agy-fast — rank #181 overall
+# agy-fast — rank #182 overall
 
 - **ID:** `agy-fast` · **Type:** Plugin · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, shared, engineering · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

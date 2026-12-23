@@ -10,8 +10,9 @@
 6. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: فحص خطة ومعاينة رمادية قبل الرندر
 7. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات موضوع حقيقية للعينة
 8. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL للتجربة
-9. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
-10. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
-11. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
-12. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
-13. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة
+9. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
+10. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
+11. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إيقاع لقطات ومنحنى حركة لمعايرة متغيرات المحاكاة
+12. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
+13. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
+14. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة

@@ -1,4 +1,4 @@
-# Satori (HTML/CSS to SVG) — rank #174 overall
+# Satori (HTML/CSS to SVG) — rank #175 overall
 
 - **ID:** `satori` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, marketing, design-styles · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23

@@ -49,6 +49,7 @@
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
+- transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
 - jsfxr [Tool/TESTED/66] sfx-clean,audio -> catalog/cards/jsfxr.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
@@ -72,7 +73,6 @@
 - openmontage [Tool/UNDER_REVIEW/unscored] viral-reels-makers,top-discovery,reels-critique-repair -> catalog/cards/openmontage.md
 - qwen3-4b [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/qwen3-4b.md
 - revideo [Tool/UNDER_REVIEW/unscored] motion-graphics -> catalog/cards/revideo.md
-- transformers [Tool/UNDER_REVIEW/unscored] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/audar-tts.md
 - claude-mem [Plugin/UNDER_REVIEW/unscored] productivity,agent-skills,quota-tokens -> catalog/cards/claude-mem.md
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
@@ -87,6 +87,7 @@
 - opencut [Application/UNDER_REVIEW/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - presenton [Application/UNDER_REVIEW/unscored] productivity,design,mcp,ready-templates -> catalog/cards/presenton.md
 - qwen3-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/qwen3-tts.md
+- reelbench-skills [Agent Skill/UNDER_REVIEW/unscored] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
 - style-dictionary [Tool/UNDER_REVIEW/unscored] design-styles -> catalog/cards/style-dictionary.md
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
 - dotlottie-web [Tool/UNDER_REVIEW/unscored] motion-graphics -> catalog/cards/dotlottie-web.md

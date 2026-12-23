@@ -120,6 +120,14 @@ class GithubStarsTopics(unittest.TestCase):
         for d in {d for c in caps for d in c["domains"]}:
             self.assertIn(d,gs.TOPICS,d)
         self.assertNotIn("hooks",gs.TOPICS["hooks"])
+        # 2026-12-23 simulation cycle: bare "simulation"/"benchmarking"
+        # returned physics games and HTTP load tools (0/15 relevant), and
+        # only topics[0] was ever queried.
+        self.assertNotIn("simulation",gs.TOPICS["simulation"])
+        self.assertNotIn("benchmarking",gs.TOPICS["simulation"])
+        dup={"items":[{"full_name":"a/b","stargazers_count":5,"license":{"spdx_id":"MIT"},"pushed_at":"2026-01-01","html_url":"u","description":"d"},
+                      {"full_name":"a/b","stargazers_count":9,"license":{"spdx_id":"MIT"},"pushed_at":"2026-01-01","html_url":"u","description":"d"}]}
+        parsed=gs.parse(dup); self.assertEqual(len(parsed),1); self.assertEqual(parsed[0]["stars"],9)
 class AHashSemantic(unittest.TestCase):
     def test_cut_detected_single_scene_quiet(self):
         # 2026-12-23: scene>0.35 missed a real cut (0.175) and gradual xfade

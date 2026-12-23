@@ -5,10 +5,10 @@
 1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [TESTED/80] ترخيص: MIT — وظيفته هنا: VAD كشف كلام خفيف MIT CPU
 2. **[multilingual-e5-small](../../catalog/cards/multilingual-e5-small.md)** (`multilingual-e5-small`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض
 3. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: ASR Whisper int8 CPU MIT، أوزان Whisper MIT
-4. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
-5. **[llama.cpp](../../catalog/cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
-6. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
-7. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إطار نماذج نص/رؤية/صوت
+4. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: إطار نماذج نص/رؤية/صوت
+5. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
+6. **[llama.cpp](../../catalog/cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
+7. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
 8. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط
 9. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: واجهة توليد صورة GPL GPU-class، أوزان منفصلة
 10. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM

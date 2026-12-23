@@ -1,4 +1,4 @@
-# Polar (billing platform for developers) — rank #171 overall
+# Polar (billing platform for developers) — rank #172 overall
 
 - **ID:** `polar` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

@@ -1,4 +1,4 @@
-# agnix (agent config linter) — rank #111 overall
+# agnix (agent config linter) — rank #112 overall
 
 - **ID:** `agnix` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

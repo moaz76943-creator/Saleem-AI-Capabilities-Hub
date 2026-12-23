@@ -1,4 +1,4 @@
-# RapidOCR (light OCR, ONNX) — rank #139 overall
+# RapidOCR (light OCR, ONNX) — rank #140 overall
 
 - **ID:** `rapidocr` · **Type:** Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-reverse-engineering, reels, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
