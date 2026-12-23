@@ -1,4 +1,4 @@
-# WhisperX (word-level ASR timestamps) — rank #123 overall
+# WhisperX (word-level ASR timestamps) — rank #49 overall
 
 - **ID:** `whisperx` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

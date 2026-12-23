@@ -1,4 +1,4 @@
-# pysubs2 (subtitle file editing, ASS karaoke) — rank #93 overall
+# pysubs2 (subtitle file editing, ASS karaoke) — rank #34 overall
 
 - **ID:** `pysubs2` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video, subtitles, editing · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23

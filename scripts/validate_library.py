@@ -29,6 +29,11 @@ def main():
         if c.get("current_status") in ("APPROVED","RECOMMENDED"):
             if s is None: errors.append(f"{cid}: approved without tested score")
             if c.get("cost_classification") in ("PAID","TRIAL_ONLY","UNKNOWN"): errors.append(f"{cid}: approved but not verified free")
+        for d in ("editing","video-reverse-engineering","quality-gates","publishing-scheduling","audience-analytics","arabic-assets","quota-tokens","backup-recovery","localization"):
+            if d in (c.get("domains") or []):
+                pri=(c.get("domain_priority") or {}).get(d)
+                if not (isinstance(pri,(int,float)) and 0<=pri<=100): errors.append(f"{cid}: missing domain_priority[{d}] (ranking gate)")
+                if not str((c.get("domain_notes") or {}).get(d,"")).strip(): errors.append(f"{cid}: missing domain_notes[{d}] (function note gate)")
         im=str(c.get("installation_method",""))
         m=re.search(r"install_skill\.py\s+(\S+)",im)
         if m and m.group(1)!=cid: errors.append(f"{cid}: installation_method installs other skill {m.group(1)}")

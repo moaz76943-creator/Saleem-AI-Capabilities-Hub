@@ -80,6 +80,14 @@
     "failures": 1,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 95,
+    "quality-gates": 95
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.",
+    "quality-gates": "بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع."
    }
   },
   {
@@ -157,6 +165,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium-high (5/5 after fix, 200 records)"
+   },
+   "domain_priority": {
+    "quality-gates": 95
+   },
+   "domain_notes": {
+    "quality-gates": "تدقيق بيانات لغوية قراءة-فقط مع إثبات عدم التغيير بالبصمة."
    }
   },
   {
@@ -235,6 +249,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium-high (6/6 resume recovery, 314-token file)"
+   },
+   "domain_priority": {
+    "backup-recovery": 95
+   },
+   "domain_notes": {
+    "backup-recovery": "ملف استئناف مضغوط ومدقق بين النماذج والحسابات؛ استرداد سياق عند الانقطاع."
    }
   },
   {
@@ -286,7 +306,7 @@
    "name": "FFmpeg",
    "type": "Tool",
    "category": "video",
-   "description": "Video/audio processing, rendering, filters, analysis. Core of reels-visual-critic analyzer.",
+   "description": "Video/audio editing engine: cut, merge, filters, loudnorm, captions burn-in, frame/scene analysis, rendering. Core of Reels production and reverse-engineering.",
    "official_url": "https://ffmpeg.org",
    "source_repository": "https://github.com/FFmpeg/FFmpeg",
    "license": "LGPL-2.1+ / GPL depending on build configuration - verify your build",
@@ -304,6 +324,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "editing": 100,
+    "video-reverse-engineering": 100
+   },
+   "domain_notes": {
+    "editing": "محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.",
+    "video-reverse-engineering": "استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته."
    }
   },
   {
@@ -2215,6 +2243,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quality-gates": 65
+   },
+   "domain_notes": {
+    "quality-gates": "اختبار واجهة أندرويد/ويب بتدفقات YAML؛ محاكي/جهاز اختبار فقط."
    }
   },
   {
@@ -2432,6 +2466,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "localization": 60
+   },
+   "domain_notes": {
+    "localization": "ترجمة آلية دون اتصال، لكن ترخيص أوزان النماذج غير موثق؛ مسودات فقط لا تضمين."
    }
   },
   {
@@ -2503,6 +2543,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "localization": 78
+   },
+   "domain_notes": {
+    "localization": "استخراج بيانات قاموس منظمة من Wiktionary؛ انتبه عدوى CC BY-SA عند الدمج المغلق."
    }
   },
   {
@@ -2992,6 +3038,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "publishing-scheduling": 85
+   },
+   "domain_notes": {
+    "publishing-scheduling": "جدولة نشر اجتماعي ذاتية الاستضافة لمنصات كثيرة مع CLI/MCP؛ النسخة المدفوعة مستبعدة."
    }
   },
   {
@@ -3061,6 +3113,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "audience-analytics": 85
+   },
+   "domain_notes": {
+    "audience-analytics": "تحليلات ويب/منتج ذاتية الاستضافة بلا كوكيز؛ قياس حملات وتحويل."
    }
   },
   {
@@ -3723,6 +3781,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quota-tokens": 88
+   },
+   "domain_notes": {
+    "quota-tokens": "حزم مستودع بملف واحد مع عدّ توكنز وفحص أسرار؛ يقلل حرق السياق."
    }
   },
   {
@@ -3920,6 +3984,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quota-tokens": 82
+   },
+   "domain_notes": {
+    "quota-tokens": "تحويل كود لبرومبت واحد مع عدّ توكنز وقوالب؛ بديل أخف."
    }
   },
   {
@@ -3989,6 +4059,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quality-gates": 45
+   },
+   "domain_notes": {
+    "quality-gates": "فحص مهارات/MCP لكن التحليل سحابي عند Snyk؛ أخيراً لخصوصية وحدود مجانية."
    }
   },
   {
@@ -4192,6 +4268,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (synthetic video only)"
+   },
+   "domain_priority": {
+    "editing": 90,
+    "video-reverse-engineering": 90
+   },
+   "domain_notes": {
+    "editing": "كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.",
+    "video-reverse-engineering": "تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات."
    }
   },
   {
@@ -4396,6 +4480,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 75
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "محاذاة قسرية بتوقيت كلمات أدق، لكنه ثقيل (torch) على CPU."
    }
   },
   {
@@ -4476,6 +4566,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "limited to fixtures"
+   },
+   "domain_priority": {
+    "editing": 95,
+    "arabic-assets": 95
+   },
+   "domain_notes": {
+    "editing": "حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.",
+    "arabic-assets": "عرض كابشن عربي مشكّل وموقّت على الفيديو؛ أصل نصي عربي عملي."
    }
   },
   {
@@ -4921,6 +5019,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 88,
+    "quality-gates": 94
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.",
+    "quality-gates": "بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر."
    }
   },
   {
@@ -5056,7 +5162,13 @@
     "as sole proof of on-device appearance",
     "unpinned Gradle dependencies"
    ],
-   "maintenance_status": "active (repo updated 2026-12-22)"
+   "maintenance_status": "active (repo updated 2026-12-22)",
+   "domain_priority": {
+    "quality-gates": 70
+   },
+   "domain_notes": {
+    "quality-gates": "اختبار لقطات شاشة أندرويد على JVM بلا جهاز؛ كشف كسر واجهة."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -5125,7 +5237,13 @@
     "as sole proof of on-device appearance",
     "projects needing Robolectric/Hilt in same tests"
    ],
-   "maintenance_status": "active (repo updated 2026-12-22)"
+   "maintenance_status": "active (repo updated 2026-12-22)",
+   "domain_priority": {
+    "quality-gates": 55
+   },
+   "domain_notes": {
+    "quality-gates": "لقطات شاشة أندرويد على JVM؛ مكرر تقريباً مع roborazzi الأعلى."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -5259,7 +5377,13 @@
     "auto-fixing production code without review",
     "unpinned plugin versions"
    ],
-   "maintenance_status": "active (repo updated 2026-12-22)"
+   "maintenance_status": "active (repo updated 2026-12-22)",
+   "domain_priority": {
+    "quality-gates": 72
+   },
+   "domain_notes": {
+    "quality-gates": "تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -5466,6 +5590,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "localization": 70
+   },
+   "domain_notes": {
+    "localization": "تكرار كلمات ألماني/عربي لترتيب مفردات بالأهمية؛ تحقق ترخيص البيانات منفصلاً."
    }
   },
   {
@@ -5535,6 +5665,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "localization": 88
+   },
+   "domain_notes": {
+    "localization": "فحص قواعد وأسلوب ألماني/عربي ذاتي الاستضافة؛ بوابة نصوص لغوية."
    }
   },
   {
@@ -5601,6 +5737,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "localization": 82
+   },
+   "domain_notes": {
+    "localization": "جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر."
    }
   },
   {
@@ -5800,6 +5942,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "arabic-assets": 85
+   },
+   "domain_notes": {
+    "arabic-assets": "أيقونات SVG متسقة مرخصة ISC للتطبيقات والمصغرات والتسويق."
    }
   },
   {
@@ -5934,6 +6082,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "arabic-assets": 20
+   },
+   "domain_notes": {
+    "arabic-assets": "تحذير: تشكيل عربي لعارضات بلا raqm فقط؛ مع raqm يكسر الحروف ويحذف التشكيل افتراضياً — لا يستخدم بمسارنا."
    }
   },
   {
@@ -6004,6 +6158,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quality-gates": 68
+   },
+   "domain_notes": {
+    "quality-gates": "تدقيق صفحات ويب (أداء/SEO/وصولية) محلياً؛ لصفحات البيع لا الريلزات."
    }
   },
   {
@@ -6072,6 +6232,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "audience-analytics": 80
+   },
+   "domain_notes": {
+    "audience-analytics": "روابط قصيرة بنطاقنا مع إحصاء زيارات؛ تتبع نقر الحملات والعروض."
    }
   },
   {
@@ -6141,6 +6307,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "publishing-scheduling": 55
+   },
+   "domain_notes": {
+    "publishing-scheduling": "جدولة ذاتية الاستضافة، لكن Lite المجاني بلا إنستغرام/تيك توك/يوتيوب غالباً؛ أضعف لنا."
    }
   },
   {
@@ -6210,6 +6382,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "audience-analytics": 45
+   },
+   "domain_notes": {
+    "audience-analytics": "أتمتة تسويق ثقيلة (جهات/حملات)؛ أكبر من حاجتنا الحالية بدخل صفر."
    }
   },
   {
@@ -6577,7 +6755,13 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "domain_priority": {
+    "video-reverse-engineering": 95
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6704,7 +6888,13 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "domain_priority": {
+    "backup-recovery": 70
+   },
+   "domain_notes": {
+    "backup-recovery": "أرشفة صفحات ويب (HTML/PDF/WARC) كدليل مرجعي دون اتصال؛ ليس نسخاً احتياطياً لملفاتنا."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6888,7 +7078,13 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "domain_priority": {
+    "quota-tokens": 60
+   },
+   "domain_notes": {
+    "quota-tokens": "ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7012,7 +7208,13 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "domain_priority": {
+    "localization": 72
+   },
+   "domain_notes": {
+    "localization": "تحويل مستندات Markdown/HTML/DOCX/PDF؛ نشر نسخ عربية/إنجليزية. خارجي (GPL)."
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7467,6 +7669,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quality-gates": 78
+   },
+   "domain_notes": {
+    "quality-gates": "فحص ملفات تعليمات الوكلاء ومهارات MCP؛ يمنع تعليمات مكسورة."
    }
   },
   {
@@ -7533,6 +7741,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "editing": 95
+   },
+   "domain_notes": {
+    "editing": "قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية."
    }
   },
   {
@@ -7600,6 +7814,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "editing": 90
+   },
+   "domain_notes": {
+    "editing": "تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات."
    }
   },
   {
@@ -7666,6 +7886,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "editing": 88
+   },
+   "domain_notes": {
+    "editing": "تحرير ترجمات ASS/SRT مع وسوم كاراوكي؛ لبناء كابشن عربي كلمة-كلمة."
    }
   },
   {
@@ -7735,6 +7961,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 92
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص."
    }
   },
   {
@@ -7805,6 +8037,12 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "editing": 60
+   },
+   "domain_notes": {
+    "editing": "تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً."
    }
   },
   {
@@ -7940,6 +8178,14 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 85,
+    "quality-gates": 92
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.",
+    "quality-gates": "بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ."
    }
   },
   {
@@ -8007,6 +8253,12 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quality-gates": 80
+   },
+   "domain_notes": {
+    "quality-gates": "فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز."
    }
   },
   {
@@ -8286,7 +8538,13 @@
     "embedding in a shipped app (GPL)",
     "fully headless mass production before testing"
    ],
-   "maintenance_status": "active (26.12.0 released 2026-12-13)"
+   "maintenance_status": "active (26.12.0 released 2026-12-13)",
+   "domain_priority": {
+    "editing": 80
+   },
+   "domain_notes": {
+    "editing": "محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL)."
+   }
   },
   {
    "last_verified": "2026-12-23",
@@ -8357,7 +8615,13 @@
     "embedding in a shipped app (GPL)",
     "using bundled assets/music without per-asset license check"
    ],
-   "maintenance_status": "active (26.11.15 2026-11-15; commits 2026-12-22)"
+   "maintenance_status": "active (26.11.15 2026-11-15; commits 2026-12-22)",
+   "domain_priority": {
+    "editing": 75
+   },
+   "domain_notes": {
+    "editing": "محرر خط زمني واسع الصيغ مع عدادات صوت؛ إصلاح جهارة وكابشن. خارجي فقط (GPL)."
+   }
   },
   {
    "last_verified": "2026-12-23",
@@ -8427,7 +8691,13 @@
     "frame-accurate cuts without re-encode",
     "embedding in a shipped app (GPL)"
    ],
-   "maintenance_status": "active (3.70.2 2026-10-28; commits Dec 2026)"
+   "maintenance_status": "active (3.70.2 2026-10-28; commits Dec 2026)",
+   "domain_priority": {
+    "editing": 85
+   },
+   "domain_notes": {
+    "editing": "قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت."
+   }
   },
   {
    "last_verified": "2026-12-23",
@@ -8451,8 +8721,7 @@
    "domains": [
     "video-reverse-engineering",
     "reels",
-    "quality-gates",
-    "localization"
+    "quality-gates"
    ],
    "description": "LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.",
    "official_url": "https://github.com/tesseract-ocr/tesseract",
@@ -8498,6 +8767,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 80,
+    "quality-gates": 85
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.",
+    "quality-gates": "بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته."
    }
   }
  ],

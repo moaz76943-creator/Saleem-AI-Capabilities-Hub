@@ -1,4 +1,4 @@
-# DeepFilterNet (speech enhancement) — rank #43 overall
+# DeepFilterNet (speech enhancement) — rank #72 overall
 
 - **ID:** `deepfilternet` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

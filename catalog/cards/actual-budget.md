@@ -1,4 +1,4 @@
-# Actual Budget (local-first finance) — rank #25 overall
+# Actual Budget (local-first finance) — rank #62 overall
 
 - **ID:** `actual-budget` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

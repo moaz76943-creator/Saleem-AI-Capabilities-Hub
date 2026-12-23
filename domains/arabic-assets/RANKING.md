@@ -1,5 +1,7 @@
 # Best in arabic-assets — مرتب من الأفضل للأقل
 
-1. **[libass](../../catalog/cards/libass.md)** [Programming Library/TESTED/80] توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
-2. **[arabic-reshaper-bidi](../../catalog/cards/arabic-reshaper-bidi.md)** [Library/UNDER_REVIEW/unscored] Reshapes Arabic letters to presentation forms + bidi ordering for renderers without Arabic shaping (e.g. Pillow without libraqm, some game/canvas engines).
-3. **[lucide-icons](../../catalog/cards/lucide-icons.md)** [Dataset/UNDER_REVIEW/unscored] 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
+معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
+
+1. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: عرض كابشن عربي مشكّل وموقّت على الفيديو؛ أصل نصي عربي عملي.
+2. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** (`lucide-icons`) [UNDER_REVIEW/unscored] ترخيص: ISC — وظيفته هنا: أيقونات SVG متسقة مرخصة ISC للتطبيقات والمصغرات والتسويق.
+3. **[python-arabic-reshaper + python-bidi](../../catalog/cards/arabic-reshaper-bidi.md)** (`arabic-reshaper-bidi`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحذير: تشكيل عربي لعارضات بلا raqm فقط؛ مع raqm يكسر الحروف ويحذف التشكيل افتراضياً — لا يستخدم بمسارنا.

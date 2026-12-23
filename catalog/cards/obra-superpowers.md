@@ -1,4 +1,4 @@
-# Superpowers (obra) — rank #85 overall
+# Superpowers (obra) — rank #98 overall
 
 - **ID:** `obra-superpowers` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

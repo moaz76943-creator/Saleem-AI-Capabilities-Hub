@@ -1,5 +1,7 @@
 # Best in audience-analytics — مرتب من الأفضل للأقل
 
-1. **[mautic](../../catalog/cards/mautic.md)** [Application/UNDER_REVIEW/unscored] Self-hosted marketing automation: contacts, segments, campaigns, email. Heavyweight alternative/complement to listmonk for funnel automation.
-2. **[shlink](../../catalog/cards/shlink.md)** [Application/UNDER_REVIEW/unscored] Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
-3. **[umami](../../catalog/cards/umami.md)** [Application/UNDER_REVIEW/unscored] Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.
+معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
+
+1. **[Umami (privacy-first web analytics)](../../catalog/cards/umami.md)** (`umami`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحليلات ويب/منتج ذاتية الاستضافة بلا كوكيز؛ قياس حملات وتحويل.
+2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** (`shlink`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: روابط قصيرة بنطاقنا مع إحصاء زيارات؛ تتبع نقر الحملات والعروض.
+3. **[Mautic (marketing automation)](../../catalog/cards/mautic.md)** (`mautic`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: أتمتة تسويق ثقيلة (جهات/حملات)؛ أكبر من حاجتنا الحالية بدخل صفر.

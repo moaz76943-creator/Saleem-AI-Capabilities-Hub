@@ -6,10 +6,25 @@ caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json"),encoding="ut
 def line(c):
     s=c["quality_score"] if c["quality_score"] is not None else "unscored"
     return f"- **{c['id']}** [{c['type']}/{c['current_status']}/{s}] {c['description']} (license: {c['license']}; cost: {c['cost_classification']}; evidence: {c['evidence_level']}; {c['official_url']})"
+CRITERION="معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف."
+TIER={"APPROVED":0,"RECOMMENDED":0,"TESTED":0,"SECURITY_REVIEWED":1,"EXPERIMENTAL":2,"UNDER_REVIEW":2,"DISCOVERED":2,"DEPRECATED":3,"QUARANTINED":4,"REJECTED":4}
+def _prio(c,domain=None):
+    dp=c.get("domain_priority") or {}
+    return dp.get(domain,50) if domain else (max(dp.values()) if dp else 50)
+def _key(c,domain=None):
+    t=TIER.get(c["current_status"],2)
+    return (t, -(c["quality_score"] or 0) if t==0 else -_prio(c,domain), c["id"])
+def _lic(c): return c["license"].split("(")[0].strip()
+def _note(c,domain=None): return (c.get("domain_notes") or {}).get(domain) or c["description"]
+def _reason(c):
+    if c["current_status"] in ("QUARANTINED","REJECTED","DEPRECATED"):
+        r="; ".join(c.get("known_limitations") or []) or c.get("security_status","")
+        return f" — السبب: {r}" if r else ""
+    return ""
 def render(title,items,note=""):
-    items=sorted(items,key=lambda c:(-(c["quality_score"] or 0),c["id"]))
+    items=sorted(items,key=lambda c:_key(c))
     body="\n".join(line(c) for c in items) or "- لا موارد مسجلة بعد في هذا الفهرس."
-    return f"# {title}\n\nمولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. {note}\n\n{body}\n"
+    return f"# {title}\n\nمولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. {CRITERION} {note}\n\n{body}\n"
 approved=[c for c in caps if c["current_status"] in ("APPROVED","RECOMMENDED")]
 indexes={
  "BEST_TOOLS.md":("Best Tools",[c for c in caps if c["type"]=="Tool"]),
@@ -33,7 +48,7 @@ for fn,(title,items) in indexes.items():
 print(f"generated {len(indexes)} indexes from {len(caps)} capabilities")
 
 # --- cards + rankings (best to least, unscored last) ---
-def _rank(c): return (-(c["quality_score"] if c["quality_score"] is not None else -1), c["id"])
+def _rank(c): return _key(c)
 _sorted=sorted(caps,key=_rank)
 os.makedirs(os.path.join(ROOT,"catalog","cards"),exist_ok=True)
 with open(os.path.join(ROOT,"catalog","TINY_INDEX.md"),"w",encoding="utf-8") as out:
@@ -59,17 +74,17 @@ for i,c in enumerate(_sorted,1):
       f"- **Test results:** {c['test_results']} · **Security:** {c['security_status']} · **Next review:** {c['next_review']}\n\n"
       "Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.\n")
     open(os.path.join(ROOT,"catalog","cards",c["id"]+".md"),"w",encoding="utf-8").write(card)
-_lines=["# RANKING — كل القدرات مرتبة من الأفضل للأقل\n","الترتيب بالدرجة المختبرة فعلياً؛ غير المختبر آخراً بلا درجة مخترعة.\n"]
+_lines=["# RANKING — كل القدرات مرتبة من الأفضل للأقل\n",CRITERION+"\n"]
 for i,c in enumerate(_sorted,1):
     s=c["quality_score"] if c["quality_score"] is not None else "unscored"
-    _lines.append(f"{i}. **[{c['id']}](cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
+    _lines.append(f"{i}. **[{c['name']}](cards/{c['id']}.md)** (`{c['id']}`) [{c['current_status']}/{s}] ترخيص: {_lic(c)} — {_note(c)}{_reason(c)}")
 open(os.path.join(ROOT,"catalog","RANKING.md"),"w",encoding="utf-8").write("\n".join(_lines)+"\n")
 for d in sorted({x for c in caps for x in c["domains"]}):
-    items=sorted([c for c in caps if d in c["domains"]],key=_rank)
-    body=[f"# Best in {d} — مرتب من الأفضل للأقل\n"]
+    items=sorted([c for c in caps if d in c["domains"]],key=lambda c:_key(c,d))
+    body=[f"# Best in {d} — مرتب من الأفضل للأقل\n",CRITERION+"\n"]
     for i,c in enumerate(items,1):
         s=c["quality_score"] if c["quality_score"] is not None else "unscored"
-        body.append(f"{i}. **[{c['id']}](../../catalog/cards/{c['id']}.md)** [{c['type']}/{c['current_status']}/{s}] {c['description']}")
+        body.append(f"{i}. **[{c['name']}](../../catalog/cards/{c['id']}.md)** (`{c['id']}`) [{c['current_status']}/{s}] ترخيص: {_lic(c)} — وظيفته هنا: {_note(c,d)}{_reason(c)}")
     os.makedirs(os.path.join(ROOT,"domains",d),exist_ok=True)
     open(os.path.join(ROOT,"domains",d,"RANKING.md"),"w",encoding="utf-8").write("\n".join(body)+"\n")
 print(f"generated {len(_sorted)} cards + rankings")
