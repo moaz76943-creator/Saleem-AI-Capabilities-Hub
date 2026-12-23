@@ -11,6 +11,7 @@
 7. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: إنتاج فيديو بوكلاء AI
 8. **[OpenCut](../../catalog/cards/opencut.md)** (`opencut`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرر مفتوح بديل CapCut
 9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
-10. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: توليد صور GPU
-11. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache GPU
-12. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: قوالب React؛ ترخيص شركة فوق 3 — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
+10. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صانعة ريلز عربية
+11. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: توليد صور GPU
+12. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache GPU
+13. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: قوالب React؛ ترخيص شركة فوق 3 — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline

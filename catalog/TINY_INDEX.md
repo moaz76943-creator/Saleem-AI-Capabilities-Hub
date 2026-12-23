@@ -43,6 +43,7 @@
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
+- mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
 - aiogram [Tool/UNDER_REVIEW/unscored] bots -> catalog/cards/aiogram.md
@@ -69,8 +70,10 @@
 - claude-mem [Plugin/UNDER_REVIEW/unscored] productivity,agent-skills,quota-tokens -> catalog/cards/claude-mem.md
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
 - cogvideox-2b [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
+- hallmark [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,design-styles -> catalog/cards/hallmark.md
 - multilingual-e5-small [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/multilingual-e5-small.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
+- archify [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,engineering,productivity -> catalog/cards/archify.md
 - concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
 - higgsfield-film-take-check [Agent Skill/EXPERIMENTAL/unscored] agent-skills,reels-critique-repair,simulation -> catalog/cards/higgsfield-film-take-check.md
 - higgsfield-previz-to-film [Agent Skill/EXPERIMENTAL/unscored] agent-skills,simulation,ready-templates -> catalog/cards/higgsfield-previz-to-film.md
@@ -88,6 +91,7 @@
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
 - lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
+- reel-studio [Agent Skill/UNDER_REVIEW/unscored] agent-skills,reels,ready-templates,viral-reels-makers -> catalog/cards/reel-studio.md
 - tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
@@ -99,7 +103,7 @@
 - sdxl [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/sdxl.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
 - agnix [Tool/UNDER_REVIEW/unscored] mcp,engineering,quality-gates -> catalog/cards/agnix.md
-- wiktextract [Tool/UNDER_REVIEW/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md
+- wiktextract [Tool/EXPERIMENTAL/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md
 - ltx-video [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/ltx-video.md
 - shotcut [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/shotcut.md
 - openwhispr [Application/UNDER_REVIEW/unscored] productivity,audio -> catalog/cards/openwhispr.md
@@ -108,14 +112,14 @@
 - pandoc [Tool/UNDER_REVIEW/unscored] productivity,research,localization -> catalog/cards/pandoc.md
 - piper-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/piper-tts.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
-- rembg [Tool/UNDER_REVIEW/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
+- rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - camel-tools [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - edge-tts [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,voice-generation -> catalog/cards/edge-tts.md
 - lighthouse [Tool/UNDER_REVIEW/unscored] marketing,applications,productivity,quality-gates -> catalog/cards/lighthouse.md
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
-- maestro [Tool/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
+- maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - mcp-python-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-reference-servers [Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-reference-servers.md
@@ -200,3 +204,4 @@
 - openreply [Tool/REJECTED/unscored] automation,marketing -> catalog/cards/openreply.md
 - reactive-resume [Application/REJECTED/unscored] productivity -> catalog/cards/reactive-resume.md
 - skill-recorder [Tool/REJECTED/unscored] agent-skills,automation -> catalog/cards/skill-recorder.md
+- freellmapi [Tool/REJECTED/unscored] quota-tokens,ai-models -> catalog/cards/freellmapi.md

@@ -26,7 +26,7 @@
 22. **[Mochi 1](../../catalog/cards/mochi1.md)** (`mochi1`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache، GPU-class
 23. **[Open-Sora](../../catalog/cards/open-sora.md)** (`open-sora`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache ثقيل، GPU-class
 24. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** (`deepfilternet`) [UNDER_REVIEW/unscored] ترخيص: MIT OR Apache-2.0 dual — وظيفته هنا: إزالة ضجيج صوت MIT/Apache CPU غير مقاس
-25. **[rembg (background removal)](../../catalog/cards/rembg.md)** (`rembg`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: إزالة خلفية ONNX MIT كود، أوزان كل نموذج منفصلة وبعضها NC
+25. **[rembg (background removal)](../../catalog/cards/rembg.md)** (`rembg`) [EXPERIMENTAL/unscored] ترخيص: MIT code — وظيفته هنا: إزالة خلفية ONNX MIT كود، أوزان كل نموذج منفصلة وبعضها NC
 26. **[Stable Diffusion XL 1.0](../../catalog/cards/sdxl.md)** (`sdxl`) [UNDER_REVIEW/unscored] ترخيص: CreativeML OpenRAIL++-M — وظيفته هنا: توليد صورة OpenRAIL بقيود، GPU-class
 27. **[LTX-Video](../../catalog/cards/ltx-video.md)** (`ltx-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code — وظيفته هنا: توليد فيديو مشروط بسقف إيراد، GPU-class
 28. **[Piper (piper1-gpl)](../../catalog/cards/piper-tts.md)** (`piper-tts`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 engine — وظيفته هنا: TTS محرك GPL وأصوات بتراخيص منفصلة، commercial=UNKNOWN لكل صوت
@@ -38,3 +38,4 @@
 34. **[Stable Diffusion 3.5](../../catalog/cards/sd35.md)** (`sd35`) [REJECTED/unscored] ترخيص: Stability AI Community License — وظيفته هنا: توليد صورة سقف إيراد+تسجيل — مرفوض — السبب: سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة
 35. **[Tiny Voca](../../catalog/cards/tiny-voca.md)** (`tiny-voca`) [REJECTED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS عربي جودة مرفوضة بسماع — السبب: owner-rejected for Reels; do not re-propose without new evidence
 36. **[VoiceTut-TTS](../../catalog/cards/voicetut-tts.md)** (`voicetut-tts`) [REJECTED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS أوزان NC مقنعة — مرفوض — السبب: Egyptian dialect focus; training-data rights to verify separately
+37. **[FreeLLM API](../../catalog/cards/freellmapi.md)** (`freellmapi`) [REJECTED/unscored] ترخيص: MIT — وظيفته هنا: مرفوض خطر شروط — السبب: خطر شروط مزودين وإغلاق حساب; مفاتيح كثيرة سطح هجوم

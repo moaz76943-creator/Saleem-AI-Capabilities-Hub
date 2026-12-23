@@ -8,7 +8,7 @@
 - **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN - local only
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** pip install excel-mcp-server (isolated venv, pin version)
 - **Recommended for:** كتالوجات متاجر Excel; تقارير جداول للوكيل
 - **Avoid when:** بدء بطيء ~9ث; فعّل عند الحاجة فقط لاستهلاك السياق
 - **Known limitations:** بدء بطيء ~9ث; 46 أداة تستهلك سياقاً: فعّل عند الحاجة فقط; العربية RTL غير مختبرة

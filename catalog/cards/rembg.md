@@ -1,7 +1,7 @@
-# rembg (background removal) — rank #110 overall
+# rembg (background removal) — rank #114 overall
 
-- **ID:** `rembg` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, reels, ai-models · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `rembg` · **Type:** Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** images, design, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
 - **Official source:** https://github.com/danielgatis/rembg
 - **License:** MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use · **Commercial rights:** code allowed (MIT); each model weights license must be checked before commercial use · **Output rights:** yours (verify model terms)
@@ -14,7 +14,7 @@
 - **Known limitations:** model weights licenses vary; some models non-commercial; heavy deps; CPU inference may be slow; edge quality on hair/fine detail unverified
 - **Alternatives:** primary=manual masking in design tool · secondary=UNKNOWN · offline=itself after model download
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** Not tested: model-license + CPU-cost audit pending. Next: pick one permissively-licensed model, isolated install, time one 1080x1920 cutout, inspect edges. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Test results:** License audit documented 2026-12-23: code MIT, default bria-rmbg CC BY-NC non-commercial forbidden; only u2net/u2netp Apache-2.0 or BiRefNet MIT allowed. CPU cost untested. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
 - **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

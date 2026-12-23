@@ -1,4 +1,4 @@
-# SearXNG (self-hosted metasearch) — rank #165 overall
+# SearXNG (self-hosted metasearch) — rank #169 overall
 
 - **ID:** `searxng` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

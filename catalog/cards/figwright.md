@@ -1,4 +1,4 @@
-# FigWright — rank #83 overall
+# FigWright — rank #86 overall
 
 - **ID:** `figwright` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, design, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=Figma terms separate
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - verify before install
 - **Recommended for:** تحويل تصميم Figma لكود
 - **Avoid when:** يحتاج حساب Figma; عربية RTL غير مختبرة
 - **Known limitations:** يحتاج حساب/إضافة Figma; دقة عربية RTL غير مختبرة; مشروع صغير نسبياً 1.8k نجمة

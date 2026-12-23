@@ -1,4 +1,4 @@
-# Z-Image-Turbo — rank #81 overall
+# Z-Image-Turbo — rank #84 overall
 
 - **ID:** `z-image-turbo` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

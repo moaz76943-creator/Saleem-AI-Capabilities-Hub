@@ -2960,9 +2960,9 @@
       ],
       "installation_method": "UNKNOWN - do not curl|bash unaudited; pin a release and verify checksum first",
       "usage_examples": "UNKNOWN",
-      "test_results": "Not tested here: no Java/device test in this cycle. Next: isolated install audit, then one YAML smoke flow against a test APK on emulator.",
+      "test_results": "Not run 2026-12-23: no Java/emulator here; emulator/test-device only per owner rule, never Saleem phone. CI trial pending.",
       "quality_score": null,
-      "evidence_level": "UNVERIFIED",
+      "evidence_level": "DOCUMENTED",
       "security_status": "UNDER_REVIEW",
       "known_limitations": [
         "flat YAML limited for branching/complex data",
@@ -2984,7 +2984,7 @@
       ],
       "maintenance_status": "active (149 releases; repo updated Dec 2026)",
       "next_review": "2026-12-29",
-      "current_status": "UNDER_REVIEW",
+      "current_status": "EXPERIMENTAL",
       "domains": [
         "applications",
         "android",
@@ -3336,9 +3336,9 @@
       ],
       "installation_method": "UNKNOWN - prefer Kaikki ready extract over full dump; verify checksum/source",
       "usage_examples": "UNKNOWN",
-      "test_results": "Not tested. Next: fetch German Kaikki extract sample, check article/plural/IPA coverage for A1-B1 wordlist vs current data.",
+      "test_results": "Kaikki German extract sampled 2026-12-23: 200 entries parsed from 2MB range, forms/head templates present. Extractor itself not run; CC-BY-SA data obligations apply.",
       "quality_score": null,
-      "evidence_level": "UNVERIFIED",
+      "evidence_level": "DOCUMENTED",
       "security_status": "UNDER_REVIEW",
       "known_limitations": [
         "data quality varies by language/entry",
@@ -3360,7 +3360,7 @@
       ],
       "maintenance_status": "active",
       "next_review": "2026-12-29",
-      "current_status": "UNDER_REVIEW",
+      "current_status": "EXPERIMENTAL",
       "domains": [
         "language-learning",
         "research",
@@ -3811,10 +3811,10 @@
       ],
       "installation_method": "UNKNOWN - audit model licenses/sizes and pin versions before any install; isolated venv only",
       "usage_examples": "UNKNOWN",
-      "test_results": "Not tested: model-license + CPU-cost audit pending. Next: pick one permissively-licensed model, isolated install, time one 1080x1920 cutout, inspect edges.",
+      "test_results": "License audit documented 2026-12-23: code MIT, default bria-rmbg CC BY-NC non-commercial forbidden; only u2net/u2netp Apache-2.0 or BiRefNet MIT allowed. CPU cost untested.",
       "quality_score": null,
-      "evidence_level": "UNVERIFIED",
-      "current_status": "UNDER_REVIEW",
+      "evidence_level": "DOCUMENTED",
+      "current_status": "EXPERIMENTAL",
       "security_status": "UNDER_REVIEW",
       "known_limitations": [
         "model weights licenses vary; some models non-commercial",
@@ -17261,7 +17261,7 @@
       "required_permissions": "UNKNOWN - verify least-privilege before install",
       "hardware_requirements": "CPU; scales with resolution/filters",
       "dependencies": [],
-      "installation_method": "npx hyperframes init (isolated, pin version)",
+      "installation_method": "pip install excel-mcp-server (isolated venv, pin version)",
       "usage_examples": "excel-mcp-server stdio (EXCEL_FILES_PATH=<isolated dir>)",
       "test_results": "Isolated test 2026-12-23: pip install 110s, venv 89MB, stdio server listed 46 tools, create_workbook produced valid 4,755-byte xlsx; startup+call ~9s (slow). Arabic RTL untested.",
       "quality_score": 80,
@@ -17350,7 +17350,7 @@
       "required_permissions": "UNKNOWN - verify least-privilege before install",
       "hardware_requirements": "CPU; scales with resolution/filters",
       "dependencies": [],
-      "installation_method": "npx hyperframes init (isolated, pin version)",
+      "installation_method": "Docker self-host (isolated, pin version)",
       "usage_examples": "UNKNOWN - not tested as-is",
       "test_results": "Not installed 2026-12-23: Docker-heavy, needs licensed LLM separately; Arabic RTL slide quality untested. Simulation before score.",
       "quality_score": null,
@@ -17438,7 +17438,7 @@
       "required_permissions": "UNKNOWN - verify least-privilege before install",
       "hardware_requirements": "CPU; scales with resolution/filters",
       "dependencies": [],
-      "installation_method": "npx hyperframes init (isolated, pin version)",
+      "installation_method": "UNKNOWN - verify before install",
       "usage_examples": "UNKNOWN - not tested as-is",
       "test_results": "Not installed 2026-12-23: needs Figma account/plugin; Arabic RTL design fidelity untested.",
       "quality_score": null,
@@ -17657,6 +17657,422 @@
       },
       "last_activity": "2026-12-19",
       "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code); model/provider terms separate",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "npm i @mojs/core (isolated, pin version)",
+      "usage_examples": "npm i @mojs/core (browser host only)",
+      "test_results": "Isolated 2026-12-23: npm @mojs/core install 5.6s/1.3MB, but Node require fails (self undefined, browser-only). Needs browser/HyperFrames host; headless render untested.",
+      "quality_score": 68,
+      "evidence_level": "TESTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "متصفح فقط، يفشل Node headless",
+        "آخر دفع 2026-07-30"
+      ],
+      "primary_alternative": "GSAP",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "ffmpeg",
+      "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+      "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+      "recommended_uses": [
+        "عناصر حركة داخل HyperFrames"
+      ],
+      "when_not_to_use": [
+        "متصفح فقط"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "TESTED",
+      "domains": [
+        "motion-graphics",
+        "animation",
+        "reels"
+      ],
+      "id": "mojs",
+      "name": "mo.js",
+      "type": "Programming Library",
+      "category": "motion-graphics",
+      "description": "حقيبة موشن غرافيك للويب: أشكال وانفجارات حركة خفيفة",
+      "official_url": "https://github.com/mojs/mojs",
+      "source_repository": "https://github.com/mojs/mojs",
+      "license": "MIT (19,011 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "motion-graphics": 78,
+        "animation": 75,
+        "reels": 70
+      },
+      "domain_notes": {
+        "motion-graphics": "حركة أشكال ويب خفيفة",
+        "animation": "burst/shape motion",
+        "reels": "عناصر هوك متحركة"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN"
+      },
+      "last_activity": "2026-07-30",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code); model/provider terms separate",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "UNKNOWN - audit before install",
+      "usage_examples": "UNKNOWN - not tested as-is",
+      "test_results": "Not installed/run 2026-12-23: small project, audit scripts/deps and Arabic caption quality in simulation before score.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "مشروع صغير 182 نجمة",
+        "جودة كابشن عربي غير مختبرة"
+      ],
+      "primary_alternative": "our templates + libass",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "ffmpeg",
+      "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+      "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+      "recommended_uses": [
+        "دراسة قالب ريلز عربي"
+      ],
+      "when_not_to_use": [
+        "تدقيق سكربتات قبل تثبيت"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "UNDER_REVIEW",
+      "domains": [
+        "agent-skills",
+        "reels",
+        "ready-templates",
+        "viral-reels-makers"
+      ],
+      "id": "reel-studio",
+      "name": "Reel Studio",
+      "type": "Agent Skill",
+      "category": "arabic-reels",
+      "description": "مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة",
+      "official_url": "https://github.com/mohamedabdou-ai/reel-studio",
+      "source_repository": "https://github.com/mohamedabdou-ai/reel-studio",
+      "license": "Apache-2.0 (182 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "agent-skills": 82,
+        "reels": 85,
+        "ready-templates": 80,
+        "viral-reels-makers": 82
+      },
+      "domain_notes": {
+        "agent-skills": "ريلز عربي بكابشن",
+        "reels": "كابشن عربي وموشن",
+        "ready-templates": "قالب ريلز عربي",
+        "viral-reels-makers": "صانعة ريلز عربية"
+      },
+      "license_layers": {
+        "code": "Apache-2.0",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN - check Arabic fonts",
+        "service": "UNKNOWN"
+      },
+      "last_activity": "2026-12-19",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code); model/provider terms separate",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "UNKNOWN - audit before install",
+      "usage_examples": "UNKNOWN - not tested as-is",
+      "test_results": "Not installed/run 2026-12-23: audit skill scripts, Arabic RTL diagram test in simulation before score.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "عربية RTL غير مختبرة",
+        "نجوم ضخمة إشارة اكتشاف فقط"
+      ],
+      "primary_alternative": "manim/mermaid",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "ffmpeg",
+      "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+      "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+      "recommended_uses": [
+        "مخططات شرح للريلزات/التقارير"
+      ],
+      "when_not_to_use": [
+        "تدقيق قبل تثبيت"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "UNDER_REVIEW",
+      "domains": [
+        "agent-skills",
+        "design",
+        "engineering",
+        "productivity"
+      ],
+      "id": "archify",
+      "name": "Archify",
+      "type": "Agent Skill",
+      "category": "diagrams",
+      "description": "تحويل فكرة/خطة/كود إلى مخطط تفاعلي أو صفحة إجابة، 10 أنواع مخططات",
+      "official_url": "https://github.com/tt-a1i/archify",
+      "source_repository": "https://github.com/tt-a1i/archify",
+      "license": "Apache-2.0 (113,565 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "agent-skills": 88,
+        "design": 84,
+        "engineering": 85,
+        "productivity": 82
+      },
+      "domain_notes": {
+        "agent-skills": "مخططات من فكرة/كود",
+        "design": "مخطط تفاعلي",
+        "engineering": "توثيق بنية",
+        "productivity": "صفحة إجابة واحدة"
+      },
+      "license_layers": {
+        "code": "Apache-2.0",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code); model/provider terms separate",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "UNKNOWN - audit before install",
+      "usage_examples": "UNKNOWN - not tested as-is",
+      "test_results": "Not installed/run 2026-12-23: audit skill, A/B design sample Arabic RTL in simulation before score.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "عربية RTL غير مختبرة",
+        "حكم جمال ذاتي يحتاج عينة"
+      ],
+      "primary_alternative": "impeccable/ui-ux-pro-max skills",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "ffmpeg",
+      "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+      "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+      "recommended_uses": [
+        "رفع جودة تصميم صفحات/بطاقات"
+      ],
+      "when_not_to_use": [
+        "تدقيق قبل تثبيت"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "UNDER_REVIEW",
+      "domains": [
+        "agent-skills",
+        "design",
+        "design-styles"
+      ],
+      "id": "hallmark",
+      "name": "Hallmark",
+      "type": "Agent Skill",
+      "category": "design-skill",
+      "description": "مهارة تصميم ضد مظهر AI الرخيص لClaude Code/Cursor/Codex",
+      "official_url": "https://github.com/Nutlope/hallmark",
+      "source_repository": "https://github.com/Nutlope/hallmark",
+      "license": "MIT (72,243 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "agent-skills": 86,
+        "design": 88,
+        "design-styles": 90
+      },
+      "domain_notes": {
+        "agent-skills": "تصميم بلا مظهر AI",
+        "design": "جودة واجهة",
+        "design-styles": "ستايل ضد القوالب الرخيصة"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN"
+      },
+      "last_activity": "2026-11-11",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code); model/provider terms separate",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "DO NOT INSTALL",
+      "usage_examples": "UNKNOWN - not tested as-is",
+      "test_results": "Documented reject 2026-12-23: aggregating free tiers/keys risks provider terms and account closure; owner rule no quota bypass.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "خطر شروط مزودين وإغلاق حساب",
+        "مفاتيح كثيرة سطح هجوم"
+      ],
+      "primary_alternative": "official free quotas only",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "ffmpeg",
+      "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+      "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+      "recommended_uses": [],
+      "when_not_to_use": [
+        "خطر شروط مزودين"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "REJECTED",
+      "domains": [
+        "quota-tokens",
+        "ai-models"
+      ],
+      "id": "freellmapi",
+      "name": "FreeLLM API",
+      "type": "Tool",
+      "category": "quota-aggregator",
+      "description": "مجمّع 87 مزود LLM مجاني بمفاتيح: خطر تجاوز حصص وشروط مزودين وتسريب مفاتيح؛ مرفوض رغم MIT و68,296 نجمة",
+      "official_url": "https://github.com/tashfeenahmed/freellmapi",
+      "source_repository": "https://github.com/tashfeenahmed/freellmapi",
+      "license": "MIT (68,296 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "quota-tokens": 5,
+        "ai-models": 5
+      },
+      "domain_notes": {
+        "quota-tokens": "مجمّع حصص مرفوض",
+        "ai-models": "مرفوض خطر شروط"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "provider terms apply"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
     }
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
@@ -17807,6 +18223,17 @@
           "excel-mcp-server TESTED 80 isolated"
         ],
         "added": "Muqtada Najm sweep: presenton/figwright UNDER_REVIEW + reactive-resume/file-organizer REJECTED documented"
+      },
+      {
+        "date": "2026-12-23",
+        "from": 81,
+        "to": 81,
+        "resolved": [
+          "wiktextract EXPERIMENTAL (Kaikki sample 200 entries)",
+          "rembg EXPERIMENTAL (license audit u2net only)",
+          "mojs TESTED 68 browser-only"
+        ],
+        "added": "Thakaa Yarbah sweep: reel-studio/archify/hallmark UNDER_REVIEW + freellmapi REJECTED"
       }
     ]
   },

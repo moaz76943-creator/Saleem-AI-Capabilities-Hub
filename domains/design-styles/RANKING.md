@@ -5,5 +5,6 @@
 1. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: ستايل حركة خفيف
 2. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: ستايل حركة
 3. **[shadcn/ui](../../catalog/cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مكونات وقوالب ستايل للوكلاء
-4. **[Style Dictionary](../../catalog/cards/style-dictionary.md)** (`style-dictionary`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تحويل design tokens لكل المنصات
-5. **[Satori (HTML/CSS to SVG)](../../catalog/cards/satori.md)** (`satori`) [DEPRECATED/unscored] ترخيص: MPL-2.0 — وظيفته هنا: بطاقات JSX، عربي ضعيف — السبب: subset of CSS (flexbox-centric); no full browser layout; Arabic/complex-script shaping unverified - do not use for Arabic covers until tested
+4. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: ستايل ضد القوالب الرخيصة
+5. **[Style Dictionary](../../catalog/cards/style-dictionary.md)** (`style-dictionary`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تحويل design tokens لكل المنصات
+6. **[Satori (HTML/CSS to SVG)](../../catalog/cards/satori.md)** (`satori`) [DEPRECATED/unscored] ترخيص: MPL-2.0 — وظيفته هنا: بطاقات JSX، عربي ضعيف — السبب: subset of CSS (flexbox-centric); no full browser layout; Arabic/complex-script shaping unverified - do not use for Arabic covers until tested

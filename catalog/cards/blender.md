@@ -1,4 +1,4 @@
-# Blender — rank #143 overall
+# Blender — rank #147 overall
 
 - **ID:** `blender` · **Type:** Tool · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, video, images, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
