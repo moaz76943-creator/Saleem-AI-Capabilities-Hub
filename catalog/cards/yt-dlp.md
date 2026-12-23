@@ -1,4 +1,4 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #106 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #111 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, reels-video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

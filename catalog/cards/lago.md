@@ -1,4 +1,4 @@
-# Lago (usage-based billing) — rank #50 overall
+# Lago (usage-based billing) — rank #51 overall
 
 - **ID:** `lago` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

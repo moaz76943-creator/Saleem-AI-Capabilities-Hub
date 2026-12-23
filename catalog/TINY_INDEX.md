@@ -24,6 +24,7 @@
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - actual-budget [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/actual-budget.md
+- agnix [Tool/UNDER_REVIEW/unscored] mcp,skills,engineering -> catalog/cards/agnix.md
 - agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
@@ -61,6 +62,10 @@
 - mautic [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/mautic.md
 - mcp-for-blender [MCP Server/UNDER_REVIEW/unscored] animation,video,reels -> catalog/cards/mcp-for-blender.md
 - mcp-inspector [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
+- mcp-python-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-python-sdk.md
+- mcp-reference-servers [Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-reference-servers.md
+- mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
+- mcp-typescript-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - medusa [Application/UNDER_REVIEW/unscored] monetization,marketing -> catalog/cards/medusa.md
 - meilisearch [Application/UNDER_REVIEW/unscored] research,applications,productivity -> catalog/cards/meilisearch.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
