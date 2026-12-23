@@ -4,4 +4,4 @@
 
 1. **[Umami (privacy-first web analytics)](../../catalog/cards/umami.md)** (`umami`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحليلات ويب/منتج ذاتية الاستضافة بلا كوكيز؛ قياس حملات وتحويل.
 2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** (`shlink`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: روابط قصيرة بنطاقنا مع إحصاء زيارات؛ تتبع نقر الحملات والعروض.
-3. **[Mautic (marketing automation)](../../catalog/cards/mautic.md)** (`mautic`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: أتمتة تسويق ثقيلة (جهات/حملات)؛ أكبر من حاجتنا الحالية بدخل صفر.
+3. **[Mautic (marketing automation)](../../catalog/cards/mautic.md)** (`mautic`) [DEPRECATED/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: أتمتة تسويق ثقيلة (جهات/حملات)؛ أكبر من حاجتنا الحالية بدخل صفر. — السبب: heavyweight vs listmonk for simple newsletters; contact data = privacy/security liability; automation does not fix deliverability or consent

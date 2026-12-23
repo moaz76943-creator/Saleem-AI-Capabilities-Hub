@@ -1,10 +1,11 @@
-# faster-whisper (CTranslate2 Whisper ASR) — rank #30 overall
+# faster-whisper (CTranslate2 Whisper ASR) — rank #35 overall
 
 - **ID:** `faster-whisper` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video, audio, language, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.
 - **Official source:** https://github.com/SYSTRAN/faster-whisper
 - **License:** MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use · **Commercial rights:** code allowed (MIT); weights UNVERIFIED per-model · **Output rights:** yours (third-party content keeps its own copyright)
+- **License layers:** code=MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** CPU int8 feasible claimed; RAM/time per model unmeasured here
 - **Install:** UNKNOWN - pinned pip version in isolated venv, model revision pinned with checksum

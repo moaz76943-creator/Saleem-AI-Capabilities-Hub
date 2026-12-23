@@ -1,0 +1,22 @@
+{"date": "2026-12-22", "id": "reels-visual-critic", "result": "success", "note": "seeded from usage_stats tests_run=9 successes=8 failures=1"}
+{"date": "2026-12-22", "id": "language-data-audit", "result": "success", "note": "seeded from usage_stats tests_run=7 successes=7 failures=0"}
+{"date": "2026-12-22", "id": "agent-handoff-resume", "result": "success", "note": "seeded from usage_stats tests_run=7 successes=7 failures=0"}
+{"date": "2026-12-22", "id": "motion", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "lottie-web", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "ola", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "konva", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "two-js", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "gifenc", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "py-fsrs", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "sharp", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "resvg-js", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "trafilatura", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "pyscenedetect", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "gsap", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-22", "id": "libass", "result": "success", "note": "seeded from usage_stats tests_run=2 successes=2 failures=0"}
+{"date": "2026-12-22", "id": "inkscape", "result": "success", "note": "seeded from usage_stats tests_run=2 successes=2 failures=0"}
+{"date": "2026-12-22", "id": "imagemagick", "result": "success", "note": "seeded from usage_stats tests_run=2 successes=2 failures=0"}
+{"date": "2026-12-22", "id": "pillow", "result": "success", "note": "seeded from usage_stats tests_run=2 successes=2 failures=0"}
+{"date": "2026-12-23", "id": "genanki", "result": "success", "note": "seeded from usage_stats tests_run=1 successes=1 failures=0"}
+{"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "golden tests editing+reverse-engineering PASS"}
+{"date": "2026-12-23", "id": "yt-dlp", "result": "success", "note": "metadata/captions research cycles (documented)"}

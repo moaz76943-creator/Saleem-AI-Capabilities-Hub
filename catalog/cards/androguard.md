@@ -1,10 +1,11 @@
-# Androguard (Android APK analysis) — rank #123 overall
+# Androguard (Android APK analysis) — rank #134 overall
 
 - **ID:** `androguard` · **Type:** Tool · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Python toolkit to inspect APK/DEX: manifest, permissions, classes, strings, disassembly/decompilation and vulnerability scanning. QUARANTINED: v5 in repo is not the PyPI package (4.1.4) and its dependencies are unpinned git URLs - supply-chain risk until pinned/audited releases exist.
 - **Official source:** https://github.com/androguard/androguard
 - **License:** Apache-2.0 (LICENCE file verified 2026-12-23; 6,513 stars) · **Commercial rights:** allowed (Apache-2.0) once a pinned audited release is used · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (LICENCE file verified 2026-12-23; 6,513 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** Python 3.10+; v5 extras need Rust toolchain; unmeasured
 - **Install:** DO NOT INSTALL until dependencies are pinned to audited releases with hashes; bare pip name currently fetches old 4.1.4 per upstream README

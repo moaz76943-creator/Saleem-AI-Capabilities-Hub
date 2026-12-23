@@ -5,6 +5,7 @@
 - **What it solves:** JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
 - **Official source:** https://github.com/greensock/GSAP
 - **License:** Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README (verified 2026-12-22; 32,826 stars); NOT open source, no LICENSE file in repo root · **Commercial rights:** free commercial use per vendor license (Webflow); terms can change - re-verify before production adoption · **Output rights:** yours
+- **License layers:** code=Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README (verified 2026-12-22; 32,826 stars); NOT open source, no LICENSE file in repo root · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_PROPRIETARY · **Limits:** unlimited local under current vendor terms
 - **Platforms:** Linux · **Hardware:** CPU-only; node_modules 6.4MB measured
 - **Install:** npm i gsap@3.15.1 in isolated project (tested); pin exact version, never CDN @latest in production renders

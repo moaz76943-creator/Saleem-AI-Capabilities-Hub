@@ -1,10 +1,11 @@
-# Beancount (double-entry text accounting) — rank #65 overall
+# Beancount (double-entry text accounting) — rank #79 overall
 
 - **ID:** `beancount` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Double-entry accounting from plain-text files (Python). Version-controllable ledger for service/store income, fees, payouts - no server, no database.
 - **Official source:** https://github.com/beancount/beancount
 - **License:** GPL-2.0 (COPYING verified 2026-12-23; 6,329 stars; updated 2026-12-22) · **Commercial rights:** GPL own use; copyleft on distribution of modified code; ledger data are yours · **Output rights:** Ledger files/reports are yours
+- **License layers:** code=GPL-2.0 (COPYING verified 2026-12-23; 6,329 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local CLI/library, no quotas, offline
 - **Platforms:** Linux (Python) · **Hardware:** Python only, negligible
 - **Install:** pip install beancount==3.2.3 in isolated venv (tested); pin version

@@ -1,10 +1,11 @@
-# CAMeL Tools (Arabic NLP suite) — rank #69 overall
+# CAMeL Tools (Arabic NLP suite) — rank #82 overall
 
 - **ID:** `camel-tools` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.
 - **Official source:** https://github.com/CAMeL-Lab/camel_tools
 - **License:** MIT code (LICENSE verified 2026-12-23, NYU Abu Dhabi); datasets/models separate · **Commercial rights:** code allowed (MIT); each data package/model license must be verified before commercial/app use · **Output rights:** yours (data license may restrict)
+- **License layers:** code=MIT code (LICENSE verified 2026-12-23, NYU Abu Dhabi); datasets/models separate · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** heavy Python stack (torch, transformers, pandas, sklearn); CPU unmeasured
 - **Install:** UNKNOWN - pinned camel-tools==1.6.0 isolated with TMPDIR on large disk; audit data downloads

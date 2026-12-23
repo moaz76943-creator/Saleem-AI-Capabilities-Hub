@@ -5,6 +5,7 @@
 - **What it solves:** تحويل الصور للتطبيق وضبط المقاسات · lossless WebP thumbnails 256/512
 - **Official source:** https://pillow.readthedocs.io/en/stable/about.html
 - **License:** MIT-CMU · **Commercial rights:** Tool use allowed under MIT-CMU · **Output rights:** Check rights to source assets, fonts and content independently.
+- **License layers:** code=MIT-CMU · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://pillow.readthedocs.io/en/stable/about.html for Python 3 with Pillow and WebP support

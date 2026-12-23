@@ -1,10 +1,11 @@
-# BTCPay Server (Bitcoin payments) — rank #67 overall
+# BTCPay Server (Bitcoin payments) — rank #118 overall
 
-- **ID:** `btcpay-server` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `btcpay-server` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted Bitcoin/Lightning payment processor: invoices, point of sale, no intermediary fees. Only useful if buyers actually pay in BTC.
 - **Official source:** https://github.com/btcpayserver/btcpayserver
 - **License:** MIT (LICENSE verified 2026-12-23; 7,987 stars; updated 2026-12-22) · **Commercial rights:** MIT: commercial use allowed · **Output rights:** Invoices/keys are yours; custody is yours alone
+- **License layers:** code=MIT (LICENSE verified 2026-12-23; 7,987 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted, no processor fees; on-chain/Lightning network fees apply; needs a Bitcoin node (pruned possible) = disk/bandwidth
 - **Platforms:** Linux (Docker, .NET) · **Hardware:** Docker stack + Bitcoin node; heavy for shared 4vCPU/8GB VM, unmeasured
 - **Install:** UNKNOWN - audit btcpayserver-docker, pin images+checksums; never on production VM with real funds without owner decision

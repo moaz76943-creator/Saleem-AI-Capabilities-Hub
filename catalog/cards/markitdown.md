@@ -1,10 +1,11 @@
-# MarkItDown (documents to Markdown) — rank #86 overall
+# MarkItDown (documents to Markdown) — rank #91 overall
 
 - **ID:** `markitdown` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
 - **Official source:** https://github.com/microsoft/markitdown
 - **License:** MIT (LICENSE file verified 2026-12-22; 203,676 stars) · **Commercial rights:** allowed (MIT); converted content copyright separate · **Output rights:** yours (packed/converted third-party content keeps its own copyright)
+- **License layers:** code=MIT (LICENSE file verified 2026-12-22; 203,676 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** Python; CPU-only; unmeasured (extras vary)
 - **Install:** UNKNOWN - audit extras/deps first, pin version+hash, isolated venv, core install only (no llm extras)

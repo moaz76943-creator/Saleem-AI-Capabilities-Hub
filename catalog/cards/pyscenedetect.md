@@ -5,6 +5,7 @@
 - **What it solves:** Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
 - **Official source:** https://github.com/Breakthrough/PySceneDetect
 - **License:** BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars) · **Commercial rights:** allowed (BSD-3-Clause) · **Output rights:** yours (analyzed video keeps its own rights)
+- **License layers:** code=BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** CPU-only; isolated venv 371MB measured (OpenCV heavy)
 - **Install:** pip install scenedetect==0.7.4 in isolated venv (tested); pin version+hash for production

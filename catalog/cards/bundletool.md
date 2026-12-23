@@ -1,10 +1,11 @@
-# bundletool (Android App Bundle tool, Google) — rank #68 overall
+# bundletool (Android App Bundle tool, Google) — rank #81 overall
 
 - **ID:** `bundletool` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Google command-line tool to build/inspect Android App Bundles (.aab), generate device-specific APK sets and measure download size before Play upload.
 - **Official source:** https://github.com/google/bundletool
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 4,061 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23; 4,061 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** JDK (Java jar); unmeasured here (no Java in this VM)
 - **Install:** UNKNOWN - pinned release jar with checksum verification only; never unpinned downloads

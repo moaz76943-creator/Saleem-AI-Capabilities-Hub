@@ -1,10 +1,11 @@
-# Snyk Agent Scan (MCP/skill security scanner) — rank #120 overall
+# Snyk Agent Scan (MCP/skill security scanner) — rank #112 overall
 
 - **ID:** `snyk-agent-scan` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering, shared, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Scanner for MCP servers and agent skills; analysis runs against Snyk cloud API.
 - **Official source:** https://github.com/snyk/agent-scan
 - **License:** Apache-2.0 code (LICENSE verified 2026-12-22; 3,376 stars) · **Commercial rights:** code Apache-2.0; hosted analysis under Snyk terms · **Output rights:** yours (packed/converted third-party content keeps its own copyright)
+- **License layers:** code=Apache-2.0 code (LICENSE verified 2026-12-22; 3,376 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_LIMITED · **Limits:** NOT approved for our use: requires Snyk account + SNYK_TOKEN, free-tier daily scan limit, configs sent to Snyk analysis API (cloud). Documented only as comparator.
 - **Platforms:** Linux · **Hardware:** uvx or standalone binary; CPU-only; unmeasured
 - **Install:** DO NOT INSTALL for production use under owner rules (account + cloud analysis). Documented for comparison only.

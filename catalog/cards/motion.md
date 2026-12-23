@@ -5,6 +5,7 @@
 - **What it solves:** UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
 - **Official source:** https://motion.dev
 - **License:** MIT (core; Motion+ paid separate) · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License layers:** code=MIT (core; Motion+ paid separate) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** npm install motion (isolated import test 2026-12-22); pin version and verify license before production

@@ -1,10 +1,11 @@
-# Vendure (headless commerce) — rank #114 overall
+# Vendure (headless commerce) — rank #131 overall
 
-- **ID:** `vendure` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `vendure` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Headless commerce platform (TypeScript/NestJS/GraphQL). Community edition GPLv3; commercial license sold separately.
 - **Official source:** https://github.com/vendurehq/vendure
 - **License:** Dual: GPLv3 Community OR paid Vendure Commercial License (LICENSE.md verified 2026-12-23; 8,664 stars; updated 2026-12-22) · **Commercial rights:** GPLv3 own use allowed; distributing modified code triggers copyleft; paid VCL excluded by owner free-only rule · **Output rights:** Store/order data are yours
+- **License layers:** code=Dual: GPLv3 Community OR paid Vendure Commercial License (LICENSE.md verified 2026-12-23; 8,664 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted Community edition, no quotas; some features may be commercial-only - verify per feature before relying
 - **Platforms:** Linux (Node.js + PostgreSQL/MySQL) · **Hardware:** Node+NestJS+DB; footprint unmeasured
 - **Install:** UNKNOWN - pin version, audit plugins (some commercial) before install

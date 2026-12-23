@@ -1,10 +1,11 @@
-# Kdenlive (non-linear video editor) — rank #44 overall
+# Kdenlive (non-linear video editor) — rank #57 overall
 
 - **ID:** `kdenlive` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** KDE non-linear editor (MLT/Qt): multitrack timeline, proxy editing, subtitle/title tools, automatic project backups. Addresses Reels weakness: manual assembly/caption timing is slow and error-prone; a real timeline with proxies speeds hook/pacing fixes. External production tool only - GPL, never embedded in an app.
 - **Official source:** https://kdenlive.org
 - **License:** GPL-3.0 (parts GPL-2.0-or-later; verified 2026-12-23 via project/Wikipedia/Flathub listings) · **Commercial rights:** allowed for output (GPL tool; output not copyleft); do NOT embed in closed app · **Output rights:** yours (edited media keeps its own rights; no music/assets bundled by us)
+- **License layers:** code=GPL-3.0 (parts GPL-2.0-or-later; verified 2026-12-23 via project/Wikipedia/Flathub listings) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** GUI editor, heavier than CLI; proxy mode for 1080x1920 on CPU-only 4vCPU/8GB - unmeasured here
 - **Install:** UNKNOWN - pinned official AppImage/Flatpak with checksum, isolated; never curl-pipe-shell

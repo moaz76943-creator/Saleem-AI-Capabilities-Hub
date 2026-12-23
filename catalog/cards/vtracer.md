@@ -1,10 +1,11 @@
-# VTracer (raster to SVG) — rank #117 overall
+# VTracer (raster to SVG) — rank #111 overall
 
 - **ID:** `vtracer` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
 - **Official source:** https://github.com/visioncortex/vtracer
 - **License:** MIT (LICENSE file verified 2026-12-23); output SVG is user's own asset - input image rights remain separate · **Commercial rights:** MIT allows commercial use with notice · **Output rights:** No restriction from tool; input asset rights apply
+- **License layers:** code=MIT (LICENSE file verified 2026-12-23); output SVG is user's own asset - input image rights remain separate · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local CLI/library, no quotas
 - **Platforms:** Linux, macOS, Windows · **Hardware:** CPU only, light
 - **Install:** cargo install vtracer (pin version) or audited release binary with checksum

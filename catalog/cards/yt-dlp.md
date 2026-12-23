@@ -1,10 +1,11 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #28 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #31 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, reels-video, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).
 - **Official source:** https://github.com/yt-dlp/yt-dlp
 - **License:** Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23) · **Commercial rights:** Public domain code; downloaded media/captions keep their own copyright - research/fair-use only, never republish others content · **Output rights:** Metadata you extract is factual; media belongs to its owners
+- **License layers:** code=Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local CLI, no quotas; site rate limits/ToS apply - keep request rate human-like
 - **Platforms:** Linux (Python/binary) · **Hardware:** Python only, negligible for metadata/captions
 - **Install:** pinned release binary or pip install yt-dlp==<version> in isolated env; update deliberately (extractors break as sites change)

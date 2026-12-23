@@ -1,10 +1,11 @@
-# Motion Canvas — rank #97 overall
+# Motion Canvas — rank #100 overall
 
 - **ID:** `motion-canvas` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** TypeScript generator-based vector animation with live editor, good for narrated explainers.
 - **Official source:** https://github.com/motion-canvas/motion-canvas
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License layers:** code=MIT · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN - not installed/tested yet

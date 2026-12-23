@@ -88,6 +88,14 @@
    "domain_notes": {
     "video-reverse-engineering": "نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.",
     "quality-gates": "بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -171,6 +179,14 @@
    },
    "domain_notes": {
     "quality-gates": "تدقيق بيانات لغوية قراءة-فقط مع إثبات عدم التغيير بالبصمة."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -255,6 +271,14 @@
    },
    "domain_notes": {
     "backup-recovery": "ملف استئناف مضغوط ومدقق بين النماذج والحسابات؛ استرداد سياق عند الانقطاع."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -332,6 +356,14 @@
    "domain_notes": {
     "editing": "محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.",
     "video-reverse-engineering": "استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته."
+   },
+   "license_layers": {
+    "code": "LGPL-2.1+ / GPL depending on build configuration - verify your build",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -392,6 +424,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -455,6 +495,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "GPL-3.0-or-later",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -516,6 +564,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -572,6 +628,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -636,6 +700,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (specification)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -697,6 +769,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -755,6 +835,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "per-skill (mostly Apache-2.0; document skills source-available)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -810,6 +898,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -870,6 +966,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "GPL-3.0 (LICENSE file verified)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -929,6 +1033,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -987,6 +1099,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1045,6 +1165,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1083,7 +1211,8 @@
    "domains": [
     "audio",
     "reels",
-    "language-learning"
+    "language-learning",
+    "voice-generation"
    ],
    "id": "audar-tts",
    "name": "Audar-TTS-V1-Flash",
@@ -1104,12 +1233,26 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "AudarAI Open License v1.0 (claimed commercial use allowed - verify)",
+    "weights": "AudarAI Open License v1.0 claimed commercial - full text review required",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "synthetic voices claimed; verify",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 90
+   },
+   "domain_notes": {
+    "voice-generation": "عربي أولاً GGUF خفيف CPU؛ ترخيص تجاري مدعى يحتاج قراءة كاملة قبل اعتماد."
    }
   },
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -1138,10 +1281,11 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "REJECTED",
    "domains": [
     "audio",
-    "reels"
+    "reels",
+    "voice-generation"
    ],
    "id": "voicetut-tts",
    "name": "VoiceTut-TTS",
@@ -1162,12 +1306,32 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (model card)",
+    "weights": "Apache-2.0 claimed on model card; OmniVoice base CC-BY-NC taint to verify",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "training-data rights UNKNOWN",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "REJECTED",
+    "reason": "مبني على OmniVoice غير التجاري + لهجة مصرية؛ بوابة TTS التجاري",
+    "reversible": false
+   },
+   "domain_priority": {
+    "voice-generation": 10
+   },
+   "domain_notes": {
+    "voice-generation": "مرفوض: أساس OmniVoice غير تجاري."
    }
   },
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -1196,10 +1360,11 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "REJECTED",
    "domains": [
     "audio",
-    "language-learning"
+    "language-learning",
+    "voice-generation"
    ],
    "id": "fasih",
    "name": "Fasih",
@@ -1220,12 +1385,32 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "REJECTED",
+    "reason": "حزم صوت شخصية/غير تجارية؛ يخالف بوابة TTS التجاري",
+    "reversible": false
+   },
+   "license_layers": {
+    "code": "GPL-3.0 code; some voice packs personal/non-commercial only",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 10
+   },
+   "domain_notes": {
+    "voice-generation": "مرفوض: حزم صوت غير تجارية."
    }
   },
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -1254,7 +1439,7 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "video",
@@ -1279,6 +1464,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "GPL-3.0 (from 2.4.0, verify)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "ثقيل GPU وصلاحيات واسعة؛ blender نفسه معلّق",
+    "reversible": true
    }
   },
   {
@@ -1314,7 +1513,8 @@
    "next_review": "2026-12-29",
    "current_status": "REJECTED",
    "domains": [
-    "audio"
+    "audio",
+    "voice-generation"
    ],
    "id": "tiny-voca",
    "name": "Tiny Voca",
@@ -1335,12 +1535,26 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (variants)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 10
+   },
+   "domain_notes": {
+    "voice-generation": "مرفوض بجودة عربية عند المالك."
    }
   },
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "conditional - see license",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -1381,7 +1595,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "reels",
@@ -1411,6 +1625,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "ليس مفتوح المصدر ورخصة شركة مدفوعة فوق 3؛ قاعدة المالك مفتوح+مجاني",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "Remotion License (free <=3 people; paid company license above)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1487,6 +1715,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1563,6 +1799,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT (core; Motion+ paid separate)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1639,6 +1883,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1715,6 +1967,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1791,6 +2051,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -1866,12 +2134,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "allowed (MIT)",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -1911,7 +2187,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "reels",
@@ -1941,12 +2217,26 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "محرك tween صغير بدائل gsap/motion مختبرة",
+    "reversible": true
    }
   },
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "allowed (MIT)",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -1987,7 +2277,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "reels",
@@ -2017,6 +2307,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "إصدار قديم 2021 وبدائل مختبرة (gsap/motion)؛ أرشفة قابلة للعكس",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2093,12 +2397,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "allowed (MIT)",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -2139,7 +2451,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "reels",
@@ -2169,6 +2481,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "alpha/قديم موثق 2026-12-22؛ لا قيمة مقابل three-js",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2249,6 +2575,14 @@
    },
    "domain_notes": {
     "quality-gates": "اختبار واجهة أندرويد/ويب بتدفقات YAML؛ محاكي/جهاز اختبار فقط."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (GitHub repo license field + README verified 2026-12-22; 16,811 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2323,6 +2657,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (GitHub repo license field verified 2026-12-22; ~11.5k stars; registry v1.0.23, 2026-12-17)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2394,6 +2736,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (functional test only)"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 550 stars, repo updated 2026-12-20)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2472,6 +2822,14 @@
    },
    "domain_notes": {
     "localization": "ترجمة آلية دون اتصال، لكن ترخيص أوزان النماذج غير موثق؛ مسودات فقط لا تضمين."
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-22; 6,750 stars, updated 2026-12-22); model packages have separate licenses - verify per pair",
+    "weights": "per language-pair packages UNKNOWN until verified",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2549,12 +2907,20 @@
    },
    "domain_notes": {
     "localization": "استخراج بيانات قاموس منظمة من Wiktionary؛ انتبه عدوى CC BY-SA عند الدمج المغلق."
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-22; 1,318 stars, updated 2026-12-20); Wiktionary data CC-BY-SA/GFDL - attribution + share-alike for data",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "Wiktionary CC-BY-SA/GFDL share-alike",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "UNKNOWN until license verified",
    "output_rights": "UNKNOWN",
    "usage_limits": "self-hosted (assumed, verify)",
@@ -2591,7 +2957,7 @@
    ],
    "maintenance_status": "active (228 open issues)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "QUARANTINED",
    "domains": [
     "language-learning",
     "applications"
@@ -2615,6 +2981,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "QUARANTINED",
+    "reason": "لا LICENSE جذري موثق؛ ترخيص UNKNOWN = حجر حتى إثبات",
+    "reversible": false
+   },
+   "license_layers": {
+    "code": "UNKNOWN - no root LICENSE found 2026-12-22 (only vendored dayjs LICENSE); verify before any use (1,674 stars, updated 2026-12-21)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2687,6 +3067,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (isolated import/A-B test 2026-12-22)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (package.json verified)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -2758,11 +3146,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (one A/B render, visually inspected)"
+   },
+   "license_layers": {
+    "code": "MPL-2.0 (LICENSE file verified 2026-12-22; 2,024 stars; core linebender/resvg 4,289 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -2801,7 +3197,7 @@
    "test_results": "Not tested: Arabic shaping/RTL unverified. Next: isolated install, render diacritized Arabic cover, visual compare vs resvg-js TESTED baseline.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "subset of CSS (flexbox-centric); no full browser layout",
@@ -2827,6 +3223,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "تشكيل عربي غير مثبت وبديل Chromium أقوى",
+    "reversible": true
    }
   },
   {
@@ -2898,11 +3308,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use",
+    "weights": "per-model separate licenses; default bria-rmbg CC-BY-NC non-commercial, u2net/u2netp Apache-2.0",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -2940,7 +3358,7 @@
    "test_results": "Not tested: overlaps Konva (TESTED 80) already registered. Next only if a template-editor need beats Konva: import test + Arabic text object render.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "overlaps Konva; adopting both needs justification",
@@ -2966,6 +3384,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 31,598 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "تكرار Konva والعربية غير مثبتة",
+    "reversible": true
    }
   },
   {
@@ -3044,6 +3476,14 @@
    },
    "domain_notes": {
     "publishing-scheduling": "جدولة نشر اجتماعي ذاتية الاستضافة لمنصات كثيرة مع CLI/MCP؛ النسخة المدفوعة مستبعدة."
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (LICENSE file verified 2026-12-22; 44,323 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3119,6 +3559,14 @@
    },
    "domain_notes": {
     "audience-analytics": "تحليلات ويب/منتج ذاتية الاستضافة بلا كوكيز؛ قياس حملات وتحويل."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 40,978 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3188,11 +3636,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (LICENSE file verified 2026-12-22; 24,803 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours",
    "usage_limits": "unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software",
    "supported_platforms": [
@@ -3229,7 +3685,7 @@
    "test_results": "Not tested: server stack not run this cycle. Next: isolated install, synthetic digital product, measure RAM/CPU, verify no enterprise code paths.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "does not solve Jordan payout/payment-gateway eligibility",
@@ -3256,6 +3712,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "قيمة صفر الآن بدخل $0 ولا يحل دفع الأردن (Neon 9)؛ أرشفة قابلة للعكس",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "MIT for core (LICENSE verified 2026-12-22; Enterprise Edition materials excluded under separate ENTERPRISE-LICENSE.md; 37,835 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3322,11 +3792,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-22; 10,578 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours",
    "usage_limits": "unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software",
    "supported_platforms": [
@@ -3362,7 +3840,7 @@
    "test_results": "Not tested this cycle. Next: isolated install, synthetic usage events -> invoice, measure resources.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "overkill without a metered product",
@@ -3387,11 +3865,25 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "قيمة صفر الآن بلا منتج مقاس/دخل؛ أرشفة قابلة للعكس",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (LICENSE verified 2026-12-22; 11,023 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours",
    "usage_limits": "unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software",
    "supported_platforms": [
@@ -3427,7 +3919,7 @@
    "test_results": "Not tested this cycle. Next: isolated install with synthetic client/invoice, PDF export check, backup/restore test.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "records invoices, does not collect money by itself",
@@ -3452,6 +3944,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "يسجل فواتير ولا يجمع مالاً؛ قيمة صفر الآن؛ أرشفة قابلة للعكس",
+    "reversible": true
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE.txt verified 2026-12-22 incl. trademark notice for name/logo; 3,327 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3519,6 +4025,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (synthetic pages only)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE file verified 2026-12-22; 7,364 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3583,6 +4097,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (LICENSE file verified 2026-12-22; 40,745 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3649,6 +4171,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE file verified 2026-12-22; 89,304 stars); Cloud service excluded",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3714,6 +4244,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT core + OpenLDAP (heed) + BUSL-1.1 EE parts excluded (LICENSE verified 2026-12-22; 60,284 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3787,6 +4325,14 @@
    },
    "domain_notes": {
     "quota-tokens": "حزم مستودع بملف واحد مع عدّ توكنز وفحص أسرار؛ يقلل حرق السياق."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 30,072 stars; npm latest 1.19.0)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3853,6 +4399,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 203,676 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -3919,11 +4473,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE file verified 2026-12-22; 72,300 stars); bundled/downloaded model weights licensed separately - verify before use",
+    "weights": "bundled/downloaded model weights separate - verify",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -3959,7 +4521,7 @@
    "test_results": "Not tested this cycle. Next: A/B vs repomix on same synthetic repo: exclusions, token count accuracy, output size, speed.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "smaller ecosystem than repomix",
@@ -3990,6 +4552,20 @@
    },
    "domain_notes": {
     "quota-tokens": "تحويل كود لبرومبت واحد مع عدّ توكنز وقوالب؛ بديل أخف."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-22; 7,800 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "تكرار repomix الأقوى",
+    "reversible": true
    }
   },
   {
@@ -4065,6 +4641,14 @@
    },
    "domain_notes": {
     "quality-gates": "فحص مهارات/MCP لكن التحليل سحابي عند Snyk؛ أخيراً لخصوصية وحدود مجانية."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 code (LICENSE verified 2026-12-22; 3,376 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4131,6 +4715,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT/Apache-2.0 transition (LICENSE verified 2026-12-22: new code Apache-2.0, docs CC-BY-4.0, some contributions MIT; 11,540 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4196,6 +4788,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-22; 29,085 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4276,6 +4876,14 @@
    "domain_notes": {
     "editing": "كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.",
     "video-reverse-engineering": "تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات."
+   },
+   "license_layers": {
+    "code": "BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4344,11 +4952,19 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (seek test only, no render)"
+   },
+   "license_layers": {
+    "code": "Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README (verified 2026-12-22; 32,826 stars); NOT open source, no LICENSE file in repo root",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours (assets keep their own rights)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -4385,7 +5001,7 @@
    "test_results": "Not tested this cycle. Next: headless render of a particle scene to PNG sequence on CPU-only, measure fps/size vs Konva/Three.js.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "headless WebGL performance on CPU-only unknown",
@@ -4410,6 +5026,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-22; 49,260 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "تداخل Konva/Three.js وWebGL على CPU مجهول",
+    "reversible": true
    }
   },
   {
@@ -4486,6 +5116,14 @@
    },
    "domain_notes": {
     "video-reverse-engineering": "محاذاة قسرية بتوقيت كلمات أدق، لكنه ثقيل (torch) على CPU."
+   },
+   "license_layers": {
+    "code": "BSD-2-Clause code (LICENSE verified 2026-12-22; 27,063 stars); Whisper/alignment model weights have separate licenses per model",
+    "weights": "Whisper/alignment weights per-model separate",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4574,6 +5212,14 @@
    "domain_notes": {
     "editing": "حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.",
     "arabic-assets": "عرض كابشن عربي مشكّل وموقّت على الفيديو؛ أصل نصي عربي عملي."
+   },
+   "license_layers": {
+    "code": "ISC",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "ISC",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4654,6 +5300,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "limited to fixtures"
+   },
+   "license_layers": {
+    "code": "GPL-2.0-or-later",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4733,6 +5387,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "limited to fixtures"
+   },
+   "license_layers": {
+    "code": "ImageMagick License",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4812,6 +5474,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "limited to fixtures"
+   },
+   "license_layers": {
+    "code": "MIT-CMU",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -4823,7 +5493,8 @@
    "domains": [
     "reels",
     "video",
-    "animation"
+    "animation",
+    "video-generation"
    ],
    "type": "AI Model",
    "current_status": "DISCOVERED",
@@ -4878,6 +5549,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "unverified"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "video-generation": 96
+   },
+   "domain_notes": {
+    "video-generation": "أحدث Wan؛ TI2V 5B أوزان Apache، GPU 24GB مثال رسمي، CPU غير مختبر."
    }
   },
   {
@@ -4901,7 +5586,8 @@
    "domains": [
     "audio",
     "reels",
-    "language-learning"
+    "language-learning",
+    "voice-generation"
    ],
    "description": "F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.",
    "official_url": "https://github.com/SWivid/Habibi-TTS",
@@ -4950,6 +5636,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23; 404 stars); specialized ALG/EGY/IRQ/MAR/MSA model weights Apache-2.0 per official README/PyPI; Unified/SAU/UAE weights CC-BY-NC-SA-4.0 (non-commercial, excluded)",
+    "weights": "Apache-2.0 specialized MSA/EGY/ALG/IRQ/MAR only; Unified/SAU/UAE CC-BY-NC-SA excluded",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "reference voice must be own/consented/licensed",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 94
+   },
+   "domain_notes": {
+    "voice-generation": "عربي: فصحى+لهجات متخصصة Apache؛ Unified/SAU/UAE غير تجارية مستبعدة. استنساخ بمرجع مأذون فقط."
    }
   },
   {
@@ -5027,6 +5727,14 @@
    "domain_notes": {
     "video-reverse-engineering": "تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.",
     "quality-gates": "بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر."
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23; 56,376 stars); ggml Whisper model weights keep upstream Whisper MIT terms - verify exact model file before commercial use",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5049,7 +5757,8 @@
    "version": "UNKNOWN",
    "domains": [
     "audio",
-    "reels"
+    "reels",
+    "voice-generation"
    ],
    "description": "Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.",
    "official_url": "https://github.com/nipponjo/tts_arabic",
@@ -5092,6 +5801,20 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23; 48 stars) BUT model weights CC BY-NC 4.0 non-commercial only (official HF model card + downstream Nutuq card, checked 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 10
+   },
+   "domain_notes": {
+    "voice-generation": "مرفوض: أوزان CC-BY-NC غير تجارية."
    }
   },
   {
@@ -5168,6 +5891,14 @@
    },
    "domain_notes": {
     "quality-gates": "اختبار لقطات شاشة أندرويد على JVM بلا جهاز؛ كشف كسر واجهة."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 1,114 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5220,7 +5951,7 @@
    ],
    "installation_method": "UNKNOWN - pin version after auditing release; never dynamic versions",
    "test_results": "Not tested this cycle: no Java/Gradle in this VM. Next: same Arabic RTL Compose sample as Roborazzi A/B (shaping, diff, time).",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "incompatible with Robolectric (per Roborazzi README comparison)",
@@ -5243,6 +5974,20 @@
    },
    "domain_notes": {
     "quality-gates": "لقطات شاشة أندرويد على JVM؛ مكرر تقريباً مع roborazzi الأعلى."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE.txt verified 2026-12-23; 2,657 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "تكرار roborazzi وغير متوافق مع Robolectric؛ أرشفة قابلة للعكس",
+    "reversible": true
    }
   },
   {
@@ -5309,7 +6054,15 @@
     "with production signing keys before audit",
     "unpinned jar downloads"
    ],
-   "maintenance_status": "active (repo updated 2026-12-21)"
+   "maintenance_status": "active (repo updated 2026-12-21)",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 4,061 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -5383,6 +6136,14 @@
    },
    "domain_notes": {
     "quality-gates": "تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5450,7 +6211,15 @@
     "any install while dependencies are unpinned git URLs",
     "analyzing third-party APKs we have no rights to"
    ],
-   "maintenance_status": "active (repo updated 2026-12-21)"
+   "maintenance_status": "active (repo updated 2026-12-21)",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENCE file verified 2026-12-23; 6,513 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -5520,6 +6289,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (setup.py license field verified 2026-12-23; 2,845 stars, updated 2026-12-21)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5596,6 +6373,14 @@
    },
    "domain_notes": {
     "localization": "تكرار كلمات ألماني/عربي لترتيب مفردات بالأهمية؛ تحقق ترخيص البيانات منفصلاً."
+   },
+   "license_layers": {
+    "code": "Code Apache-2.0 (LICENSE.txt verified); data CC BY-SA 4.0 (NOTICE.md verified 2026-12-23; 1,789 stars)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5671,6 +6456,14 @@
    },
    "domain_notes": {
     "localization": "فحص قواعد وأسلوب ألماني/عربي ذاتي الاستضافة؛ بوابة نصوص لغوية."
+   },
+   "license_layers": {
+    "code": "LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded.",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5743,6 +6536,14 @@
    },
    "domain_notes": {
     "localization": "جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر."
+   },
+   "license_layers": {
+    "code": "Sentences CC BY 2.0 FR (official downloads page verified 2026-12-23), subset CC0; AUDIO licenses vary per contributor - excluded unless individually verified",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5810,6 +6611,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE file verified 2026-12-23); output SVG is user's own asset - input image rights remain separate",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5875,6 +6684,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -5948,6 +6765,14 @@
    },
    "domain_notes": {
     "arabic-assets": "أيقونات SVG متسقة مرخصة ISC للتطبيقات والمصغرات والتسويق."
+   },
+   "license_layers": {
+    "code": "ISC (LICENSE verified 2026-12-23) with a Feather-derived MIT section in same LICENSE; keep notices",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "ISC (LICENSE verified 2026-12-23) with a Feather-derived MIT section in same LICENSE; keep notices",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6014,6 +6839,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6088,6 +6921,14 @@
    },
    "domain_notes": {
     "arabic-assets": "تحذير: تشكيل عربي لعارضات بلا raqm فقط؛ مع raqm يكسر الحروف ويحذف التشكيل افتراضياً — لا يستخدم بمسارنا."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23); python-bidi license to verify before shipping inside an app",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "MIT (LICENSE verified 2026-12-23); python-bidi license to verify before shipping inside an app",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6164,6 +7005,14 @@
    },
    "domain_notes": {
     "quality-gates": "تدقيق صفحات ويب (أداء/SEO/وصولية) محلياً؛ لصفحات البيع لا الريلزات."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 31,416 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6238,6 +7087,14 @@
    },
    "domain_notes": {
     "audience-analytics": "روابط قصيرة بنطاقنا مع إحصاء زيارات؛ تتبع نقر الحملات والعروض."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23; 5,492 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6282,7 +7139,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "marketing",
     "reels",
@@ -6313,6 +7170,20 @@
    },
    "domain_notes": {
     "publishing-scheduling": "جدولة ذاتية الاستضافة، لكن Lite المجاني بلا إنستغرام/تيك توك/يوتيوب غالباً؛ أضعف لنا."
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (LICENSE.md verified 2026-12-23; 4,064 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "Lite المجاني بلا منصات ريلزاتنا؛ postiz البديل",
+    "reversible": true
    }
   },
   {
@@ -6357,7 +7228,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "marketing",
     "monetization",
@@ -6388,6 +7259,20 @@
    },
    "domain_notes": {
     "audience-analytics": "أتمتة تسويق ثقيلة (جهات/حملات)؛ أكبر من حاجتنا الحالية بدخل صفر."
+   },
+   "license_layers": {
+    "code": "GPL-3.0-or-later (LICENSE.txt verified 2026-12-23; 11,271 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "ثقيل وتكرار listmonk لنشرة بسيطة",
+    "reversible": true
    }
   },
   {
@@ -6433,7 +7318,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "monetization"
    ],
@@ -6450,7 +7335,21 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "BSD-3-Clause (LICENSE verified 2026-12-23; 23,677 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "متجر ثقيل قيمة صفر بدخل $0",
+    "reversible": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6492,7 +7391,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "monetization"
    ],
@@ -6509,7 +7408,21 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "Dual: GPLv3 Community OR paid Vendure Commercial License (LICENSE.md verified 2026-12-23; 8,664 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "ترخيص مزدوج وميزات مدفوعة",
+    "reversible": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6552,7 +7465,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "monetization"
    ],
@@ -6569,7 +7482,21 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23; 7,987 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "طلب BTC غير مثبت ومخاطر قانونية أردنية غير موثقة",
+    "reversible": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6612,7 +7539,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "monetization",
     "productivity"
@@ -6630,7 +7557,21 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "MIT (LICENSE.txt verified 2026-12-23; 30,995 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "DEPRECATED",
+    "reason": "مالية شخصية لا دخل/فوترة أعمال",
+    "reversible": true
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6691,7 +7632,15 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "GPL-2.0 (COPYING verified 2026-12-23; 6,329 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "2026.12.12 (local, verified)",
@@ -6761,6 +7710,14 @@
    },
    "domain_notes": {
     "video-reverse-engineering": "جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى."
+   },
+   "license_layers": {
+    "code": "Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6823,7 +7780,15 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 36,600 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -6894,6 +7859,14 @@
    },
    "domain_notes": {
     "backup-recovery": "أرشفة صفحات ويب (HTML/PDF/WARC) كدليل مرجعي دون اتصال؛ ليس نسخاً احتياطياً لملفاتنا."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23; 29,245 stars; updated 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -6955,7 +7928,15 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 36,152 stars; updated 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7014,7 +7995,15 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7084,6 +8073,14 @@
    },
    "domain_notes": {
     "quota-tokens": "ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد."
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23); compressor model weights license NOT yet verified - separate gate",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7147,7 +8144,15 @@
     "Linux": "DOCUMENTED",
     "Android": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "AGPL-3.0-or-later default, some subdirs own LICENSE (LICENSE verified 2026-12-23); server subdir separate",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7214,6 +8219,14 @@
    },
    "domain_notes": {
     "localization": "تحويل مستندات Markdown/HTML/DOCX/PDF؛ نشر نسخ عربية/إنجليزية. خارجي (GPL)."
+   },
+   "license_layers": {
+    "code": "GPL-2.0-or-later (COPYING.md verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7276,7 +8289,15 @@
    "compatibility_evidence": {
     "Linux": "VERIFIED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -7335,7 +8356,15 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": ""
+   "usage_stats": "",
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
   },
   {
    "last_release": "UNKNOWN",
@@ -7403,6 +8432,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7468,6 +8505,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7534,6 +8579,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7601,6 +8654,14 @@
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23); each server verify separately",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7675,6 +8736,14 @@
    },
    "domain_notes": {
     "quality-gates": "فحص ملفات تعليمات الوكلاء ومهارات MCP؛ يمنع تعليمات مكسورة."
+   },
+   "license_layers": {
+    "code": "MIT OR Apache-2.0 (workspace Cargo.toml verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7747,6 +8816,14 @@
    },
    "domain_notes": {
     "editing": "قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية."
+   },
+   "license_layers": {
+    "code": "Unlicense / public domain (LICENSE verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7820,6 +8897,14 @@
    },
    "domain_notes": {
     "editing": "تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE.md verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7892,6 +8977,14 @@
    },
    "domain_notes": {
     "editing": "تحرير ترجمات ASS/SRT مع وسوم كاراوكي؛ لبناء كابشن عربي كلمة-كلمة."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE.txt verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -7967,6 +9060,14 @@
    },
    "domain_notes": {
     "video-reverse-engineering": "تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص."
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8043,6 +9144,14 @@
    },
    "domain_notes": {
     "editing": "تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً."
+   },
+   "license_layers": {
+    "code": "MIT (LICENCE.txt + pyproject verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8066,7 +9175,8 @@
    "domains": [
     "audio",
     "arabic-voice",
-    "reels"
+    "reels",
+    "voice-generation"
    ],
    "description": "Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.",
    "official_url": "https://github.com/k2-fsa/sherpa-onnx",
@@ -8110,6 +9220,20 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE verified 2026-12-23); model weights separate per model",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "domain_priority": {
+    "voice-generation": 85
+   },
+   "domain_notes": {
+    "voice-generation": "مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل."
    }
   },
   {
@@ -8186,6 +9310,14 @@
    "domain_notes": {
     "video-reverse-engineering": "كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.",
     "quality-gates": "بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ."
+   },
+   "license_layers": {
+    "code": "MIT (LICENSE verified 2026-12-23, code+model as shipped in repo)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8210,7 +9342,8 @@
     "audio",
     "arabic-voice",
     "reels",
-    "quality-gates"
+    "quality-gates",
+    "voice-generation"
    ],
    "description": "Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.",
    "official_url": "https://github.com/espeak-ng/espeak-ng",
@@ -8255,10 +9388,20 @@
     "time_saved": "UNKNOWN"
    },
    "domain_priority": {
-    "quality-gates": 80
+    "quality-gates": 80,
+    "voice-generation": 50
    },
    "domain_notes": {
-    "quality-gates": "فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز."
+    "quality-gates": "فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز.",
+    "voice-generation": "100+ لغة منها عربي/ألماني؛ صوت آلي لفحص فونيمات فقط لا ريلز نهائي."
+   },
+   "license_layers": {
+    "code": "GPL-3.0 (COPYING verified 2026-12-23)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8329,6 +9472,14 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT code (LICENSE verified 2026-12-23, NYU Abu Dhabi); datasets/models separate",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8396,6 +9547,14 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT OR Apache-2.0 dual (LICENSE verified 2026-12-23); weights separate gate",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8419,7 +9578,8 @@
    "domains": [
     "audio",
     "arabic-voice",
-    "reels"
+    "reels",
+    "voice-generation"
    ],
    "description": "CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment.",
    "official_url": "https://github.com/rany2/edge-tts",
@@ -8467,6 +9627,20 @@
     "successes": 0,
     "tests_run": 0,
     "time_saved": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "LGPLv3 client",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "commercial rights UNKNOWN/unverified",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "Microsoft Edge TTS unofficial endpoint; not open source"
+   },
+   "domain_priority": {
+    "voice-generation": 70
+   },
+   "domain_notes": {
+    "voice-generation": "عربي/ألماني/إنجليزي خدمة مايكروسوفت غير رسمية؛ commercial=UNKNOWN، لا اعتماد تجاري/داخل تطبيق."
    }
   },
   {
@@ -8544,6 +9718,14 @@
    },
    "domain_notes": {
     "editing": "محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL)."
+   },
+   "license_layers": {
+    "code": "GPL-3.0 (parts GPL-2.0-or-later; verified 2026-12-23 via project/Wikipedia/Flathub listings)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8621,6 +9803,14 @@
    },
    "domain_notes": {
     "editing": "محرر خط زمني واسع الصيغ مع عدادات صوت؛ إصلاح جهارة وكابشن. خارجي فقط (GPL)."
+   },
+   "license_layers": {
+    "code": "GPL-3.0-or-later (COPYING; verified 2026-12-23, ~16k stars, last commit 2026-12-22)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8697,6 +9887,14 @@
    },
    "domain_notes": {
     "editing": "قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت."
+   },
+   "license_layers": {
+    "code": "GPL-2.0-only (LICENSE verified 2026-12-23; ~47.4k stars, latest stable 3.70.2 2026-10-28)",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    }
   },
   {
@@ -8775,8 +9973,1461 @@
    "domain_notes": {
     "video-reverse-engineering": "قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.",
     "quality-gates": "بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause",
+    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   }
+  },
+  {
+   "id": "comfyui",
+   "name": "ComfyUI",
+   "version": "UNKNOWN",
+   "description": "Node-based runner for open image/video models; partner/paid nodes excluded",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/comfyanonymous/ComfyUI",
+   "source_repository": "https://github.com/comfyanonymous/ComfyUI",
+   "license": "GPL-3.0 code",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~151,908 (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "GPU-class; custom nodes = code execution, audit each",
+    "GPL code: external tool only, never embed"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "GPL-3.0 code",
+    "weights": "per loaded model - separate gate each",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 95
+   },
+   "domain_notes": {
+    "image-generation": "مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع"
+   }
+  },
+  {
+   "id": "flux1-schnell",
+   "name": "FLUX.1 schnell",
+   "version": "UNKNOWN",
+   "description": "Fast distilled text-to-image, Apache-2.0 weights",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/black-forest-labs/flux",
+   "source_repository": "https://github.com/black-forest-labs/flux",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "12B heavy; CPU untested",
+    "no Arabic text rendering guarantee"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "صور بطل للمشهد بسرعة 1-4 خطوات؛ أوزان Apache تجارية"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 92
+   },
+   "domain_notes": {
+    "image-generation": "صور بطل للمشهد بسرعة 1-4 خطوات؛ أوزان Apache تجارية"
+   }
+  },
+  {
+   "id": "qwen-image",
+   "name": "Qwen-Image",
+   "version": "UNKNOWN",
+   "description": "Text-to-image + editing, Apache-2.0",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/QwenLM/Qwen-Image",
+   "source_repository": "https://github.com/QwenLM/Qwen-Image",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "heavy; Arabic text quality unmeasured"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "صور ونص داخل الصورة؛ أوزان Apache"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 90
+   },
+   "domain_notes": {
+    "image-generation": "صور ونص داخل الصورة؛ أوزان Apache"
+   }
+  },
+  {
+   "id": "z-image-turbo",
+   "name": "Z-Image-Turbo",
+   "version": "UNKNOWN",
+   "description": "Fast text-to-image, Apache-2.0",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/Tongyi-MAI/Z-Image",
+   "source_repository": "https://github.com/Tongyi-MAI/Z-Image",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~rising (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "~12GB+ GPU class; CPU untested"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "صور سريعة عالية التقييم؛ أوزان Apache"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 88
+   },
+   "domain_notes": {
+    "image-generation": "صور سريعة عالية التقييم؛ أوزان Apache"
+   }
+  },
+  {
+   "id": "sdxl",
+   "name": "Stable Diffusion XL 1.0",
+   "version": "UNKNOWN",
+   "description": "Mature text-to-image ecosystem",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/Stability-AI/generative-models",
+   "source_repository": "https://github.com/Stability-AI/generative-models",
+   "license": "CreativeML OpenRAIL++-M",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "older quality; restrictions pass downstream"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "بديل ناضج أخف؛ OpenRAIL تجاري بقيود استخدام"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "CreativeML OpenRAIL++-M",
+    "weights": "OpenRAIL++-M weights: commercial with use restrictions to pass on",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 80
+   },
+   "domain_notes": {
+    "image-generation": "بديل ناضج أخف؛ OpenRAIL تجاري بقيود استخدام"
+   }
+  },
+  {
+   "id": "wan21",
+   "name": "Wan 2.1",
+   "version": "UNKNOWN",
+   "description": "Text/image-to-video, 1.3B variant ~8GB VRAM",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/Wan-Video/Wan2.1",
+   "source_repository": "https://github.com/Wan-Video/Wan2.1",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~17,739 (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "GPU required practically; CPU untested"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 code+weights (documented 2026-12-23)",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 94
+   },
+   "domain_notes": {
+    "video-generation": "فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة"
+   }
+  },
+  {
+   "id": "cogvideox-2b",
+   "name": "CogVideoX-2B",
+   "version": "UNKNOWN",
+   "description": "6s clips 720x480, ~4GB VRAM class",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/zai-org/CogVideo",
+   "source_repository": "https://github.com/zai-org/CogVideo",
+   "license": "Apache-2.0 (2B only)",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~13,403 repo (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "CPU untested; quality below Wan"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "أخف فيديو؛ 2B Apache صريح و5B مستبعد لترخيصه"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (2B only)",
+    "weights": "2B Apache-2.0; 5B custom license EXCLUDED",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 90
+   },
+   "domain_notes": {
+    "video-generation": "أخف فيديو؛ 2B Apache صريح و5B مستبعد لترخيصه"
+   }
+  },
+  {
+   "id": "mochi1",
+   "name": "Mochi 1",
+   "version": "UNKNOWN",
+   "description": "10B text-to-video 480p",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/genmoai/mochi",
+   "source_repository": "https://github.com/genmoai/mochi",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~mid (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "~60GB weights, <20GB VRAM; impractical here"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "فيديو Apache كامل لكن ثقيل جداً"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 code+weights",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 82
+   },
+   "domain_notes": {
+    "video-generation": "فيديو Apache كامل لكن ثقيل جداً"
+   }
+  },
+  {
+   "id": "open-sora",
+   "name": "Open-Sora",
+   "version": "UNKNOWN",
+   "description": "Open video generation stack",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/hpcaitech/Open-Sora",
+   "source_repository": "https://github.com/hpcaitech/Open-Sora",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~~30,000 (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "24GB+ VRAM class; CPU impractical"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "إطار فيديو Apache ونجوم عالية؛ ثقيل تدريب/استدلال"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 (verify per checkpoint)",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 80
+   },
+   "domain_notes": {
+    "video-generation": "إطار فيديو Apache ونجوم عالية؛ ثقيل تدريب/استدلال"
+   }
+  },
+  {
+   "id": "ltx-video",
+   "name": "LTX-Video",
+   "version": "UNKNOWN",
+   "description": "Fast text/image-to-video",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "UNDER_REVIEW",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "https://github.com/Lightricks/LTX-Video",
+   "source_repository": "https://github.com/Lightricks/LTX-Video",
+   "license": "Apache-2.0 code",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~11,763 (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "weights license conditional; GPU class"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "فيديو سريع؛ ترخيص أوزان مشروط بسقف إيراد، حذر"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 code",
+    "weights": "LTXV Open Weights: paid license at >=$10M revenue; verify before commercial shipping",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 75
+   },
+   "domain_notes": {
+    "video-generation": "فيديو سريع؛ ترخيص أوزان مشروط بسقف إيراد، حذر"
+   }
+  },
+  {
+   "id": "flux1-dev",
+   "name": "FLUX.1 dev",
+   "version": "UNKNOWN",
+   "description": "Excluded candidate, documented to prevent re-adding",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "REJECTED",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "UNKNOWN",
+   "source_repository": "UNKNOWN",
+   "license": "FLUX.1 dev Non-Commercial License",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~n/a (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "أوزان غير تجارية"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "مستبعد موثق: أوزان غير تجارية"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "FLUX.1 dev Non-Commercial License",
+    "weights": "FLUX.1 dev Non-Commercial License",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 10
+   },
+   "domain_notes": {
+    "image-generation": "مستبعد موثق: أوزان غير تجارية"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "REJECTED",
+    "reason": "أوزان غير تجارية",
+    "reversible": false
+   }
+  },
+  {
+   "id": "sd35",
+   "name": "Stable Diffusion 3.5",
+   "version": "UNKNOWN",
+   "description": "Excluded candidate, documented to prevent re-adding",
+   "category": "image-generation",
+   "domains": [
+    "image-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "REJECTED",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "UNKNOWN",
+   "source_repository": "UNKNOWN",
+   "license": "Stability AI Community License",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~n/a (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "مستبعد موثق: سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Stability AI Community License",
+    "weights": "Stability AI Community License",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "image-generation": 10
+   },
+   "domain_notes": {
+    "image-generation": "مستبعد موثق: سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "REJECTED",
+    "reason": "سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة",
+    "reversible": false
+   }
+  },
+  {
+   "id": "hunyuan-video",
+   "name": "HunyuanVideo",
+   "version": "UNKNOWN",
+   "description": "Excluded candidate, documented to prevent re-adding",
+   "category": "video-generation",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "type": "AI Model",
+   "current_status": "REJECTED",
+   "quality_score": null,
+   "score_breakdown": [],
+   "official_url": "UNKNOWN",
+   "source_repository": "UNKNOWN",
+   "license": "Tencent Hunyuan Community License",
+   "commercial_rights": "per license_layers; verify before shipping",
+   "output_rights": "per weights license; verify",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "security_status": "No independent security audit; pin revision + checksum weights",
+   "local_path": "",
+   "last_verified": "2026-12-23",
+   "last_release": "UNKNOWN",
+   "next_review": "2026-12-30",
+   "maintenance_status": "GitHub stars ~n/a (documented 2026-12-23 search)",
+   "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
+   "required_permissions": "Read trusted inputs and write new local output",
+   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "cpu_only_supported": false,
+   "supported_platforms": [
+    "Linux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "dependencies": [
+    "pinned weights + runtime (ComfyUI/diffusers)"
+   ],
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "evidence_level": "DOCUMENTED",
+   "known_limitations": [
+    "ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين"
+   ],
+   "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep programmatic pipeline; generation is additive only",
+   "rollback_instructions": "Discard weights/output; prior pipeline unchanged",
+   "recommended_uses": [
+    "مستبعد موثق: ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين"
+   ],
+   "when_not_to_use": [
+    "shipping in app before weights-license + CPU test",
+    "faces/people/women per owner rules"
+   ],
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Tencent Hunyuan Community License",
+    "weights": "Tencent Hunyuan Community License",
+    "data": "UNKNOWN - training data rights not documented here",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local only; hosted APIs excluded"
+   },
+   "domain_priority": {
+    "video-generation": 10
+   },
+   "domain_notes": {
+    "video-generation": "مستبعد موثق: ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين"
+   },
+   "resolution": {
+    "date": "2026-12-23",
+    "decision": "REJECTED",
+    "reason": "ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين",
+    "reversible": false
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "silma-tts",
+   "name": "SILMA TTS v1",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels"
+   ],
+   "description": "Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning",
+   "official_url": "https://github.com/SILMA-AI/silma-tts",
+   "source_repository": "https://github.com/SILMA-AI/silma-tts",
+   "license": "MIT code",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "dependencies": [
+    "python3",
+    "torch",
+    "habibi-tts (PyPI)",
+    "vocos vocoder"
+   ],
+   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "CPU RTF/RAM unmeasured locally; 2.6GB checkpoint",
+    "cloning consent rules"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+   ],
+   "when_not_to_use": [
+    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "cloning any voice without documented consent",
+    "replacing approved voice without human listening A/B"
+   ],
+   "maintenance_status": "documented 2026-12-23; stars 47",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT code",
+    "weights": "Apache-2.0 weights, commercial explicitly allowed",
+    "data": "UNKNOWN",
+    "audio": "Apache-2.0 weights, commercial explicitly allowed",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 96
+   },
+   "domain_notes": {
+    "voice-generation": "عربي فصحى+إنجليزي، تشكيل كامل واستنساخ <8ث؛ كود MIT وأوزان Apache تجارية صريحة. مرشح صوت Saleem الأول محلياً."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "qwen3-tts",
+   "name": "Qwen3-TTS",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels"
+   ],
+   "description": "Multilingual TTS with cloning, Apache-2.0",
+   "official_url": "https://github.com/QwenLM/Qwen3-TTS",
+   "source_repository": "https://github.com/QwenLM/Qwen3-TTS",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "dependencies": [
+    "python3",
+    "torch",
+    "habibi-tts (PyPI)",
+    "vocos vocoder"
+   ],
+   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "Arabic/German quality unmeasured here"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+   ],
+   "when_not_to_use": [
+    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "cloning any voice without documented consent",
+    "replacing approved voice without human listening A/B"
+   ],
+   "maintenance_status": "documented 2026-12-23; stars high",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "data": "UNKNOWN",
+    "audio": "Apache-2.0 weights (documented 2026-12-23)",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 88
+   },
+   "domain_notes": {
+    "voice-generation": "10 لغات واستنساخ 3ث؛ Apache كود+أوزان. تحقق دعم العربية/الألمانية فعلياً قبل اعتماد."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "kokoro-tts",
+   "name": "Kokoro-82M",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels"
+   ],
+   "description": "82M TTS, 54 voices, 8 languages, CPU-friendly",
+   "official_url": "https://github.com/hexgrad/kokoro",
+   "source_repository": "https://github.com/hexgrad/kokoro",
+   "license": "Apache-2.0",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "dependencies": [
+    "python3",
+    "torch",
+    "habibi-tts (PyPI)",
+    "vocos vocoder"
+   ],
+   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "no Arabic, no German"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+   ],
+   "when_not_to_use": [
+    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "cloning any voice without documented consent",
+    "replacing approved voice without human listening A/B"
+   ],
+   "maintenance_status": "documented 2026-12-23; stars high",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights, commercial yes",
+    "data": "UNKNOWN",
+    "audio": "Apache-2.0 weights, commercial yes",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 86
+   },
+   "domain_notes": {
+    "voice-generation": "إنجليزي+7 لغات (لا عربي/ألماني)؛ Apache كامل وخفيف CPU. للإنجليزي فقط."
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "piper-tts",
+   "name": "Piper (piper1-gpl)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "UNKNOWN",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels"
+   ],
+   "description": "Fast local neural TTS, ONNX CPU, many voices",
+   "official_url": "https://github.com/OHF-Voice/piper1-gpl",
+   "source_repository": "https://github.com/OHF-Voice/piper1-gpl",
+   "license": "GPL-3.0 engine",
+   "commercial_rights": "per license_layers",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "dependencies": [
+    "python3",
+    "torch",
+    "habibi-tts (PyPI)",
+    "vocos vocoder"
+   ],
+   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "GPL engine: external only, never embed closed app",
+    "per-voice dataset licenses vary"
+   ],
+   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
+   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+   ],
+   "when_not_to_use": [
+    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "cloning any voice without documented consent",
+    "replacing approved voice without human listening A/B"
+   ],
+   "maintenance_status": "documented 2026-12-23; stars high",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "GPL-3.0 engine",
+    "weights": "per-voice MODEL_CARD; commercial UNKNOWN until checked per voice",
+    "data": "UNKNOWN",
+    "audio": "per-voice MODEL_CARD; commercial UNKNOWN until checked per voice",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 72
+   },
+   "domain_notes": {
+    "voice-generation": "عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD."
    }
   }
  ],
- "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"
+ "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
+ "wip_policy": {
+  "under_review_cap": 86,
+  "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
+  "cap_history": [
+   {
+    "date": "2026-12-23",
+    "from": 94,
+    "to": 86,
+    "resolved": [
+     "fasih",
+     "invoiceplane",
+     "lago",
+     "lume",
+     "lute-v3",
+     "medusa",
+     "remotion",
+     "tweenjs"
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 86,
+    "resolved": [
+     "actual-budget",
+     "btcpay-server",
+     "code2prompt",
+     "mautic",
+     "mixpost",
+     "paparazzi",
+     "pixijs",
+     "saleor",
+     "vendure",
+     "voicetut-tts"
+    ],
+    "added": "image/video generation 10 UNDER_REVIEW + 3 REJECTED documented"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 86,
+    "resolved": [
+     "fabric-js",
+     "mcp-for-blender",
+     "satori",
+     "shifty"
+    ],
+    "added": "voice-generation silma/qwen3/kokoro/piper"
+   }
+  ]
+ }
 }

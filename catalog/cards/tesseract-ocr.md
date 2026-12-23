@@ -1,10 +1,11 @@
-# Tesseract OCR (on-screen text extraction) — rank #39 overall
+# Tesseract OCR (on-screen text extraction) — rank #52 overall
 
 - **ID:** `tesseract-ocr` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-reverse-engineering, reels, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.
 - **Official source:** https://github.com/tesseract-ocr/tesseract
 - **License:** Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause · **Commercial rights:** allowed (Apache-2.0, incl. embedding with notices) · **Output rights:** yours (recognized text; source media rights separate)
+- **License layers:** code=Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only CLI, light; Arabic accuracy on stylized captions unmeasured
 - **Install:** UNKNOWN - pinned distro/package build with checksum, isolated

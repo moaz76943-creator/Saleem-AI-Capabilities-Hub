@@ -1,10 +1,11 @@
-# MCP Reference Servers (official) — rank #90 overall
+# MCP Reference Servers (official) — rank #94 overall
 
 - **ID:** `mcp-reference-servers` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Official reference MCP server implementations (filesystem, fetch, git, memory, etc.). 93,103 stars 2026-12-23.
 - **Official source:** https://github.com/modelcontextprotocol/servers
 - **License:** Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23); each server verify separately · **Commercial rights:** allowed (Apache-2.0/MIT) per server · **Output rights:** yours (third-party content keeps its own copyright)
+- **License layers:** code=Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23); each server verify separately · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local; fetch server network egress = audit
 - **Platforms:** Linux · **Hardware:** Node/Python per server; CPU-only; unmeasured
 - **Install:** UNKNOWN - pin audited version per server, isolated; never npx @latest unreviewed

@@ -1,10 +1,11 @@
-# Tatoeba Corpus (sentence pairs) — rank #42 overall
+# Tatoeba Corpus (sentence pairs) — rank #55 overall
 
 - **ID:** `tatoeba-corpus` · **Type:** Dataset · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, datasets, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Community example sentences with translations (German/Arabic pairs available), weekly downloadable exports.
 - **Official source:** https://tatoeba.org/en/downloads
 - **License:** Sentences CC BY 2.0 FR (official downloads page verified 2026-12-23), subset CC0; AUDIO licenses vary per contributor - excluded unless individually verified · **Commercial rights:** CC BY allows commercial use with attribution; CC0 subset unrestricted · **Output rights:** Attribution required for CC BY sentences
+- **License layers:** code=Sentences CC BY 2.0 FR (official downloads page verified 2026-12-23), subset CC0; AUDIO licenses vary per contributor - excluded unless individually verified · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** weekly export files, large; filter by language pair locally
 - **Platforms:** any (TSV) · **Hardware:** disk for exports; stream-filter
 - **Install:** download sentences/links exports from official page, filter deu/ara locally

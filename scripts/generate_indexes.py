@@ -63,6 +63,7 @@ for i,c in enumerate(_sorted,1):
       f"- **Domains:** {', '.join(c['domains'])} · **Evidence:** {c['evidence_level']} · **Last verified:** {c['last_verified']}\n"
       f"- **What it solves:** {c['description']}\n- **Official source:** {c['official_url']}\n"
       f"- **License:** {c['license']} · **Commercial rights:** {c['commercial_rights']} · **Output rights:** {c['output_rights']}\n"
+      f"- **License layers:** " + " · ".join(f"{k}={v}" for k,v in (c.get('license_layers') or {}).items()) + "\n"
       f"- **Cost:** {c['cost_classification']} · **Limits:** {c['usage_limits']}\n"
       f"- **Platforms:** {', '.join(c['supported_platforms'])} · **Hardware:** {c['hardware_requirements']}\n"
       f"- **Install:** {c['installation_method']}\n"

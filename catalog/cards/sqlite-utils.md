@@ -1,10 +1,11 @@
-# sqlite-utils (SQLite CLI/Python) — rank #110 overall
+# sqlite-utils (SQLite CLI/Python) — rank #107 overall
 
 - **ID:** `sqlite-utils` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language-learning · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
 - **What it solves:** CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.
 - **Official source:** https://github.com/simonw/sqlite-utils
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23) · **Commercial rights:** Apache-2.0, commercial use allowed · **Output rights:** Your databases/data are yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local, no quotas
 - **Platforms:** Linux (Python) · **Hardware:** very light
 - **Install:** pip pinned (tested 3.39) in venv; removed after test

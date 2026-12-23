@@ -1,10 +1,11 @@
-# PixiJS (WebGL/WebGPU 2D engine) — rank #100 overall
+# PixiJS (WebGL/WebGPU 2D engine) — rank #125 overall
 
-- **ID:** `pixijs` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** animation, reels, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **ID:** `pixijs` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** animation, reels, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
 - **Official source:** https://github.com/pixijs/pixijs
 - **License:** MIT (LICENSE verified 2026-12-22; 49,260 stars) · **Commercial rights:** allowed (MIT) · **Output rights:** yours (assets keep their own rights)
+- **License layers:** code=MIT (LICENSE verified 2026-12-22; 49,260 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** headless WebGL on CPU-only VM unmeasured - main risk
 - **Install:** UNKNOWN - pin audited version in isolated project

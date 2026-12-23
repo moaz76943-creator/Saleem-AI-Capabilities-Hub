@@ -58,6 +58,16 @@ class ReelsAnalyzer(unittest.TestCase):
             self.assertNotIn("static_segment_over_2.5s",rm["red_lines"])
             self.assertGreater(max(rm["motion_per_0.5s"]),max(rs["motion_per_0.5s"]))
 
+class SearchBoundary(unittest.TestCase):
+    def test_voice_not_invoiceplane(self):
+        sys.path.insert(0,os.path.join(ROOT,"scripts"))
+        import search_capabilities as sc
+        caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json")))["capabilities"]
+        hits={c["id"] for c in caps if sc.matches(c,"voice")}
+        self.assertNotIn("invoiceplane",hits); self.assertNotIn("lago",hits)
+        self.assertTrue(hits)
+        ar={c["id"] for c in caps if sc.matches(c,"صوت")}
+        self.assertTrue(ar)
 class Library(unittest.TestCase):
     def test_validate(self):
         r=subprocess.run([sys.executable,os.path.join(ROOT,"scripts/validate_library.py")],

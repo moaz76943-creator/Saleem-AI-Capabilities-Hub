@@ -1,10 +1,11 @@
-# Wan 2.2 TI2V 5B — rank #118 overall
+# Wan 2.2 TI2V 5B — rank #28 overall
 
 - **ID:** `wan22-ti2v-5b` · **Type:** AI Model · **Status:** DISCOVERED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, animation, video-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** توليد فيديو من نص أو صورة · text/image to video
 - **Official source:** https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B
 - **License:** Apache-2.0 · **Commercial rights:** Tool use allowed under Apache-2.0 · **Output rights:** Check rights to source assets, fonts and content independently.
+- **License layers:** code=Apache-2.0 · weights=Apache-2.0 · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=local only
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:**  · **Hardware:** Official GPU example requires 24 GB VRAM
 - **Install:** See https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B for Wan2.2 official pipeline and weights

@@ -5,6 +5,7 @@
 - **What it solves:** رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
 - **Official source:** https://inkscape.org/
 - **License:** GPL-2.0-or-later · **Commercial rights:** Tool use allowed under GPL-2.0-or-later · **Output rights:** Check rights to source assets, fonts and content independently.
+- **License layers:** code=GPL-2.0-or-later · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://inkscape.org/ for Inkscape CLI

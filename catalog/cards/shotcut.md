@@ -1,10 +1,11 @@
-# Shotcut (non-linear video editor) — rank #48 overall
+# Shotcut (non-linear video editor) — rank #64 overall
 
 - **ID:** `shotcut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** MLT/FFmpeg cross-platform editor, no watermark/account/paid tier, wide format support, audio meters/ducking. Addresses Reels weakness: fast timeline repair of pacing, loudness (-14 LUFS checks) and caption placement without paid tools. External production tool only - GPL, never embedded in an app. Bundled Elements assets: verify each asset license before commercial use; we use no music.
 - **Official source:** https://shotcut.org
 - **License:** GPL-3.0-or-later (COPYING; verified 2026-12-23, ~16k stars, last commit 2026-12-22) · **Commercial rights:** allowed for output (GPL tool); bundled asset licenses separate - verify per asset; do NOT embed in closed app · **Output rights:** yours (edited media keeps its own rights; no music/assets bundled by us)
+- **License layers:** code=GPL-3.0-or-later (COPYING; verified 2026-12-23, ~16k stars, last commit 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** GUI editor; Linux AppImage ~206MB documented; CPU-only feasibility unmeasured here
 - **Install:** UNKNOWN - pinned official build with checksum, isolated; never curl-pipe-shell

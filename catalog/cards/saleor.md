@@ -1,10 +1,11 @@
-# Saleor (headless commerce API) — rank #105 overall
+# Saleor (headless commerce API) — rank #127 overall
 
-- **ID:** `saleor` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `saleor` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Headless commerce API (Python/Django, GraphQL): catalog, checkout, orders, payments. Heavier alternative to Medusa for an own digital-goods store.
 - **Official source:** https://github.com/saleor/saleor
 - **License:** BSD-3-Clause (LICENSE verified 2026-12-23; 23,677 stars; updated 2026-12-23) · **Commercial rights:** BSD-3: commercial use allowed, keep notices, no endorsement · **Output rights:** Store/catalog/order data are yours
+- **License layers:** code=BSD-3-Clause (LICENSE verified 2026-12-23; 23,677 stars; updated 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted, no quotas; payment gateways still charge their own fees and need merchant accounts/KYC (owner step)
 - **Platforms:** Linux (Python/Django + PostgreSQL + Redis) · **Hardware:** Django+Postgres+Redis+dashboard; heavyweight for 4vCPU/8GB shared VM, footprint unmeasured
 - **Install:** UNKNOWN - pin release images+checksums and audit compose before any deploy

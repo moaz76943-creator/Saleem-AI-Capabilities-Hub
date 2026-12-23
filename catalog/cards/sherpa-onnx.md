@@ -1,10 +1,11 @@
-# sherpa-onnx (offline speech runtime) — rank #108 overall
+# sherpa-onnx (offline speech runtime) — rank #51 overall
 
 - **ID:** `sherpa-onnx` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, arabic-voice, reels, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.
 - **Official source:** https://github.com/k2-fsa/sherpa-onnx
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23); model weights separate per model · **Commercial rights:** code allowed (Apache-2.0); each model weights must be verified before commercial use · **Output rights:** yours (model license may restrict)
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23); model weights separate per model · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** CPU-only onnxruntime; venv 64MB measured import test; model sizes vary
 - **Install:** pip pinned sherpa-onnx==2.0.4 isolated; download only license-verified models with checksums

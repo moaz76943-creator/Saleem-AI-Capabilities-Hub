@@ -5,6 +5,7 @@
 - **What it solves:** Programmatic mathematical/explainer animation in Python.
 - **Official source:** https://www.manim.community
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=MIT · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only OK for simple scenes; ~441MB install; complex scenes slow
 - **Install:** UNKNOWN

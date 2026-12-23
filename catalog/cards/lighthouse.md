@@ -1,10 +1,11 @@
-# Lighthouse (web audit: performance/SEO/accessibility) — rank #55 overall
+# Lighthouse (web audit: performance/SEO/accessibility) — rank #73 overall
 
 - **ID:** `lighthouse` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, applications, productivity, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
 - **Official source:** https://github.com/GoogleChrome/lighthouse
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 31,416 stars; updated 2026-12-23) · **Commercial rights:** Apache-2.0 allows commercial use with notice · **Output rights:** Audit reports are yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23; 31,416 stars; updated 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local, no quotas; auditing third-party pages loads them like a browser visit
 - **Platforms:** Linux (Node + Chrome) · **Hardware:** Node + Chrome/Chromium (not present in this VM - untested here)
 - **Install:** npm i -g lighthouse (pin exact version; audit deps first)

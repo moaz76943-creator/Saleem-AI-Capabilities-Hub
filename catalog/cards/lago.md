@@ -1,10 +1,11 @@
-# Lago (usage-based billing) — rank #82 overall
+# Lago (usage-based billing) — rank #121 overall
 
-- **ID:** `lago` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `lago` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted metering/pricing/billing/invoicing for software/AI products; cloud version paid and excluded.
 - **Official source:** https://github.com/getlago/lago
 - **License:** AGPL-3.0 (LICENSE verified 2026-12-22; 11,023 stars) · **Commercial rights:** allowed for own use (AGPL-3.0 network copyleft if offered as service); cloud paid excluded · **Output rights:** yours
+- **License layers:** code=AGPL-3.0 (LICENSE verified 2026-12-22; 11,023 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software
 - **Platforms:** Linux · **Hardware:** multi-service (Go/API/workers + DB); footprint unmeasured
 - **Install:** UNKNOWN - pin audited version, isolated synthetic metering test first

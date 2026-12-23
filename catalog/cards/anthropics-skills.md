@@ -1,10 +1,11 @@
-# Anthropic Skills (reference) — rank #63 overall
+# Anthropic Skills (reference) — rank #78 overall
 
 - **ID:** `anthropics-skills` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** shared, engineering, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Reference/example skills; per-skill licenses, some source-available - check each folder.
 - **Official source:** https://github.com/anthropics/skills
 - **License:** per-skill (mostly Apache-2.0; document skills source-available) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=per-skill (mostly Apache-2.0; document skills source-available) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

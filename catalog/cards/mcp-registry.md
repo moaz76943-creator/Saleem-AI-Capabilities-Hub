@@ -1,10 +1,11 @@
-# MCP Registry (official community registry) — rank #91 overall
+# MCP Registry (official community registry) — rank #95 overall
 
 - **ID:** `mcp-registry` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Community-driven registry service for MCP servers (modelcontextprotocol). 7,596 stars 2026-12-23. Discovery source, not approval.
 - **Official source:** https://github.com/modelcontextprotocol/registry
 - **License:** Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23) · **Commercial rights:** allowed for code; listed servers keep own licenses - verify each · **Output rights:** yours (third-party content keeps its own copyright)
+- **License layers:** code=Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** hosted service terms/rate limits UNKNOWN - verify before automation
 - **Platforms:** Linux · **Hardware:** hosted API read; self-host Go service unmeasured
 - **Install:** read-only API/web queries; NOT self-hosted

@@ -5,6 +5,7 @@
 - **What it solves:** Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
 - **Official source:** https://github.com/wrong-nebula/sculta
 - **License:** GPL-3.0 (LICENSE file verified) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=GPL-3.0 (LICENSE file verified) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

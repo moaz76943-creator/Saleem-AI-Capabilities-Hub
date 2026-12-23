@@ -1,10 +1,11 @@
-# Fabric.js (canvas editor library) — rank #75 overall
+# Fabric.js (canvas editor library) — rank #119 overall
 
-- **ID:** `fabric-js` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, applications · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `fabric-js` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** images, design, applications · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first.
 - **Official source:** https://github.com/fabricjs/fabric.js
 - **License:** MIT (LICENSE file verified 2026-12-22; 31,598 stars) · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License layers:** code=MIT (LICENSE file verified 2026-12-22; 31,598 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** light in browser; Node native deps heavier (verify)
 - **Install:** UNKNOWN - browser-first; audit before install, pin version

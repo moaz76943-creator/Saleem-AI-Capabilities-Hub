@@ -1,10 +1,11 @@
-# LanguageTool (open-source core) — rank #33 overall
+# LanguageTool (open-source core) — rank #42 overall
 
 - **ID:** `languagetool` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, productivity, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.
 - **Official source:** https://github.com/languagetool-org/languagetool
 - **License:** LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded. · **Commercial rights:** LGPL: use as separate service/library with LGPL obligations; do not bundle modified core into closed app without compliance review · **Output rights:** Corrections are user content
+- **License layers:** code=LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded. · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted; public API has rate limits and is not for production reliance
 - **Platforms:** Linux, Java · **Hardware:** JVM, RAM ~1GB+ (verify per language modules)
 - **Install:** UNKNOWN - no Java in this environment; standalone zip pinned + checksum only

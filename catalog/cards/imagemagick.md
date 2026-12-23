@@ -5,6 +5,7 @@
 - **What it solves:** تركيب الصور ومعاينة الهاتف · composite and resize a phone preview
 - **Official source:** https://imagemagick.org/license/
 - **License:** ImageMagick License · **Commercial rights:** Tool use allowed under ImageMagick License · **Output rights:** Check rights to source assets, fonts and content independently.
+- **License layers:** code=ImageMagick License · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://imagemagick.org/license/ for ImageMagick 7 CLI

@@ -5,6 +5,7 @@
 - **What it solves:** Python implementation of FSRS (Free Spaced Repetition Scheduler): schedules flashcard reviews from stability/difficulty memory model; same algorithm family Anki adopted.
 - **Official source:** https://github.com/open-spaced-repetition/py-fsrs
 - **License:** MIT (LICENSE file verified 2026-12-22; 550 stars, repo updated 2026-12-20) · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License layers:** code=MIT (LICENSE file verified 2026-12-22; 550 stars, repo updated 2026-12-20) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS, Android (via port/embedding - verify) · **Hardware:** CPU-only, tiny (16MB venv incl. Python deps)
 - **Install:** pip install fsrs==6.3.4 in isolated venv (tested); pin version + hash for production

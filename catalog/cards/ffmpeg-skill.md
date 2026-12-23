@@ -1,10 +1,11 @@
-# ffmpeg-skill — rank #124 overall
+# ffmpeg-skill — rank #135 overall
 
 - **ID:** `ffmpeg-skill` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, reels, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Local video editor for coding agents: 41 FFmpeg tools with machine-readable contract + MCP server.
 - **Official source:** https://github.com/kajisho5/ffmpeg-skill
 - **License:** MIT (LICENSE file verified) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=MIT (LICENSE file verified) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

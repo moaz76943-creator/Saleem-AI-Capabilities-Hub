@@ -29,7 +29,7 @@ def main():
         if c.get("current_status") in ("APPROVED","RECOMMENDED"):
             if s is None: errors.append(f"{cid}: approved without tested score")
             if c.get("cost_classification") in ("PAID","TRIAL_ONLY","UNKNOWN"): errors.append(f"{cid}: approved but not verified free")
-        for d in ("editing","video-reverse-engineering","quality-gates","publishing-scheduling","audience-analytics","arabic-assets","quota-tokens","backup-recovery","localization"):
+        for d in ("editing","video-reverse-engineering","quality-gates","publishing-scheduling","audience-analytics","arabic-assets","quota-tokens","backup-recovery","localization","image-generation","video-generation","voice-generation"):
             if d in (c.get("domains") or []):
                 pri=(c.get("domain_priority") or {}).get(d)
                 if not (isinstance(pri,(int,float)) and 0<=pri<=100): errors.append(f"{cid}: missing domain_priority[{d}] (ranking gate)")
@@ -65,6 +65,28 @@ def main():
             except Exception: continue
             for pat in SECRET:
                 if re.search(pat,t): errors.append(f"possible secret in {os.path.relpath(p,ROOT)}")
-    print(json.dumps({"capabilities":len(caps),"warnings":warnings,"errors":errors,"ok":not errors},ensure_ascii=False))
+    # WIP cap (2026-12-23): resolve-before-add; cap only decreases
+    wp=reg.get("wip_policy") or {}
+    cap=wp.get("under_review_cap")
+    ur=sum(1 for c in caps if c.get("current_status")=="UNDER_REVIEW")
+    if not isinstance(cap,int): errors.append("wip_policy.under_review_cap missing")
+    elif ur>cap: errors.append(f"WIP cap exceeded: UNDER_REVIEW={ur} > cap={cap}; resolve oldest before adding")
+    # license layers gate (2026-12-23): six layers, explicit UNKNOWN allowed, silence not allowed
+    for c in caps:
+        ll=c.get("license_layers") or {}
+        for k in ("code","weights","data","audio","fonts","service"):
+            if not str(ll.get(k,"")).strip(): errors.append(f"{c.get('id')}: license_layers.{k} missing")
+        if c.get("current_status") in ("APPROVED","RECOMMENDED") and "UNKNOWN" in str(ll.get("code","")):
+            errors.append(f"{c.get('id')}: approved with UNKNOWN code license layer")
+    # usage log parse gate
+    ulp=os.path.join(ROOT,"registry/usage_log.jsonl")
+    if os.path.exists(ulp):
+        for i,l in enumerate(open(ulp,encoding="utf-8"),1):
+            if not l.strip(): continue
+            try:
+                r=json.loads(l)
+                assert r["id"] in seen and r["result"] in ("success","failure","partial") and r["date"]
+            except Exception: errors.append(f"usage_log.jsonl line {i} invalid")
+    print(json.dumps({"capabilities":len(caps),"under_review":ur,"wip_cap":cap,"warnings":warnings,"errors":errors,"ok":not errors},ensure_ascii=False))
     return 0 if not errors else 1
 if __name__=="__main__": sys.exit(main())

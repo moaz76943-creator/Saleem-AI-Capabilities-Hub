@@ -1,10 +1,11 @@
-# FastMCP (Python MCP framework) — rank #77 overall
+# FastMCP (Python MCP framework) — rank #87 overall
 
 - **ID:** `fastmcp` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Pythonic framework to build MCP servers and clients (Prefect).
 - **Official source:** https://github.com/PrefectHQ/fastmcp
 - **License:** Apache-2.0 (LICENSE verified 2026-12-22; 29,085 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours (packed/converted third-party content keeps its own copyright)
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-22; 29,085 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (Prefect cloud optional, excluded)
 - **Platforms:** Linux · **Hardware:** Python; CPU-only; unmeasured
 - **Install:** UNKNOWN - pin audited version in isolated venv

@@ -1,10 +1,11 @@
-# Habibi-TTS (Arabic dialectal TTS, MSA specialized model) — rank #79 overall
+# Habibi-TTS (Arabic dialectal TTS, MSA specialized model) — rank #32 overall
 
 - **ID:** `habibi-tts` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, language-learning · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, reels, language-learning, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 - **Official source:** https://github.com/SWivid/Habibi-TTS
 - **License:** MIT code (LICENSE verified 2026-12-23; 404 stars); specialized ALG/EGY/IRQ/MAR/MSA model weights Apache-2.0 per official README/PyPI; Unified/SAU/UAE weights CC-BY-NC-SA-4.0 (non-commercial, excluded) · **Commercial rights:** MSA specialized weights Apache-2.0 per official README - re-verify exact checkpoint card + hash before any commercial/monetized use; Unified model NOT commercial · **Output rights:** yours (transcribed audio keeps its own rights)
+- **License layers:** code=MIT code (LICENSE verified 2026-12-23; 404 stars); specialized ALG/EGY/IRQ/MAR/MSA model weights Apache-2.0 per official README/PyPI; Unified/SAU/UAE weights CC-BY-NC-SA-4.0 (non-commercial, excluded) · weights=Apache-2.0 specialized MSA/EGY/ALG/IRQ/MAR only; Unified/SAU/UAE CC-BY-NC-SA excluded · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=reference voice must be own/consented/licensed · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (model downloads from Hugging Face)
 - **Platforms:** Linux · **Hardware:** PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB
 - **Install:** UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work

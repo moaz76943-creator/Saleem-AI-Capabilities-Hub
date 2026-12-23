@@ -1,10 +1,11 @@
-# code2prompt (codebase to LLM prompt) — rank #41 overall
+# code2prompt (codebase to LLM prompt) — rank #114 overall
 
-- **ID:** `code2prompt` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** productivity, research, quota-tokens · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `code2prompt` · **Type:** CLI Tool · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** productivity, research, quota-tokens · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Rust CLI converting a codebase into a single LLM prompt with source tree, templating and token counting.
 - **Official source:** https://github.com/mufeedvh/code2prompt
 - **License:** MIT (LICENSE file verified 2026-12-22; 7,800 stars) · **Commercial rights:** allowed (MIT); packed code copyright separate · **Output rights:** yours (packed/converted third-party content keeps its own copyright)
+- **License layers:** code=MIT (LICENSE file verified 2026-12-22; 7,800 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** single Rust binary; CPU-only; unmeasured
 - **Install:** UNKNOWN - pin audited release, verify checksum, never curl|bash installers

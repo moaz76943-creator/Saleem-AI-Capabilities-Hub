@@ -1,10 +1,11 @@
-# MCP Inspector (official) — rank #88 overall
+# MCP Inspector (official) — rank #92 overall
 
 - **ID:** `mcp-inspector` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Official deterministic testing/debugging tools for MCP servers (tools, resources, prompts).
 - **Official source:** https://github.com/modelcontextprotocol/inspector
 - **License:** MIT/Apache-2.0 transition (LICENSE verified 2026-12-22: new code Apache-2.0, docs CC-BY-4.0, some contributions MIT; 11,540 stars) · **Commercial rights:** allowed under MIT/Apache-2.0 per-file terms · **Output rights:** yours (packed/converted third-party content keeps its own copyright)
+- **License layers:** code=MIT/Apache-2.0 transition (LICENSE verified 2026-12-22: new code Apache-2.0, docs CC-BY-4.0, some contributions MIT; 11,540 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** Node.js; CPU-only; unmeasured
 - **Install:** UNKNOWN - pin audited release, verify checksum, never npx @latest blindly

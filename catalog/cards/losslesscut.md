@@ -1,10 +1,11 @@
-# LosslessCut (lossless trim/merge) — rank #36 overall
+# LosslessCut (lossless trim/merge) — rank #48 overall
 
 - **ID:** `losslesscut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** FFmpeg GUI for extremely fast lossless cut/trim/merge/remux of video/audio/subtitle streams without re-encoding. Addresses Reels weakness: slow re-renders for simple trims; instant segment extraction/merge preserves quality and saves quota/time. External production tool only - GPL, never embedded in an app.
 - **Official source:** https://losslesscut.app
 - **License:** GPL-2.0-only (LICENSE verified 2026-12-23; ~47.4k stars, latest stable 3.70.2 2026-10-28) · **Commercial rights:** allowed for output (GPL tool); do NOT embed in closed app · **Output rights:** yours (edited media keeps its own rights; no music/assets bundled by us)
+- **License layers:** code=GPL-2.0-only (LICENSE verified 2026-12-23; ~47.4k stars, latest stable 3.70.2 2026-10-28) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** light (stream copy, no re-encode); Electron RAM unmeasured here
 - **Install:** UNKNOWN - pinned official GitHub release with checksum, isolated; never curl-pipe-shell

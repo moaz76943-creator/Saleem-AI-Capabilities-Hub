@@ -1,10 +1,11 @@
-# Umami (privacy-first web analytics) — rank #40 overall
+# Umami (privacy-first web analytics) — rank #53 overall
 
 - **ID:** `umami` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, research, audience-analytics · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.
 - **Official source:** https://github.com/umami-software/umami
 - **License:** MIT (LICENSE file verified 2026-12-22; 40,978 stars; updated 2026-12-22) · **Commercial rights:** allowed (MIT) · **Output rights:** yours
+- **License layers:** code=MIT (LICENSE file verified 2026-12-22; 40,978 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** Node + Postgres/MySQL; footprint unmeasured
 - **Install:** UNKNOWN - audit and pin version; isolated test instance first

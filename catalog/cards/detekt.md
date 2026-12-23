@@ -1,10 +1,11 @@
-# detekt (Kotlin static analysis) — rank #50 overall
+# detekt (Kotlin static analysis) — rank #66 overall
 
 - **ID:** `detekt` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, productivity, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.
 - **Official source:** https://github.com/detekt/detekt
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** JDK; unmeasured here (no Java in this VM)
 - **Install:** UNKNOWN - pinned release/Gradle plugin version after audit; never dynamic versions

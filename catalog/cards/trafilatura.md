@@ -5,6 +5,7 @@
 - **What it solves:** Python library/CLI to gather main text and metadata from web pages (crawling, extraction, CSV/JSON/MD/TXT output); strips nav/ads/footers.
 - **Official source:** https://github.com/adbar/trafilatura
 - **License:** Apache-2.0 (LICENSE file verified 2026-12-22; 7,364 stars) · **Commercial rights:** allowed (Apache-2.0); extracted content copyright separate · **Output rights:** yours (extracted third-party content keeps its own copyright)
+- **License layers:** code=Apache-2.0 (LICENSE file verified 2026-12-22; 7,364 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** CPU-only, 45MB venv measured
 - **Install:** pip install trafilatura==2.4.0 in isolated venv (tested); pin version+hash for production

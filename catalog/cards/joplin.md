@@ -1,10 +1,11 @@
-# Joplin (local-first notes) — rank #81 overall
+# Joplin (local-first notes) — rank #89 overall
 
 - **ID:** `joplin` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Privacy-focused note app (Markdown, E2E-encrypted sync via own WebDAV/Nextcloud/filesystem), Linux/Android. 57,785 stars 2026-12-23. Joplin Cloud is paid - excluded, self-sync only.
 - **Official source:** https://github.com/laurent22/joplin
 - **License:** AGPL-3.0-or-later default, some subdirs own LICENSE (LICENSE verified 2026-12-23); server subdir separate · **Commercial rights:** AGPL: use freely; distributing modified versions triggers source obligations - do not embed in a sold app without review · **Output rights:** Your notes are yours; Markdown export
+- **License layers:** code=AGPL-3.0-or-later default, some subdirs own LICENSE (LICENSE verified 2026-12-23); server subdir separate · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local free; Joplin Cloud paid = excluded; sync via own storage only
 - **Platforms:** Linux, Android, Windows, macOS · **Hardware:** Electron desktop moderate; CLI light
 - **Install:** official release pinned + checksum; NOT installed

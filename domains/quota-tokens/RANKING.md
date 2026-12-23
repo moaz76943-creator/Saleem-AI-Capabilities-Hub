@@ -3,5 +3,5 @@
 معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
 
 1. **[Repomix (repo-to-AI-file packer)](../../catalog/cards/repomix.md)** (`repomix`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: حزم مستودع بملف واحد مع عدّ توكنز وفحص أسرار؛ يقلل حرق السياق.
-2. **[code2prompt (codebase to LLM prompt)](../../catalog/cards/code2prompt.md)** (`code2prompt`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحويل كود لبرومبت واحد مع عدّ توكنز وقوالب؛ بديل أخف.
-3. **[LLMLingua (prompt/context compression)](../../catalog/cards/llmlingua.md)** (`llmlingua`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد.
+2. **[LLMLingua (prompt/context compression)](../../catalog/cards/llmlingua.md)** (`llmlingua`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد.
+3. **[code2prompt (codebase to LLM prompt)](../../catalog/cards/code2prompt.md)** (`code2prompt`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: تحويل كود لبرومبت واحد مع عدّ توكنز وقوالب؛ بديل أخف. — السبب: smaller ecosystem than repomix; exclusion/secret behavior unmeasured

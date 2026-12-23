@@ -1,10 +1,11 @@
-# DeepFilterNet (speech enhancement) — rank #72 overall
+# DeepFilterNet (speech enhancement) — rank #85 overall
 
 - **ID:** `deepfilternet` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.
 - **Official source:** https://github.com/Rikorose/DeepFilterNet
 - **License:** MIT OR Apache-2.0 dual (LICENSE verified 2026-12-23); weights separate gate · **Commercial rights:** code allowed (MIT/Apache-2.0); verify weights before commercial use · **Output rights:** yours (weights license may restrict)
+- **License layers:** code=MIT OR Apache-2.0 dual (LICENSE verified 2026-12-23); weights separate gate · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** CPU inference claimed; unmeasured; numpy<2 pin
 - **Install:** UNKNOWN - pinned deepfilternet==0.5.6 isolated; audit deepfilterlib binary wheel

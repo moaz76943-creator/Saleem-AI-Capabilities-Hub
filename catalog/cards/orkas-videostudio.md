@@ -5,6 +5,7 @@
 - **What it solves:** AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
 - **Official source:** https://github.com/Orkas-AI/Orkas-VideoStudio
 - **License:** MIT (LICENSE file verified) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=MIT (LICENSE file verified) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

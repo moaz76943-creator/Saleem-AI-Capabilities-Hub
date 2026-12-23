@@ -1,10 +1,11 @@
-# Remotion (Skills) — rank #104 overall
+# Remotion (Skills) — rank #126 overall
 
-- **ID:** `remotion` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **ID:** `remotion` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
 - **Official source:** https://www.remotion.dev/docs/license/faq
 - **License:** Remotion License (free <=3 people; paid company license above) · **Commercial rights:** conditional - see license · **Output rights:** yours
+- **License layers:** code=Remotion License (free <=3 people; paid company license above) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_PROPRIETARY · **Limits:** UNKNOWN
 - **Platforms:** Linux, MUSE, Antigravity, Claude, Gemini, Codex · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN - not installed/tested yet; verify Remotion License terms before any use

@@ -1,10 +1,11 @@
-# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #125 overall
+# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #140 overall
 
 - **ID:** `nipponjo-tts-arabic` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, reels, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.
 - **Official source:** https://github.com/nipponjo/tts_arabic
 - **License:** MIT code (LICENSE verified 2026-12-23; 48 stars) BUT model weights CC BY-NC 4.0 non-commercial only (official HF model card + downstream Nutuq card, checked 2026-12-23) · **Commercial rights:** NOT allowed for commercial/monetized use (CC BY-NC 4.0 weights) - hard gate failure · **Output rights:** yours (transcribed audio keeps its own rights)
+- **License layers:** code=MIT code (LICENSE verified 2026-12-23; 48 stars) BUT model weights CC BY-NC 4.0 non-commercial only (official HF model card + downstream Nutuq card, checked 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (model downloads from Hugging Face)
 - **Platforms:** Linux · **Hardware:** light ONNX CPU (Mixer-TTS ~14MB + Vocos ~59MB class) - irrelevant given license gate
 - **Install:** DO NOT INSTALL for monetized work; revisit only if weights are relicensed commercially by the author

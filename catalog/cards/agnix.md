@@ -1,10 +1,11 @@
-# agnix (agent config linter) — rank #46 overall
+# agnix (agent config linter) — rank #61 overall
 
 - **ID:** `agnix` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, skills, engineering, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Rust linter/LSP validating CLAUDE.md, AGENTS.md, SKILL.md, hooks and MCP configs (788 rules claimed). 529 stars 2026-12-23. Audit helper candidate.
 - **Official source:** https://github.com/agent-sh/agnix
 - **License:** MIT OR Apache-2.0 (workspace Cargo.toml verified 2026-12-23) · **Commercial rights:** allowed (MIT/Apache-2.0) · **Output rights:** yours (third-party content keeps its own copyright)
+- **License layers:** code=MIT OR Apache-2.0 (workspace Cargo.toml verified 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** single Rust binary; CPU-only; unmeasured
 - **Install:** UNKNOWN - pinned release binary with checksum, isolated; npm wrapper @avifen/agnix unaudited

@@ -1,10 +1,11 @@
-# Qdrant (vector search engine) — rank #102 overall
+# Qdrant (vector search engine) — rank #104 overall
 
 - **ID:** `qdrant` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Rust vector database/search engine: embeddings similarity, hybrid search, filtering - local semantic search over notes/research/datasets.
 - **Official source:** https://github.com/qdrant/qdrant
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 36,152 stars; updated 2026-12-23) · **Commercial rights:** Apache-2.0 code; cloud offering exists - local self-host only, never paid cloud · **Output rights:** Your vectors/data are yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-23; 36,152 stars; updated 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted, no quotas; RAM scales with vectors (in-memory HNSW)
 - **Platforms:** Linux (Rust binary/Docker) · **Hardware:** RAM-heavy at scale; small collections fine on 4vCPU/8GB
 - **Install:** pinned binary/Docker; not installed - test with small synthetic collection first

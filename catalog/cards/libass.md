@@ -5,6 +5,7 @@
 - **What it solves:** توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
 - **Official source:** https://github.com/libass/libass
 - **License:** ISC · **Commercial rights:** Tool use allowed under ISC · **Output rights:** Check rights to source assets, fonts and content independently.
+- **License layers:** code=ISC · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=ISC · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** Local hardware
 - **Platforms:** Linux · **Hardware:** CPU tested on Linux
 - **Install:** See https://github.com/libass/libass for FFmpeg with --enable-libass and DejaVu Sans

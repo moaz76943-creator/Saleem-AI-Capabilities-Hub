@@ -1,10 +1,11 @@
-# rembg (background removal) — rank #103 overall
+# rembg (background removal) — rank #105 overall
 
 - **ID:** `rembg` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
 - **Official source:** https://github.com/danielgatis/rembg
 - **License:** MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use · **Commercial rights:** code allowed (MIT); each model weights license must be checked before commercial use · **Output rights:** yours (verify model terms)
+- **License layers:** code=MIT code (LICENSE.txt verified 2026-12-22; 26,322 stars); model weights have separate per-model licenses - verify each before commercial use · weights=per-model separate licenses; default bria-rmbg CC-BY-NC non-commercial, u2net/u2netp Apache-2.0 · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only feasible but slow/heavy (onnxruntime + model 40-170MB class - verify); test on 4vCPU budget before adoption
 - **Install:** UNKNOWN - audit model licenses/sizes and pin versions before any install; isolated venv only

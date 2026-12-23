@@ -1,10 +1,11 @@
-# eSpeak NG (formant speech synthesizer) — rank #43 overall
+# eSpeak NG (formant speech synthesizer) — rank #56 overall
 
 - **ID:** `espeak-ng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, arabic-voice, reels, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, arabic-voice, reels, quality-gates, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.
 - **Official source:** https://github.com/espeak-ng/espeak-ng
 - **License:** GPL-3.0 (COPYING verified 2026-12-23) · **Commercial rights:** GPL-3.0 copyleft: use as external tool; do not embed/link into a shipped app without license review · **Output rights:** yours
+- **License layers:** code=GPL-3.0 (COPYING verified 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** tiny CPU, no GPU
 - **Install:** UNKNOWN - distro package or pinned release binary with checksum, isolated

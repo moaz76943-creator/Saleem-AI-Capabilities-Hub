@@ -1,10 +1,11 @@
-# Mobile MCP (mobile-next) — rank #96 overall
+# Mobile MCP (mobile-next) — rank #99 overall
 
 - **ID:** `mobile-mcp` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, mcp, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
 - **Official source:** https://github.com/mobile-next/mobile-mcp
 - **License:** Apache-2.0 (GitHub repo license field verified 2026-12-22; ~11.5k stars; registry v1.0.23, 2026-12-17) · **Commercial rights:** allowed (Apache-2.0) for local server; Mobile Next Cloud devices paid/sign-in - NOT approved, never use; companion Mobile CLI is FSL (separate product) - excluded · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (GitHub repo license field verified 2026-12-22; ~11.5k stars; registry v1.0.23, 2026-12-17) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local devices unlimited, no account; cloud devices paid - excluded
 - **Platforms:** Linux, Android emulator, physical Android via ADB, iOS simulator (macOS) · **Hardware:** Node.js + adb; Android emulator or USB device with debugging
 - **Install:** npx @mobilenext/mobile-mcp@<pinned> after package audit (not yet done)

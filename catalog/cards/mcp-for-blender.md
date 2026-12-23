@@ -1,10 +1,11 @@
-# MCP for Blender — rank #87 overall
+# MCP for Blender — rank #123 overall
 
-- **ID:** `mcp-for-blender` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** animation, video, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `mcp-for-blender` · **Type:** MCP Server · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** animation, video, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
 - **Official source:** https://github.com/ahujasid/mcp-for-blender
 - **License:** GPL-3.0 (from 2.4.0, verify) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=GPL-3.0 (from 2.4.0, verify) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

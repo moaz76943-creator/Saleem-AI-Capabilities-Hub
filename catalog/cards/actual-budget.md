@@ -1,10 +1,11 @@
-# Actual Budget (local-first finance) — rank #62 overall
+# Actual Budget (local-first finance) — rank #117 overall
 
-- **ID:** `actual-budget` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `actual-budget` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Local-first budgeting/finance app with self-hostable sync server. Tracks income/expenses across channels in one ledger UI.
 - **Official source:** https://github.com/actualbudget/actual
 - **License:** MIT (LICENSE.txt verified 2026-12-23; 30,995 stars; updated 2026-12-23) · **Commercial rights:** MIT: commercial use allowed · **Output rights:** Budget data are yours; local-first, exportable
+- **License layers:** code=MIT (LICENSE.txt verified 2026-12-23; 30,995 stars; updated 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** self-hosted sync server free; bank-sync integrations (GoCardless/SimpleFIN) are paid/regional and excluded - manual/CSV import only
 - **Platforms:** Linux (Node.js server), Web, Desktop · **Hardware:** Node server, light; unmeasured
 - **Install:** UNKNOWN - pin server image/version+checksum, audit before deploy

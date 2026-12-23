@@ -5,6 +5,7 @@
 - **What it solves:** Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 - **Official source:** https://agentskills.io/specification
 - **License:** Apache-2.0 (specification) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=Apache-2.0 (specification) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Claude, Codex, Antigravity, Gemini CLI, MUSE · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

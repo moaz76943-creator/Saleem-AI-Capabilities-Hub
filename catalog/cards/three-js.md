@@ -5,6 +5,7 @@
 - **What it solves:** WebGL/WebGPU 3D in the browser; procedural scenes and motion.
 - **Official source:** https://threejs.org
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=MIT · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Web, Linux, Windows · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

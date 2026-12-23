@@ -1,10 +1,11 @@
-# SearXNG (self-hosted metasearch) — rank #107 overall
+# SearXNG (self-hosted metasearch) — rank #106 overall
 
 - **ID:** `searxng` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.
 - **Official source:** https://github.com/searxng/searxng
 - **License:** AGPL-3.0 (LICENSE file verified 2026-12-22; 40,745 stars) · **Commercial rights:** allowed under AGPL-3.0 (network copyleft if modified+hosted) · **Output rights:** yours (extracted third-party content keeps its own copyright)
+- **License layers:** code=AGPL-3.0 (LICENSE file verified 2026-12-22; 40,745 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** Python service/container; unmeasured
 - **Install:** UNKNOWN - pin audited release/image digest, private instance only, never public open instance

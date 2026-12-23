@@ -1,10 +1,11 @@
-# Polar (billing platform for developers) — rank #101 overall
+# Polar (billing platform for developers) — rank #103 overall
 
 - **ID:** `polar` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Open-source billing/subscriptions platform for software/digital products; hosted Polar service charges fees and pays via Stripe - hosted route is NOT free, only self-hosting the code is.
 - **Official source:** https://github.com/polarsource/polar
 - **License:** Apache-2.0 (LICENSE verified 2026-12-22; 10,578 stars; updated 2026-12-22) · **Commercial rights:** allowed (Apache-2.0) for self-hosted code; hosted service terms/fees separate · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (LICENSE verified 2026-12-22; 10,578 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software
 - **Platforms:** Linux · **Hardware:** multi-service stack; footprint unmeasured
 - **Install:** UNKNOWN - audit compose/services and network calls before any install; synthetic data only

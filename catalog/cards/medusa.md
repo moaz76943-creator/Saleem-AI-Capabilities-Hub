@@ -1,10 +1,11 @@
-# Medusa (headless commerce platform) — rank #93 overall
+# Medusa (headless commerce platform) — rank #124 overall
 
-- **ID:** `medusa` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** monetization, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `medusa` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** monetization, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted headless commerce platform (Node/TypeScript + Postgres) for own storefront/digital products; needs own hosting and a payment provider.
 - **Official source:** https://github.com/medusajs/medusa
 - **License:** MIT for core (LICENSE verified 2026-12-22; Enterprise Edition materials excluded under separate ENTERPRISE-LICENSE.md; 37,835 stars; updated 2026-12-22) · **Commercial rights:** allowed for MIT core; Enterprise Edition materials NOT free - never enable them · **Output rights:** yours
+- **License layers:** code=MIT for core (LICENSE verified 2026-12-22; Enterprise Edition materials excluded under separate ENTERPRISE-LICENSE.md; 37,835 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local (self-hosted); payment gateway fees/payout rules are separate and not solved by the software
 - **Platforms:** Linux · **Hardware:** Node + Postgres server; footprint unmeasured on 4vCPU/8GB
 - **Install:** UNKNOWN - pin audited version, isolated install, no enterprise modules, synthetic catalog first

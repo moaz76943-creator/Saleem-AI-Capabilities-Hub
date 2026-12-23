@@ -5,6 +5,7 @@
 - **What it solves:** Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.
 - **Official source:** https://github.com/thx/resvg-js
 - **License:** MPL-2.0 (LICENSE file verified 2026-12-22; 2,024 stars; core linebender/resvg 4,289 stars) · **Commercial rights:** allowed (MPL-2.0 file-level copyleft; using the library in commercial output is fine, modified MPL files stay MPL) · **Output rights:** yours
+- **License layers:** code=MPL-2.0 (LICENSE file verified 2026-12-22; 2,024 stars; core linebender/resvg 4,289 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only, light (part of 34MB combined test install with sharp)
 - **Install:** npm install @resvg/resvg-js@2.6.2 in isolated folder (tested); pin version + lockfile for production

@@ -5,6 +5,7 @@
 - **What it solves:** Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images.
 - **Official source:** https://sharp.pixelplumbing.com
 - **License:** Apache-2.0 (package.json verified) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours
+- **License layers:** code=Apache-2.0 (package.json verified) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** npm install sharp (pin version)

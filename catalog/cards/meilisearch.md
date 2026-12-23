@@ -1,10 +1,11 @@
-# Meilisearch (self-hosted search engine) — rank #94 overall
+# Meilisearch (self-hosted search engine) — rank #97 overall
 
 - **ID:** `meilisearch` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, applications, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.
 - **Official source:** https://github.com/meilisearch/meilisearch
 - **License:** MIT core + OpenLDAP (heed) + BUSL-1.1 EE parts excluded (LICENSE verified 2026-12-22; 60,284 stars) · **Commercial rights:** allowed for MIT core; EE/BUSL features excluded, hosted Cloud paid excluded · **Output rights:** yours (extracted third-party content keeps its own copyright)
+- **License layers:** code=MIT core + OpenLDAP (heed) + BUSL-1.1 EE parts excluded (LICENSE verified 2026-12-22; 60,284 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux · **Hardware:** single Rust binary; unmeasured
 - **Install:** UNKNOWN - pin audited release, verify checksum, bind localhost, set master key

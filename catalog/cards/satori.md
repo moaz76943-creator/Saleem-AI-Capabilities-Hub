@@ -1,10 +1,11 @@
-# Satori (HTML/CSS to SVG) — rank #106 overall
+# Satori (HTML/CSS to SVG) — rank #128 overall
 
-- **ID:** `satori` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `satori` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** images, design, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.
 - **Official source:** https://github.com/vercel/satori
 - **License:** MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars) · **Commercial rights:** allowed (MPL-2.0 file-level copyleft) · **Output rights:** yours
+- **License layers:** code=MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU-only (verify footprint on install)
 - **Install:** UNKNOWN - audit before install; isolated only. Arabic shaping/RTL correctness must be tested first - complex-script support is the known risk.

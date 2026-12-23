@@ -1,10 +1,11 @@
-# VoiceTut-TTS — rank #116 overall
+# VoiceTut-TTS — rank #143 overall
 
-- **ID:** `voicetut-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **ID:** `voicetut-tts` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** audio, reels, voice-generation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
 - **Official source:** https://huggingface.co/oaattia/VoiceTut-TTS
 - **License:** Apache-2.0 (model card) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=Apache-2.0 (model card) · weights=Apache-2.0 claimed on model card; OmniVoice base CC-BY-NC taint to verify · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=training-data rights UNKNOWN · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** UNKNOWN · **Hardware:** UNKNOWN - assume CPU-only until verified
 - **Install:** UNKNOWN

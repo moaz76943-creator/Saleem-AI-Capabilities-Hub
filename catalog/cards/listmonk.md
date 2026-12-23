@@ -1,10 +1,11 @@
-# listmonk (newsletter/mailing list manager) — rank #83 overall
+# listmonk (newsletter/mailing list manager) — rank #90 overall
 
 - **ID:** `listmonk` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
 - **Official source:** https://github.com/knadh/listmonk
 - **License:** AGPL-3.0 (LICENSE file verified 2026-12-22; 24,803 stars; updated 2026-12-22) · **Commercial rights:** allowed for own use (AGPL-3.0 network copyleft if offered as service) · **Output rights:** yours
+- **License layers:** code=AGPL-3.0 (LICENSE file verified 2026-12-22; 24,803 stars; updated 2026-12-22) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
 - **Platforms:** Linux, Windows, macOS · **Hardware:** single binary + Postgres; footprint unmeasured
 - **Install:** UNKNOWN - verify release checksum/signature and pin version before running any binary; isolated test first

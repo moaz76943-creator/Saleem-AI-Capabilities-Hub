@@ -5,6 +5,7 @@
 - **What it solves:** Video/audio editing engine: cut, merge, filters, loudnorm, captions burn-in, frame/scene analysis, rendering. Core of Reels production and reverse-engineering.
 - **Official source:** https://ffmpeg.org
 - **License:** LGPL-2.1+ / GPL depending on build configuration - verify your build · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=LGPL-2.1+ / GPL depending on build configuration - verify your build · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
 - **Install:** UNKNOWN

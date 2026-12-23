@@ -1,10 +1,11 @@
-# Taskwarrior (CLI task manager) — rank #112 overall
+# Taskwarrior (CLI task manager) — rank #109 overall
 
 - **ID:** `taskwarrior` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** CLI task manager with dependencies, recurrence, reports, sync (TaskChampion). 6,216 stars 2026-12-23.
 - **Official source:** https://github.com/GothenburgBitFactory/taskwarrior
 - **License:** MIT (LICENSE verified 2026-12-23) · **Commercial rights:** MIT, commercial use allowed · **Output rights:** Your task data yours (local DB, export JSON)
+- **License layers:** code=MIT (LICENSE verified 2026-12-23) · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local, no quotas; sync server self-host only
 - **Platforms:** Linux (C++ binary) · **Hardware:** very light
 - **Install:** pinned release/distro package; NOT installed

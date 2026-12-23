@@ -1,10 +1,11 @@
-# Blender — rank #66 overall
+# Blender — rank #80 overall
 
 - **ID:** `blender` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, video, images, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** 3D modeling, animation, simulation, rendering; Python scripting.
 - **Official source:** https://www.blender.org
 - **License:** GPL-3.0-or-later · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
+- **License layers:** code=GPL-3.0-or-later · weights=UNKNOWN - not documented; verify before in-app/commercial use · data=UNKNOWN - not documented; verify before in-app/commercial use · audio=UNKNOWN - not documented; verify before in-app/commercial use · fonts=UNKNOWN - not documented; verify before in-app/commercial use · service=UNKNOWN - not documented; verify before in-app/commercial use
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS · **Hardware:** CPU render possible, GPU strongly preferred for Cycles
 - **Install:** UNKNOWN
