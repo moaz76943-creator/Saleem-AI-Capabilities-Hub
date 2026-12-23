@@ -1,4 +1,4 @@
-# MCP for Blender — rank #52 overall
+# MCP for Blender — rank #54 overall
 
 - **ID:** `mcp-for-blender` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, video, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

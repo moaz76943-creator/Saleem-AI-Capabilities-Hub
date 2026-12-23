@@ -5906,6 +5906,278 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 allows commercial use with notice",
+   "output_rights": "Audit reports are yours",
+   "usage_limits": "local, no quotas; auditing third-party pages loads them like a browser visit",
+   "supported_platforms": [
+    "Linux (Node + Chrome)"
+   ],
+   "required_permissions": "network access to audited page; runs headless Chrome - audit only pages you may load, never with logged-in sessions",
+   "hardware_requirements": "Node + Chrome/Chromium (not present in this VM - untested here)",
+   "dependencies": [
+    "node",
+    "chrome/chromium"
+   ],
+   "installation_method": "npm i -g lighthouse (pin exact version; audit deps first)",
+   "usage_examples": "lighthouse https://example.com --only-categories=seo,performance",
+   "test_results": "Not tested 2026-12-23: no Chrome/Chromium in this environment. Next: isolated install with pinned Chromium, audit a synthetic local page, record scores/time/RAM.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "needs Chrome - heavy download, pin + checksum",
+    "lab scores are not real-user or ranking proof",
+    "SEO category is basic checks, not keyword/content strategy"
+   ],
+   "primary_alternative": "manual page review (current)",
+   "secondary_alternative": "PageSpeed Insights web (external service, not registered)",
+   "offline_alternative": "manual HTML/meta review",
+   "fallback_instructions": "Keep manual review; Lighthouse is additive audit only.",
+   "rollback_instructions": "Remove isolated install; no production dependency.",
+   "recommended_uses": [
+    "audit store/landing pages before outreach",
+    "pre-release check of own web pages"
+   ],
+   "when_not_to_use": [
+    "auditing with logged-in identity sessions",
+    "claiming ranking guarantees from scores"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "marketing",
+    "applications",
+    "productivity"
+   ],
+   "id": "lighthouse",
+   "name": "Lighthouse (web audit: performance/SEO/accessibility)",
+   "type": "Tool",
+   "category": "seo-web-audit",
+   "description": "Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.",
+   "official_url": "https://github.com/GoogleChrome/lighthouse",
+   "source_repository": "https://github.com/GoogleChrome/lighthouse",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 31,416 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT allows commercial use with notice",
+   "output_rights": "Links/stats are yours",
+   "usage_limits": "self-hosted, no quotas; needs own domain + HTTPS to be trustworthy",
+   "supported_platforms": [
+    "Linux (PHP)"
+   ],
+   "required_permissions": "HIGH if public: open shortener = spam/abuse magnet; admin API key, visitor IP/UA stats = personal data handling",
+   "hardware_requirements": "PHP + database (SQLite/MySQL/Postgres); footprint unmeasured; no PHP in this VM",
+   "dependencies": [
+    "php",
+    "database"
+   ],
+   "installation_method": "UNKNOWN - audit release/docker image and pin version+checksum first; private instance, registration closed",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23: no PHP stack here. Next: isolated pinned install, create link, verify redirect + stats + no external calls.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "public short links can be flagged as spam in outreach email - may hurt deliverability vs plain URLs",
+    "visitor stats are personal data - retention/privacy duties",
+    "needs domain/HTTPS upkeep"
+   ],
+   "primary_alternative": "plain full URLs with UTM parameters (current)",
+   "secondary_alternative": "platform-native links",
+   "offline_alternative": "UTM parameters in plain URLs",
+   "fallback_instructions": "Plain UTM URLs remain primary until Shlink proves deliverability-safe.",
+   "rollback_instructions": "Stop instance; published short links would break - keep redirects exported.",
+   "recommended_uses": [
+    "campaign link stats on own domain IF deliverability test passes"
+   ],
+   "when_not_to_use": [
+    "cold outreach email before spam-flag testing",
+    "open public shortening"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "marketing",
+    "monetization"
+   ],
+   "id": "shlink",
+   "name": "Shlink (self-hosted URL shortener + visit stats)",
+   "type": "Application",
+   "category": "link-shortener",
+   "description": "Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.",
+   "official_url": "https://github.com/getshlink/shlink",
+   "source_repository": "https://github.com/getshlink/shlink",
+   "license": "MIT (LICENSE verified 2026-12-23; 5,492 stars; updated 2026-12-22)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "AGPL-3.0 own use; network-service copyleft if offered to others; paid Pro/Enterprise excluded",
+   "output_rights": "Posts are yours",
+   "usage_limits": "Lite platform set only; platform API quotas/approvals still apply",
+   "supported_platforms": [
+    "Linux (PHP/Laravel)"
+   ],
+   "required_permissions": "HIGH: stores OAuth tokens for social accounts and posts as you - audit before any real account; throwaway accounts only",
+   "hardware_requirements": "PHP/Laravel + database + queue; footprint unmeasured; no PHP in this VM",
+   "dependencies": [
+    "php",
+    "laravel",
+    "database"
+   ],
+   "installation_method": "UNKNOWN - audit MixpostApp/compose and pin versions first",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23: needs PHP stack + social OAuth. Compare vs postiz on platform coverage before any install.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "free Lite likely lacks Instagram/TikTok/YouTube (our Reel platforms) - verify feature matrix",
+    "holds social tokens = takeover impact",
+    "paid tiers excluded by owner rule"
+   ],
+   "primary_alternative": "native platform schedulers (current method)",
+   "secondary_alternative": "postiz (registered, AGPL, wider platforms)",
+   "offline_alternative": "manual posting",
+   "fallback_instructions": "Native schedulers stay primary.",
+   "rollback_instructions": "Remove instance and revoke connected app tokens.",
+   "recommended_uses": [
+    "only if a needed platform is in free Lite and token audit passes"
+   ],
+   "when_not_to_use": [
+    "connecting identity accounts before security audit",
+    "paying for Pro/Enterprise"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "marketing",
+    "reels"
+   ],
+   "id": "mixpost",
+   "name": "Mixpost Lite (self-hosted social scheduler)",
+   "type": "Application",
+   "category": "social-scheduling",
+   "description": "Self-hosted social scheduling (Laravel). Free Lite covers Facebook/X/Mastodon/Bluesky/Pixelfed per repo description; Pro/Enterprise tiers are paid and excluded - no Instagram/TikTok/YouTube in free tier assumed until verified.",
+   "official_url": "https://github.com/inovector/mixpost",
+   "source_repository": "https://github.com/inovector/mixpost",
+   "license": "AGPL-3.0 (LICENSE.md verified 2026-12-23; 4,064 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "GPL own use; copyleft on distribution",
+   "output_rights": "Campaigns/contacts data are yours (with consent duties)",
+   "usage_limits": "self-hosted, no quotas; email sending still needs own SMTP + deliverability reputation",
+   "supported_platforms": [
+    "Linux (PHP)"
+   ],
+   "required_permissions": "HIGH: stores contact personal data; sends email as you - consent, unsubscribe, anti-spam law duties; never cold-spam lists",
+   "hardware_requirements": "PHP + MySQL + cron/queue; heavyweight, footprint unmeasured; no PHP in this VM",
+   "dependencies": [
+    "php",
+    "mysql",
+    "smtp"
+   ],
+   "installation_method": "UNKNOWN - audit docker-mautic images and pin version+checksum first",
+   "usage_examples": "UNKNOWN",
+   "test_results": "Not tested 2026-12-23: needs PHP/MySQL/SMTP stack. Next only if listmonk proves insufficient for a real funnel.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavyweight vs listmonk for simple newsletters",
+    "contact data = privacy/security liability",
+    "automation does not fix deliverability or consent"
+   ],
+   "primary_alternative": "listmonk (registered) + manual follow-up (current)",
+   "secondary_alternative": "manual email",
+   "offline_alternative": "listmonk",
+   "fallback_instructions": "Stay on listmonk/manual until a measured funnel gap exists.",
+   "rollback_instructions": "Export contacts/campaigns, stop instance, delete personal data per retention.",
+   "recommended_uses": [
+    "multi-step consented funnels IF listmonk is proven insufficient"
+   ],
+   "when_not_to_use": [
+    "cold outreach lists",
+    "storing contacts without consent basis"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "marketing",
+    "monetization"
+   ],
+   "id": "mautic",
+   "name": "Mautic (marketing automation)",
+   "type": "Application",
+   "category": "marketing-automation",
+   "description": "Self-hosted marketing automation: contacts, segments, campaigns, email. Heavyweight alternative/complement to listmonk for funnel automation.",
+   "official_url": "https://github.com/mautic/mautic",
+   "source_repository": "https://github.com/mautic/mautic",
+   "license": "GPL-3.0-or-later (LICENSE.txt verified 2026-12-23; 11,271 stars; updated 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

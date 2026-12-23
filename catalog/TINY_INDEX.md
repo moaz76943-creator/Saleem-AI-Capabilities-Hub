@@ -44,16 +44,19 @@
 - invoiceplane [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/invoiceplane.md
 - lago [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/lago.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity -> catalog/cards/languagetool.md
+- lighthouse [Tool/UNDER_REVIEW/unscored] marketing,applications,productivity -> catalog/cards/lighthouse.md
 - listmonk [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/listmonk.md
 - lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing -> catalog/cards/lucide-icons.md
 - lume [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/lume.md
 - lute-v3 [Application/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/lute-v3.md
 - maestro [Tool/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/maestro.md
 - markitdown [Library/UNDER_REVIEW/unscored] productivity,research,language -> catalog/cards/markitdown.md
+- mautic [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/mautic.md
 - mcp-for-blender [MCP Server/UNDER_REVIEW/unscored] animation,video,reels -> catalog/cards/mcp-for-blender.md
 - mcp-inspector [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - medusa [Application/UNDER_REVIEW/unscored] monetization,marketing -> catalog/cards/medusa.md
 - meilisearch [Application/UNDER_REVIEW/unscored] research,applications,productivity -> catalog/cards/meilisearch.md
+- mixpost [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/mixpost.md
 - mobile-mcp [MCP Server/UNDER_REVIEW/unscored] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - motion-canvas [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/motion-canvas.md
 - nipponjo-tts-arabic [Model/REJECTED/unscored] audio,reels -> catalog/cards/nipponjo-tts-arabic.md
@@ -72,6 +75,7 @@
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md
 - shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
+- shlink [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/shlink.md
 - snyk-agent-scan [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering,shared -> catalog/cards/snyk-agent-scan.md
 - svgo [Tool/UNDER_REVIEW/unscored] images,design,reels,marketing -> catalog/cards/svgo.md
 - tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,datasets -> catalog/cards/tatoeba-corpus.md

@@ -24,19 +24,20 @@
 22. **[habibi-tts](../../catalog/cards/habibi-tts.md)** [Model/UNDER_REVIEW/unscored] F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 23. **[lume](../../catalog/cards/lume.md)** [Programming Library/UNDER_REVIEW/unscored] GPU 3D scenes as HTML custom elements over Three.js.
 24. **[mcp-for-blender](../../catalog/cards/mcp-for-blender.md)** [MCP Server/UNDER_REVIEW/unscored] Community plugin to control Blender with an LLM. License changed to GPL-3.0 from v2.4.0 (Dec 2026 reports).
-25. **[motion-canvas](../../catalog/cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
-26. **[nipponjo-tts-arabic](../../catalog/cards/nipponjo-tts-arabic.md)** [Model/REJECTED/unscored] Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.
-27. **[orkas-videostudio](../../catalog/cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-28. **[pixijs](../../catalog/cards/pixijs.md)** [Library/UNDER_REVIEW/unscored] HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
-29. **[postiz](../../catalog/cards/postiz.md)** [Application/UNDER_REVIEW/unscored] Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
-30. **[rembg](../../catalog/cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
-31. **[remotion](../../catalog/cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
-32. **[sculta](../../catalog/cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-33. **[shifty](../../catalog/cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
-34. **[svgo](../../catalog/cards/svgo.md)** [Tool/UNDER_REVIEW/unscored] Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
-35. **[tweenjs](../../catalog/cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
-36. **[voicetut-tts](../../catalog/cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
-37. **[vtracer](../../catalog/cards/vtracer.md)** [Tool/UNDER_REVIEW/unscored] Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
-38. **[wan22-ti2v-5b](../../catalog/cards/wan22-ti2v-5b.md)** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video
-39. **[whisper-cpp](../../catalog/cards/whisper-cpp.md)** [Library/UNDER_REVIEW/unscored] C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.
-40. **[whisperx](../../catalog/cards/whisperx.md)** [Library/UNDER_REVIEW/unscored] Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.
+25. **[mixpost](../../catalog/cards/mixpost.md)** [Application/UNDER_REVIEW/unscored] Self-hosted social scheduling (Laravel). Free Lite covers Facebook/X/Mastodon/Bluesky/Pixelfed per repo description; Pro/Enterprise tiers are paid and excluded - no Instagram/TikTok/YouTube in free tier assumed until verified.
+26. **[motion-canvas](../../catalog/cards/motion-canvas.md)** [Programming Library/UNDER_REVIEW/unscored] TypeScript generator-based vector animation with live editor, good for narrated explainers.
+27. **[nipponjo-tts-arabic](../../catalog/cards/nipponjo-tts-arabic.md)** [Model/REJECTED/unscored] Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.
+28. **[orkas-videostudio](../../catalog/cards/orkas-videostudio.md)** [Tool/SECURITY_REVIEWED/unscored] AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+29. **[pixijs](../../catalog/cards/pixijs.md)** [Library/UNDER_REVIEW/unscored] HTML5 2D creation engine (WebGPU/WebGL): sprites, particles, filters for games and interactive content.
+30. **[postiz](../../catalog/cards/postiz.md)** [Application/UNDER_REVIEW/unscored] Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
+31. **[rembg](../../catalog/cards/rembg.md)** [Tool/UNDER_REVIEW/unscored] Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
+32. **[remotion](../../catalog/cards/remotion.md)** [Programming Library/UNDER_REVIEW/unscored] React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
+33. **[sculta](../../catalog/cards/sculta.md)** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
+34. **[shifty](../../catalog/cards/shifty.md)** [Programming Library/UNDER_REVIEW/unscored] Standalone tweening engine.
+35. **[svgo](../../catalog/cards/svgo.md)** [Tool/UNDER_REVIEW/unscored] Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
+36. **[tweenjs](../../catalog/cards/tweenjs.md)** [Programming Library/UNDER_REVIEW/unscored] CreateJS tweening library.
+37. **[voicetut-tts](../../catalog/cards/voicetut-tts.md)** [AI Model/UNDER_REVIEW/unscored] Egyptian Arabic TTS fine-tuned from OmniVoice, 17 built-in voices, Arabic-English code-switching.
+38. **[vtracer](../../catalog/cards/vtracer.md)** [Tool/UNDER_REVIEW/unscored] Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
+39. **[wan22-ti2v-5b](../../catalog/cards/wan22-ti2v-5b.md)** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video
+40. **[whisper-cpp](../../catalog/cards/whisper-cpp.md)** [Library/UNDER_REVIEW/unscored] C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.
+41. **[whisperx](../../catalog/cards/whisperx.md)** [Library/UNDER_REVIEW/unscored] Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.

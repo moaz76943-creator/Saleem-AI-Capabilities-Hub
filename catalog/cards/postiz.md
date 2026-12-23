@@ -1,4 +1,4 @@
-# Postiz (social media scheduling) — rank #65 overall
+# Postiz (social media scheduling) — rank #68 overall
 
 - **ID:** `postiz` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
