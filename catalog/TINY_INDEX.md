@@ -35,6 +35,7 @@
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
 - imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
+- lucide-icons [Dataset/TESTED/78] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
 - svgo [Tool/TESTED/78] images,design,reels,marketing -> catalog/cards/svgo.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
@@ -98,7 +99,6 @@
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
-- lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
 - reel-studio [Agent Skill/UNDER_REVIEW/unscored] agent-skills,reels,ready-templates,viral-reels-makers -> catalog/cards/reel-studio.md
 - tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md

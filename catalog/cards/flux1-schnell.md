@@ -1,4 +1,4 @@
-# FLUX.1 schnell — rank #71 overall
+# FLUX.1 schnell — rank #72 overall
 
 - **ID:** `flux1-schnell` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -182,3 +182,16 @@ class CritiqueDeadZoneHook(unittest.TestCase):
               "[0][1]concat=n=2:v=1:a=0","-y",move],check=True)
             self.assertLess(rc.hook_motion(still),6)
             self.assertGreaterEqual(rc.hook_motion(move),6)
+class MakerGate(unittest.TestCase):
+    def test_gate_rejects_slideshow_passes_semantic(self):
+        # 2026-12-23: makers claim virality; gate verdict from measured critique
+        sys.path.insert(0,os.path.join(ROOT,"templates","viral-reels-makers"))
+        import maker_gate as mg
+        base={"duration_s":12,"width":540,"height":960,"hook_motion_0_2s":22,
+              "dead_zones_s":[],"semantic_changes_s":[2,4,6,8,10],
+              "freeze_starts_s":[],"silences_over_0_22s":0,"loudness_lufs":-14.0,"defects":[]}
+        self.assertEqual(mg.verdict(base,proxy=True)["verdict"],"PASS")
+        bad=dict(base,hook_motion_0_2s=0,dead_zones_s=[{"from_s":0,"to_s":12,"gap_s":12}],
+                 semantic_changes_s=[])
+        v=mg.verdict(bad,proxy=True); self.assertEqual(v["verdict"],"REJECT")
+        self.assertGreaterEqual(len(v["fails"]),3)

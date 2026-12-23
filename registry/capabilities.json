@@ -7677,14 +7677,15 @@
    "hardware_requirements": "none",
    "dependencies": [],
    "installation_method": "download individual SVGs from repo release (pin tag) - do not hotlink",
-   "usage_examples": "inline SVG with stroke=currentColor",
-   "test_results": "Not tested (26,684 stars, updated 2026-12-23). Next: render 3 icons via resvg at 1080px, check stroke scaling.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
+   "usage_examples": "npm pack lucide-static@1.96.0 (isolated /tmp): 2537 SVG icons, avg 484B, ISC LICENSE in package; render SVG->PNG needs a renderer (none here)",
+   "test_results": "benchmarks/RESULTS-2026-12-23-maker-gate.md",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (static SVG assets only, no scripts in icons; pin version)",
    "known_limitations": [
     "stroke style only, no filled variants for most",
-    "brand icons limited/removed by policy"
+    "brand icons limited/removed by policy",
+    "no SVG renderer in this VM (rsvg/inkscape absent) - pair with resvg/browser render before production use"
    ],
    "primary_alternative": "tabler-icons (MIT, 7000+ icons, 23,102 stars - documented, not separately registered)",
    "secondary_alternative": "custom drawing in inkscape",
@@ -7701,7 +7702,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "images",
     "design",
@@ -18676,7 +18677,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 79,
+  "under_review_cap": 78,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -18860,6 +18861,14 @@
      "moviepy TESTED 72 (isolated render 5.5s/111MB, critique-passed)"
     ],
     "added": "none - reels-critique-repair search returned only registered/documented; critique dead-zone+hook-motion instead"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 79,
+    "to": 78,
+    "resolved": [
+     "lucide-icons TESTED 78 (viral-reels-makers cycle)"
+    ]
    }
   ]
  },

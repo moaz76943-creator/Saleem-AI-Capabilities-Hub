@@ -1,4 +1,4 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #39 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #40 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** TESTED · **Score:** 78
 - **Domains:** research, video-reverse-engineering, video, hooks, simulation, top-discovery · **Evidence:** TESTED · **Last verified:** 2026-12-23

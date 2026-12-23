@@ -1,4 +1,4 @@
-# Presenton — rank #88 overall
+# Presenton — rank #89 overall
 
 - **ID:** `presenton` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, design, mcp, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

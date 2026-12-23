@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""Acceptance gate for ANY viral-reels maker output (2026-12-23).
+No maker guarantees virality; its output passes only if measured:
+vertical, hook visual change in 0-2s, no dead zone >3.5s, semantic
+change density, no freeze, no silence >0.22s, loudness -14 LUFS.
+Proxy metrics only - real retention decides. Usage:
+  python3 maker_gate.py reel.mp4 [--proxy]  # exit 0 PASS, 1 REJECT"""
+import argparse, json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts"))
+from reels_critique import critique
+
+def verdict(c, proxy=False):
+    fails = []
+    if not c.get("duration_s"): fails.append("unreadable input")
+    if c.get("width") and c["width"] >= c["height"]: fails.append("not vertical")
+    if not proxy and c.get("duration_s", 0) < 25: fails.append("duration<25s")
+    if c.get("hook_motion_0_2s", 0) < 6: fails.append(f"static hook ({c.get('hook_motion_0_2s')}<6)")
+    if c.get("dead_zones_s"): fails.append(f"dead zones {c['dead_zones_s']}")
+    need = max(1, int(c.get("duration_s", 0) // 4))
+    if c.get("duration_s", 0) >= 6 and len(c.get("semantic_changes_s", [])) < need:
+        fails.append(f"semantic changes {len(c.get('semantic_changes_s', []))}<{need}")
+    if c.get("freeze_starts_s"): fails.append(f"freeze at {c['freeze_starts_s']}")
+    if c.get("silences_over_0_22s"): fails.append(f"{c['silences_over_0_22s']} silences>0.22s")
+    lu = c.get("loudness_lufs")
+    if lu is None or abs(lu + 14) > 1.5: fails.append(f"loudness {lu} != -14 LUFS")
+    return {"verdict": "PASS" if not fails else "REJECT", "fails": fails,
+            "repairs": [d["repair"] for d in c.get("defects", [])]}
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("video"); ap.add_argument("--proxy", action="store_true")
+    a = ap.parse_args(); v = verdict(critique(a.video), a.proxy)
+    print(json.dumps(v, ensure_ascii=False, indent=1)); sys.exit(0 if v["verdict"] == "PASS" else 1)
