@@ -18,6 +18,7 @@
 - anime-js [Programming Library/TESTED/82] animation,video,design,transitions,motion-graphics,design-styles -> catalog/cards/anime-js.md
 - pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
+- film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
 - gsap [Library/TESTED/80] animation,reels,video,design,hooks,ready-templates,transitions,viral-reels-makers,motion-graphics,design-styles -> catalog/cards/gsap.md
 - konva [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/konva.md
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
@@ -27,6 +28,7 @@
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
+- svgo [Tool/TESTED/78] images,design,reels,marketing -> catalog/cards/svgo.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
@@ -61,6 +63,8 @@
 - multilingual-e5-small [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/multilingual-e5-small.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
+- higgsfield-film-take-check [Agent Skill/EXPERIMENTAL/unscored] agent-skills,reels-critique-repair,simulation -> catalog/cards/higgsfield-film-take-check.md
+- higgsfield-previz-to-film [Agent Skill/EXPERIMENTAL/unscored] agent-skills,simulation,ready-templates -> catalog/cards/higgsfield-previz-to-film.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
 - opencut [Application/UNDER_REVIEW/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - pysubs2 [Library/UNDER_REVIEW/unscored] reels,video,editing -> catalog/cards/pysubs2.md
@@ -75,8 +79,10 @@
 - lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
 - tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
+- higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
 - tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,localization -> catalog/cards/tatoeba-corpus.md
+- video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md
 - espeak-ng [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,quality-gates,voice-generation -> catalog/cards/espeak-ng.md
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md
@@ -93,7 +99,6 @@
 - piper-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/piper-tts.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/UNDER_REVIEW/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
-- whisperx [Library/UNDER_REVIEW/unscored] audio,reels,language,video-reverse-engineering,ai-models -> catalog/cards/whisperx.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - camel-tools [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
@@ -115,7 +120,6 @@
 - qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
 - roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
-- svgo [Tool/UNDER_REVIEW/unscored] images,design,reels,marketing -> catalog/cards/svgo.md
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
 - vtracer [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/vtracer.md
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
@@ -127,6 +131,7 @@
 - code2prompt [CLI Tool/DEPRECATED/unscored] productivity,research,quota-tokens -> catalog/cards/code2prompt.md
 - obra-superpowers [Agent Skill/DEPRECATED/unscored] engineering,productivity,agent-skills -> catalog/cards/obra-superpowers.md
 - vercel-skills-cli [Tool/DEPRECATED/unscored] shared,engineering,agent-skills -> catalog/cards/vercel-skills-cli.md
+- whisperx [Library/DEPRECATED/unscored] audio,reels,language,video-reverse-engineering,ai-models -> catalog/cards/whisperx.md
 - actual-budget [Application/DEPRECATED/unscored] monetization,productivity -> catalog/cards/actual-budget.md
 - beancount [Library/DEPRECATED/unscored] monetization,productivity -> catalog/cards/beancount.md
 - blender [Tool/DEPRECATED/unscored] animation,video,images,design -> catalog/cards/blender.md
@@ -170,6 +175,11 @@
 - sd35 [AI Model/REJECTED/unscored] image-generation,reels,ai-models -> catalog/cards/sd35.md
 - tiny-voca [AI Model/REJECTED/unscored] audio,voice-generation,ai-models -> catalog/cards/tiny-voca.md
 - voicetut-tts [AI Model/REJECTED/unscored] audio,reels,voice-generation,ai-models -> catalog/cards/voicetut-tts.md
+- claude-video-watch [Agent Skill/REJECTED/unscored] agent-skills,video-reverse-engineering -> catalog/cards/claude-video-watch.md
+- higgsfield-seedance-shot-prompt [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-seedance-shot-prompt.md
+- higgsfield-film-asset-prompts [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-film-asset-prompts.md
+- higgsfield-creature-sculpt [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-creature-sculpt.md
+- apify-mcp [MCP Server/REJECTED/unscored] mcp,audience-analytics -> catalog/cards/apify-mcp.md
 - jellykit [Tool/REJECTED/unscored] productivity -> catalog/cards/jellykit.md
 - openseo [Application/REJECTED/unscored] marketing,audience-analytics -> catalog/cards/openseo.md
 - cal-diy [Application/REJECTED/unscored] automation,publishing-scheduling -> catalog/cards/cal-diy.md

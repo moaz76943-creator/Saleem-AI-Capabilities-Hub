@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** [UNDER_REVIEW/unscored] — Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
-2. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** [UNDER_REVIEW/unscored] — 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
-3. **[Postiz (social media scheduling)](../../catalog/cards/postiz.md)** [UNDER_REVIEW/unscored] — Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
+1. **[SVGO (SVG optimizer)](../../catalog/cards/svgo.md)** [TESTED/78] — Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
+2. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** [UNDER_REVIEW/unscored] — Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
+3. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** [UNDER_REVIEW/unscored] — 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
 
 ## كيف تختار
 

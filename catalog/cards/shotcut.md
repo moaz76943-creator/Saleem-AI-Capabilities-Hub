@@ -1,4 +1,4 @@
-# Shotcut (non-linear video editor) — rank #87 overall
+# Shotcut (non-linear video editor) — rank #93 overall
 
 - **ID:** `shotcut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video, transitions · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

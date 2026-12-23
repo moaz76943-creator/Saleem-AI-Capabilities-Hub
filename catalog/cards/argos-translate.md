@@ -1,4 +1,4 @@
-# Argos Translate — rank #162 overall
+# Argos Translate — rank #167 overall
 
 - **ID:** `argos-translate` · **Type:** Library · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research, productivity, localization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

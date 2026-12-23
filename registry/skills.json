@@ -97,6 +97,30 @@
    ],
    "fallback": "Use documented alternative in this entry; keep previous stable version.",
    "rollback": "Remove installed copy / pin previous version; library never auto-updates production."
+  },
+  {
+   "id": "film-scene-method",
+   "name": "film-scene-method",
+   "path": "skills/reels/film-scene-method",
+   "status": "TESTED",
+   "score": 80,
+   "license": "MIT (original content of this repository)",
+   "description": "مهارتنا الأصلية: خطة مشهد قبل الصرف ومراجع @ ثابتة ومعاينة رمادية وتشخيص أقل تغيير ببدائل مجانية",
+   "compatibility": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "dependencies": [],
+   "fallback": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback": "Remove isolated install; production pipeline unchanged."
   }
  ]
 }

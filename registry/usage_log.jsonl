@@ -32,3 +32,5 @@
 {"date": "2026-12-23", "id": "librosa", "result": "success", "note": "RMS tempo test"}
 {"date": "2026-12-23", "id": "faster-whisper", "result": "partial", "note": "PyAV bug workaround"}
 {"date": "2026-12-23", "id": "rapidocr", "result": "failure", "note": "Arabic garbled default model"}
+{"date":"2026-12-23","id":"film-scene-method","result":"success","note":"plan validator + grey previz 55 vs static 35"}
+{"date":"2026-12-23","id":"svgo","result":"success","note":"resolved TESTED 78 isolated -28.6%"}

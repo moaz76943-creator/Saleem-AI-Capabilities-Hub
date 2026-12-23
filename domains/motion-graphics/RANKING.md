@@ -10,5 +10,6 @@
 6. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
 7. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas
 8. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مشغل Lottie حديث WASM
-9. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
-10. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline
+9. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة
+10. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
+11. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline

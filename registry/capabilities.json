@@ -5870,12 +5870,13 @@
    "test_results": "Not tested this cycle (heavy torch stack). Next: small Arabic clip alignment A/B vs current WordBoundary captions, CPU time/RAM, Arabic alignment model license check.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "torch dependency weight",
     "Arabic forced-alignment quality unknown",
-    "model weight licenses separate"
+    "model weight licenses separate",
+    "Resolved 2026-12-23: heavy torch duplicate of tested faster-whisper 72 + whisper-cpp; reversible if Arabic alignment A/B proves superiority"
    ],
    "primary_alternative": "current edge-tts WordBoundary captions",
    "secondary_alternative": "stable-ts (unregistered)",
@@ -7590,10 +7591,10 @@
     "node"
    ],
    "installation_method": "npx svgo@4 (pin exact version in projects)",
-   "usage_examples": "npx svgo in.svg -o out.svg",
+   "usage_examples": "svgo synthetic.svg (مجرّب معزول 2026-12-23: 185->132 bytes -28.6%)",
    "test_results": "Tested 2026-12-23 isolated /tmp: synthetic SVG 185->132 bytes (-28.6%), rect converted to path, comment removed; env deleted after. 22,884 stars.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "aggressive plugins can break animations/IDs - use safe preset for animated SVG"
@@ -7611,7 +7612,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "images",
     "design",
@@ -14430,7 +14431,8 @@
    "known_limitations": [
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
     "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
-    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed",
+    "Verified GitHub API 2026-12-23: OpenMontageInc/OpenMontage 90,580 stars AGPL-3.0 pushed 2026-12-18; optional paid API keys outside use"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -15754,11 +15756,846 @@
     "service": "UNKNOWN - verify before in-app/commercial use"
    },
    "last_activity": "2026-12-23"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "تخطيط مشهد قبل صرف الكريديتس: حدث وخريطة مكان ولقطات بتوقيت ومراجع @"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "EXPERIMENTAL",
+   "domains": [
+    "agent-skills",
+    "ready-templates",
+    "simulation"
+   ],
+   "id": "higgsfield-film-scene-plan",
+   "name": "Higgsfield Film Scene Plan",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "تخطيط مشهد قبل صرف الكريديتس: حدث وخريطة مكان ولقطات بتوقيت ومراجع @",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated on official page)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 82,
+    "ready-templates": 84,
+    "simulation": 80
+   },
+   "domain_notes": {
+    "agent-skills": "تخطيط مشهد قبل الصرف (منهجية مكيفة عندنا)",
+    "ready-templates": "قالب خطة لقطات بتوقيت ومراجع",
+    "simulation": "خطة قابلة للفحص قبل المحاكاة"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated on official page)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "يقترح Soul Cinema وSeedream 4K المدفوعين؛ بدائلنا المجانية للمراجع"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "برومبتات مراجع مكان/شخصية/أدوات ثابتة الهوية بعلامات @"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "يقترح Soul Cinema وSeedream 4K المدفوعين؛ بدائلنا المجانية للمراجع"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "video-generation"
+   ],
+   "id": "higgsfield-film-asset-prompts",
+   "name": "Higgsfield Film Asset Prompts",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "برومبتات مراجع مكان/شخصية/أدوات ثابتة الهوية بعلامات @",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 40,
+    "video-generation": 35
+   },
+   "domain_notes": {
+    "agent-skills": "مراجع ثابتة الهوية (مرفوضة كما هي: توليد مدفوع)",
+    "video-generation": "مراجع Soul Cinema/Seedream مدفوعة"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "Seedance 2.5 يحتاج Plus فأعلى و35 كريديت/5ث 720p رسمياً"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "برومبت فيديو واحد بتوقيت لقطات وبداية/نهاية وكاميرا وإضاءة وصوت"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "Seedance 2.5 يحتاج Plus فأعلى و35 كريديت/5ث 720p رسمياً"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "video-generation"
+   ],
+   "id": "higgsfield-seedance-shot-prompt",
+   "name": "Higgsfield Seedance Shot Prompt",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "برومبت فيديو واحد بتوقيت لقطات وبداية/نهاية وكاميرا وإضاءة وصوت",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 45,
+    "video-generation": 30
+   },
+   "domain_notes": {
+    "agent-skills": "برومبت لقطة بتوقيت (مرفوض كما هو: Seedance مدفوع)",
+    "video-generation": "Seedance 2.5 بالكريديتس على Higgsfield"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "تشخيص عيب لقطة وفصل الظاهر عن السبب واقتراح أقل تغيير"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "EXPERIMENTAL",
+   "domains": [
+    "agent-skills",
+    "reels-critique-repair",
+    "simulation"
+   ],
+   "id": "higgsfield-film-take-check",
+   "name": "Higgsfield Film Take Check",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "تشخيص عيب لقطة وفصل الظاهر عن السبب واقتراح أقل تغيير",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 85,
+    "reels-critique-repair": 88,
+    "simulation": 84
+   },
+   "domain_notes": {
+    "agent-skills": "تشخيص أقل تغيير (مكيف عندنا)",
+    "reels-critique-repair": "عيب بتوقيت ← إصلاح السطر المسؤول فقط",
+    "simulation": "قبل/بعد بأقل تغيير وقياس"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "معاينة رمادية تحفظ الحركة والكاميرا والقطع قبل اللقطة النهائية"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "EXPERIMENTAL",
+   "domains": [
+    "agent-skills",
+    "simulation",
+    "ready-templates"
+   ],
+   "id": "higgsfield-previz-to-film",
+   "name": "Higgsfield Previz to Film",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "معاينة رمادية تحفظ الحركة والكاميرا والقطع قبل اللقطة النهائية",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 83,
+    "simulation": 88,
+    "ready-templates": 80
+   },
+   "domain_notes": {
+    "agent-skills": "معاينة رمادية قبل النهائي (مكيفة عندنا)",
+    "simulation": "previz رمادي رخيص قبل الرندر",
+    "ready-templates": "قالب معاينة حركة/كاميرا"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "واقعية كائنات لا تناسب أسلوبنا التخطيطي غالباً"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "تصميم كائن بمراحل: بطاقة شكل ونحت رمادي وخامات ولقطة استوديو"
+   ],
+   "when_not_to_use": [
+    "التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً",
+    "لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method",
+    "واقعية كائنات لا تناسب أسلوبنا التخطيطي غالباً"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "video-generation"
+   ],
+   "id": "higgsfield-creature-sculpt",
+   "name": "Higgsfield Creature Sculpt",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "تصميم كائن بمراحل: بطاقة شكل ونحت رمادي وخامات ولقطة استوديو",
+   "official_url": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "source_repository": "https://higgsfield.ai/@adilinthewildtempo/blogs/free-higgsfield-workshop-skills",
+   "license": "UNKNOWN (no license stated)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 35,
+    "video-generation": 25
+   },
+   "domain_notes": {
+    "agent-skills": "تصميم عنصر بمراحل (مرفوض كما هو: توليد مدفوع)",
+    "video-generation": "كائن فوتوريالستي مدفوع، ملاءمة ضعيفة لريلزاتنا"
+   },
+   "license_layers": {
+    "code": "UNKNOWN (no license stated)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط",
+    "إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "بطاقات وصفات لقطات وقوالب إعلان منتج سينمائي في Remotion"
+   ],
+   "when_not_to_use": [
+    "Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط",
+    "إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "agent-skills",
+    "ready-templates",
+    "motion-graphics"
+   ],
+   "id": "video-shotcraft",
+   "name": "Video Shotcraft",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "بطاقات وصفات لقطات وقوالب إعلان منتج سينمائي في Remotion",
+   "official_url": "https://github.com/Vincentwei1021/video-shotcraft",
+   "source_repository": "https://github.com/Vincentwei1021/video-shotcraft",
+   "license": "Apache-2.0 (documented 2026-12-23; renders with Remotion, company license from 4 people)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 78,
+    "ready-templates": 82,
+    "motion-graphics": 80
+   },
+   "domain_notes": {
+    "agent-skills": "وصفات لقطات إعلان منتج",
+    "ready-templates": "قوالب Remotion لقطات منتج",
+    "motion-graphics": "حركة إعلان منتج بوصفات جاهزة"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (documented 2026-12-23; renders with Remotion, company license from 4 people)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "مكرر تماماً بأفضل مختبر عندنا: rea-video وyt-dlp وfaster-whisper وffmpeg"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطارات وتفريغ ليشاهد الوكيل فيديو ويفككه لقطة لقطة"
+   ],
+   "when_not_to_use": [
+    "مكرر تماماً بأفضل مختبر عندنا: rea-video وyt-dlp وfaster-whisper وffmpeg"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "video-reverse-engineering"
+   ],
+   "id": "claude-video-watch",
+   "name": "Claude Video (Watch)",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "إطارات وتفريغ ليشاهد الوكيل فيديو ويفككه لقطة لقطة",
+   "official_url": "https://github.com/bradautomates/claude-video",
+   "source_repository": "https://github.com/bradautomates/claude-video",
+   "license": "MIT (documented 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 40,
+    "video-reverse-engineering": 45
+   },
+   "domain_notes": {
+    "agent-skills": "مشاهدة فيديو للوكيل (مكرر عندنا)",
+    "video-reverse-engineering": "إطارات+تفريغ، مكرر rea-video/yt-dlp/faster-whisper"
+   },
+   "license_layers": {
+    "code": "MIT (documented 2026-12-23)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "commercial=UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "مدفوع لكل حدث/نتيجة رغم كود عميل MIT؛ حساب وتوكن Apify",
+    "سحب منصات قد يخالف شروطها؛ بدائلنا yt-dlp/بيانات رسمية"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "سحب حسابات/أرقام منصات عبر Apify Actors"
+   ],
+   "when_not_to_use": [
+    "مدفوع لكل حدث/نتيجة رغم كود عميل MIT؛ حساب وتوكن Apify",
+    "سحب منصات قد يخالف شروطها؛ بدائلنا yt-dlp/بيانات رسمية"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "mcp",
+    "audience-analytics"
+   ],
+   "id": "apify-mcp",
+   "name": "Apify MCP / Instagram-YouTube scrapers",
+   "type": "MCP Server",
+   "category": "video",
+   "description": "سحب حسابات/أرقام منصات عبر Apify Actors",
+   "official_url": "https://github.com/apify/actors-mcp-server",
+   "source_repository": "https://github.com/apify/actors-mcp-server",
+   "license": "MIT client code; Actors paid per event under Apify terms",
+   "cost_classification": "PAID",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "mcp": 20,
+    "audience-analytics": 25
+   },
+   "domain_notes": {
+    "mcp": "سحب منصات مدفوع لكل حدث (مرفوض)",
+    "audience-analytics": "أرقام منافسين مدفوعة ومخاطر شروط منصات"
+   },
+   "license_layers": {
+    "code": "MIT client code; Actors paid per event under Apify terms",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "allowed (MIT, original)",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "scripts/install_skill.py film-scene-method --platform <p> --apply",
+   "usage_examples": "python3 skills/reels/film-scene-method/scripts/scene_method.py plan.json (مجرّب 2026-12-23)",
+   "test_results": "benchmarks/RESULTS-2026-12-23-higgsfield-fb.md: plan validator good ok, bad 4 errors caught; grey previz proxy 55 vs static 35",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "درجة بروكسي محاكاة 6ث لا احتفاظ جمهور",
+    "لا توليد مدفوع ولا نسخ نص مهارات Higgsfield"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "مهارتنا الأصلية: خطة مشهد قبل الصرف ومراجع @ ثابتة ومعاينة رمادية وتشخيص أقل تغيير ببدائل مجانية"
+   ],
+   "when_not_to_use": [
+    "درجة بروكسي محاكاة 6ث لا احتفاظ جمهور",
+    "لا توليد مدفوع ولا نسخ نص مهارات Higgsfield"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "TESTED",
+   "domains": [
+    "agent-skills",
+    "ready-templates",
+    "simulation",
+    "reels-critique-repair",
+    "video-generation"
+   ],
+   "id": "film-scene-method",
+   "name": "Film Scene Method (ours)",
+   "type": "Agent Skill",
+   "category": "video",
+   "description": "مهارتنا الأصلية: خطة مشهد قبل الصرف ومراجع @ ثابتة ومعاينة رمادية وتشخيص أقل تغيير ببدائل مجانية",
+   "official_url": "skills/reels/film-scene-method",
+   "source_repository": "skills/reels/film-scene-method",
+   "license": "MIT (original content of this repository)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "skills/reels/film-scene-method",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 90,
+    "ready-templates": 86,
+    "simulation": 90,
+    "reels-critique-repair": 86,
+    "video-generation": 70
+   },
+   "domain_notes": {
+    "agent-skills": "خطة مشهد+previz+أقل تغيير، أصلية مختبرة",
+    "ready-templates": "قالب خطة لقطات بتوقيت ومراجع",
+    "simulation": "فحص خطة ومعاينة رمادية قبل الرندر",
+    "reels-critique-repair": "تشخيص أقل تغيير مقاس",
+    "video-generation": "تحضير لقطة لبدائل توليد مفتوحة"
+   },
+   "license_layers": {
+    "code": "MIT original",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none local"
+   },
+   "last_activity": "2026-12-22",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 83,
+  "under_review_cap": 82,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -15861,6 +16698,16 @@
      "librosa TESTED 74 (was EXPERIMENTAL)"
     ],
     "added": "none - file 17 tools already registered; verified GitHub API all 17"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 83,
+    "to": 82,
+    "resolved": [
+     "svgo TESTED 78 (isolated -28.6% evidence)",
+     "whisperx DEPRECATED heavy duplicate of faster-whisper/whisper-cpp"
+    ],
+    "added": "Higgsfield 6 documented (3 EXPERIMENTAL method, 3 REJECTED paid) + film-scene-method TESTED 80 ours + video-shotcraft UNDER_REVIEW + claude-video/apify REJECTED"
    }
   ]
  },

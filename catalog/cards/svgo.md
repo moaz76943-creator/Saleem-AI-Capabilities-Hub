@@ -1,7 +1,7 @@
-# SVGO (SVG optimizer) — rank #117 overall
+# SVGO (SVG optimizer) — rank #30 overall
 
-- **ID:** `svgo` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, reels, marketing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **ID:** `svgo` · **Type:** Tool · **Status:** TESTED · **Score:** 78
+- **Domains:** images, design, reels, marketing · **Evidence:** TESTED · **Last verified:** 2026-12-23
 - **What it solves:** Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
 - **Official source:** https://github.com/svg/svgo
 - **License:** MIT (LICENSE verified 2026-12-23) · **Commercial rights:** MIT allows commercial use with notice · **Output rights:** Optimized SVG keeps input asset rights
@@ -15,6 +15,6 @@
 - **Alternatives:** primary=manual minify · secondary=inkscape export cleanup · offline=inkscape
 - **Fallback:** Keep original SVG; optimization is a copy, delete output to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Tested 2026-12-23 isolated /tmp: synthetic SVG 185->132 bytes (-28.6%), rect converted to path, comment removed; env deleted after. 22,884 stars. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
-- **Last activity:** 2026-12-22 · **Example:** npx svgo in.svg -o out.svg
+- **Last activity:** 2026-12-22 · **Example:** svgo synthetic.svg (مجرّب معزول 2026-12-23: 185->132 bytes -28.6%)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

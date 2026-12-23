@@ -1,4 +1,4 @@
-# Qwen3-TTS — rank #66 overall
+# Qwen3-TTS — rank #70 overall
 
 - **ID:** `qwen3-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

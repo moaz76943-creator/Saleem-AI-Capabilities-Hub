@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[Manim Community](../../catalog/cards/manim.md)** [TESTED/85] — قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام
-2. **[GSAP (animation library)](../../catalog/cards/gsap.md)** [TESTED/80] — قوالب حركة HTML/CSS قابلة للنسخ والتعديل
-3. **[Lottie Web](../../catalog/cards/lottie-web.md)** [TESTED/80] — أصول/قوالب Lottie متحركة خفيفة
+2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — قالب خطة لقطات بتوقيت ومراجع
+3. **[GSAP (animation library)](../../catalog/cards/gsap.md)** [TESTED/80] — قوالب حركة HTML/CSS قابلة للنسخ والتعديل
 
 ## كيف تختار
 

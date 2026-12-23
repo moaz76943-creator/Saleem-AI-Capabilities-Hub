@@ -1,6 +1,6 @@
-# WhisperX (word-level ASR timestamps) — rank #95 overall
+# WhisperX (word-level ASR timestamps) — rank #133 overall
 
-- **ID:** `whisperx` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `whisperx` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language, video-reverse-engineering, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.
 - **Official source:** https://github.com/m-bain/whisperX
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pin audited version + model hashes in isolated venv; never run before weight-license check
 - **Recommended for:** caption sync QA if Arabic alignment proves accurate
 - **Avoid when:** replacing known-good caption timing without A/B
-- **Known limitations:** torch dependency weight; Arabic forced-alignment quality unknown; model weight licenses separate
+- **Known limitations:** torch dependency weight; Arabic forced-alignment quality unknown; model weight licenses separate; Resolved 2026-12-23: heavy torch duplicate of tested faster-whisper 72 + whisper-cpp; reversible if Arabic alignment A/B proves superiority
 - **Alternatives:** primary=current edge-tts WordBoundary captions · secondary=stable-ts (unregistered) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (heavy torch stack). Next: small Arabic clip alignment A/B vs current WordBoundary captions, CPU time/RAM, Arabic alignment model license check. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
