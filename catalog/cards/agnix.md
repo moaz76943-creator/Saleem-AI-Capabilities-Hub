@@ -1,7 +1,7 @@
 # agnix (agent config linter) — rank #26 overall
 
 - **ID:** `agnix` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** mcp, skills, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** mcp, skills, engineering, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Rust linter/LSP validating CLAUDE.md, AGENTS.md, SKILL.md, hooks and MCP configs (788 rules claimed). 529 stars 2026-12-23. Audit helper candidate.
 - **Official source:** https://github.com/agent-sh/agnix
 - **License:** MIT OR Apache-2.0 (workspace Cargo.toml verified 2026-12-23) · **Commercial rights:** allowed (MIT/Apache-2.0) · **Output rights:** yours (third-party content keeps its own copyright)

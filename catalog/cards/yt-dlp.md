@@ -1,7 +1,7 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #122 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #126 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** research, reels-video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** research, reels-video, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).
 - **Official source:** https://github.com/yt-dlp/yt-dlp
 - **License:** Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23) · **Commercial rights:** Public domain code; downloaded media/captions keep their own copyright - research/fair-use only, never republish others content · **Output rights:** Metadata you extract is factual; media belongs to its owners

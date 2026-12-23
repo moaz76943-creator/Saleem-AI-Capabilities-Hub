@@ -1,7 +1,7 @@
 # eSpeak NG (formant speech synthesizer) — rank #47 overall
 
 - **ID:** `espeak-ng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, arabic-voice, reels, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.
 - **Official source:** https://github.com/espeak-ng/espeak-ng
 - **License:** GPL-3.0 (COPYING verified 2026-12-23) · **Commercial rights:** GPL-3.0 copyleft: use as external tool; do not embed/link into a shipped app without license review · **Output rights:** yours

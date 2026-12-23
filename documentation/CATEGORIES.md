@@ -1,3 +1,5 @@
 # خريطة الأقسام (تطوير تدريجي حسب المشاكل والعائد، لا دفعة واحدة)
 skills/: shared, reels, applications, language-learning, images, audio, research, marketing, advertising, monetization, analytics, automation, engineering, design, quality, security, project-management.
 أولويات لاحقة مرشحة بعد الدفعة الأولى: نطق/تشكيل عربي ومزامنة ترجمة (reels/audio)، ASO وإعلانات دون إنفاق (marketing)، فحص طلب حقيقي وخدمات قابلة للبيع (monetization)، بحث/تحقق مصادر (research)، Android/Compose وRTL وأداء (applications)، صور تعليمية وحقوق أصول (images). كل قسم يبدأ بمشكلة حقيقية واحدة ومهارة مختبرة، لا بملء مجلدات.
+
+أقسام مستحدثة 2026-12-23 بأمر المالك (domains في السجل، تتولد فهارسها آلياً وتدخل التناوب الساعي): editing مونتاج، video-reverse-engineering تحليل الريلزات الناجحة بنيوياً فقط، quality-gates بوابات جودة، publishing-scheduling نشر وجدولة آمنة، audience-analytics تحليلات جمهور واحتفاظ، arabic-assets خطوط وأصول عربية مرخصة، quota-tokens إدارة حصة وتوكنز، backup-recovery نسخ احتياطي واسترداد، localization تعريب وترجمة. الاختيار: مفتوح المصدر ومجاني وموثوق واسع وغير خطير ويعالج ضعفاً موثقاً — لا عشوائية؛ وداخل التطبيق ترخيص تجاري صريح إلزامي.

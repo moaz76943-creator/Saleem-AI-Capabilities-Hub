@@ -1,7 +1,7 @@
 # Language Data Audit — rank #3 overall
 
 - **ID:** `language-data-audit` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 88
-- **Domains:** language-learning, applications, images · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** language-learning, applications, images, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** Read-only audit of language datasets and image/translation links, hash-proven unchanged.
 - **Official source:** skills/language-learning/language-data-audit
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours

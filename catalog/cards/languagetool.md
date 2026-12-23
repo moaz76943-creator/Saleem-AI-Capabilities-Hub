@@ -1,7 +1,7 @@
-# LanguageTool (open-source core) — rank #59 overall
+# LanguageTool (open-source core) — rank #60 overall
 
 - **ID:** `languagetool` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** language-learning, productivity, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.
 - **Official source:** https://github.com/languagetool-org/languagetool
 - **License:** LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded. · **Commercial rights:** LGPL: use as separate service/library with LGPL obligations; do not bundle modified core into closed app without compliance review · **Output rights:** Corrections are user content

@@ -1,7 +1,7 @@
 # FFmpeg — rank #1 overall
 
 - **ID:** `ffmpeg` · **Type:** Tool · **Status:** TESTED · **Score:** 90
-- **Domains:** reels, video, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, animation, editing, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Video/audio processing, rendering, filters, analysis. Core of reels-visual-critic analyzer.
 - **Official source:** https://ffmpeg.org
 - **License:** LGPL-2.1+ / GPL depending on build configuration - verify your build · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

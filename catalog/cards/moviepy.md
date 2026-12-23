@@ -1,7 +1,7 @@
-# moviepy (Python video editing) — rank #81 overall
+# moviepy (Python video editing) — rank #83 overall
 
 - **ID:** `moviepy` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** reels, video, animation, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
 - **Official source:** https://github.com/Zulko/moviepy
 - **License:** MIT (LICENCE.txt + pyproject verified 2026-12-23) · **Commercial rights:** allowed (MIT); bundled ffmpeg binary license separate · **Output rights:** yours (third-party content keeps its own copyright)

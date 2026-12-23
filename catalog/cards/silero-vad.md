@@ -1,7 +1,7 @@
-# Silero VAD (voice activity detection) — rank #104 overall
+# Silero VAD (voice activity detection) — rank #107 overall
 
 - **ID:** `silero-vad` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, arabic-voice, reels, quality-gates, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.
 - **Official source:** https://github.com/snakers4/silero-vad
 - **License:** MIT (LICENSE verified 2026-12-23, code+model as shipped in repo) · **Commercial rights:** allowed (MIT) as documented; re-verify model file provenance before shipping in app · **Output rights:** yours

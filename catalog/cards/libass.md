@@ -1,7 +1,7 @@
 # libass — rank #19 overall
 
 - **ID:** `libass` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
-- **Domains:** reels, video, subtitles · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, subtitles, editing, arabic-assets · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** توقيت ترجمة عربية وحرقها على الفيديو · Arabic subtitles ASS/SRT via FFmpeg
 - **Official source:** https://github.com/libass/libass
 - **License:** ISC · **Commercial rights:** Tool use allowed under ISC · **Output rights:** Check rights to source assets, fonts and content independently.

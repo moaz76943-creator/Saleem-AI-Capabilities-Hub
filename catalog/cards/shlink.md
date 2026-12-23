@@ -1,7 +1,7 @@
-# Shlink (self-hosted URL shortener + visit stats) — rank #103 overall
+# Shlink (self-hosted URL shortener + visit stats) — rank #105 overall
 
 - **ID:** `shlink` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** marketing, monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
 - **Official source:** https://github.com/getshlink/shlink
 - **License:** MIT (LICENSE verified 2026-12-23; 5,492 stars; updated 2026-12-22) · **Commercial rights:** MIT allows commercial use with notice · **Output rights:** Links/stats are yours

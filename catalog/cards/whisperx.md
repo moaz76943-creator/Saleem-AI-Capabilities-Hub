@@ -1,7 +1,7 @@
-# WhisperX (word-level ASR timestamps) — rank #119 overall
+# WhisperX (word-level ASR timestamps) — rank #123 overall
 
 - **ID:** `whisperx` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, language · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** audio, reels, language, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.
 - **Official source:** https://github.com/m-bain/whisperX
 - **License:** BSD-2-Clause code (LICENSE verified 2026-12-22; 27,063 stars); Whisper/alignment model weights have separate licenses per model · **Commercial rights:** code allowed (BSD-2); verify each model weight license before commercial use · **Output rights:** yours (transcribed audio keeps its own rights)

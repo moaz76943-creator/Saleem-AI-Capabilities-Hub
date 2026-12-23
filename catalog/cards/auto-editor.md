@@ -1,7 +1,7 @@
 # auto-editor (automatic silence/loudness cutting) — rank #34 overall
 
 - **ID:** `auto-editor` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** reels, video, animation, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.
 - **Official source:** https://github.com/WyattBlue/auto-editor
 - **License:** Unlicense / public domain (LICENSE verified 2026-12-23) · **Commercial rights:** allowed (public domain) · **Output rights:** yours (third-party content keeps its own copyright)

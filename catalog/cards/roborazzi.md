@@ -1,7 +1,7 @@
-# Roborazzi (JVM Android screenshot testing) — rank #96 overall
+# Roborazzi (JVM Android screenshot testing) — rank #98 overall
 
 - **ID:** `roborazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** applications, android, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** applications, android, automation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Screenshot testing for Android on the JVM via Robolectric Native Graphics: capture Compose/View screens in local unit tests, no emulator or device.
 - **Official source:** https://github.com/takahirom/roborazzi
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 1,114 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours

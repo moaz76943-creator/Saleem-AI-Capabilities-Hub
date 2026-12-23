@@ -1,7 +1,7 @@
 # ArchiveBox (self-hosted web archiving) — rank #31 overall
 
 - **ID:** `archivebox` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** research, productivity, backup-recovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted web archiving: save URLs as HTML/PDF/screenshot/WARC/media snapshots for evidence and offline reference.
 - **Official source:** https://github.com/ArchiveBox/ArchiveBox
 - **License:** MIT (LICENSE verified 2026-12-23; 29,245 stars; updated 2026-12-22) · **Commercial rights:** MIT code; archived content keeps its copyright - private evidence use · **Output rights:** Snapshots for private reference; do not republish archived content

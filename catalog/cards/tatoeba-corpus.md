@@ -1,7 +1,7 @@
-# Tatoeba Corpus (sentence pairs) — rank #109 overall
+# Tatoeba Corpus (sentence pairs) — rank #112 overall
 
 - **ID:** `tatoeba-corpus` · **Type:** Dataset · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, datasets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** language-learning, datasets, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Community example sentences with translations (German/Arabic pairs available), weekly downloadable exports.
 - **Official source:** https://tatoeba.org/en/downloads
 - **License:** Sentences CC BY 2.0 FR (official downloads page verified 2026-12-23), subset CC0; AUDIO licenses vary per contributor - excluded unless individually verified · **Commercial rights:** CC BY allows commercial use with attribution; CC0 subset unrestricted · **Output rights:** Attribution required for CC BY sentences

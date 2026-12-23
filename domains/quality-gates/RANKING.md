@@ -1,0 +1,15 @@
+# Best in quality-gates — مرتب من الأفضل للأقل
+
+1. **[language-data-audit](../../catalog/cards/language-data-audit.md)** [Agent Skill/APPROVED/88] Read-only audit of language datasets and image/translation links, hash-proven unchanged.
+2. **[reels-visual-critic](../../catalog/cards/reels-visual-critic.md)** [Agent Skill/APPROVED/84] Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
+3. **[agnix](../../catalog/cards/agnix.md)** [Tool/UNDER_REVIEW/unscored] Rust linter/LSP validating CLAUDE.md, AGENTS.md, SKILL.md, hooks and MCP configs (788 rules claimed). 529 stars 2026-12-23. Audit helper candidate.
+4. **[detekt](../../catalog/cards/detekt.md)** [Tool/UNDER_REVIEW/unscored] Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.
+5. **[espeak-ng](../../catalog/cards/espeak-ng.md)** [Tool/UNDER_REVIEW/unscored] Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.
+6. **[lighthouse](../../catalog/cards/lighthouse.md)** [Tool/UNDER_REVIEW/unscored] Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
+7. **[maestro](../../catalog/cards/maestro.md)** [Tool/UNDER_REVIEW/unscored] Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
+8. **[paparazzi](../../catalog/cards/paparazzi.md)** [Library/UNDER_REVIEW/unscored] Cash App library rendering Android screens (Views/Compose) on the JVM via layoutlib for screenshot tests, without a physical device or emulator.
+9. **[roborazzi](../../catalog/cards/roborazzi.md)** [Library/UNDER_REVIEW/unscored] Screenshot testing for Android on the JVM via Robolectric Native Graphics: capture Compose/View screens in local unit tests, no emulator or device.
+10. **[silero-vad](../../catalog/cards/silero-vad.md)** [Model/UNDER_REVIEW/unscored] Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.
+11. **[snyk-agent-scan](../../catalog/cards/snyk-agent-scan.md)** [CLI Tool/UNDER_REVIEW/unscored] Scanner for MCP servers and agent skills; analysis runs against Snyk cloud API.
+12. **[tesseract-ocr](../../catalog/cards/tesseract-ocr.md)** [Tool/UNDER_REVIEW/unscored] LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.
+13. **[whisper-cpp](../../catalog/cards/whisper-cpp.md)** [Library/UNDER_REVIEW/unscored] C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.

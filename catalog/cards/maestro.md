@@ -1,7 +1,7 @@
-# Maestro — rank #66 overall
+# Maestro — rank #68 overall
 
 - **ID:** `maestro` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** applications, android, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** applications, android, automation, quality-gates · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
 - **Official source:** https://github.com/mobile-dev-inc/Maestro
 - **License:** Apache-2.0 (GitHub repo license field + README verified 2026-12-22; 16,811 stars) · **Commercial rights:** allowed (Apache-2.0) for CLI/MCP; Maestro Studio free but closed-source; Maestro Cloud paid/trial - NOT approved, never use · **Output rights:** yours

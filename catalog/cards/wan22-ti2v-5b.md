@@ -1,4 +1,4 @@
-# Wan 2.2 TI2V 5B — rank #117 overall
+# Wan 2.2 TI2V 5B — rank #121 overall
 
 - **ID:** `wan22-ti2v-5b` · **Type:** AI Model · **Status:** DISCOVERED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video, animation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

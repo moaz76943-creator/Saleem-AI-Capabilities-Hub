@@ -1,7 +1,7 @@
-# Lucide Icons (SVG icon set) — rank #63 overall
+# Lucide Icons (SVG icon set) — rank #65 overall
 
 - **ID:** `lucide-icons` · **Type:** Dataset · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, applications, marketing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** images, design, applications, marketing, arabic-assets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
 - **Official source:** https://github.com/lucide-icons/lucide
 - **License:** ISC (LICENSE verified 2026-12-23) with a Feather-derived MIT section in same LICENSE; keep notices · **Commercial rights:** ISC/MIT allow commercial use with notice · **Output rights:** Icons usable commercially with notice kept

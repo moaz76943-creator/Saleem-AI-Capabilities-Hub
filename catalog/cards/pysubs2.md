@@ -1,7 +1,7 @@
-# pysubs2 (subtitle file editing, ASS karaoke) — rank #91 overall
+# pysubs2 (subtitle file editing, ASS karaoke) — rank #93 overall
 
 - **ID:** `pysubs2` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, subtitles · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
+- **Domains:** reels, video, subtitles, editing · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
 - **What it solves:** Python library editing ASS/SRT/WebVTT/TTML subtitles incl. karaoke tags. 472 stars 2026-12-23. Relevant to RTL karaoke captions with libass.
 - **Official source:** https://github.com/tkarabela/pysubs2
 - **License:** MIT (LICENSE.txt verified 2026-12-23) · **Commercial rights:** allowed (MIT) · **Output rights:** yours (third-party content keeps its own copyright)

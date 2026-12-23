@@ -1,7 +1,7 @@
-# Mautic (marketing automation) — rank #68 overall
+# Mautic (marketing automation) — rank #70 overall
 
 - **ID:** `mautic` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** marketing, monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted marketing automation: contacts, segments, campaigns, email. Heavyweight alternative/complement to listmonk for funnel automation.
 - **Official source:** https://github.com/mautic/mautic
 - **License:** GPL-3.0-or-later (LICENSE.txt verified 2026-12-23; 11,271 stars; updated 2026-12-23) · **Commercial rights:** GPL own use; copyleft on distribution · **Output rights:** Campaigns/contacts data are yours (with consent duties)

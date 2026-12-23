@@ -1,7 +1,7 @@
-# Repomix (repo-to-AI-file packer) — rank #95 overall
+# Repomix (repo-to-AI-file packer) — rank #97 overall
 
 - **ID:** `repomix` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** productivity, research · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** productivity, research, quota-tokens · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Packs a repository into a single AI-friendly file with token counting, gitignore awareness, secretlint checks and optional tree-sitter compression.
 - **Official source:** https://github.com/yamadashy/repomix
 - **License:** MIT (LICENSE file verified 2026-12-22; 30,072 stars; npm latest 1.19.0) · **Commercial rights:** allowed (MIT); packed code copyright separate · **Output rights:** yours (packed/converted third-party content keeps its own copyright)

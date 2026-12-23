@@ -1,7 +1,7 @@
 # Agent Handoff & Resume — rank #4 overall
 
 - **ID:** `agent-handoff-resume` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 86
-- **Domains:** shared, productivity, engineering · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** shared, productivity, engineering, backup-recovery · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** Compact resume file + validator for handoff between models/accounts/chats.
 - **Official source:** skills/shared/agent-handoff-resume
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours

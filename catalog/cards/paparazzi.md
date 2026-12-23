@@ -1,7 +1,7 @@
-# Paparazzi (Android screen rendering without device) — rank #87 overall
+# Paparazzi (Android screen rendering without device) — rank #89 overall
 
 - **ID:** `paparazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** applications, android, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** applications, android, automation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Cash App library rendering Android screens (Views/Compose) on the JVM via layoutlib for screenshot tests, without a physical device or emulator.
 - **Official source:** https://github.com/cashapp/paparazzi
 - **License:** Apache-2.0 (LICENSE.txt verified 2026-12-23; 2,657 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours

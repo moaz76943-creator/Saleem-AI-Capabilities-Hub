@@ -1,7 +1,7 @@
-# wordfreq — rank #121 overall
+# wordfreq — rank #125 overall
 
 - **ID:** `wordfreq` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** language-learning, research, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.
 - **Official source:** https://github.com/rspeer/wordfreq
 - **License:** Code Apache-2.0 (LICENSE.txt verified); data CC BY-SA 4.0 (NOTICE.md verified 2026-12-23; 1,789 stars) · **Commercial rights:** Code Apache-2.0; DATA is CC BY-SA 4.0 share-alike: shipping data inside a commercial app triggers share-alike on the data - legal review before in-app bundling; internal ranking use is fine with attribution · **Output rights:** Derived rankings carry CC BY-SA obligations if redistributed

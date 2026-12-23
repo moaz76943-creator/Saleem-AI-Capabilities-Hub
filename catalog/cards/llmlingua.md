@@ -1,7 +1,7 @@
-# LLMLingua (prompt/context compression) — rank #62 overall
+# LLMLingua (prompt/context compression) — rank #63 overall
 
 - **ID:** `llmlingua` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** productivity, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** productivity, research, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Microsoft prompt compression (LLMLingua/LLMLingua-2/LongLLMLingua): shrink long context before sending to an LLM, claims up to 20x with small loss. 7,132 stars 2026-12-23.
 - **Official source:** https://github.com/microsoft/LLMLingua
 - **License:** MIT code (LICENSE verified 2026-12-23); compressor model weights license NOT yet verified - separate gate · **Commercial rights:** MIT code; model weights (e.g. LLMLingua-2 checkpoints on HF) need separate license check before any commercial use · **Output rights:** Compressed text derived from your input

@@ -1,7 +1,7 @@
 # code2prompt (codebase to LLM prompt) — rank #41 overall
 
 - **ID:** `code2prompt` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** productivity, research · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** productivity, research, quota-tokens · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Rust CLI converting a codebase into a single LLM prompt with source tree, templating and token counting.
 - **Official source:** https://github.com/mufeedvh/code2prompt
 - **License:** MIT (LICENSE file verified 2026-12-22; 7,800 stars) · **Commercial rights:** allowed (MIT); packed code copyright separate · **Output rights:** yours (packed/converted third-party content keeps its own copyright)

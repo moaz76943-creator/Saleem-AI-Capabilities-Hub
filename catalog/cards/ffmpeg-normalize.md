@@ -1,7 +1,7 @@
 # ffmpeg-normalize (EBU R128 loudness normalization) — rank #52 overall
 
 - **ID:** `ffmpeg-normalize` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, audio · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
+- **Domains:** reels, video, audio, editing · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
 - **What it solves:** Python wrapper around ffmpeg loudnorm for batch EBU R128 normalization. 1,554 stars 2026-12-23. Relevant to -14 LUFS Reels target.
 - **Official source:** https://github.com/slhck/ffmpeg-normalize
 - **License:** MIT (LICENSE.md verified 2026-12-23) · **Commercial rights:** allowed (MIT) · **Output rights:** yours (third-party content keeps its own copyright)

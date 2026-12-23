@@ -1,7 +1,7 @@
-# Mixpost Lite (self-hosted social scheduler) — rank #78 overall
+# Mixpost Lite (self-hosted social scheduler) — rank #80 overall
 
 - **ID:** `mixpost` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** marketing, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** marketing, reels, publishing-scheduling · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted social scheduling (Laravel). Free Lite covers Facebook/X/Mastodon/Bluesky/Pixelfed per repo description; Pro/Enterprise tiers are paid and excluded - no Instagram/TikTok/YouTube in free tier assumed until verified.
 - **Official source:** https://github.com/inovector/mixpost
 - **License:** AGPL-3.0 (LICENSE.md verified 2026-12-23; 4,064 stars; updated 2026-12-23) · **Commercial rights:** AGPL-3.0 own use; network-service copyleft if offered to others; paid Pro/Enterprise excluded · **Output rights:** Posts are yours

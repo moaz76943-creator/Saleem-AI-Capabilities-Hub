@@ -1,7 +1,7 @@
 # Argos Translate — rank #32 overall
 
 - **ID:** `argos-translate` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** language-learning, research, productivity, localization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Open-source offline machine translation library (Python, OpenNMT-based); downloadable language-pair models run fully locally.
 - **Official source:** https://github.com/argosopentech/argos-translate
 - **License:** MIT code (LICENSE verified 2026-12-22; 6,750 stars, updated 2026-12-22); model packages have separate licenses - verify per pair · **Commercial rights:** code allowed (MIT); each model package license must be checked before commercial use · **Output rights:** yours (verify model terms)

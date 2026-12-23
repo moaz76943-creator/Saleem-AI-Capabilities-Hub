@@ -1,7 +1,7 @@
 # python-arabic-reshaper + python-bidi — rank #30 overall
 
 - **ID:** `arabic-reshaper-bidi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, reels, language-learning · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** images, design, reels, language-learning, arabic-assets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Reshapes Arabic letters to presentation forms + bidi ordering for renderers without Arabic shaping (e.g. Pillow without libraqm, some game/canvas engines).
 - **Official source:** https://github.com/mpcabd/python-arabic-reshaper
 - **License:** MIT (LICENSE verified 2026-12-23); python-bidi license to verify before shipping inside an app · **Commercial rights:** reshaper MIT commercial OK; bidi verify separately before in-app use · **Output rights:** Rendered text is user's

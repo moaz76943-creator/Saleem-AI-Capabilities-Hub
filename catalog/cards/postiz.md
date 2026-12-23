@@ -1,7 +1,7 @@
-# Postiz (social media scheduling) — rank #90 overall
+# Postiz (social media scheduling) — rank #92 overall
 
 - **ID:** `postiz` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** marketing, reels · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** marketing, reels, publishing-scheduling · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Self-hosted social media scheduling for many platforms, with CLI/MCP/agent features; cloud/hosted plans are paid and excluded.
 - **Official source:** https://github.com/gitroomhq/postiz-app
 - **License:** AGPL-3.0 (LICENSE file verified 2026-12-22; 44,323 stars; updated 2026-12-22) · **Commercial rights:** allowed for own use (AGPL-3.0: network-service copyleft if offered to others; hosted cloud is paid, excluded) · **Output rights:** yours
