@@ -2,7 +2,6 @@
 
 مولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف. 
 
-- **hyperframes** [Tool/UNDER_REVIEW/unscored] إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة (license: Apache-2.0; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/heygen-com/hyperframes)
 - **aiogram** [Tool/UNDER_REVIEW/unscored] بوت Telegram رسمي Python، توكن سر وأقل صلاحيات (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/aiogram/aiogram)
 - **silma-tts** [AI Model/UNDER_REVIEW/unscored] Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning (license: MIT code; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/SILMA-AI/silma-tts)
 - **wan22-ti2v-5b** [AI Model/DISCOVERED/unscored] توليد فيديو من نص أو صورة · text/image to video (license: Apache-2.0; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)

@@ -7,7 +7,7 @@
 3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: حركة DOM/SVG MIT
 4. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: حركة ويب، ترخيص مشروط غير OSI
 5. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تشغيل Lottie، خليفته dotLottie
-6. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
+6. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
 7. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas
 8. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مشغل Lottie حديث WASM
 9. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة

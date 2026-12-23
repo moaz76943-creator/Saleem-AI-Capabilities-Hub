@@ -6,7 +6,7 @@
 2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: قالب خطة لقطات بتوقيت ومراجع
 3. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: قوالب حركة HTML/CSS قابلة للنسخ والتعديل
 4. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: أصول/قوالب Lottie متحركة خفيفة
-5. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب HTML/CSS فيديو جاهزة للوكلاء، Apache-2.0
+5. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: قوالب HTML/CSS فيديو جاهزة للوكلاء، Apache-2.0
 6. **[OpenCut](../../catalog/cards/opencut.md)** (`opencut`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرر/قوالب CapCut بديل مفتوح MIT (classic للاستخدام اليوم)
 7. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قالب خطة لقطات بتوقيت ومراجع
 8. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب Remotion لقطات منتج

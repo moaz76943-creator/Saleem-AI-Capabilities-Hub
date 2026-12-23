@@ -34,3 +34,5 @@
 {"date": "2026-12-23", "id": "rapidocr", "result": "failure", "note": "Arabic garbled default model"}
 {"date":"2026-12-23","id":"film-scene-method","result":"success","note":"plan validator + grey previz 55 vs static 35"}
 {"date":"2026-12-23","id":"svgo","result":"success","note":"resolved TESTED 78 isolated -28.6%"}
+{"date": "2026-12-23", "id": "hyperframes", "result": "partial", "note": "init+lint measured 2026-12-23; render untested (no Chrome)"}
+{"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "xfade transitions A/B vs dry cut 2026-12-23; critique aHash detector"}

@@ -8,7 +8,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — أساس قياس
 2. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** [TESTED/78] — اكتشاف مواضيع بمشاهدات
-3. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** [UNDER_REVIEW/unscored] — اكتشاف يومي عالي النجوم
+3. **[HyperFrames](../../catalog/cards/hyperframes.md)** [TESTED/70] — مرشح صانعة حديثة
 
 ## كيف تختار
 

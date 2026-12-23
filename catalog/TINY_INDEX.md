@@ -36,9 +36,9 @@
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
+- hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
-- hyperframes [Tool/UNDER_REVIEW/unscored] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
 - aiogram [Tool/UNDER_REVIEW/unscored] bots -> catalog/cards/aiogram.md
 - silma-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/silma-tts.md
 - wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation,video-generation,ai-models -> catalog/cards/wan22-ti2v-5b.md

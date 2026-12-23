@@ -15,6 +15,28 @@ def probe(path):
         a,b=s["r_frame_rate"].split("/"); fps=round(int(a)/max(int(b),1),2)
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
+def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
+    """Meaning-change detector (2026-12-23): ffmpeg scene>0.35 missed a real
+    dry cut (score 0.175) and every gradual xfade (<0.05). Sample 8x8 aHash
+    every step_s; an event = Hamming distance >=threshold vs window_s ago
+    (catches gradual transitions), deduped to >=1.5s apart. Pure ffmpeg +
+    stdlib, CPU-trivial. Returns (event_times, max_distance)."""
+    r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vf",
+        f"fps={1/step_s},scale=8:8,format=gray","-f","rawvideo","-"],
+        capture_output=True)
+    frames=[r.stdout[i:i+64] for i in range(0,len(r.stdout)-63,64)]
+    hashes=[]; means=[]
+    for f in frames:
+        mean=sum(f)/64; means.append(mean)
+        hashes.append(sum((1<<i) for i,b in enumerate(f) if b>mean))
+    lag=max(1,int(window_s/step_s)); events=[]; maxd=0
+    for i in range(lag,len(hashes)):
+        # mean-hash is blind to uniform colour change; add capped mean term
+        d=bin(hashes[i]^hashes[i-lag]).count("1")+min(16,int(abs(means[i]-means[i-lag])/8))
+        maxd=max(maxd,d)
+        if d>=threshold and (not events or i*step_s-events[-1]>=1.5):
+            events.append(round(i*step_s,2))
+    return events,maxd
 def critique(path):
     m=probe(path); defects=[]
     if m["duration_s"] and m["duration_s"]<25: defects.append(("duration<25s (sample/proxy only)","extend to 30-40s for production"))
@@ -30,7 +52,9 @@ def critique(path):
     r=run(["ffmpeg","-i",path,"-vf","select='gt(scene,0.35)',showinfo","-f","null","-"])
     times=[float(x) for x in re.findall(r"pts_time:([\d.]+)",r.stderr)]
     m["scene_changes_s"]=times
-    if m["duration_s"]>=6 and len(times)<max(1,int(m["duration_s"]//4)):
+    sem,maxd=ahash_semantic_changes(path)
+    m["semantic_changes_s"]=sem; m["ahash_max_distance_2s"]=maxd
+    if m["duration_s"]>=6 and len(sem)<max(1,int(m["duration_s"]//4)):
         defects.append(("too few semantic scene changes","new layer/transform every 2-2.5s tied to spoken word"))
     r=run(["ffmpeg","-i",path,"-af","loudnorm=print_format=json","-f","null","-"])
     mm=re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"',r.stderr)

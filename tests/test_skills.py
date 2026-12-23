@@ -120,3 +120,16 @@ class GithubStarsTopics(unittest.TestCase):
         for d in {d for c in caps for d in c["domains"]}:
             self.assertIn(d,gs.TOPICS,d)
         self.assertNotIn("hooks",gs.TOPICS["hooks"])
+class AHashSemantic(unittest.TestCase):
+    def test_cut_detected_single_scene_quiet(self):
+        # 2026-12-23: scene>0.35 missed a real cut (0.175) and gradual xfade
+        if subprocess.run(["ffmpeg","-version"],capture_output=True).returncode: self.skipTest("no ffmpeg")
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        with tempfile.TemporaryDirectory() as d:
+            cut=os.path.join(d,"cut.mp4"); one=os.path.join(d,"one.mp4")
+            subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i","color=0x1a5276:s=160x284:d=2:r=10",
+              "-f","lavfi","-i","color=0xf39c12:s=160x284:d=2:r=10","-filter_complex",
+              "[0][1]xfade=transition=fade:duration=0.5:offset=1.5","-y",cut],check=True)
+            subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i","color=0x1a5276:s=160x284:d=4:r=10","-y",one],check=True)
+            ev,_=rc.ahash_semantic_changes(cut); self.assertTrue(ev,ev)
+            ev1,_=rc.ahash_semantic_changes(one); self.assertEqual(ev1,[])

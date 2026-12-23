@@ -13810,7 +13810,7 @@
    "cpu_only_supported": true
   },
   {
-   "version": "UNKNOWN",
+   "version": "0.10.64 (npm, pinned in test)",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-23",
    "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
@@ -13826,14 +13826,16 @@
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
    "installation_method": "npx hyperframes init (isolated, pin version)",
-   "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "usage_examples": "npm install hyperframes@0.10.64 (isolated, pin) && npx hyperframes init demo -e blank --non-interactive && npx hyperframes lint demo (مجرّب 2026-12-23)",
+   "test_results": "TESTED 2026-12-23 isolated /tmp (deleted after): npm install hyperframes@0.10.64 --ignore-scripts 80s, node_modules 124MB; init blank --non-interactive 6.7s; lint 0 errors/0 warnings. Render NOT tested: no Chrome here and puppeteer-core needs one (download not attempted). Score capped 70 until a real render + Arabic RTL composition is measured; ffmpeg xfade stays primary for transitions.",
+   "quality_score": 70,
+   "evidence_level": "TESTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "يحتاج Node >=22.19 وChrome headless للرندر (غير مختبر عندنا، لا Chrome في البيئة)",
+    "تثبيت ثقيل نسبياً: 124MB و80ث مقابل ffmpeg المدمج",
+    "قوالب/خدمات HeyGen المدفوعة خارج الاستخدام؛ الأساسي Apache-2.0 فقط",
+    "دعم RTL العربي في التراكيب غير مقاس"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13849,7 +13851,7 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "ready-templates",
     "reels",
@@ -16595,7 +16597,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 82,
+  "under_review_cap": 81,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -16708,6 +16710,16 @@
      "whisperx DEPRECATED heavy duplicate of faster-whisper/whisper-cpp"
     ],
     "added": "Higgsfield 6 documented (3 EXPERIMENTAL method, 3 REJECTED paid) + film-scene-method TESTED 80 ours + video-shotcraft UNDER_REVIEW + claude-video/apify REJECTED"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 83,
+    "to": 81,
+    "resolved": [
+     "hyperframes TESTED 70 (init+lint measured, render gate open)",
+     "parallel cycle same hour resolved svgo/whisperx (cap 83->82 before this)"
+    ],
+    "added": "none - transitions search returned only pyvideotrans (GPL dubbing, off-domain); critique aHash fix instead"
    }
   ]
  },

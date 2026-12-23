@@ -39,9 +39,9 @@
 35. **[librosa (audio analysis)](cards/librosa.md)** (`librosa`) [TESTED/74] ترخيص: ISC — Audio/speech analysis: onsets, tempo, RMS, spectrogram, pitch; speech rhythm of successful reels.
 36. **[faster-whisper (CTranslate2 Whisper ASR)](cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.
 37. **[Ola](cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — Tiny value-smoothing/animation helper.
-38. **[Orkas VideoStudio](cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-39. **[Sculta](cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-40. **[HyperFrames](cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
+38. **[HyperFrames](cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
+39. **[Orkas VideoStudio](cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+40. **[Sculta](cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
 41. **[aiogram](cards/aiogram.md)** (`aiogram`) [UNDER_REVIEW/unscored] ترخيص: MIT — بوت Telegram رسمي Python، توكن سر وأقل صلاحيات
 42. **[SILMA TTS v1](cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning
 43. **[Wan 2.2 TI2V 5B](cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — توليد فيديو من نص أو صورة · text/image to video
