@@ -66,5 +66,5 @@
 - languagetool [UNDER_REVIEW]
 - tatoeba-corpus [UNDER_REVIEW]
 - miniflux [UNDER_REVIEW]
-- sqlite-utils [UNDER_REVIEW]
+- sqlite-utils [TESTED]
 - taskwarrior [UNDER_REVIEW]

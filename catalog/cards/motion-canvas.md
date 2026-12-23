@@ -1,4 +1,4 @@
-# Motion Canvas — rank #115 overall
+# Motion Canvas — rank #120 overall
 
 - **ID:** `motion-canvas` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

@@ -1,0 +1,17 @@
+# قسم top-discovery (`top-discovery`)
+
+قسم من أقسام المكتبة.
+
+مولّد آلياً من `registry/capabilities.json` — لا تحرره يدوياً.
+
+## أفضل 3
+
+1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — أساس قياس
+2. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** [TESTED/78] — اكتشاف مواضيع بمشاهدات
+3. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** [UNDER_REVIEW/unscored] — اكتشاف يومي عالي النجوم
+
+## كيف تختار
+
+ابدأ بالمختبر بدرجة. المعتمد/المختبر بدرجة أولاً؛ unscored مرشح غير مختبر ليس توصية. تحقق الترخيص بطبقاته (كود/أوزان/بيانات/صوت/خط/خدمة) قبل أي استخدام تجاري أو داخل تطبيق.
+
+الترتيب الكامل من الأفضل للأقل مع وظيفة كل أداة: [RANKING.md](RANKING.md)

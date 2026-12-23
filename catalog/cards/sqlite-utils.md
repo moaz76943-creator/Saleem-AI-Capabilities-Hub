@@ -1,7 +1,7 @@
-# sqlite-utils (SQLite CLI/Python) — rank #110 overall
+# sqlite-utils (SQLite CLI/Python) — rank #17 overall
 
-- **ID:** `sqlite-utils` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** productivity, research, language-learning · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
+- **ID:** `sqlite-utils` · **Type:** Tool · **Status:** TESTED · **Score:** 82
+- **Domains:** productivity, research, language-learning, audience-analytics, simulation · **Evidence:** TESTED · **Last verified:** 2026-12-23
 - **What it solves:** CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.
 - **Official source:** https://github.com/simonw/sqlite-utils
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23) · **Commercial rights:** Apache-2.0, commercial use allowed · **Output rights:** Your databases/data are yours
@@ -14,7 +14,7 @@
 - **Known limitations:** single-writer SQLite limits; plugins need audit
 - **Alternatives:** primary=python sqlite3 stdlib (current) · secondary=Datasette (not registered) · offline=sqlite3 CLI
 - **Fallback:** Stdlib sqlite3 scripts. · **Rollback:** Remove venv; .db files standard SQLite.
-- **Test results:** TESTED 2026-12-23 isolated venv (deleted after): sqlite-utils 3.39 inserted 2-row German/Arabic JSON into SQLite, query count=2 correct. Narrow scope, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
-- **Last activity:** UNKNOWN · **Example:** vocabulary/dataset tables, outreach dedupe checks, log analysis with SQL
+- **Test results:** TESTED 2026-12-23: retention CSV 62 rows imported+queried (2s/10s/30s + biggest drop -17.5pt at 2s) in 5.5s. Retention analysis on platform exports. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** sqlite-utils insert retention.db retention retention.csv --csv
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -7,7 +7,7 @@
 3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: انتقالات خفيفة بلا موسيقى
 4. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: انتقالات حركة مبرمجة بين المشاهد
 5. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: انتقالات Lottie جاهزة
-6. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
+6. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
 7. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: بلوكات انتقالات shader ضمن كتالوج القوالب
 8. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر
 9. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: دمج مقاطع بانتقالات برمجية بسيطة

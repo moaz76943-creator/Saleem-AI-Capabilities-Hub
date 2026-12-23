@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Parallel simulation lab: same mini-sample, many variants, measured.
+Continuous learning within resource caps: bounded workers (default 2),
+priority queue, per-trial time/RAM, results accumulate in
+benchmarks/simulation/results.jsonl; each round mutates the best variant.
+Stop: best stable 2 rounds or --rounds/--budget-s safety cap.
+Misuse vs bad tool: a failed trial retries once with corrected settings
+before any verdict. No audience/virality claim - proxy metrics only.
+Usage: python3 scripts/simulate.py --rounds 2 --workers 2"""
+import argparse, concurrent.futures, itertools, json, os, resource, subprocess, sys, time
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT=os.path.join(ROOT,"benchmarks","simulation"); os.makedirs(OUT,exist_ok=True)
+sys.path.insert(0,os.path.join(ROOT,"scripts"))
+from reels_critique import critique
+FONT="/usr/share/fonts/truetype/noto/NotoKufiArabic-Black.ttf"
+def render(variant,path):
+    """6s 540x960 proxy: oil layer over water, hook text, optional motion/cuts/silence."""
+    t0=time.time()
+    move = "drawbox=x='60+40*sin(t*2)':y=300:w=420:h=180:color=0xF2B705@0.95:t=fill" if variant["motion"] else \
+           "drawbox=x=60:y=300:w=420:h=180:color=0xF2B705@0.95:t=fill"
+    cuts = ",hue=h='if(gt(t,2),40,0)':s=1" if variant["scene_change"] else ""
+    hook = f"drawtext=fontfile={FONT}:text='لماذا يطفو الزيت؟':fontsize=54:fontcolor=white:x=(w-text_w)/2:y=120:enable='gte(t,{variant['hook_delay_s']})'"
+    vf=f"drawbox=x=0:y=480:w=540:h=480:color=0x1D6FB8:t=fill,{move},{hook}{cuts},format=yuv420p"
+    audio="anullsrc=r=44100:cl=mono" if variant["silence_s"]>=6 else "sine=frequency=220:duration=6"
+    af=f"atrim=0:6,adelay={int(variant['silence_s']*1000)}:all=1,apad=whole_dur=6,volume=-18dB"
+    cmd=["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x0B2A4A:s=540x960:r=30:d=6",
+         "-f","lavfi","-i",audio,"-vf",vf,"-af",af,"-t","6","-c:v","libx264","-preset","veryfast","-c:a","aac",path]
+    r=subprocess.run(cmd,capture_output=True,text=True)
+    if r.returncode!=0: raise RuntimeError(r.stderr[-300:])
+    c=critique(path)
+    return {"variant":variant,"render_s":round(time.time()-t0,2),
+            "peak_ram_mb":round(resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss/1024),
+            "critique":c,"score":c["score_proxy"]-variant["hook_delay_s"]*5}
+def trial(variant):
+    path=os.path.join(OUT,f"proxy-{variant['id']}.mp4")
+    try: return render(variant,path)
+    except Exception as e:  # misuse check: retry once with corrected settings
+        fixed=dict(variant,hook_delay_s=0,silence_s=0)
+        try:
+            r=render(fixed,path); r["retry_after_failure"]=str(e)[:200]; return r
+        except Exception as e2:
+            return {"variant":variant,"error":str(e2)[:300],"score":-1}
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument("--rounds",type=int,default=2)
+    ap.add_argument("--workers",type=int,default=2); ap.add_argument("--budget-s",type=float,default=600)
+    a=ap.parse_args(); start=time.time(); best=None; stable=0
+    grid=[{"motion":m,"scene_change":s,"hook_delay_s":h,"silence_s":sil}
+          for m,s,h,sil in itertools.product([True,False],[True,False],[0,1.5],[0,1.0])]
+    for rnd in range(1,a.rounds+1):
+        if time.time()-start>a.budget_s: print("budget cap reached"); break
+        variants=[dict(v,id=f"r{rnd}-{i}") for i,v in enumerate(grid)]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(a.workers,4))) as ex:
+            results=list(ex.map(trial,variants))  # parallel, bounded
+        results.sort(key=lambda r:-r["score"])
+        with open(os.path.join(OUT,"results.jsonl"),"a",encoding="utf-8") as f:
+            for r in results: f.write(json.dumps({"round":rnd,**r},ensure_ascii=False)+"\n")
+        top=results[0]
+        print(f"round {rnd}: {len(results)} trials parallel workers={a.workers} "
+              f"best={top['variant']} score={top['score']} render_s={top.get('render_s')}")
+        if best and top["variant"]["motion"]==best["motion"] and top["score"]<=best_score: stable+=1
+        else: stable=0
+        best, best_score = top["variant"], top["score"]
+        if stable>=2: print("best stable 2 rounds - stop"); break
+        # learn: mutate around best for next round
+        grid=[best]+[dict(best,**{k:v}) for k,v in
+              [("hook_delay_s",0),("silence_s",0),("motion",True),("scene_change",True)]]
+        grid=[dict(v) for v in {json.dumps(v,sort_keys=True):v for v in grid}.values()]
+    print(f"total_s={round(time.time()-start,1)} results={OUT}/results.jsonl")
+if __name__=="__main__": main()

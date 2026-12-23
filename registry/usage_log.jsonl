@@ -21,3 +21,9 @@
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "golden tests editing+reverse-engineering PASS"}
 {"date": "2026-12-23", "id": "yt-dlp", "result": "success", "note": "metadata/captions research cycles (documented)"}
 {"date": "2026-12-23", "id": "imagehash", "result": "success", "note": "isolated synthetic pHash A/B vs SSIM 2026-12-23 hooks cycle"}
+{"date": "2026-12-23", "id": "yt-dlp", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date": "2026-12-23", "id": "auto-editor", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date": "2026-12-23", "id": "gl-transitions", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date": "2026-12-23", "id": "sqlite-utils", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date": "2026-12-23", "id": "markitdown", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}

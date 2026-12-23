@@ -4,7 +4,7 @@
 
 1. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: عربي فصحى+إنجليزي، تشكيل كامل واستنساخ <8ث؛ كود MIT وأوزان Apache تجارية صريحة. مرشح صوت Saleem الأول محلياً.
 2. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: عربي: فصحى+لهجات متخصصة Apache؛ Unified/SAU/UAE غير تجارية مستبعدة. استنساخ بمرجع مأذون فقط.
-3. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: AudarAI Open License v1.0 — وظيفته هنا: عربي أولاً GGUF خفيف CPU؛ ترخيص تجاري مدعى يحتاج قراءة كاملة قبل اعتماد.
+3. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — وظيفته هنا: عربي أولاً GGUF خفيف CPU؛ ترخيص تجاري مدعى يحتاج قراءة كاملة قبل اعتماد.
 4. **[Qwen3-TTS](../../catalog/cards/qwen3-tts.md)** (`qwen3-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: 10 لغات واستنساخ 3ث؛ Apache كود+أوزان. تحقق دعم العربية/الألمانية فعلياً قبل اعتماد.
 5. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** (`kokoro-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إنجليزي+7 لغات (لا عربي/ألماني)؛ Apache كامل وخفيف CPU. للإنجليزي فقط.
 6. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** (`sherpa-onnx`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.

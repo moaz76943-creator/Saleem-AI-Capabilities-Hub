@@ -1,7 +1,7 @@
-# PySceneDetect (scene cut detection) — rank #21 overall
+# PySceneDetect (scene cut detection) — rank #24 overall
 
 - **ID:** `pyscenedetect` · **Type:** Library · **Status:** TESTED · **Score:** 80
-- **Domains:** reels, video, engineering, editing, video-reverse-engineering, hooks · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, engineering, editing, video-reverse-engineering, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
 - **Official source:** https://github.com/Breakthrough/PySceneDetect
 - **License:** BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars) · **Commercial rights:** allowed (BSD-3-Clause) · **Output rights:** yours (analyzed video keeps its own rights)

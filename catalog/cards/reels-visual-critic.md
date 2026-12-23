@@ -1,7 +1,7 @@
-# Reels Visual Critic — rank #10 overall
+# Reels Visual Critic — rank #11 overall
 
 - **ID:** `reels-visual-critic` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 84
-- **Domains:** reels, video, shared, quality-gates, video-reverse-engineering, hooks · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, shared, quality-gates, video-reverse-engineering, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
 - **Official source:** skills/reels/reels-visual-critic
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours

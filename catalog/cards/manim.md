@@ -1,7 +1,7 @@
 # Manim Community — rank #6 overall
 
 - **ID:** `manim` · **Type:** Programming Library · **Status:** TESTED · **Score:** 85
-- **Domains:** animation, video, reels, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** animation, video, reels, ready-templates, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Programmatic mathematical/explainer animation in Python.
 - **Official source:** https://www.manim.community
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

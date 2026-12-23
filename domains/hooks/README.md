@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — استخراج إطارات أول ثانيتين وcontact sheet للفحص
-2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — فحص أول ثانيتين: جمود/حركة الهوك قبل النشر
-3. **[Motion](../../catalog/cards/motion.md)** [TESTED/83] — حركة دخول ناعمة لعنصر الهوك
+2. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** [TESTED/84] — قص سكتة البداية حتى يبدأ الهوك فوراً
+3. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — فحص أول ثانيتين: جمود/حركة الهوك قبل النشر
 
 ## كيف تختار
 

@@ -9,7 +9,7 @@ Usage: python3 scripts/github_stars.py --domain image-generation [--min-stars 10
        python3 scripts/github_stars.py --domain editing --sample-file sample.json  (offline parse test)"""
 import argparse,datetime,json,urllib.parse,urllib.request
 TOPICS={"image-generation":["text-to-image","image-generation","stable-diffusion"],
-"video-generation":["text-to-video","video-generation"],
+"video-generation":["text-to-video","video-generation"],"simulation":["simulation","benchmarking"],"reels-critique-repair":["video-analysis","scene-detection"],"viral-reels-makers":["short-video","video-generation"],"top-discovery":["awesome-list","discovery"],
 "editing":["video-editor","video-editing"],"video-reverse-engineering":["video-analysis","scene-detection"],
 "quality-gates":["testing","linting"],"publishing-scheduling":["social-media-scheduler"],
 "audience-analytics":["web-analytics"],"arabic-assets":["arabic-font","arabic"],

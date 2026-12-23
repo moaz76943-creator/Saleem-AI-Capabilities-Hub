@@ -1,7 +1,7 @@
-# whisper.cpp (local Whisper ASR, C/C++) — rank #37 overall
+# whisper.cpp (local Whisper ASR, C/C++) — rank #42 overall
 
 - **ID:** `whisper-cpp` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, language, quality-gates, video-reverse-engineering, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, reels, language, quality-gates, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.
 - **Official source:** https://github.com/ggml-org/whisper.cpp
 - **License:** MIT code (LICENSE verified 2026-12-23; 56,376 stars); ggml Whisper model weights keep upstream Whisper MIT terms - verify exact model file before commercial use · **Commercial rights:** allowed (MIT code); verify pinned model file license/hash · **Output rights:** yours (transcribed audio keeps its own rights)

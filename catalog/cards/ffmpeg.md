@@ -1,7 +1,7 @@
 # FFmpeg — rank #1 overall
 
 - **ID:** `ffmpeg` · **Type:** Tool · **Status:** TESTED · **Score:** 90
-- **Domains:** reels, video, animation, editing, video-reverse-engineering, hooks, transitions, sfx-clean · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, animation, editing, video-reverse-engineering, hooks, transitions, sfx-clean, simulation, reels-critique-repair, viral-reels-makers, top-discovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Video/audio editing engine: cut, merge, filters, loudnorm, captions burn-in, frame/scene analysis, rendering. Core of Reels production and reverse-engineering.
 - **Official source:** https://ffmpeg.org
 - **License:** LGPL-2.1+ / GPL depending on build configuration - verify your build · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

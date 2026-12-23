@@ -1,0 +1,16 @@
+# Best in viral-reels-makers — مرتب من الأفضل للأقل
+
+معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
+
+1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: خط إنتاج حتمي سريع
+2. **[Manim Community](../../catalog/cards/manim.md)** (`manim`) [TESTED/85] ترخيص: MIT — وظيفته هنا: مشاهد علمية متحركة
+3. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: حركة ويب دقيقة
+4. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات جاهزة
+5. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: HTML/GSAP إلى MP4 للوكلاء
+6. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي
+7. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: إنتاج فيديو بوكلاء AI
+8. **[OpenCut](../../catalog/cards/opencut.md)** (`opencut`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرر مفتوح بديل CapCut
+9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
+10. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: توليد صور GPU
+11. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache GPU
+12. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: قوالب React؛ ترخيص شركة فوق 3 — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline

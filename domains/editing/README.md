@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.
-2. **[libass](../../catalog/cards/libass.md)** [TESTED/80] — حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.
-3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** [TESTED/80] — كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.
+2. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** [TESTED/84] — قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية.
+3. **[libass](../../catalog/cards/libass.md)** [TESTED/80] — حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.
 
 ## كيف تختار
 

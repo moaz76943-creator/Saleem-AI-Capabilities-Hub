@@ -1,4 +1,4 @@
-# Inkscape — rank #16 overall
+# Inkscape — rank #18 overall
 
 - **ID:** `inkscape` · **Type:** Tool · **Status:** TESTED · **Score:** 81
 - **Domains:** reels, video, animation, images, design · **Evidence:** TESTED · **Last verified:** 2026-12-22

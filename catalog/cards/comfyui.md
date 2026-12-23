@@ -1,7 +1,7 @@
-# ComfyUI — rank #30 overall
+# ComfyUI — rank #34 overall
 
 - **ID:** `comfyui` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** image-generation, reels, ai-models, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Node-based runner for open image/video models; partner/paid nodes excluded
 - **Official source:** https://github.com/comfyanonymous/ComfyUI
 - **License:** GPL-3.0 code · **Commercial rights:** per license_layers; verify before shipping · **Output rights:** per weights license; verify

@@ -1,7 +1,7 @@
-# Wan 2.1 — rank #36 overall
+# Wan 2.1 — rank #41 overall
 
 - **ID:** `wan21` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** video-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** video-generation, reels, ai-models, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Text/image-to-video, 1.3B variant ~8GB VRAM
 - **Official source:** https://github.com/Wan-Video/Wan2.1
 - **License:** Apache-2.0 · **Commercial rights:** per license_layers; verify before shipping · **Output rights:** per weights license; verify

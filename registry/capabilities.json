@@ -55,7 +55,9 @@
     "shared",
     "quality-gates",
     "video-reverse-engineering",
-    "hooks"
+    "hooks",
+    "simulation",
+    "reels-critique-repair"
    ],
    "id": "reels-visual-critic",
    "name": "Reels Visual Critic",
@@ -85,12 +87,16 @@
    "domain_priority": {
     "video-reverse-engineering": 95,
     "quality-gates": 95,
-    "hooks": 95
+    "hooks": 95,
+    "simulation": 92,
+    "reels-critique-repair": 98
    },
    "domain_notes": {
     "video-reverse-engineering": "نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.",
     "quality-gates": "بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع.",
-    "hooks": "فحص أول ثانيتين: جمود/حركة الهوك قبل النشر"
+    "hooks": "فحص أول ثانيتين: جمود/حركة الهوك قبل النشر",
+    "simulation": "نقد بصري قبل/بعد",
+    "reels-critique-repair": "نقد بصري وإصلاح"
    },
    "license_layers": {
     "code": "MIT",
@@ -333,7 +339,11 @@
     "video-reverse-engineering",
     "hooks",
     "transitions",
-    "sfx-clean"
+    "sfx-clean",
+    "simulation",
+    "reels-critique-repair",
+    "viral-reels-makers",
+    "top-discovery"
    ],
    "id": "ffmpeg",
    "name": "FFmpeg",
@@ -363,14 +373,22 @@
     "video-reverse-engineering": 100,
     "hooks": 88,
     "transitions": 92,
-    "sfx-clean": 80
+    "sfx-clean": 80,
+    "simulation": 95,
+    "reels-critique-repair": 95,
+    "viral-reels-makers": 96,
+    "top-discovery": 85
    },
    "domain_notes": {
     "editing": "محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.",
     "video-reverse-engineering": "استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.",
     "hooks": "استخراج إطارات أول ثانيتين وcontact sheet للفحص",
     "transitions": "xfade انتقالات مدمجة بلا مكتبة إضافية",
-    "sfx-clean": "مزج/تطبيع المؤثرات مع الصوت -14 LUFS"
+    "sfx-clean": "مزج/تطبيع المؤثرات مع الصوت -14 LUFS",
+    "simulation": "رندر بروكسي ومقارنة متغيرات",
+    "reels-critique-repair": "تجميد/صمت/علو صوت مقاس",
+    "viral-reels-makers": "خط إنتاج حتمي سريع",
+    "top-discovery": "أساس قياس"
    },
    "license_layers": {
     "code": "LGPL-2.1+ / GPL depending on build configuration - verify your build",
@@ -418,7 +436,8 @@
     "animation",
     "video",
     "reels",
-    "ready-templates"
+    "ready-templates",
+    "viral-reels-makers"
    ],
    "id": "manim",
    "name": "Manim Community",
@@ -452,10 +471,12 @@
    },
    "last_activity": "UNKNOWN",
    "domain_priority": {
-    "ready-templates": 85
+    "ready-templates": 85,
+    "viral-reels-makers": 85
    },
    "domain_notes": {
-    "ready-templates": "قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام"
+    "ready-templates": "قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام",
+    "viral-reels-makers": "مشاهد علمية متحركة"
    }
   },
   {
@@ -1248,7 +1269,7 @@
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
-   "test_results": "Hugging Face returned 429 on 2026-12-22; license/size unverified, download not attempted. Retry in later hourly cycle.",
+   "test_results": "DOCUMENTED 2026-12-23 from local repo: code Apache-2.0, Flash weights Open License commercial permitted claimed, 6 synthetic voices free to use. Generation not run in this cycle; no score, listening gate remains.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
    "security_status": "UNDER_REVIEW",
@@ -1280,7 +1301,7 @@
    "description": "Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.",
    "official_url": "https://huggingface.co/audarai/Audar-TTS-V1-Flash",
    "source_repository": "https://huggingface.co/audarai/Audar-TTS-V1-Flash",
-   "license": "AudarAI Open License v1.0 (claimed commercial use allowed - verify)",
+   "license": "Apache-2.0 code; AudarAI Open License v1.0 weights (commercial permitted per repo README verified locally 2026-12-23; full license text + Enterprise/MaaS clause review before in-app shipping)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -1675,7 +1696,8 @@
     "animation",
     "reels",
     "video",
-    "ready-templates"
+    "ready-templates",
+    "viral-reels-makers"
    ],
    "id": "remotion",
    "name": "Remotion (Skills)",
@@ -1718,10 +1740,12 @@
    },
    "last_activity": "UNKNOWN",
    "domain_priority": {
-    "ready-templates": 40
+    "ready-templates": 40,
+    "viral-reels-makers": 40
    },
    "domain_notes": {
-    "ready-templates": "قوالب React لكن ترخيص شركة مدفوع فوق 3 أشخاص"
+    "ready-templates": "قوالب React لكن ترخيص شركة مدفوع فوق 3 أشخاص",
+    "viral-reels-makers": "قوالب React؛ ترخيص شركة فوق 3"
    }
   },
   {
@@ -4504,7 +4528,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "output_rights": "yours (packed/converted third-party content keeps its own copyright)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -4536,11 +4560,11 @@
     "python3"
    ],
    "installation_method": "UNKNOWN - audit extras/deps first, pin version+hash, isolated venv, core install only (no llm extras)",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not tested this cycle. Next: isolated core install, convert synthetic DOCX/PDF/HTML with Arabic text, check RTL/table fidelity vs current document tools.",
-   "quality_score": null,
-   "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "markitdown file.md",
+   "test_results": "TESTED 2026-12-23: Arabic Markdown/table round-trip preserved exactly in 10.5s core install. PDF/DOCX Arabic fidelity still unmeasured.",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "conversion fidelity varies; Arabic RTL unmeasured",
@@ -4561,11 +4585,11 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
    },
    "license_layers": {
     "code": "MIT (LICENSE file verified 2026-12-22; 203,676 stars)",
@@ -4996,7 +5020,9 @@
     "engineering",
     "editing",
     "video-reverse-engineering",
-    "hooks"
+    "hooks",
+    "simulation",
+    "reels-critique-repair"
    ],
    "description": "Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.",
    "official_url": "https://github.com/Breakthrough/PySceneDetect",
@@ -5047,12 +5073,16 @@
    "domain_priority": {
     "editing": 90,
     "video-reverse-engineering": 90,
-    "hooks": 90
+    "hooks": 90,
+    "simulation": 88,
+    "reels-critique-repair": 92
    },
    "domain_notes": {
     "editing": "كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.",
     "video-reverse-engineering": "تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.",
-    "hooks": "كشف أول قطع وتوقيت تغير المشهد بالهوك"
+    "hooks": "كشف أول قطع وتوقيت تغير المشهد بالهوك",
+    "simulation": "كشف مشاهد في عينة",
+    "reels-critique-repair": "تغير مشهد معنوي"
    },
    "license_layers": {
     "code": "BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars)",
@@ -5089,7 +5119,8 @@
     "design",
     "hooks",
     "ready-templates",
-    "transitions"
+    "transitions",
+    "viral-reels-makers"
    ],
    "description": "JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.",
    "official_url": "https://github.com/greensock/GSAP",
@@ -5146,12 +5177,14 @@
    "domain_priority": {
     "hooks": 75,
     "ready-templates": 80,
-    "transitions": 82
+    "transitions": 82,
+    "viral-reels-makers": 82
    },
    "domain_notes": {
     "hooks": "أنيميشن دخول عنصر الهوك بحركة مقصودة",
     "ready-templates": "قوالب حركة HTML/CSS قابلة للنسخ والتعديل",
-    "transitions": "انتقالات حركة مبرمجة بين المشاهد"
+    "transitions": "انتقالات حركة مبرمجة بين المشاهد",
+    "viral-reels-makers": "حركة ويب دقيقة"
    }
   },
   {
@@ -5884,7 +5917,8 @@
     "language",
     "quality-gates",
     "video-reverse-engineering",
-    "ai-models"
+    "ai-models",
+    "reels-critique-repair"
    ],
    "description": "C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.",
    "official_url": "https://github.com/ggml-org/whisper.cpp",
@@ -5932,12 +5966,14 @@
    "domain_priority": {
     "video-reverse-engineering": 88,
     "quality-gates": 94,
-    "ai-models": 88
+    "ai-models": 88,
+    "reels-critique-repair": 87
    },
    "domain_notes": {
     "video-reverse-engineering": "تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.",
     "quality-gates": "بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.",
-    "ai-models": "ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM"
+    "ai-models": "ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM",
+    "reels-critique-repair": "فحص نطق محلي"
    },
    "license_layers": {
     "code": "MIT code (LICENSE verified 2026-12-23; 56,376 stars); ggml Whisper model weights keep upstream Whisper MIT terms - verify exact model file before commercial use",
@@ -7899,10 +7935,10 @@
     "ffmpeg (optional, merging)"
    ],
    "installation_method": "pinned release binary or pip install yt-dlp==<version> in isolated env; update deliberately (extractors break as sites change)",
-   "usage_examples": "yt-dlp --dump-json --skip-download <url>; yt-dlp --write-auto-subs --sub-lang ar,en --skip-download <url>",
-   "test_results": "IN USE + light test 2026-12-23: local 2026.12.12 binary verified (--version, extractor list); already the base of the YouTube tools-research pipeline (metadata/captions excerpts). No score yet (no A/B vs alternative).",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "usage_examples": "yt-dlp --flat-playlist --dump-json \"ytsearch8:<topic>\"",
+   "test_results": "TESTED 2026-12-23: ytsearch8 Arabic topic metadata 8/8 with view_count+duration in 20.1s; top-view result off-topic = relevance filter mandatory. Metadata research only.",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "extractor breakage as sites change; needs regular updates",
@@ -7925,12 +7961,14 @@
    ],
    "maintenance_status": "very active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "research",
     "video-reverse-engineering",
     "video",
-    "hooks"
+    "hooks",
+    "simulation",
+    "top-discovery"
    ],
    "id": "yt-dlp",
    "name": "yt-dlp (video/audio metadata + captions downloader)",
@@ -7945,14 +7983,24 @@
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
-   "usage_stats": "",
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
    "domain_priority": {
     "video-reverse-engineering": 95,
-    "hooks": 80
+    "hooks": 80,
+    "simulation": 78,
+    "top-discovery": 90
    },
    "domain_notes": {
     "video-reverse-engineering": "جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى.",
-    "hooks": "بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط"
+    "hooks": "بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط",
+    "simulation": "بيانات موضوع حقيقية للعينة",
+    "top-discovery": "اكتشاف مواضيع بمشاهدات"
    },
    "license_layers": {
     "code": "Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23)",
@@ -8498,10 +8546,10 @@
     "sqlite3"
    ],
    "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
-   "usage_examples": "vocabulary/dataset tables, outreach dedupe checks, log analysis with SQL",
-   "test_results": "TESTED 2026-12-23 isolated venv (deleted after): sqlite-utils 3.39 inserted 2-row German/Arabic JSON into SQLite, query count=2 correct. Narrow scope, no score.",
-   "quality_score": null,
-   "evidence_level": "TESTED_NARROW",
+   "usage_examples": "sqlite-utils insert retention.db retention retention.csv --csv",
+   "test_results": "TESTED 2026-12-23: retention CSV 62 rows imported+queried (2s/10s/30s + biggest drop -17.5pt at 2s) in 5.5s. Retention analysis on platform exports.",
+   "quality_score": 82,
+   "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "single-writer SQLite limits",
@@ -8522,11 +8570,13 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "productivity",
     "research",
-    "language-learning"
+    "language-learning",
+    "audience-analytics",
+    "simulation"
    ],
    "id": "sqlite-utils",
    "name": "sqlite-utils (SQLite CLI/Python)",
@@ -8541,7 +8591,13 @@
    "compatibility_evidence": {
     "Linux": "VERIFIED"
    },
-   "usage_stats": "",
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
    "license_layers": {
     "code": "Apache-2.0 (LICENSE verified 2026-12-23)",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
@@ -8550,7 +8606,15 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "UNKNOWN"
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "audience-analytics": 88,
+    "simulation": 80
+   },
+   "domain_notes": {
+    "audience-analytics": "تحليل احتفاظ: استيراد تصدير المنصة وحساب نقطة الخروج بـSQL",
+    "simulation": "بيانات عينة واستعلام"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -9027,7 +9091,9 @@
     "video",
     "animation",
     "editing",
-    "hooks"
+    "hooks",
+    "simulation",
+    "reels-critique-repair"
    ],
    "description": "Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.",
    "official_url": "https://github.com/WyattBlue/auto-editor",
@@ -9040,11 +9106,11 @@
     "ffmpeg"
    ],
    "installation_method": "UNKNOWN - pinned release binary with checksum, isolated; never curl-pipe-shell",
-   "usage_examples": "auto-cut long silences from voiceover before caption sync, keeping margin",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: pinned binary on synthetic voice+silence clip vs ffmpeg silenceremove, measure cut accuracy and Arabic sentence integrity.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "auto-editor voice.wav --margin 0.1s --output cut.wav",
+   "test_results": "TESTED 2026-12-23: v31.13.0 synthetic 4.5s (1.5s silence+tone+1s pad) -> 2.2s exact (tone+0.2 margin) in 0.19s. Arabic sentence joins still ear-check.",
+   "quality_score": 84,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "aggressive cuts can clip sentence starts/ends - margin tuning mandatory",
@@ -9064,19 +9130,23 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
    },
    "domain_priority": {
     "editing": 95,
-    "hooks": 70
+    "hooks": 70,
+    "simulation": 85,
+    "reels-critique-repair": 86
    },
    "domain_notes": {
     "editing": "قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية.",
-    "hooks": "قص سكتة البداية حتى يبدأ الهوك فوراً"
+    "hooks": "قص سكتة البداية حتى يبدأ الهوك فوراً",
+    "simulation": "قص صمت قابل للقياس",
+    "reels-critique-repair": "إصلاح سكتات آلي"
    },
    "license_layers": {
     "code": "Unlicense / public domain (LICENSE verified 2026-12-23)",
@@ -9274,7 +9344,8 @@
     "audio",
     "language",
     "video-reverse-engineering",
-    "ai-models"
+    "ai-models",
+    "reels-critique-repair"
    ],
    "description": "Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.",
    "official_url": "https://github.com/SYSTRAN/faster-whisper",
@@ -9321,11 +9392,13 @@
    },
    "domain_priority": {
     "video-reverse-engineering": 92,
-    "ai-models": 87
+    "ai-models": 87,
+    "reels-critique-repair": 88
    },
    "domain_notes": {
     "video-reverse-engineering": "تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص.",
-    "ai-models": "ASR Whisper int8 CPU MIT، أوزان Whisper MIT"
+    "ai-models": "ASR Whisper int8 CPU MIT، أوزان Whisper MIT",
+    "reels-critique-repair": "توقيت كلمات ونطق"
    },
    "license_layers": {
     "code": "MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use",
@@ -9536,7 +9609,8 @@
     "quality-gates",
     "video-reverse-engineering",
     "hooks",
-    "ai-models"
+    "ai-models",
+    "reels-critique-repair"
    ],
    "description": "Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.",
    "official_url": "https://github.com/snakers4/silero-vad",
@@ -9584,13 +9658,15 @@
     "video-reverse-engineering": 85,
     "quality-gates": 92,
     "hooks": 68,
-    "ai-models": 85
+    "ai-models": 85,
+    "reels-critique-repair": 90
    },
    "domain_notes": {
     "video-reverse-engineering": "كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.",
     "quality-gates": "بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ.",
     "hooks": "كشف بداية الكلام حتى لا يضيع الهوك بصمت",
-    "ai-models": "VAD كشف كلام خفيف MIT CPU"
+    "ai-models": "VAD كشف كلام خفيف MIT CPU",
+    "reels-critique-repair": "سكتات/كلام"
    },
    "license_layers": {
     "code": "MIT (LICENSE verified 2026-12-23, code+model as shipped in repo)",
@@ -10222,7 +10298,8 @@
     "video-reverse-engineering",
     "reels",
     "quality-gates",
-    "ai-models"
+    "ai-models",
+    "reels-critique-repair"
    ],
    "description": "LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.",
    "official_url": "https://github.com/tesseract-ocr/tesseract",
@@ -10272,12 +10349,14 @@
    "domain_priority": {
     "video-reverse-engineering": 80,
     "quality-gates": 85,
-    "ai-models": 78
+    "ai-models": 78,
+    "reels-critique-repair": 80
    },
    "domain_notes": {
     "video-reverse-engineering": "قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.",
     "quality-gates": "بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.",
-    "ai-models": "OCR عربي/ألماني Apache CPU خفيف"
+    "ai-models": "OCR عربي/ألماني Apache CPU خفيف",
+    "reels-critique-repair": "نص هوك/كابشن من إطار"
    },
    "license_layers": {
     "code": "Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause",
@@ -10298,7 +10377,8 @@
    "domains": [
     "image-generation",
     "reels",
-    "ai-models"
+    "ai-models",
+    "viral-reels-makers"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10366,11 +10446,13 @@
    },
    "domain_priority": {
     "image-generation": 95,
-    "ai-models": 88
+    "ai-models": 88,
+    "viral-reels-makers": 78
    },
    "domain_notes": {
     "image-generation": "مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع",
-    "ai-models": "واجهة توليد صورة GPL GPU-class، أوزان منفصلة"
+    "ai-models": "واجهة توليد صورة GPL GPU-class، أوزان منفصلة",
+    "viral-reels-makers": "توليد صور GPU"
    },
    "last_activity": "2026-12-23"
   },
@@ -10720,7 +10802,8 @@
    "domains": [
     "video-generation",
     "reels",
-    "ai-models"
+    "ai-models",
+    "viral-reels-makers"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10787,11 +10870,13 @@
    },
    "domain_priority": {
     "video-generation": 94,
-    "ai-models": 84
+    "ai-models": 84,
+    "viral-reels-makers": 75
    },
    "domain_notes": {
     "video-generation": "فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة",
-    "ai-models": "توليد فيديو Apache أوزان، GPU-class"
+    "ai-models": "توليد فيديو Apache أوزان، GPU-class",
+    "viral-reels-makers": "توليد فيديو Apache GPU"
    },
    "last_activity": "2026-12-23"
   },
@@ -11440,14 +11525,15 @@
    ],
    "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
+   "test_results": "TEST ATTEMPT 2026-12-23: import failed in 75s (torchvision::nms missing, transformers pipeline) = our env pinning error, not tool verdict. KEEP candidate; correct usage: pin torch/torchvision/transformers versions from repo requirements in fresh venv, then RTF/RAM + Saleem listening. No score.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "current_status": "UNDER_REVIEW",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "CPU RTF/RAM unmeasured locally; 2.6GB checkpoint",
-    "cloning consent rules"
+    "cloning consent rules",
+    "env pinning critical: mismatched torch/torchvision breaks import (measured 2026-12-23)"
    ],
    "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
    "secondary_alternative": "audar-tts (UNDER_REVIEW)",
@@ -12545,10 +12631,10 @@
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
    "installation_method": "npm install gl-transitions (isolated, pin version)",
-   "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "usage_examples": "npm install gl-transitions (isolated, pin version)",
+   "test_results": "TESTED 2026-12-23: npm isolated install 77s, package exposes 501 transitions all with GLSL. Render host/WebGL not yet measured; per-file license check mandatory.",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "يحتاج مضيف WebGL/رندر؛ تحقق ترخيص كل انتقال بملفه",
@@ -12568,12 +12654,14 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "transitions",
     "editing",
     "reels",
-    "animation"
+    "animation",
+    "simulation",
+    "viral-reels-makers"
    ],
    "id": "gl-transitions",
    "name": "GL Transitions",
@@ -12591,14 +12679,24 @@
     "macOS": "DOCUMENTED",
     "Android/Termux": "DOCUMENTED"
    },
-   "usage_stats": "not used yet",
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
    "domain_priority": {
     "transitions": 90,
-    "editing": 85
+    "editing": 85,
+    "simulation": 76,
+    "viral-reels-makers": 80
    },
    "domain_notes": {
     "transitions": "100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)",
-    "editing": "انتقالات GLSL داخل المونتاج"
+    "editing": "انتقالات GLSL داخل المونتاج",
+    "simulation": "انتقالات GLSL للتجربة",
+    "viral-reels-makers": "انتقالات جاهزة"
    },
    "license_layers": {
     "code": "MIT (per-transition header; two BSD)",
@@ -12655,7 +12753,8 @@
    "domains": [
     "ready-templates",
     "editing",
-    "reels"
+    "reels",
+    "viral-reels-makers"
    ],
    "id": "opencut",
    "name": "OpenCut",
@@ -12676,11 +12775,13 @@
    "usage_stats": "not used yet",
    "domain_priority": {
     "ready-templates": 88,
-    "editing": 82
+    "editing": 82,
+    "viral-reels-makers": 88
    },
    "domain_notes": {
     "ready-templates": "محرر/قوالب CapCut بديل مفتوح MIT (classic للاستخدام اليوم)",
-    "editing": "محرر خط زمني بديل CapCut"
+    "editing": "محرر خط زمني بديل CapCut",
+    "viral-reels-makers": "محرر مفتوح بديل CapCut"
    },
    "license_layers": {
     "code": "MIT",
@@ -12739,7 +12840,9 @@
     "reels",
     "video",
     "animation",
-    "transitions"
+    "transitions",
+    "viral-reels-makers",
+    "top-discovery"
    ],
    "id": "hyperframes",
    "name": "HyperFrames",
@@ -12760,11 +12863,15 @@
    "usage_stats": "not used yet",
    "domain_priority": {
     "ready-templates": 95,
-    "transitions": 85
+    "transitions": 85,
+    "viral-reels-makers": 95,
+    "top-discovery": 88
    },
    "domain_notes": {
     "ready-templates": "قوالب HTML/CSS فيديو جاهزة للوكلاء، Apache-2.0",
-    "transitions": "بلوكات انتقالات shader ضمن كتالوج القوالب"
+    "transitions": "بلوكات انتقالات shader ضمن كتالوج القوالب",
+    "viral-reels-makers": "HTML/GSAP إلى MP4 للوكلاء",
+    "top-discovery": "مرشح صانعة حديثة"
    },
    "license_layers": {
     "code": "Apache-2.0",
@@ -13181,6 +13288,540 @@
     "fonts": "none",
     "service": "none (local library)"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "viral-reels-makers",
+    "top-discovery",
+    "simulation"
+   ],
+   "id": "moneyprinterturbo",
+   "name": "MoneyPrinterTurbo",
+   "type": "Tool",
+   "category": "video",
+   "description": "Topic/keyword to HD short video automated workflow; LLM/TTS providers may be paid - local/free path only, Arabic quality unmeasured, no virality guarantee.",
+   "official_url": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "source_repository": "https://github.com/harry0703/MoneyPrinterTurbo",
+   "license": "MIT (GitHub API 2026-12-23, ~150k stars signal)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "viral-reels-makers": 93,
+    "top-discovery": 95,
+    "simulation": 70
+   },
+   "domain_notes": {
+    "viral-reels-makers": "موضوع إلى فيديو قصير شبه تلقائي",
+    "top-discovery": "اكتشاف يومي عالي النجوم",
+    "simulation": "يُختبر على عينة موحدة"
+   },
+   "license_layers": {
+    "code": "MIT (GitHub API 2026-12-23, ~150k stars signal)",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "viral-reels-makers",
+    "top-discovery",
+    "reels-critique-repair"
+   ],
+   "id": "openmontage",
+   "name": "OpenMontage",
+   "type": "Tool",
+   "category": "video",
+   "description": "AI-agent video production from prompt; AGPL external tool, provider costs/keys audit, Arabic unmeasured.",
+   "official_url": "https://github.com/OpenMontageInc/OpenMontage",
+   "source_repository": "https://github.com/OpenMontageInc/OpenMontage",
+   "license": "AGPL-3.0 (GitHub API 2026-12-23, ~90k stars signal)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "viral-reels-makers": 90,
+    "top-discovery": 92,
+    "reels-critique-repair": 75
+   },
+   "domain_notes": {
+    "viral-reels-makers": "إنتاج فيديو بوكلاء AI",
+    "top-discovery": "اكتشاف يومي",
+    "reels-critique-repair": "تحرير/إصلاح بوكلاء"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (GitHub API 2026-12-23, ~90k stars signal)",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "viral-reels-makers",
+    "editing",
+    "top-discovery"
+   ],
+   "id": "concat-editor",
+   "name": "Concat",
+   "type": "Tool",
+   "category": "video",
+   "description": "Open-source CapCut alternative with MCP; maturity/Arabic RTL unmeasured.",
+   "official_url": "https://github.com/jub0t/Concat",
+   "source_repository": "https://github.com/jub0t/Concat",
+   "license": "AGPL-3.0 (GitHub API 2026-12-23, ~29k stars signal)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "viral-reels-makers": 86,
+    "editing": 84,
+    "top-discovery": 88
+   },
+   "domain_notes": {
+    "viral-reels-makers": "بديل CapCut مفتوح مع MCP",
+    "editing": "مونتاج مع MCP",
+    "top-discovery": "اكتشاف يومي"
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (GitHub API 2026-12-23, ~29k stars signal)",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "reels-critique-repair",
+    "video-reverse-engineering",
+    "top-discovery"
+   ],
+   "id": "rea-video",
+   "name": "rea-video",
+   "type": "Tool",
+   "category": "video",
+   "description": "Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.",
+   "official_url": "https://github.com/JuneYaooo/rea-video",
+   "source_repository": "https://github.com/JuneYaooo/rea-video",
+   "license": "Apache-2.0 (GitHub API 2026-12-23, ~21k stars signal)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "reels-critique-repair": 94,
+    "video-reverse-engineering": 93,
+    "top-discovery": 90
+   },
+   "domain_notes": {
+    "reels-critique-repair": "هندسة عكسية لقطة بلقطة",
+    "video-reverse-engineering": "تفكيك فيديو ناجح بنيوياً",
+    "top-discovery": "اكتشاف يومي"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (GitHub API 2026-12-23, ~21k stars signal)",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ai-models",
+    "simulation",
+    "top-discovery"
+   ],
+   "id": "transformers",
+   "name": "Hugging Face Transformers",
+   "type": "Tool",
+   "category": "video",
+   "description": "Model framework; each model weights license separate gate, CPU cost per model measured in simulation.",
+   "official_url": "https://github.com/huggingface/transformers",
+   "source_repository": "https://github.com/huggingface/transformers",
+   "license": "Apache-2.0 (GitHub API 2026-12-23, ~170k stars)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "ai-models": 92,
+    "simulation": 85,
+    "top-discovery": 85
+   },
+   "domain_notes": {
+    "ai-models": "إطار نماذج نص/رؤية/صوت",
+    "simulation": "تشغيل مرشحين على عينات",
+    "top-discovery": "اكتشاف يومي"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (GitHub API 2026-12-23, ~170k stars)",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "productivity"
+   ],
+   "id": "jellykit",
+   "name": "JellyKit (multiple domains)",
+   "type": "Tool",
+   "category": "video",
+   "description": "REJECTED for Hub excellence: 500+ claim plausible by category counts but duplicated across categories, multiple copycat domains (dev/tech/io/site), owner/licence unclear, closed service not open source; our local ffmpeg/sharp/sqlite tools are better and auditable. No private files uploaded, no account.",
+   "official_url": "https://jellykit.dev/",
+   "source_repository": "https://jellykit.dev/",
+   "license": "UNKNOWN closed service, no open-source license found",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "domain_priority": {
+    "productivity": 20
+   },
+   "domain_notes": {
+    "productivity": "أدوات متصفح مغلقة؛ بدائلنا المحلية أفضل"
+   },
+   "license_layers": {
+    "code": "UNKNOWN closed service, no open-source license found",
+    "weights": "UNKNOWN - verify per model",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
@@ -13255,6 +13896,19 @@
      "obra-superpowers"
     ],
     "added": "ai-models: qwen3-4b, multilingual-e5-small, llama-cpp UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 86,
+    "resolved": [
+     "yt-dlp TESTED 78",
+     "auto-editor TESTED 84",
+     "gl-transitions TESTED 76",
+     "sqlite-utils TESTED 82",
+     "markitdown TESTED 80"
+    ],
+    "added": "simulation/critique/viral/top-discovery: moneyprinterturbo/openmontage/concat-editor/rea-video/transformers UNDER_REVIEW + jellykit REJECTED"
    }
   ]
  },

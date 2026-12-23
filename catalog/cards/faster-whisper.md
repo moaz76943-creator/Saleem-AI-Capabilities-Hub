@@ -1,7 +1,7 @@
-# faster-whisper (CTranslate2 Whisper ASR) — rank #38 overall
+# faster-whisper (CTranslate2 Whisper ASR) — rank #43 overall
 
 - **ID:** `faster-whisper` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, audio, language, video-reverse-engineering, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** reels, video, audio, language, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.
 - **Official source:** https://github.com/SYSTRAN/faster-whisper
 - **License:** MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use · **Commercial rights:** code allowed (MIT); weights UNVERIFIED per-model · **Output rights:** yours (third-party content keeps its own copyright)

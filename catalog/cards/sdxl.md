@@ -1,4 +1,4 @@
-# Stable Diffusion XL 1.0 — rank #67 overall
+# Stable Diffusion XL 1.0 — rank #74 overall
 
 - **ID:** `sdxl` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

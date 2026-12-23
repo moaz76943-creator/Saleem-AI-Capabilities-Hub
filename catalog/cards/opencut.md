@@ -1,7 +1,7 @@
-# OpenCut — rank #50 overall
+# OpenCut — rank #57 overall
 
 - **ID:** `opencut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** ready-templates, editing, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** ready-templates, editing, reels, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** بديل CapCut مفتوح MIT ~100k نجمة؛ classic للاستخدام اليوم وإعادة كتابة جارية
 - **Official source:** https://github.com/OpenCut-app/OpenCut
 - **License:** MIT · **Commercial rights:** MIT commercial allowed · **Output rights:** UNKNOWN
