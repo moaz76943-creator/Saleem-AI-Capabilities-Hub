@@ -1,7 +1,7 @@
 # Lottie Web — rank #22 overall
 
 - **ID:** `lottie-web` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
-- **Domains:** animation, reels, video, ready-templates, transitions · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** animation, reels, video, ready-templates, transitions, motion-graphics · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** Plays After Effects Lottie JSON animations on web.
 - **Official source:** https://github.com/airbnb/lottie-web
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours

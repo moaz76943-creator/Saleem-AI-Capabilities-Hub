@@ -1,4 +1,4 @@
-# whisper.cpp (local Whisper ASR, C/C++) — rank #42 overall
+# whisper.cpp (local Whisper ASR, C/C++) — rank #45 overall
 
 - **ID:** `whisper-cpp` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language, quality-gates, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - build pinned release from audited source or verify release checksums; never curl|bash or unpinned binaries
 - **Recommended for:** lightweight local Arabic transcription QA if accuracy proves out
 - **Avoid when:** trusting timestamps for karaoke sync without A/B against known timing
-- **Known limitations:** Arabic WER/timestamp quality per model size unknown locally; word-level alignment less precise than forced aligners; build toolchain or binary provenance must be audited
+- **Known limitations:** Arabic WER/timestamp quality per model size unknown locally; word-level alignment less precise than forced aligners; build toolchain or binary provenance must be audited; 2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed
 - **Alternatives:** primary=whisperx (UNDER_REVIEW, torch-heavy) · secondary=current edge-tts WordBoundary captions · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (no unaudited build/binary). Next: pinned build + small/base model on a short Arabic clip, WER + word-timing vs whisperx/current captions, CPU time/RAM. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30

@@ -16,14 +16,17 @@ FONT="/usr/share/fonts/truetype/noto/NotoKufiArabic-Black.ttf"
 def render(variant,path):
     """6s 540x960 proxy: oil layer over water, hook text, optional motion/cuts/silence."""
     t0=time.time()
-    move = "drawbox=x='60+40*sin(t*2)':y=300:w=420:h=180:color=0xF2B705@0.95:t=fill" if variant["motion"] else \
-           "drawbox=x=60:y=300:w=420:h=180:color=0xF2B705@0.95:t=fill"
+    # NOTE: drawbox x/y expressions are NOT evaluated per frame in ffmpeg 9.1
+    # (verified 2026-12-23: frames at 0.5s/1.5s identical) - motion must be
+    # a crop pan over a 1.1x canvas, which is real per-frame motion.
+    move = "drawbox=x=87:y=330:w=420:h=180:color=0xF2B705@0.95:t=fill"
     cuts = ",hue=h='if(gt(t,2),40,0)':s=1" if variant["scene_change"] else ""
     hook = f"drawtext=fontfile={FONT}:text='لماذا يطفو الزيت؟':fontsize=54:fontcolor=white:x=(w-text_w)/2:y=120:enable='gte(t,{variant['hook_delay_s']})'"
-    vf=f"drawbox=x=0:y=480:w=540:h=480:color=0x1D6FB8:t=fill,{move},{hook}{cuts},format=yuv420p"
+    pan = ",crop=540:960:x='27+18*sin(t*2)':y='48+18*cos(t*1.7)'" if variant["motion"] else ",crop=540:960:x=27:y=48"
+    vf=f"drawbox=x=0:y=528:w=594:h=500:color=0x1D6FB8:t=fill,{move},{hook}{cuts}{pan},format=yuv420p"
     audio="anullsrc=r=44100:cl=mono" if variant["silence_s"]>=6 else "sine=frequency=220:duration=6"
     af=f"atrim=0:6,adelay={int(variant['silence_s']*1000)}:all=1,apad=whole_dur=6,volume=-18dB"
-    cmd=["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x0B2A4A:s=540x960:r=30:d=6",
+    cmd=["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x0B2A4A:s=594x1056:r=30:d=6",
          "-f","lavfi","-i",audio,"-vf",vf,"-af",af,"-t","6","-c:v","libx264","-preset","veryfast","-c:a","aac",path]
     r=subprocess.run(cmd,capture_output=True,text=True)
     if r.returncode!=0: raise RuntimeError(r.stderr[-300:])

@@ -1,4 +1,4 @@
-# Beancount (double-entry text accounting) — rank #124 overall
+# Beancount (double-entry text accounting) — rank #131 overall
 
 - **ID:** `beancount` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

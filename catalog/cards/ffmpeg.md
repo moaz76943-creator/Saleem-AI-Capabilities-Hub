@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN
 - **Recommended for:** render/export; frame analysis
 - **Avoid when:** UNKNOWN
-- **Known limitations:** license depends on enabled components
+- **Known limitations:** license depends on enabled components; 2026-12-23 critique: loudness null on fully silent sample; freeze/silence/scene detection correct
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** FFmpeg 9.1 local verified; used in analyzer+production renders. License depends on build (LGPL/GPL) - check build flags before redistribution. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29

@@ -1,7 +1,7 @@
-# changedetection.io (website change monitoring) — rank #100 overall
+# changedetection.io (website change monitoring) — rank #69 overall
 
 - **ID:** `changedetection-io` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** research, productivity, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Self-hosted website change detection: watch pages (price, restock, policy, competitor, license/pricing pages) with diffs and notifications; optional headless browser fetch.
 - **Official source:** https://github.com/dgtlmoon/changedetection.io
 - **License:** Apache-2.0 (LICENSE verified 2026-12-23; 36,600 stars; updated 2026-12-23) · **Commercial rights:** Apache-2.0 code; SaaS plan exists but self-hosted is fully free - never activate paid plan · **Output rights:** Diffs/alerts are yours

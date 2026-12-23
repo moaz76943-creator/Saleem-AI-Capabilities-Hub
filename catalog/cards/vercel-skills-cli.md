@@ -1,7 +1,7 @@
-# Vercel skills CLI — rank #143 overall
+# Vercel skills CLI — rank #123 overall
 
 - **ID:** `vercel-skills-cli` · **Type:** Tool · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** shared, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** shared, engineering, agent-skills · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Installer CLI for Agent Skills across many agents (npx skills add). Audit skills before installing.
 - **Official source:** https://skills.sh
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

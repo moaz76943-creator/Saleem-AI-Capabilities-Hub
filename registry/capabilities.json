@@ -316,7 +316,8 @@
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "license depends on enabled components"
+    "license depends on enabled components",
+    "2026-12-23 critique: loudness null on fully silent sample; freeze/silence/scene detection correct"
    ],
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
@@ -437,7 +438,8 @@
     "video",
     "reels",
     "ready-templates",
-    "viral-reels-makers"
+    "viral-reels-makers",
+    "motion-graphics"
    ],
    "id": "manim",
    "name": "Manim Community",
@@ -472,11 +474,13 @@
    "last_activity": "UNKNOWN",
    "domain_priority": {
     "ready-templates": 85,
-    "viral-reels-makers": 85
+    "viral-reels-makers": 85,
+    "motion-graphics": 95
    },
    "domain_notes": {
     "ready-templates": "قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام",
-    "viral-reels-makers": "مشاهد علمية متحركة"
+    "viral-reels-makers": "مشاهد علمية متحركة",
+    "motion-graphics": "شرح علمي متحرك"
    }
   },
   {
@@ -660,7 +664,9 @@
     "animation",
     "video",
     "design",
-    "transitions"
+    "transitions",
+    "motion-graphics",
+    "design-styles"
    ],
    "id": "anime-js",
    "name": "Anime.js",
@@ -692,10 +698,14 @@
    },
    "last_activity": "UNKNOWN",
    "domain_priority": {
-    "transitions": 76
+    "transitions": 76,
+    "motion-graphics": 88,
+    "design-styles": 82
    },
    "domain_notes": {
-    "transitions": "انتقالات خفيفة بلا موسيقى"
+    "transitions": "انتقالات خفيفة بلا موسيقى",
+    "motion-graphics": "حركة DOM/SVG MIT",
+    "design-styles": "ستايل حركة خفيف"
    }
   },
   {
@@ -735,7 +745,8 @@
    "domains": [
     "shared",
     "engineering",
-    "productivity"
+    "productivity",
+    "agent-skills"
    ],
    "id": "agent-skills-spec",
    "name": "Agent Skills specification",
@@ -769,7 +780,13 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "UNKNOWN"
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "agent-skills": 98
+   },
+   "domain_notes": {
+    "agent-skills": "معيار صيغة المهارات"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -807,7 +824,8 @@
    "current_status": "DEPRECATED",
    "domains": [
     "shared",
-    "engineering"
+    "engineering",
+    "agent-skills"
    ],
    "id": "vercel-skills-cli",
    "name": "Vercel skills CLI",
@@ -844,6 +862,12 @@
     "date": "2026-12-23",
     "action": "DEPRECATED",
     "reason": "يثبت كود/تعليمات طرف ثالث ومكرر مع agent-skills-spec المختبر وinstall_skill المحلي"
+   },
+   "domain_priority": {
+    "agent-skills": 72
+   },
+   "domain_notes": {
+    "agent-skills": "مثبت مهارات، telemetry"
    }
   },
   {
@@ -882,7 +906,8 @@
    "domains": [
     "shared",
     "engineering",
-    "design"
+    "design",
+    "agent-skills"
    ],
    "id": "anthropics-skills",
    "name": "Anthropic Skills (reference)",
@@ -912,7 +937,13 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-22"
+   "last_activity": "2026-12-22",
+   "domain_priority": {
+    "agent-skills": 80
+   },
+   "domain_notes": {
+    "agent-skills": "مهارات رسمية، ترخيص لكل مجلد"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -946,7 +977,8 @@
    "current_status": "DEPRECATED",
    "domains": [
     "engineering",
-    "productivity"
+    "productivity",
+    "agent-skills"
    ],
    "id": "obra-superpowers",
    "name": "Superpowers (obra)",
@@ -981,6 +1013,12 @@
     "date": "2026-12-23",
     "action": "DEPRECATED",
     "reason": "حزمة تعليمات عامة بلا اختبار عندنا ومكررة مع مهاراتنا المعتمدة؛ صفر استخدام موثق"
+   },
+   "domain_priority": {
+    "agent-skills": 75
+   },
+   "domain_notes": {
+    "agent-skills": "منهجية مهارات، مراجعة shell"
    }
   },
   {
@@ -1697,7 +1735,8 @@
     "reels",
     "video",
     "ready-templates",
-    "viral-reels-makers"
+    "viral-reels-makers",
+    "motion-graphics"
    ],
    "id": "remotion",
    "name": "Remotion (Skills)",
@@ -1741,11 +1780,13 @@
    "last_activity": "UNKNOWN",
    "domain_priority": {
     "ready-templates": 40,
-    "viral-reels-makers": 40
+    "viral-reels-makers": 40,
+    "motion-graphics": 70
    },
    "domain_notes": {
     "ready-templates": "قوالب React لكن ترخيص شركة مدفوع فوق 3 أشخاص",
-    "viral-reels-makers": "قوالب React؛ ترخيص شركة فوق 3"
+    "viral-reels-makers": "قوالب React؛ ترخيص شركة فوق 3",
+    "motion-graphics": "React MP4 مشروط ترخيص الشركة"
    }
   },
   {
@@ -1797,7 +1838,8 @@
     "animation",
     "reels",
     "video",
-    "ready-templates"
+    "ready-templates",
+    "motion-graphics"
    ],
    "id": "motion-canvas",
    "name": "Motion Canvas",
@@ -1839,10 +1881,12 @@
     "reason": "تطوير بطيء موثق 2026-12-22 وحلّ محله HyperFrames Apache-2.0 لقوالب HTML؛ قابل للعكس إن عاد نشطاً"
    },
    "domain_priority": {
-    "ready-templates": 60
+    "ready-templates": 60,
+    "motion-graphics": 60
    },
    "domain_notes": {
-    "ready-templates": "قوالب أنيميشن برمجية (بطيء التطوير، مهجور عندنا)"
+    "ready-templates": "قوالب أنيميشن برمجية (بطيء التطوير، مهجور عندنا)",
+    "motion-graphics": "خامل الصيانة"
    }
   },
   {
@@ -1895,7 +1939,8 @@
     "reels",
     "video",
     "hooks",
-    "transitions"
+    "transitions",
+    "motion-graphics"
    ],
    "id": "motion",
    "name": "Motion",
@@ -1933,11 +1978,13 @@
    "last_activity": "UNKNOWN",
    "domain_priority": {
     "hooks": 72,
-    "transitions": 80
+    "transitions": 80,
+    "motion-graphics": 85
    },
    "domain_notes": {
     "hooks": "حركة دخول ناعمة لعنصر الهوك",
-    "transitions": "انتقالات دخول/خروج ناعمة"
+    "transitions": "انتقالات دخول/خروج ناعمة",
+    "motion-graphics": "حركة React"
    }
   },
   {
@@ -1990,7 +2037,8 @@
     "reels",
     "video",
     "ready-templates",
-    "transitions"
+    "transitions",
+    "motion-graphics"
    ],
    "id": "lottie-web",
    "name": "Lottie Web",
@@ -2028,11 +2076,13 @@
    "last_activity": "UNKNOWN",
    "domain_priority": {
     "ready-templates": 78,
-    "transitions": 74
+    "transitions": 74,
+    "motion-graphics": 78
    },
    "domain_notes": {
     "ready-templates": "أصول/قوالب Lottie متحركة خفيفة",
-    "transitions": "انتقالات Lottie جاهزة"
+    "transitions": "انتقالات Lottie جاهزة",
+    "motion-graphics": "تشغيل Lottie، خليفته dotLottie"
    }
   },
   {
@@ -3338,7 +3388,8 @@
    "domains": [
     "images",
     "design",
-    "marketing"
+    "marketing",
+    "design-styles"
    ],
    "description": "Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.",
    "official_url": "https://github.com/vercel/satori",
@@ -3397,7 +3448,13 @@
     "reason": "تشكيل عربي غير مثبت وبديل Chromium أقوى",
     "reversible": true
    },
-   "last_activity": "UNKNOWN"
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "design-styles": 60
+   },
+   "domain_notes": {
+    "design-styles": "بطاقات JSX، عربي ضعيف"
+   }
   },
   {
    "last_release": "UNKNOWN",
@@ -3697,11 +3754,12 @@
    "test_results": "Not tested: needs DB + a site to instrument. Next: isolated install, measure RAM, verify no external calls.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "only measures sites we control (not platform-native Reel metrics)",
-    "cloud paid - excluded"
+    "cloud paid - excluded",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "platform-native analytics (current)",
    "secondary_alternative": "Plausible (AGPL, not yet registered)",
@@ -3780,12 +3838,13 @@
    "test_results": "Not tested: binary not run (unverified code rule) and no SMTP/list yet. Next: checksum-verified isolated install, import synthetic list, test send to own inbox.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "deliverability depends on own SMTP/domain reputation",
     "subscriber data protection duty",
-    "no built-in sending service"
+    "no built-in sending service",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "none registered (no newsletter yet)",
    "secondary_alternative": "Mautic (GPL marketing automation, heavier PHP stack, documented not registered)",
@@ -4254,11 +4313,12 @@
    "test_results": "Not tested this cycle. Next: isolated private instance, JSON API query test, upstream block/rate behavior.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "upstream engines may block/rate-limit datacenter IPs",
-    "AGPL obligations if modified and offered as service"
+    "AGPL obligations if modified and offered as service",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "current web search tools",
    "secondary_alternative": "RustXNG (newer, AGPL, unverified)",
@@ -4408,11 +4468,12 @@
    "test_results": "Not tested this cycle. Next: isolated binary, index synthetic Arabic/German dataset, typo/Arabic tokenization check, RAM measure.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "EE features BUSL - do not depend on them",
-    "Arabic morphology/tokenization unmeasured"
+    "Arabic morphology/tokenization unmeasured",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "SQLite FTS5 (embedded, zero server)",
    "secondary_alternative": "Typesense (GPL, unverified)",
@@ -4482,11 +4543,12 @@
    "test_results": "Not tested this cycle: isolated test fixture was stopped by an execution-risk check before install, so no run is claimed. Next: synthetic public repo only, verify .env/gitignored exclusion, secretlint behavior, token count and compression ratio vs raw files.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "packed output can leak secrets/private code if exclusions fail - human review mandatory before sending anywhere",
-    "token counts are estimates per tokenizer"
+    "token counts are estimates per tokenizer",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "code2prompt (Rust CLI, same job)",
    "secondary_alternative": "manual targeted file selection (current method)",
@@ -4639,11 +4701,12 @@
    "test_results": "Not tested this cycle (heavy ML deps). Next: isolated install size/RAM/time on synthetic Arabic+English PDF with tables vs markitdown.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "heavy dependencies and model downloads",
-    "Arabic OCR/layout quality unmeasured"
+    "Arabic OCR/layout quality unmeasured",
+    "2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible"
    ],
    "primary_alternative": "markitdown (lighter)",
    "secondary_alternative": "trafilatura (web HTML only)",
@@ -4784,7 +4847,8 @@
     "mcp",
     "engineering",
     "shared",
-    "quality-gates"
+    "quality-gates",
+    "agent-skills"
    ],
    "description": "Scanner for MCP servers and agent skills; analysis runs against Snyk cloud API.",
    "official_url": "https://github.com/snyk/agent-scan",
@@ -4832,10 +4896,12 @@
     "confidence": "UNKNOWN"
    },
    "domain_priority": {
-    "quality-gates": 45
+    "quality-gates": 45,
+    "agent-skills": 70
    },
    "domain_notes": {
-    "quality-gates": "فحص مهارات/MCP لكن التحليل سحابي عند Snyk؛ أخيراً لخصوصية وحدود مجانية."
+    "quality-gates": "فحص مهارات/MCP لكن التحليل سحابي عند Snyk؛ أخيراً لخصوصية وحدود مجانية.",
+    "agent-skills": "فحص أمان مهارات، سحابي"
    },
    "license_layers": {
     "code": "Apache-2.0 code (LICENSE verified 2026-12-22; 3,376 stars)",
@@ -5120,7 +5186,9 @@
     "hooks",
     "ready-templates",
     "transitions",
-    "viral-reels-makers"
+    "viral-reels-makers",
+    "motion-graphics",
+    "design-styles"
    ],
    "description": "JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.",
    "official_url": "https://github.com/greensock/GSAP",
@@ -5178,13 +5246,17 @@
     "hooks": 75,
     "ready-templates": 80,
     "transitions": 82,
-    "viral-reels-makers": 82
+    "viral-reels-makers": 82,
+    "motion-graphics": 90,
+    "design-styles": 85
    },
    "domain_notes": {
     "hooks": "أنيميشن دخول عنصر الهوك بحركة مقصودة",
     "ready-templates": "قوالب حركة HTML/CSS قابلة للنسخ والتعديل",
     "transitions": "انتقالات حركة مبرمجة بين المشاهد",
-    "viral-reels-makers": "حركة ويب دقيقة"
+    "viral-reels-makers": "حركة ويب دقيقة",
+    "motion-graphics": "حركة ويب، ترخيص مشروط غير OSI",
+    "design-styles": "ستايل حركة"
    }
   },
   {
@@ -5941,7 +6013,8 @@
    "known_limitations": [
     "Arabic WER/timestamp quality per model size unknown locally",
     "word-level alignment less precise than forced aligners",
-    "build toolchain or binary provenance must be audited"
+    "build toolchain or binary provenance must be audited",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "whisperx (UNDER_REVIEW, torch-heavy)",
    "secondary_alternative": "current edge-tts WordBoundary captions",
@@ -8057,7 +8130,8 @@
    "current_status": "UNDER_REVIEW",
    "domains": [
     "research",
-    "productivity"
+    "productivity",
+    "bots"
    ],
    "id": "changedetection-io",
    "name": "changedetection.io (website change monitoring)",
@@ -8081,7 +8155,13 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-23",
+   "domain_priority": {
+    "bots": 85
+   },
+   "domain_notes": {
+    "bots": "بوت رصد تغير صفحات وتنبيه"
+   }
   },
   {
    "version": "UNKNOWN",
@@ -9368,7 +9448,8 @@
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "Arabic accuracy per model size unmeasured",
-    "weights download = supply-chain surface, pin revision"
+    "weights download = supply-chain surface, pin revision",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "whisper-cpp (registered)",
    "secondary_alternative": "whisperx (registered)",
@@ -9632,7 +9713,8 @@
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "torch weight for a tiny model",
-    "Arabic speech segment accuracy unmeasured"
+    "Arabic speech segment accuracy unmeasured",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "ffmpeg silencedetect/auto-editor (registered)",
    "secondary_alternative": "sherpa-onnx VAD",
@@ -10318,7 +10400,8 @@
    "known_limitations": [
     "Arabic RTL word order in output can reverse (known upstream issue)",
     "stylized/colored karaoke text may degrade accuracy",
-    "needs per-language traineddata install"
+    "needs per-language traineddata install",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "manual keyframe reading",
    "secondary_alternative": "docling OCR (registered, weights gate)",
@@ -12842,7 +12925,8 @@
     "animation",
     "transitions",
     "viral-reels-makers",
-    "top-discovery"
+    "top-discovery",
+    "motion-graphics"
    ],
    "id": "hyperframes",
    "name": "HyperFrames",
@@ -12865,13 +12949,15 @@
     "ready-templates": 95,
     "transitions": 85,
     "viral-reels-makers": 95,
-    "top-discovery": 88
+    "top-discovery": 88,
+    "motion-graphics": 98
    },
    "domain_notes": {
     "ready-templates": "قوالب HTML/CSS فيديو جاهزة للوكلاء، Apache-2.0",
     "transitions": "بلوكات انتقالات shader ضمن كتالوج القوالب",
     "viral-reels-makers": "HTML/GSAP إلى MP4 للوكلاء",
-    "top-discovery": "مرشح صانعة حديثة"
+    "top-discovery": "مرشح صانعة حديثة",
+    "motion-graphics": "رندر موشن HTML/CSS إلى MP4"
    },
    "license_layers": {
     "code": "Apache-2.0",
@@ -13313,7 +13399,8 @@
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
+    "needs external LLM/stock APIs typically; not proven fully free/local"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13403,7 +13490,8 @@
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13583,7 +13671,8 @@
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13673,7 +13762,8 @@
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
+    "not installed here; heavy deps, model licenses separate"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13819,6 +13909,468 @@
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
     "service": "local; paid APIs excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "motion-graphics"
+   ],
+   "id": "revideo",
+   "name": "Revideo",
+   "type": "Tool",
+   "category": "video",
+   "description": "محرك موشن TS بديل Motion Canvas",
+   "official_url": "https://github.com/midrender/revideo",
+   "source_repository": "https://github.com/midrender/revideo",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "motion-graphics": 92
+   },
+   "domain_notes": {
+    "motion-graphics": "محرك موشن TS بديل Motion Canvas"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "motion-graphics"
+   ],
+   "id": "dotlottie-web",
+   "name": "dotLottie-web",
+   "type": "Tool",
+   "category": "video",
+   "description": "مشغل Lottie حديث WASM",
+   "official_url": "https://github.com/LottieFiles/dotlottie-web",
+   "source_repository": "https://github.com/LottieFiles/dotlottie-web",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "motion-graphics": 86
+   },
+   "domain_notes": {
+    "motion-graphics": "مشغل Lottie حديث WASM"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "design-styles"
+   ],
+   "id": "shadcn-ui",
+   "name": "shadcn/ui",
+   "type": "Tool",
+   "category": "video",
+   "description": "مكونات وقوالب ستايل للوكلاء",
+   "official_url": "https://github.com/shadcn-ui/ui",
+   "source_repository": "https://github.com/shadcn-ui/ui",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "design-styles": 95
+   },
+   "domain_notes": {
+    "design-styles": "مكونات وقوالب ستايل للوكلاء"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "design-styles"
+   ],
+   "id": "style-dictionary",
+   "name": "Style Dictionary",
+   "type": "Tool",
+   "category": "video",
+   "description": "تحويل design tokens لكل المنصات",
+   "official_url": "https://github.com/style-dictionary/style-dictionary",
+   "source_repository": "https://github.com/style-dictionary/style-dictionary",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "design-styles": 88
+   },
+   "domain_notes": {
+    "design-styles": "تحويل design tokens لكل المنصات"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "bots"
+   ],
+   "id": "aiogram",
+   "name": "aiogram",
+   "type": "Tool",
+   "category": "video",
+   "description": "بوت Telegram رسمي Python، توكن سر وأقل صلاحيات",
+   "official_url": "https://github.com/aiogram/aiogram",
+   "source_repository": "https://github.com/aiogram/aiogram",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "bots": 96
+   },
+   "domain_notes": {
+    "bots": "بوت Telegram رسمي Python، توكن سر وأقل صلاحيات"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - pending tested example",
+   "test_results": "UNKNOWN - pending simulation test",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "researched 2026-12-23, not yet simulation-tested; no score"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "bots"
+   ],
+   "id": "uptime-kuma",
+   "name": "Uptime Kuma",
+   "type": "Tool",
+   "category": "video",
+   "description": "مراقبة وتنبيه Telegram/Discord ذاتياً",
+   "official_url": "https://github.com/louislam/uptime-kuma",
+   "source_repository": "https://github.com/louislam/uptime-kuma",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "bots": 94
+   },
+   "domain_notes": {
+    "bots": "مراقبة وتنبيه Telegram/Discord ذاتياً"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
    },
    "last_activity": "2026-12-23",
    "cpu_only_supported": true

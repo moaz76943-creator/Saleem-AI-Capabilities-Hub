@@ -1,4 +1,4 @@
-# Silero VAD (voice activity detection) — rank #47 overall
+# Silero VAD (voice activity detection) — rank #51 overall
 
 - **ID:** `silero-vad` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, quality-gates, video-reverse-engineering, hooks, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pinned version isolated, prefer ONNX model file with checksum over torch stack
 - **Recommended for:** A/B silence trimming vs ffmpeg on Arabic voiceover
 - **Avoid when:** when ffmpeg silencedetect already meets the measured need
-- **Known limitations:** torch weight for a tiny model; Arabic speech segment accuracy unmeasured
+- **Known limitations:** torch weight for a tiny model; Arabic speech segment accuracy unmeasured; 2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed
 - **Alternatives:** primary=ffmpeg silencedetect/auto-editor (registered) · secondary=sherpa-onnx VAD · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: ONNX model pinned+checksum on synthetic speech/silence vs ffmpeg silencedetect, boundary error ms. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30

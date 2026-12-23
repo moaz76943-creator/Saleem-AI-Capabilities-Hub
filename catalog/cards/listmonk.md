@@ -1,6 +1,6 @@
-# listmonk (newsletter/mailing list manager) — rank #104 overall
+# listmonk (newsletter/mailing list manager) — rank #140 overall
 
-- **ID:** `listmonk` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `listmonk` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
 - **Official source:** https://github.com/knadh/listmonk
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - verify release checksum/signature and pin version before running any binary; isolated test first
 - **Recommended for:** owned-audience newsletter if a list exists
 - **Avoid when:** cold outreach lists (spam/reputation/legal risk); running unverified binary
-- **Known limitations:** deliverability depends on own SMTP/domain reputation; subscriber data protection duty; no built-in sending service
+- **Known limitations:** deliverability depends on own SMTP/domain reputation; subscriber data protection duty; no built-in sending service; 2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible
 - **Alternatives:** primary=none registered (no newsletter yet) · secondary=Mautic (GPL marketing automation, heavier PHP stack, documented not registered) · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested: binary not run (unverified code rule) and no SMTP/list yet. Next: checksum-verified isolated install, import synthetic list, test send to own inbox. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29

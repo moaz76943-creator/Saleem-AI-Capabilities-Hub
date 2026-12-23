@@ -1,4 +1,4 @@
-# OpenMontage — rank #45 overall
+# OpenMontage — rank #48 overall
 
 - **ID:** `openmontage` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** viral-reels-makers, top-discovery, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -11,7 +11,7 @@
 - **Install:** npx hyperframes init (isolated, pin version)
 - **Recommended for:** إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
 - **Avoid when:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط
-- **Known limitations:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط
+- **Known limitations:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط; 2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed
 - **Alternatives:** primary=ffmpeg · secondary=UNKNOWN · offline=ffmpeg
 - **Fallback:** Keep current ffmpeg/GSAP pipeline; candidate is optional. · **Rollback:** Remove isolated install; production pipeline unchanged.
 - **Test results:** Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption. · **Security:** Source/license documented 2026-12-23; audit scripts/deps before running. · **Next review:** 2026-12-29

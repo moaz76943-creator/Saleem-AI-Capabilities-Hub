@@ -1,7 +1,7 @@
 # Anime.js — rank #16 overall
 
 - **ID:** `anime-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 82
-- **Domains:** animation, video, design, transitions · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** animation, video, design, transitions, motion-graphics, design-styles · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Lightweight JavaScript animation engine for DOM/SVG/objects.
 - **Official source:** https://animejs.com
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

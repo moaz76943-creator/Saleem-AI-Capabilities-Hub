@@ -1,7 +1,7 @@
-# Remotion (Skills) — rank #146 overall
+# Remotion (Skills) — rank #124 overall
 
 - **ID:** `remotion` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** animation, reels, video, ready-templates, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** animation, reels, video, ready-templates, viral-reels-makers, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** React-based programmatic video rendering; free for individuals/teams<=3 incl. commercial, company license above that - NOT open source.
 - **Official source:** https://www.remotion.dev/docs/license/faq
 - **License:** Remotion License (free <=3 people; paid company license above) · **Commercial rights:** conditional - see license · **Output rights:** yours

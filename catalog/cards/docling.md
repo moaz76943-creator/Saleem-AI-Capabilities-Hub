@@ -1,6 +1,6 @@
-# Docling (document understanding) — rank #101 overall
+# Docling (document understanding) — rank #135 overall
 
-- **ID:** `docling` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `docling` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Parses PDF/DOCX/PPTX/XLSX/HTML/images into structured documents/Markdown/JSON with layout and table understanding; model weights have separate licenses to verify per model.
 - **Official source:** https://github.com/docling-project/docling
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - audit deps and model licenses first, pin version+hash, isolated venv, pre-fetch weights from official source only
 - **Recommended for:** layout/table-heavy documents for research corpora
 - **Avoid when:** simple conversions markitdown handles; unverified model weights
-- **Known limitations:** heavy dependencies and model downloads; Arabic OCR/layout quality unmeasured
+- **Known limitations:** heavy dependencies and model downloads; Arabic OCR/layout quality unmeasured; 2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible
 - **Alternatives:** primary=markitdown (lighter) · secondary=trafilatura (web HTML only) · offline=itself after weights are pinned locally
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (heavy ML deps). Next: isolated install size/RAM/time on synthetic Arabic+English PDF with tables vs markitdown. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29

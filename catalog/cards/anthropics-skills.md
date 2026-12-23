@@ -1,7 +1,7 @@
-# Anthropic Skills (reference) — rank #150 overall
+# Anthropic Skills (reference) — rank #153 overall
 
 - **ID:** `anthropics-skills` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** shared, engineering, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** shared, engineering, design, agent-skills · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Reference/example skills; per-skill licenses, some source-available - check each folder.
 - **Official source:** https://github.com/anthropics/skills
 - **License:** per-skill (mostly Apache-2.0; document skills source-available) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

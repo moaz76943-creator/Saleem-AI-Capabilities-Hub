@@ -1,6 +1,6 @@
-# SearXNG (self-hosted metasearch) — rank #115 overall
+# SearXNG (self-hosted metasearch) — rank #148 overall
 
-- **ID:** `searxng` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `searxng` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.
 - **Official source:** https://github.com/searxng/searxng
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pin audited release/image digest, private instance only, never public open instance
 - **Recommended for:** private multi-engine research queries without per-query API cost
 - **Avoid when:** public open instance (abuse), evading engine terms
-- **Known limitations:** upstream engines may block/rate-limit datacenter IPs; AGPL obligations if modified and offered as service
+- **Known limitations:** upstream engines may block/rate-limit datacenter IPs; AGPL obligations if modified and offered as service; 2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible
 - **Alternatives:** primary=current web search tools · secondary=RustXNG (newer, AGPL, unverified) · offline=none (needs upstream engines)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle. Next: isolated private instance, JSON API query test, upstream block/rate behavior. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29

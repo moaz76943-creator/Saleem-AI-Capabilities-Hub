@@ -1,7 +1,7 @@
-# HyperFrames — rank #35 overall
+# HyperFrames — rank #32 overall
 
 - **ID:** `hyperframes` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** ready-templates, reels, video, animation, transitions, viral-reels-makers, top-discovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** ready-templates, reels, video, animation, transitions, viral-reels-makers, top-discovery, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
 - **Official source:** https://github.com/heygen-com/hyperframes
 - **License:** Apache-2.0 · **Commercial rights:** Apache-2.0 commercial allowed, no per-render fees · **Output rights:** UNKNOWN

@@ -1,6 +1,6 @@
-# Meilisearch (self-hosted search engine) — rank #110 overall
+# Meilisearch (self-hosted search engine) — rank #144 overall
 
-- **ID:** `meilisearch` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `meilisearch` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, applications, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Fast typo-tolerant full-text/hybrid search API (Rust) for own sites/apps/datasets. Enterprise Edition parts are BUSL-1.1 = excluded; core MIT.
 - **Official source:** https://github.com/meilisearch/meilisearch
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pin audited release, verify checksum, bind localhost, set master key
 - **Recommended for:** search over own datasets/catalogs/apps
 - **Avoid when:** exposing without API key, EE-dependent designs
-- **Known limitations:** EE features BUSL - do not depend on them; Arabic morphology/tokenization unmeasured
+- **Known limitations:** EE features BUSL - do not depend on them; Arabic morphology/tokenization unmeasured; 2026-12-23 resolved vs bots/motion/skills additions: duplicate/low reels value, reversible
 - **Alternatives:** primary=SQLite FTS5 (embedded, zero server) · secondary=Typesense (GPL, unverified) · offline=itself (self-hosted, offline capable)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle. Next: isolated binary, index synthetic Arabic/German dataset, typo/Arabic tokenization check, RAM measure. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29

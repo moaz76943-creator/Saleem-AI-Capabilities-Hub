@@ -1,0 +1,14 @@
+# Best in motion-graphics — مرتب من الأفضل للأقل
+
+معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
+
+1. **[Manim Community](../../catalog/cards/manim.md)** (`manim`) [TESTED/85] ترخيص: MIT — وظيفته هنا: شرح علمي متحرك
+2. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: حركة React
+3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: حركة DOM/SVG MIT
+4. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: حركة ويب، ترخيص مشروط غير OSI
+5. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تشغيل Lottie، خليفته dotLottie
+6. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
+7. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas
+8. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مشغل Lottie حديث WASM
+9. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
+10. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline

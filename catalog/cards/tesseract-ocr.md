@@ -1,4 +1,4 @@
-# Tesseract OCR (on-screen text extraction) — rank #67 overall
+# Tesseract OCR (on-screen text extraction) — rank #73 overall
 
 - **ID:** `tesseract-ocr` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-reverse-engineering, reels, quality-gates, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pinned distro/package build with checksum, isolated
 - **Recommended for:** hook/caption text extraction from keyframes; caption QA gate on own Reels
 - **Avoid when:** copying protected content text verbatim into production; unpinned old versions (advisories)
-- **Known limitations:** Arabic RTL word order in output can reverse (known upstream issue); stylized/colored karaoke text may degrade accuracy; needs per-language traineddata install
+- **Known limitations:** Arabic RTL word order in output can reverse (known upstream issue); stylized/colored karaoke text may degrade accuracy; needs per-language traineddata install; 2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed
 - **Alternatives:** primary=manual keyframe reading · secondary=docling OCR (registered, weights gate) · offline=itself (local)
 - **Fallback:** Manual reading of keyframes; library never auto-updates production. · **Rollback:** Remove isolated install; existing pipeline untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: Arabic caption frames (Cairo/Tajawal bold, karaoke highlight) accuracy vs ground truth. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30

@@ -1,7 +1,7 @@
-# Motion Canvas — rank #120 overall
+# Motion Canvas — rank #126 overall
 
 - **ID:** `motion-canvas` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** animation, reels, video, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** animation, reels, video, ready-templates, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** TypeScript generator-based vector animation with live editor, good for narrated explainers.
 - **Official source:** https://github.com/motion-canvas/motion-canvas
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours

@@ -1,7 +1,7 @@
 # Agent Skills specification — rank #2 overall
 
 - **ID:** `agent-skills-spec` · **Type:** Documentation and Knowledge System · **Status:** TESTED · **Score:** 88
-- **Domains:** shared, engineering, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** shared, engineering, productivity, agent-skills · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 - **Official source:** https://agentskills.io/specification
 - **License:** Apache-2.0 (specification) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN

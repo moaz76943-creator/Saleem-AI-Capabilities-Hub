@@ -6,8 +6,7 @@
 
 ## أفضل 3
 
-1. **[Repomix (repo-to-AI-file packer)](../../catalog/cards/repomix.md)** [UNDER_REVIEW/unscored] — حزم مستودع بملف واحد مع عدّ توكنز وفحص أسرار؛ يقلل حرق السياق.
-2. **[LLMLingua (prompt/context compression)](../../catalog/cards/llmlingua.md)** [UNDER_REVIEW/unscored] — ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد.
+1. **[LLMLingua (prompt/context compression)](../../catalog/cards/llmlingua.md)** [UNDER_REVIEW/unscored] — ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد.
 
 ## كيف تختار
 

@@ -1,4 +1,4 @@
-# Shlink (self-hosted URL shortener + visit stats) — rank #75 overall
+# Shlink (self-hosted URL shortener + visit stats) — rank #80 overall
 
 - **ID:** `shlink` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

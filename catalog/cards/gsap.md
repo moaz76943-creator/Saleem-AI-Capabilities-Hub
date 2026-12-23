@@ -1,7 +1,7 @@
 # GSAP (animation library) — rank #19 overall
 
 - **ID:** `gsap` · **Type:** Library · **Status:** TESTED · **Score:** 80
-- **Domains:** animation, reels, video, design, hooks, ready-templates, transitions, viral-reels-makers · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** animation, reels, video, design, hooks, ready-templates, transitions, viral-reels-makers, motion-graphics, design-styles · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
 - **Official source:** https://github.com/greensock/GSAP
 - **License:** Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README (verified 2026-12-22; 32,826 stars); NOT open source, no LICENSE file in repo root · **Commercial rights:** free commercial use per vendor license (Webflow); terms can change - re-verify before production adoption · **Output rights:** yours

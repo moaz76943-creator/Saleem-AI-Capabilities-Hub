@@ -1,7 +1,7 @@
-# Satori (HTML/CSS to SVG) — rank #139 overall
+# Satori (HTML/CSS to SVG) — rank #127 overall
 
 - **ID:** `satori` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** images, design, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
+- **Domains:** images, design, marketing, design-styles · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
 - **What it solves:** Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize.
 - **Official source:** https://github.com/vercel/satori
 - **License:** MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars) · **Commercial rights:** allowed (MPL-2.0 file-level copyleft) · **Output rights:** yours

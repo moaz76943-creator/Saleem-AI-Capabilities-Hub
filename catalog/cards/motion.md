@@ -1,7 +1,7 @@
 # Motion — rank #15 overall
 
 - **ID:** `motion` · **Type:** Programming Library · **Status:** TESTED · **Score:** 83
-- **Domains:** animation, reels, video, hooks, transitions · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** animation, reels, video, hooks, transitions, motion-graphics · **Evidence:** TESTED · **Last verified:** 2026-12-22
 - **What it solves:** UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
 - **Official source:** https://motion.dev
 - **License:** MIT (core; Motion+ paid separate) · **Commercial rights:** allowed (MIT) · **Output rights:** yours

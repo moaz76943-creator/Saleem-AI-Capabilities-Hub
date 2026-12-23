@@ -6,8 +6,7 @@
 
 ## أفضل 3
 
-1. **[listmonk (newsletter/mailing list manager)](../../catalog/cards/listmonk.md)** [UNDER_REVIEW/unscored] — Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
-2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
+1. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
 
 ## كيف تختار
 

@@ -1,4 +1,4 @@
-# faster-whisper (CTranslate2 Whisper ASR) — rank #43 overall
+# faster-whisper (CTranslate2 Whisper ASR) — rank #46 overall
 
 - **ID:** `faster-whisper` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video, audio, language, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -11,7 +11,7 @@
 - **Install:** UNKNOWN - pinned pip version in isolated venv, model revision pinned with checksum
 - **Recommended for:** lightweight word-timestamp sync if Arabic test passes
 - **Avoid when:** commercial use before weights license verified
-- **Known limitations:** Arabic accuracy per model size unmeasured; weights download = supply-chain surface, pin revision
+- **Known limitations:** Arabic accuracy per model size unmeasured; weights download = supply-chain surface, pin revision; 2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed
 - **Alternatives:** primary=whisper-cpp (registered) · secondary=whisperx (registered) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: tiny/base model on short Arabic clip vs whisper-cpp/whisperx, WER + word timing + CPU time. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
