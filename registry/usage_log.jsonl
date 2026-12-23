@@ -39,3 +39,4 @@
 {"date": "2026-12-23", "id": "vtracer", "result": "success", "note": "isolated 1.0.0 flat hook PNG->SVG 1070B 3 paths 0.52s cycle 16:26"}
 {"date": "2026-12-23", "id": "jsfxr", "result": "partial", "note": "isolated 1.4.1 random presets uncontrolled duration/peak; correct use serialize+normalize cycle 16:26"}
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "sfx proxy mix whoosh/pop peak -11.71dBTP cycle 16:26"}
+{"date": "2026-12-23", "id": "multilingual-e5-small", "result": "success", "note": "isolated qint8 ONNX topic dedupe A/B AUC 0.833 vs char 0.292, 27ms/text, cycle 17:26; flag-only threshold 0.89"}

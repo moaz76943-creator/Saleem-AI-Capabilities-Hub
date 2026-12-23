@@ -45,6 +45,7 @@
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
+- multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
@@ -77,7 +78,6 @@
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
 - cogvideox-2b [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
 - hallmark [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,design-styles -> catalog/cards/hallmark.md
-- multilingual-e5-small [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/multilingual-e5-small.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - archify [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,engineering,productivity -> catalog/cards/archify.md
 - concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md

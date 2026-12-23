@@ -148,3 +148,10 @@ class SfxCleanTemplate(unittest.TestCase):
                 self.assertLessEqual(m["duration_s"],0.40,name)
                 self.assertAlmostEqual(m["peak_dbfs"],-12.0,places=1)
                 self.assertLess(m["rms_dbfs"],-18,name)  # under voice, never over it
+class TopicDedupeTemplate(unittest.TestCase):
+    def test_flag_only_never_autoreject_and_fallback_declared(self):
+        # 2026-12-23: e5 AUC 0.833 vs char baseline 0.292; hard negative 0.906
+        sys.path.insert(0,os.path.join(ROOT,"templates/ai-models")); import topic_dedupe as td
+        self.assertEqual(td.verdict(0.95),"REVIEW_DUPLICATE")  # flag, not reject
+        self.assertEqual(td.verdict(0.50),"DISTINCT")
+        self.assertGreater(td.char_sim("لماذا يطفو الزيت فوق الماء؟","لماذا يطفو الزيت فوق الماء؟"),0.99)

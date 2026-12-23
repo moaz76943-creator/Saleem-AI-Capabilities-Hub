@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — VAD كشف كلام خفيف MIT CPU
-2. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** [TESTED/72] — ASR Whisper int8 CPU MIT، أوزان Whisper MIT
-3. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** [UNDER_REVIEW/unscored] — TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
+2. **[multilingual-e5-small](../../catalog/cards/multilingual-e5-small.md)** [TESTED/74] — تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض
+3. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** [TESTED/72] — ASR Whisper int8 CPU MIT، أوزان Whisper MIT
 
 ## كيف تختار
 

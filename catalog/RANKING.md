@@ -48,39 +48,39 @@
 44. **[wordfreq](cards/wordfreq.md)** (`wordfreq`) [TESTED/76] ترخيص: Code Apache-2.0 — Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.
 45. **[ffmpeg-normalize (EBU R128 loudness normalization)](cards/ffmpeg-normalize.md)** (`ffmpeg-normalize`) [TESTED/74] ترخيص: MIT — Python wrapper around ffmpeg loudnorm for batch EBU R128 normalization. 1,554 stars 2026-12-23. Relevant to -14 LUFS Reels target.
 46. **[librosa (audio analysis)](cards/librosa.md)** (`librosa`) [TESTED/74] ترخيص: ISC — Audio/speech analysis: onsets, tempo, RMS, spectrogram, pitch; speech rhythm of successful reels.
-47. **[faster-whisper (CTranslate2 Whisper ASR)](cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.
-48. **[Ola](cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — Tiny value-smoothing/animation helper.
-49. **[HyperFrames](cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
-50. **[mo.js](cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — حقيبة موشن غرافيك للويب: أشكال وانفجارات حركة خفيفة
-51. **[jsfxr (procedural 8-bit SFX)](cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — مكتبة JS تولّد مؤثرات 8-bit إجرائياً (click/blip) بلا عيّنات؛ Unlicense، 72KB، لكن presets عشوائية المدة/الذروة وتحتاج تثبيت معاملات وتطبيعاً
-52. **[Orkas VideoStudio](cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-53. **[Sculta](cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-54. **[aiogram](cards/aiogram.md)** (`aiogram`) [UNDER_REVIEW/unscored] ترخيص: MIT — بوت Telegram رسمي Python، توكن سر وأقل صلاحيات
-55. **[SILMA TTS v1](cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning
-56. **[Wan 2.2 TI2V 5B](cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — توليد فيديو من نص أو صورة · text/image to video
-57. **[ComfyUI](cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — Node-based runner for open image/video models; partner/paid nodes excluded
-58. **[Kenney UI Audio](cards/kenney-ui-audio.md)** (`kenney-ui-audio`) [UNDER_REVIEW/unscored] ترخيص: CC0-1.0 — 50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح
-59. **[MoneyPrinterTurbo](cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — Topic/keyword to HD short video automated workflow; LLM/TTS providers may be paid - local/free path only, Arabic quality unmeasured, no virality guarantee.
-60. **[shadcn/ui](cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — مكونات وقوالب ستايل للوكلاء
-61. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
-62. **[llama.cpp](cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً
-63. **[Ponytail (DietrichGebert)](cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
-64. **[rea-video](cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
-65. **[Uptime Kuma](cards/uptime-kuma.md)** (`uptime-kuma`) [UNDER_REVIEW/unscored] ترخيص: MIT — مراقبة وتنبيه Telegram/Discord ذاتياً
-66. **[Wan 2.1](cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Text/image-to-video, 1.3B variant ~8GB VRAM
-67. **[whisper.cpp (local Whisper ASR, C/C++)](cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.
-68. **[FLUX.1 schnell](cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Fast distilled text-to-image, Apache-2.0 weights
-69. **[Langflow](cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP
-70. **[OpenMontage](cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — AI-agent video production from prompt; AGPL external tool, provider costs/keys audit, Arabic unmeasured.
-71. **[Qwen3-4B](cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — LLM متعدد لغات 4.02B، GGUF Q4_K_M ~2.5GB، Apache-2.0 أوزاناً
-72. **[Revideo](cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك موشن TS بديل Motion Canvas
-73. **[Hugging Face Transformers](cards/transformers.md)** (`transformers`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Model framework; each model weights license separate gate, CPU cost per model measured in simulation.
-74. **[Audar-TTS-V1-Flash](cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
-75. **[claude-mem (thedotmack)](cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — ذاكرة دائمة للوكلاء: ملاحظات جلسات مضغوطة SQLite وفهرس قصير للجلسة التالية
-76. **[CLI-Anything (HKUDS)](cards/cli-anything.md)** (`cli-anything`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — يحوّل أي برنامج مفتوح المصدر لواجهة أوامر يستخدمها الوكيل بلا نقر GUI
-77. **[CogVideoX-2B](cards/cogvideox-2b.md)** (`cogvideox-2b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — 6s clips 720x480, ~4GB VRAM class
-78. **[Hallmark](cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تصميم ضد مظهر AI الرخيص لClaude Code/Cursor/Codex
-79. **[multilingual-e5-small](cards/multilingual-e5-small.md)** (`multilingual-e5-small`) [UNDER_REVIEW/unscored] ترخيص: MIT — تضمين نصي 118M، 384 بعد، 100+ لغة منها عربي/ألماني، MIT
+47. **[multilingual-e5-small](cards/multilingual-e5-small.md)** (`multilingual-e5-small`) [TESTED/74] ترخيص: MIT — تضمين نصي 118M، 384 بعد، 100+ لغة منها عربي/ألماني، MIT
+48. **[faster-whisper (CTranslate2 Whisper ASR)](cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.
+49. **[Ola](cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — Tiny value-smoothing/animation helper.
+50. **[HyperFrames](cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
+51. **[mo.js](cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — حقيبة موشن غرافيك للويب: أشكال وانفجارات حركة خفيفة
+52. **[jsfxr (procedural 8-bit SFX)](cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — مكتبة JS تولّد مؤثرات 8-bit إجرائياً (click/blip) بلا عيّنات؛ Unlicense، 72KB، لكن presets عشوائية المدة/الذروة وتحتاج تثبيت معاملات وتطبيعاً
+53. **[Orkas VideoStudio](cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+54. **[Sculta](cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
+55. **[aiogram](cards/aiogram.md)** (`aiogram`) [UNDER_REVIEW/unscored] ترخيص: MIT — بوت Telegram رسمي Python، توكن سر وأقل صلاحيات
+56. **[SILMA TTS v1](cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning
+57. **[Wan 2.2 TI2V 5B](cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — توليد فيديو من نص أو صورة · text/image to video
+58. **[ComfyUI](cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — Node-based runner for open image/video models; partner/paid nodes excluded
+59. **[Kenney UI Audio](cards/kenney-ui-audio.md)** (`kenney-ui-audio`) [UNDER_REVIEW/unscored] ترخيص: CC0-1.0 — 50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح
+60. **[MoneyPrinterTurbo](cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — Topic/keyword to HD short video automated workflow; LLM/TTS providers may be paid - local/free path only, Arabic quality unmeasured, no virality guarantee.
+61. **[shadcn/ui](cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — مكونات وقوالب ستايل للوكلاء
+62. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
+63. **[llama.cpp](cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً
+64. **[Ponytail (DietrichGebert)](cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
+65. **[rea-video](cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
+66. **[Uptime Kuma](cards/uptime-kuma.md)** (`uptime-kuma`) [UNDER_REVIEW/unscored] ترخيص: MIT — مراقبة وتنبيه Telegram/Discord ذاتياً
+67. **[Wan 2.1](cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Text/image-to-video, 1.3B variant ~8GB VRAM
+68. **[whisper.cpp (local Whisper ASR, C/C++)](cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.
+69. **[FLUX.1 schnell](cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Fast distilled text-to-image, Apache-2.0 weights
+70. **[Langflow](cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP
+71. **[OpenMontage](cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — AI-agent video production from prompt; AGPL external tool, provider costs/keys audit, Arabic unmeasured.
+72. **[Qwen3-4B](cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — LLM متعدد لغات 4.02B، GGUF Q4_K_M ~2.5GB، Apache-2.0 أوزاناً
+73. **[Revideo](cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك موشن TS بديل Motion Canvas
+74. **[Hugging Face Transformers](cards/transformers.md)** (`transformers`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Model framework; each model weights license separate gate, CPU cost per model measured in simulation.
+75. **[Audar-TTS-V1-Flash](cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
+76. **[claude-mem (thedotmack)](cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — ذاكرة دائمة للوكلاء: ملاحظات جلسات مضغوطة SQLite وفهرس قصير للجلسة التالية
+77. **[CLI-Anything (HKUDS)](cards/cli-anything.md)** (`cli-anything`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — يحوّل أي برنامج مفتوح المصدر لواجهة أوامر يستخدمها الوكيل بلا نقر GUI
+78. **[CogVideoX-2B](cards/cogvideox-2b.md)** (`cogvideox-2b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — 6s clips 720x480, ~4GB VRAM class
+79. **[Hallmark](cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تصميم ضد مظهر AI الرخيص لClaude Code/Cursor/Codex
 80. **[Qwen-Image](cards/qwen-image.md)** (`qwen-image`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Text-to-image + editing, Apache-2.0
 81. **[Archify](cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — تحويل فكرة/خطة/كود إلى مخطط تفاعلي أو صفحة إجابة، 10 أنواع مخططات
 82. **[Concat](cards/concat-editor.md)** (`concat-editor`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — Open-source CapCut alternative with MCP; maturity/Arabic RTL unmeasured.

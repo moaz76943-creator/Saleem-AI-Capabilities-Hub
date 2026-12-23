@@ -1,4 +1,4 @@
-# Revideo — rank #72 overall
+# Revideo — rank #73 overall
 
 - **ID:** `revideo` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

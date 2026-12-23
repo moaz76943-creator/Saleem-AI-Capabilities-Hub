@@ -14088,17 +14088,19 @@
         "Android/Termux"
       ],
       "required_permissions": "UNKNOWN - verify least-privilege before install",
-      "hardware_requirements": "CPU light; Q8 GGUF ~126MB (documented)",
+      "hardware_requirements": "CPU AVX512-VNNI for qint8 file (measured); load 1.54s, ~27ms/text, peak RAM ~550MB; other CPUs fp32 onnx 470MB untested",
       "dependencies": [],
-      "installation_method": "sentence-transformers or GGUF Q8 (isolated)",
-      "usage_examples": "UNKNOWN - not tested yet",
-      "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
-      "quality_score": null,
-      "evidence_level": "DOCUMENTED",
-      "security_status": "Source/license documented 2026-12-23; audit before running; weights license separate.",
+      "installation_method": "isolated venv: onnxruntime==1.23.2 tokenizers==0.22.1 numpy==1.26.4 + HF intfloat/multilingual-e5-small onnx/model_qint8_avx512_vnni.onnx (118,346,824 B, sha256 dd476dd0c2514e9b...) + onnx/tokenizer.json; prefix \"query: \" both sides",
+      "usage_examples": "python3 templates/ai-models/topic_dedupe.py \"<hook>\" \"<hook>\" --model model_qint8.onnx --tokenizer tokenizer.json (مجرّب 2026-12-23: sim=0.893 REVIEW_DUPLICATE للمترادف)",
+      "test_results": "benchmarks/RESULTS-2026-12-23-e5-topic-dedupe.md (isolated qint8 ONNX A/B: AUC 0.833 vs char baseline 0.292, 10 Arabic hook pairs, ~27ms/text CPU)",
+      "quality_score": 74,
+      "evidence_level": "TESTED",
+      "security_status": "SECURITY_REVIEWED (isolated venv /tmp, local ONNX inference only, no network in run, pinned versions + model sha256; deleted after test)",
       "known_limitations": [
         "سياق 512 توكن فقط",
-        "جودة عربي عندنا غير مقاسة"
+        "عينة اختبار 10 أزواج هوك فقط",
+        "سلبي صعب مقاس: سؤال مختلف عن نفس الشيء 0.906 كمترادف = علم مراجعة فقط، لا رفض تلقائي",
+        "ملف qint8 يحتاج AVX512-VNNI؛ غيره fp32 غير مختبر"
       ],
       "primary_alternative": "UNKNOWN",
       "secondary_alternative": "UNKNOWN",
@@ -14114,7 +14116,7 @@
       ],
       "maintenance_status": "active (verified 2026-12-23)",
       "next_review": "2026-12-29",
-      "current_status": "UNDER_REVIEW",
+      "current_status": "TESTED",
       "domains": [
         "ai-models"
       ],
@@ -14139,7 +14141,7 @@
         "ai-models": 90
       },
       "domain_notes": {
-        "ai-models": "تضمين 118M عربي/ألماني 384d، Q8 ~126MB CPU، MIT أوزان"
+        "ai-models": "تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض"
       },
       "license_layers": {
         "code": "MIT",
@@ -18579,7 +18581,7 @@
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
   "wip_policy": {
-    "under_review_cap": 81,
+    "under_review_cap": 80,
     "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
     "cap_history": [
       {
@@ -18745,6 +18747,15 @@
           "excel-mcp-server verdict: NOT catalog engine (benchmark 50/200/1000)"
         ],
         "added": "store-catalog tools TESTED: polars/duckdb/rapidfuzz/price-parser; openrefine/qsv/splink/birefnet documented candidates in daily-log (WIP cap)"
+      },
+      {
+        "date": "2026-12-23",
+        "from": 81,
+        "to": 80,
+        "resolved": [
+          "multilingual-e5-small TESTED 74 (isolated qint8 ONNX A/B AUC 0.833 vs 0.292)"
+        ],
+        "added": "none - ai-models github_stars top are generic agents/transformers already registered; ollama/unsloth not exceptional for 5 reel capabilities, no addition"
       }
     ]
   },
