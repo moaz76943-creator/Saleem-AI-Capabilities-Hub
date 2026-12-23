@@ -10,12 +10,12 @@
 6. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
 7. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** (`lucide-icons`) [TESTED/78] ترخيص: ISC — وظيفته هنا: 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
 8. **[SVGO (SVG optimizer)](../../catalog/cards/svgo.md)** (`svgo`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
-9. **[VTracer (raster to SVG)](../../catalog/cards/vtracer.md)** (`vtracer`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
-10. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: جودة واجهة
-11. **[FigWright](../../catalog/cards/figwright.md)** (`figwright`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم إلى كود
-12. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مخطط تفاعلي
-13. **[Presenton](../../catalog/cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب شرائح
-14. **[OxiPNG (PNG optimizer)](../../catalog/cards/oxipng.md)** (`oxipng`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: Multithreaded lossless PNG optimizer in Rust; shrinks app/store/Reels PNG assets without quality loss.
+9. **[OxiPNG (PNG optimizer)](../../catalog/cards/oxipng.md)** (`oxipng`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Multithreaded lossless PNG optimizer in Rust; shrinks app/store/Reels PNG assets without quality loss.
+10. **[VTracer (raster to SVG)](../../catalog/cards/vtracer.md)** (`vtracer`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
+11. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: جودة واجهة
+12. **[FigWright](../../catalog/cards/figwright.md)** (`figwright`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم إلى كود
+13. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مخطط تفاعلي
+14. **[Presenton](../../catalog/cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب شرائح
 15. **[rembg (background removal)](../../catalog/cards/rembg.md)** (`rembg`) [EXPERIMENTAL/unscored] ترخيص: MIT code — وظيفته هنا: Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.
 16. **[Blender](../../catalog/cards/blender.md)** (`blender`) [DEPRECATED/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: 3D modeling, animation, simulation, rendering; Python scripting. — السبب: heavy on 4vCPU/8GB without GPU; classify separately for such environments
 17. **[Fabric.js (canvas editor library)](../../catalog/cards/fabric-js.md)** (`fabric-js`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: Interactive canvas object model: editors, template designers, SVG-to-canvas and canvas-to-SVG; browser-first. — السبب: overlaps Konva; adopting both needs justification; Node-side rendering needs native canvas; Arabic text editing/shaping in canvas unverified

@@ -1,4 +1,4 @@
-# Ponytail (DietrichGebert) — rank #68 overall
+# Ponytail (DietrichGebert) — rank #69 overall
 
 - **ID:** `ponytail` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, engineering, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

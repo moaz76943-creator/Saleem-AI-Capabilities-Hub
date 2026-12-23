@@ -1,19 +1,46 @@
 #!/usr/bin/env python3
 """Daily top-tools discovery: GitHub Search API (no key, ~10 req/min limit).
-Topics serving million-Reel mindset; dedupe vs registry; filters paid/
-non-commercial/marketing keywords; writes catalog/DAILY_TOP.md with only
-exceptional new candidates (or 'nothing'). No final score without test;
-simulation tests before adoption. Usage: python3 scripts/daily_top_tools.py"""
+Topics serving million-Reel mindset; dedupe vs registry AND within the run;
+hard gates before listing: unclear license (NOASSERTION/UNKNOWN) is not
+"exceptional", paid/non-commercial marketing and voice-cloning/face-swap
+descriptions are dropped (owner rules: truly free, commercial-clear, no
+cloned voices). Writes catalog/DAILY_TOP.md with only exceptional new
+candidates (or 'nothing') plus dropped-noise counts. No final score
+without test; simulation tests before adoption.
+Usage: python3 scripts/daily_top_tools.py"""
 import datetime, json, os, urllib.parse, urllib.request
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOPICS=["video-editing","text-to-speech","arabic-nlp","motion-graphics","speech-recognition"]
-BAD=["paid","premium","saas","api-key required","non-commercial","cc-by-nc"]
+BAD=["paid","premium","saas","api-key required","non-commercial","cc-by-nc",
+     "voice cloning","face swap","clone any viral"]
+UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
+def filter_candidates(items_by_topic, known_urls, known_ids):
+    """Pure gate, replayable in tests. items_by_topic: [(topic, repo_dict)].
+    Returns (kept, dropped) where dropped counts each noise reason.
+    2026-12-23 defect: same repo listed twice (two topics), NOASSERTION
+    licenses and a voice-cloning tool presented as exceptional."""
+    kept=[]; seen=set(); dropped={"duplicate":0,"known":0,"bad_keyword":0,"unclear_license":0}
+    for topic,r in items_by_topic:
+        name=r["full_name"]
+        if name.lower() in seen: dropped["duplicate"]+=1; continue
+        seen.add(name.lower())
+        if r["html_url"].lower().rstrip("/") in known_urls or r["name"].lower() in known_ids:
+            dropped["known"]+=1; continue
+        desc=(r.get("description") or "").lower()
+        if any(b in desc for b in BAD): dropped["bad_keyword"]+=1; continue
+        lic=(r.get("license") or {}).get("spdx_id") or "UNKNOWN"
+        if lic in UNCLEAR_LICENSE: dropped["unclear_license"]+=1; continue
+        kept.append({"topic":topic,"name":name,"stars":r["stargazers_count"],
+                     "license":lic,"pushed":r["pushed_at"][:10],"url":r["html_url"],
+                     "desc":(r.get("description") or "")[:140]})
+    kept.sort(key=lambda x:-x["stars"])
+    return kept,dropped
 def main():
     caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json"),encoding="utf-8"))["capabilities"]
     known={ (c.get("source_repository") or "").lower().rstrip("/") for c in caps}
     known_ids={c["id"] for c in caps}
     since=(datetime.date.today()-datetime.timedelta(days=365)).isoformat()
-    found=[]
+    items=[]; errors=[]
     for topic in TOPICS:
         q=urllib.parse.quote(f"topic:{topic} stars:>2000 pushed:>{since} archived:false")
         url=f"https://api.github.com/search/repositories?q={q}&sort=stars&order=desc&per_page=5"
@@ -21,23 +48,18 @@ def main():
         try:
             data=json.load(urllib.request.urlopen(req,timeout=30))
         except Exception as e:
-            found.append({"topic":topic,"error":str(e)[:200]}); continue
-        for r in data.get("items",[]):
-            desc=(r.get("description") or "").lower()
-            if r["html_url"].lower() in known or r["name"].lower() in known_ids: continue
-            if any(b in desc for b in BAD): continue
-            lic=(r.get("license") or {}).get("spdx_id") or "UNKNOWN"
-            found.append({"topic":topic,"name":r["full_name"],"stars":r["stargazers_count"],
-                          "license":lic,"pushed":r["pushed_at"][:10],"url":r["html_url"],
-                          "desc":(r.get("description") or "")[:140]})
-    found.sort(key=lambda x:-x.get("stars",0))
+            errors.append({"topic":topic,"error":str(e)[:200]}); continue
+        items += [(topic,r) for r in data.get("items",[])]
+    found,dropped=filter_candidates(items,known,known_ids)
     lines=[f"# Daily Top Tools — {datetime.date.today().isoformat()}","",
            "Exceptional new candidates only; stars=discovery signal, no score/adoption without simulation test + license/security gates.",""]
-    if not [f for f in found if "name" in f]:
+    if not found:
         lines.append("لا جديد يستحق اليوم / Nothing exceptional new today.")
     for f in found:
-        if "error" in f: lines.append(f"- ⚠ {f['topic']}: {f['error']} (API limit without key ~10/min)")
-        else: lines.append(f"- [{f['name']}]({f['url']}) ★{f['stars']} {f['license']} pushed {f['pushed']} [{f['topic']}] — {f['desc']}")
+        lines.append(f"- [{f['name']}]({f['url']}) ★{f['stars']} {f['license']} pushed {f['pushed']} [{f['topic']}] — {f['desc']}")
+    for e in errors:
+        lines.append(f"- ⚠ {e['topic']}: {e['error']} (API limit without key ~10/min)")
+    lines.append(f"\nFiltered noise: {dropped} (duplicate/known/bad-keyword/unclear-license).")
     out=os.path.join(ROOT,"catalog","DAILY_TOP.md")
     open(out,"w",encoding="utf-8").write("\n".join(lines)+"\n")
     print("\n".join(lines))

@@ -1,4 +1,4 @@
-# CLI-Anything (HKUDS) — rank #80 overall
+# CLI-Anything (HKUDS) — rank #81 overall
 
 - **ID:** `cli-anything` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, engineering, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

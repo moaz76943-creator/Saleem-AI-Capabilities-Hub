@@ -195,3 +195,21 @@ class MakerGate(unittest.TestCase):
                  semantic_changes_s=[])
         v=mg.verdict(bad,proxy=True); self.assertEqual(v["verdict"],"REJECT")
         self.assertGreaterEqual(len(v["fails"]),3)
+class DailyTopGate(unittest.TestCase):
+    def test_duplicate_unclear_license_and_cloning_filtered(self):
+        # 2026-12-23: DAILY_TOP listed openmotion twice, NOASSERTION
+        # licenses and a voice-cloning tool as "exceptional" (4/8 noise)
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        def repo(full,lic,desc):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-23T00:00:00Z",
+              "license":{"spdx_id":lic} if lic else None,"description":desc}
+        items=[("video-editing",repo("a/openmotion","Apache-2.0","motion graphics")),
+               ("motion-graphics",repo("a/openmotion","Apache-2.0","motion graphics")),
+               ("motion-graphics",repo("b/lemo","NOASSERTION","film styles")),
+               ("text-to-speech",repo("c/sovits","MIT","few shot voice cloning")),
+               ("video-editing",repo("d/known","MIT","editor"))]
+        kept,dropped=dt.filter_candidates(items,{"https://github.com/d/known"},set())
+        self.assertEqual([k["name"] for k in kept],["a/openmotion"])
+        self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1})
