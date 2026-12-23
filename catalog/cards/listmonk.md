@@ -1,4 +1,4 @@
-# listmonk (newsletter/mailing list manager) — rank #43 overall
+# listmonk (newsletter/mailing list manager) — rank #45 overall
 
 - **ID:** `listmonk` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

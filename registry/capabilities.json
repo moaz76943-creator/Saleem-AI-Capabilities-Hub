@@ -5303,6 +5303,278 @@
     "analyzing third-party APKs we have no rights to"
    ],
    "maintenance_status": "active (repo updated 2026-12-21)"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT allows commercial use",
+   "output_rights": "Decks are user content",
+   "usage_limits": "local library, no service limits",
+   "supported_platforms": [
+    "Linux",
+    "Python 3"
+   ],
+   "required_permissions": "local file write only",
+   "hardware_requirements": "CPU trivial",
+   "dependencies": [
+    "python3",
+    "cached-property",
+    "frozendict",
+    "pyyaml",
+    "chevron"
+   ],
+   "installation_method": "pip install genanki==0.13.1 in isolated venv (tested)",
+   "usage_examples": "Model+Deck+Note -> Package.write_to_file(apkg)",
+   "test_results": "TESTED 2026-12-23 isolated venv: genanki 0.13.1 generated valid .apkg (collection.anki2+media) from 1 synthetic German/Arabic note. Not yet tested: media/audio fields, large decks, Anki import on device.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "deck generation only, no scheduling (py-fsrs covers that)",
+    "stable model/deck IDs must be managed by caller"
+   ],
+   "primary_alternative": "py-fsrs based custom repetition",
+   "secondary_alternative": "manual Anki import (TSV)",
+   "offline_alternative": "TSV import",
+   "fallback_instructions": "Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "export vocabulary datasets as Anki decks",
+    "shareable German/Arabic starter decks"
+   ],
+   "when_not_to_use": [
+    "as a scheduler or learner app itself"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "applications"
+   ],
+   "id": "genanki",
+   "name": "genanki",
+   "type": "Library",
+   "category": "flashcard-deck-generation",
+   "description": "Python library generating Anki .apkg decks programmatically from structured vocabulary data.",
+   "official_url": "https://github.com/kerrickstaley/genanki",
+   "source_repository": "https://github.com/kerrickstaley/genanki",
+   "license": "MIT (setup.py license field verified 2026-12-23; 2,845 stars, updated 2026-12-21)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Code Apache-2.0; DATA is CC BY-SA 4.0 share-alike: shipping data inside a commercial app triggers share-alike on the data - legal review before in-app bundling; internal ranking use is fine with attribution",
+   "output_rights": "Derived rankings carry CC BY-SA obligations if redistributed",
+   "usage_limits": "local data files",
+   "supported_platforms": [
+    "Linux",
+    "Python 3"
+   ],
+   "required_permissions": "local read only",
+   "hardware_requirements": "CPU trivial, data files tens of MB",
+   "dependencies": [
+    "python3",
+    "msgpack",
+    "langcodes"
+   ],
+   "installation_method": "UNKNOWN - not installed yet; pin version + audit data files first",
+   "usage_examples": "word_frequency(word, lang) / top_n_list(lang, n)",
+   "test_results": "Not tested. Next: isolated install, German top-1000 sanity vs CEFR lists, Arabic coverage check.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "CC BY-SA data share-alike",
+    "frequency sources mixed (books/subtitles/web) - register bias for learner vocab",
+    "maintenance slowing (2022 copyright)"
+   ],
+   "primary_alternative": "wiktextract/Wiktionary data",
+   "secondary_alternative": "SUBTLEX-DE direct (license check needed)",
+   "offline_alternative": "UNKNOWN",
+   "fallback_instructions": "Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "rank German vocabulary by frequency for repetition order",
+    "filter rare words from datasets"
+   ],
+   "when_not_to_use": [
+    "bundling data in a shipped app without share-alike review"
+   ],
+   "maintenance_status": "low activity",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "research"
+   ],
+   "id": "wordfreq",
+   "name": "wordfreq",
+   "type": "Library",
+   "category": "word-frequency-data",
+   "description": "Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.",
+   "official_url": "https://github.com/rspeer/wordfreq",
+   "source_repository": "https://github.com/rspeer/wordfreq",
+   "license": "Code Apache-2.0 (LICENSE.txt verified); data CC BY-SA 4.0 (NOTICE.md verified 2026-12-23; 1,789 stars)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "LGPL: use as separate service/library with LGPL obligations; do not bundle modified core into closed app without compliance review",
+   "output_rights": "Corrections are user content",
+   "usage_limits": "self-hosted; public API has rate limits and is not for production reliance",
+   "supported_platforms": [
+    "Linux",
+    "Java"
+   ],
+   "required_permissions": "local JVM server; no account for self-host",
+   "hardware_requirements": "JVM, RAM ~1GB+ (verify per language modules)",
+   "dependencies": [
+    "Java 17+"
+   ],
+   "installation_method": "UNKNOWN - no Java in this environment; standalone zip pinned + checksum only",
+   "usage_examples": "POST /v2/check with language=de-DE",
+   "test_results": "Not tested (no Java here). Next: isolated JVM, German case/article error sample, RAM/latency measure.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy JVM footprint vs phone use",
+    "best German rules partly in premium offering - core coverage must be measured",
+    "LGPL compliance if embedded"
+   ],
+   "primary_alternative": "manual/native review",
+   "secondary_alternative": "hunspell dictionaries (spell only)",
+   "offline_alternative": "standalone mode",
+   "fallback_instructions": "Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "check German example sentences in datasets before publishing",
+    "learner writing feedback in a self-hosted tool"
+   ],
+   "when_not_to_use": [
+    "cloud premium API (paid)",
+    "embedding in shipped app without LGPL review"
+   ],
+   "maintenance_status": "very active",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "productivity"
+   ],
+   "id": "languagetool",
+   "name": "LanguageTool (open-source core)",
+   "type": "Application",
+   "category": "grammar-checking",
+   "description": "Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.",
+   "official_url": "https://github.com/languagetool-org/languagetool",
+   "source_repository": "https://github.com/languagetool-org/languagetool",
+   "license": "LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded.",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "CC BY allows commercial use with attribution; CC0 subset unrestricted",
+   "output_rights": "Attribution required for CC BY sentences",
+   "usage_limits": "weekly export files, large; filter by language pair locally",
+   "supported_platforms": [
+    "any (TSV)"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "disk for exports; stream-filter",
+   "dependencies": [],
+   "installation_method": "download sentences/links exports from official page, filter deu/ara locally",
+   "usage_examples": "join sentences + links on IDs for de-ar pairs",
+   "test_results": "Not tested. Next: download deu+ara subsets, count de-ar pairs, quality sample (dialect/MSA mix, errors).",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "community quality varies, some unnatural translations",
+    "Arabic may mix MSA/dialects",
+    "attribution bookkeeping per sentence"
+   ],
+   "primary_alternative": "wiktextract example sentences",
+   "secondary_alternative": "OPUS corpora (per-corpus license check)",
+   "offline_alternative": "CC0 subset",
+   "fallback_instructions": "Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "example sentences for German vocabulary cards",
+    "sentence-mining datasets with attribution"
+   ],
+   "when_not_to_use": [
+    "audio without per-file license check",
+    "unfiltered bulk import into learner app"
+   ],
+   "maintenance_status": "active weekly exports",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "language-learning",
+    "datasets"
+   ],
+   "id": "tatoeba-corpus",
+   "name": "Tatoeba Corpus (sentence pairs)",
+   "type": "Dataset",
+   "category": "example-sentences",
+   "description": "Community example sentences with translations (German/Arabic pairs available), weekly downloadable exports.",
+   "official_url": "https://tatoeba.org/en/downloads",
+   "source_repository": "https://tatoeba.org/en/downloads",
+   "license": "Sentences CC BY 2.0 FR (official downloads page verified 2026-12-23), subset CC0; AUDIO licenses vary per contributor - excluded unless individually verified",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

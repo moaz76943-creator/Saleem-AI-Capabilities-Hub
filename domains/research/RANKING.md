@@ -11,3 +11,4 @@
 9. **[searxng](../../catalog/cards/searxng.md)** [Application/UNDER_REVIEW/unscored] Free self-hosted metasearch aggregating many search engines without tracking/profiling; JSON API for agents.
 10. **[umami](../../catalog/cards/umami.md)** [Application/UNDER_REVIEW/unscored] Self-hosted privacy-first web/product analytics (traffic, campaigns, conversions), no cookies; cloud plan paid and excluded.
 11. **[wiktextract](../../catalog/cards/wiktextract.md)** [Tool/UNDER_REVIEW/unscored] Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
+12. **[wordfreq](../../catalog/cards/wordfreq.md)** [Library/UNDER_REVIEW/unscored] Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.

@@ -38,9 +38,11 @@
 - fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
 - fastmcp [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/fastmcp.md
 - ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
+- genanki [Library/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/genanki.md
 - habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/habibi-tts.md
 - invoiceplane [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/invoiceplane.md
 - lago [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/lago.md
+- languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity -> catalog/cards/languagetool.md
 - listmonk [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/listmonk.md
 - lume [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/lume.md
 - lute-v3 [Application/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/lute-v3.md
@@ -68,6 +70,7 @@
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md
 - shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
 - snyk-agent-scan [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering,shared -> catalog/cards/snyk-agent-scan.md
+- tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,datasets -> catalog/cards/tatoeba-corpus.md
 - tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
 - tweenjs [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/tweenjs.md
 - umami [Application/UNDER_REVIEW/unscored] marketing,research -> catalog/cards/umami.md
@@ -77,3 +80,4 @@
 - whisper-cpp [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisper-cpp.md
 - whisperx [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisperx.md
 - wiktextract [Tool/UNDER_REVIEW/unscored] language-learning,research,datasets -> catalog/cards/wiktextract.md
+- wordfreq [Library/UNDER_REVIEW/unscored] language-learning,research -> catalog/cards/wordfreq.md
