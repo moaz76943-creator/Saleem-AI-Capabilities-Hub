@@ -1,4 +1,4 @@
-# MCP Python SDK (official) — rank #95 overall
+# MCP Python SDK (official) — rank #100 overall
 
 - **ID:** `mcp-python-sdk` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=fastmcp (registered, untested) · secondary=no custom server - use existing connectors · offline=itself (local stdio)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** TESTED 2026-12-23 isolated venv (deleted after): synthetic read-only server, client listed [add], call add(2,3)=5, 5.91s incl. startup. BREAKING: v2 renamed FastMCP->MCPServer (mcp.server.mcpserver); v1 code fails with clear migration message - pin version always. No score (narrow scope). · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** MCPServer tool decorator + stdio transport; ClientSession list_tools/call_tool
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

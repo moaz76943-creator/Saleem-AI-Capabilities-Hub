@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual sampling · secondary=UNKNOWN · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code, read-only) · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** python3 skills/language-learning/language-data-audit/scripts/audit_language_data.py data.json --images-dir images (مجرّب: اختبارات seeded-errors في tests/test_skills.py)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Cap (CapSoftware) — rank #143 overall
+# Cap (CapSoftware) — rank #150 overall
 
 - **ID:** `cap-screen-recorder` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota) · secondary=audar-tts (UNDER_REVIEW) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

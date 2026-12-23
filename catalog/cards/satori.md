@@ -1,4 +1,4 @@
-# Satori (HTML/CSS to SVG) — rank #130 overall
+# Satori (HTML/CSS to SVG) — rank #134 overall
 
 - **ID:** `satori` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=hand-written SVG + resvg-js (TESTED 84) · secondary=sharp composite of pre-rendered text · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested: Arabic shaping/RTL unverified. Next: isolated install, render diacritized Arabic cover, visual compare vs resvg-js TESTED baseline. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

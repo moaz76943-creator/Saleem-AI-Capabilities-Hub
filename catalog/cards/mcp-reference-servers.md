@@ -1,4 +1,4 @@
-# MCP Reference Servers (official) — rank #96 overall
+# MCP Reference Servers (official) — rank #101 overall
 
 - **ID:** `mcp-reference-servers` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=existing connectors (current) · secondary=custom server via mcp-python-sdk · offline=local servers themselves (fetch excluded)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Archived servers repo exists - never use archived ones. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

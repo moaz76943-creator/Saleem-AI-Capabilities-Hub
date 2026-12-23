@@ -1,4 +1,4 @@
-# genanki — rank #91 overall
+# genanki — rank #96 overall
 
 - **ID:** `genanki` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, applications · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=py-fsrs based custom repetition · secondary=manual Anki import (TSV) · offline=TSV import
 - **Fallback:** Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** TESTED 2026-12-23 isolated venv: genanki 0.13.1 generated valid .apkg (collection.anki2+media) from 1 synthetic German/Arabic note. Not yet tested: media/audio fields, large decks, Anki import on device. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** Model+Deck+Note -> Package.write_to_file(apkg)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Postiz (social media scheduling) — rank #50 overall
+# Postiz (social media scheduling) — rank #58 overall
 
 - **ID:** `postiz` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, reels, publishing-scheduling · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=native platform schedulers (current method) · secondary=manual posting · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested: requires DB stack + social OAuth accounts. Next: isolated compose audit, resource measurement, dry-run scheduling to a throwaway account. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Qdrant (vector search engine) — rank #106 overall
+# Qdrant (vector search engine) — rank #108 overall
 
 - **ID:** `qdrant` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=ripgrep + registry search script (current) · secondary=meilisearch (registered, keyword) · offline=itself (local)
 - **Fallback:** Keyword search (meilisearch/ripgrep) remains primary until semantic gap is measured. · **Rollback:** Stop service, delete data dir; source documents untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** semantic search over research notes; dedupe candidate tools by embedding
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

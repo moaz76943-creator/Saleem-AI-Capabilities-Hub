@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** npm install+import OK, MIT. Niche micro-utility. · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** import Ola from 'ola'; const v=Ola({x:0}); v.set({x:100}) (مجرّب استيراد معزول 2026-12-22)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# sqlite-utils (SQLite CLI/Python) — rank #109 overall
+# sqlite-utils (SQLite CLI/Python) — rank #110 overall
 
 - **ID:** `sqlite-utils` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language-learning · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=python sqlite3 stdlib (current) · secondary=Datasette (not registered) · offline=sqlite3 CLI
 - **Fallback:** Stdlib sqlite3 scripts. · **Rollback:** Remove venv; .db files standard SQLite.
 - **Test results:** TESTED 2026-12-23 isolated venv (deleted after): sqlite-utils 3.39 inserted 2-row German/Arabic JSON into SQLite, query count=2 correct. Narrow scope, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** vocabulary/dataset tables, outreach dedupe checks, log analysis with SQL
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

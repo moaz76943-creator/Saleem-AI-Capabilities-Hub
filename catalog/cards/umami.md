@@ -1,4 +1,4 @@
-# Umami (privacy-first web analytics) — rank #53 overall
+# Umami (privacy-first web analytics) — rank #60 overall
 
 - **ID:** `umami` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, research, audience-analytics · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=platform-native analytics (current) · secondary=Plausible (AGPL, not yet registered) · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested: needs DB + a site to instrument. Next: isolated install, measure RAM, verify no external calls. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,7 +1,7 @@
 # Manim Community — rank #6 overall
 
 - **ID:** `manim` · **Type:** Programming Library · **Status:** TESTED · **Score:** 85
-- **Domains:** animation, video, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** animation, video, reels, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Programmatic mathematical/explainer animation in Python.
 - **Official source:** https://www.manim.community
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Manim 0.22.1 installed isolated (441MB with deps), tiny scene rendered 720p in 11.7s on CPU 2026-12-22. Heavy install; use in cycles, not per-Reel blindly. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** manim render -qm scene.py SceneName (مجرّب في بيئة معزولة 2026-12-22؛ غير مثبت عالمياً هنا)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Lighthouse (web audit: performance/SEO/accessibility) — rank #76 overall
+# Lighthouse (web audit: performance/SEO/accessibility) — rank #86 overall
 
 - **ID:** `lighthouse` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, applications, productivity, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual page review (current) · secondary=PageSpeed Insights web (external service, not registered) · offline=manual HTML/meta review
 - **Fallback:** Keep manual review; Lighthouse is additive audit only. · **Rollback:** Remove isolated install; no production dependency.
 - **Test results:** Not tested 2026-12-23: no Chrome/Chromium in this environment. Next: isolated install with pinned Chromium, audit a synthetic local page, record scores/time/RAM. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** lighthouse https://example.com --only-categories=seo,performance
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

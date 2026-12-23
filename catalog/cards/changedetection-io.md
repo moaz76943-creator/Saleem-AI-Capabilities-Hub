@@ -1,4 +1,4 @@
-# changedetection.io (website change monitoring) — rank #86 overall
+# changedetection.io (website change monitoring) — rank #93 overall
 
 - **ID:** `changedetection-io` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual re-checks / cron + trafilatura diff (current) · secondary=miniflux RSS (registered) · offline=none
 - **Fallback:** Cron fetch + text diff with trafilatura. · **Rollback:** Stop service, delete datastore; watch list is exportable text/JSON.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** watch a pricing/license page, alert on text diff
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

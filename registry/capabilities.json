@@ -26,7 +26,7 @@
     "ffmpeg"
    ],
    "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "python3 skills/reels/reels-visual-critic/scripts/analyze_reel.py reel.mp4 (مجرّب: اختبار static-vs-moving في tests/test_skills.py)",
    "test_results": "benchmarks/RESULTS-2026-12-22.md",
    "quality_score": 84,
    "evidence_level": "TESTED",
@@ -54,7 +54,8 @@
     "video",
     "shared",
     "quality-gates",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "hooks"
    ],
    "id": "reels-visual-critic",
    "name": "Reels Visual Critic",
@@ -83,11 +84,13 @@
    },
    "domain_priority": {
     "video-reverse-engineering": 95,
-    "quality-gates": 95
+    "quality-gates": 95,
+    "hooks": 95
    },
    "domain_notes": {
     "video-reverse-engineering": "نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.",
-    "quality-gates": "بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع."
+    "quality-gates": "بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع.",
+    "hooks": "فحص أول ثانيتين: جمود/حركة الهوك قبل النشر"
    },
    "license_layers": {
     "code": "MIT",
@@ -96,7 +99,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -120,7 +124,7 @@
     "python3 stdlib"
    ],
    "installation_method": "scripts/install_skill.py language-data-audit --platform <p> --apply",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "python3 skills/language-learning/language-data-audit/scripts/audit_language_data.py data.json --images-dir images (مجرّب: اختبارات seeded-errors في tests/test_skills.py)",
    "test_results": "benchmarks/RESULTS-2026-12-22.md",
    "quality_score": 88,
    "evidence_level": "TESTED",
@@ -187,7 +191,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -211,7 +216,7 @@
     "python3 stdlib"
    ],
    "installation_method": "scripts/install_skill.py agent-handoff-resume --platform <p> --apply",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "python3 skills/shared/agent-handoff-resume/scripts/handoff_check.py RESUME.md (مجرّب: اختبارات good/bad/secret في tests/test_skills.py)",
    "test_results": "benchmarks/RESULTS-2026-12-22.md",
    "quality_score": 86,
    "evidence_level": "TESTED",
@@ -279,7 +284,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -298,7 +304,7 @@
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
    "installation_method": "UNKNOWN",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "ffmpeg -i in.mp4 -vf scale=1080:1920 -c:a aac out.mp4 (مجرّب محلياً 2026-12-23: توليد lavfi 270x480 نجح exit 0)",
    "test_results": "FFmpeg 9.1 local verified; used in analyzer+production renders. License depends on build (LGPL/GPL) - check build flags before redistribution.",
    "quality_score": 90,
    "evidence_level": "DOCUMENTED",
@@ -324,7 +330,10 @@
     "video",
     "animation",
     "editing",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "hooks",
+    "transitions",
+    "sfx-clean"
    ],
    "id": "ffmpeg",
    "name": "FFmpeg",
@@ -351,11 +360,17 @@
    },
    "domain_priority": {
     "editing": 100,
-    "video-reverse-engineering": 100
+    "video-reverse-engineering": 100,
+    "hooks": 88,
+    "transitions": 92,
+    "sfx-clean": 80
    },
    "domain_notes": {
     "editing": "محرك المونتاج الأساسي: قص ودمج وفلترة وتصيير وتحليل صوت/صورة؛ عمود إنتاج الريلزات.",
-    "video-reverse-engineering": "استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته."
+    "video-reverse-engineering": "استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.",
+    "hooks": "استخراج إطارات أول ثانيتين وcontact sheet للفحص",
+    "transitions": "xfade انتقالات مدمجة بلا مكتبة إضافية",
+    "sfx-clean": "مزج/تطبيع المؤثرات مع الصوت -14 LUFS"
    },
    "license_layers": {
     "code": "LGPL-2.1+ / GPL depending on build configuration - verify your build",
@@ -364,7 +379,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -382,7 +398,7 @@
    "hardware_requirements": "CPU-only OK for simple scenes; ~441MB install; complex scenes slow",
    "dependencies": [],
    "installation_method": "UNKNOWN",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "manim render -qm scene.py SceneName (مجرّب في بيئة معزولة 2026-12-22؛ غير مثبت عالمياً هنا)",
    "test_results": "Manim 0.22.1 installed isolated (441MB with deps), tiny scene rendered 720p in 11.7s on CPU 2026-12-22. Heavy install; use in cycles, not per-Reel blindly.",
    "quality_score": 85,
    "evidence_level": "DOCUMENTED",
@@ -401,7 +417,8 @@
    "domains": [
     "animation",
     "video",
-    "reels"
+    "reels",
+    "ready-templates"
    ],
    "id": "manim",
    "name": "Manim Community",
@@ -432,6 +449,13 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "ready-templates": 85
+   },
+   "domain_notes": {
+    "ready-templates": "قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام"
    }
   },
   {
@@ -467,7 +491,7 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "video",
@@ -503,6 +527,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "ثقيل بلا GPU على 4vCPU/8GB وصفر استخدام؛ ffmpeg/manim يغطيان حاجتنا"
    }
   },
   {
@@ -521,7 +551,7 @@
    "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "import * as THREE from 'three'; new THREE.WebGLRenderer() (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "Installed isolated, import OK revision 188, MIT. 3D in browser; render quality/perf trial on target scenes still needed.",
    "quality_score": 84,
    "evidence_level": "DOCUMENTED",
@@ -572,7 +602,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -588,7 +619,7 @@
    "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "import {animate} from 'animejs'; animate('.el',{x:100}) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "Installed isolated in /tmp 2026-12-22, import OK (Timer/createTimer/JSAnimation), MIT. Light CPU animation candidate; visual quality trial still needed.",
    "quality_score": 82,
    "evidence_level": "DOCUMENTED",
@@ -607,7 +638,8 @@
    "domains": [
     "animation",
     "video",
-    "design"
+    "design",
+    "transitions"
    ],
    "id": "anime-js",
    "name": "Anime.js",
@@ -636,6 +668,13 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "transitions": 76
+   },
+   "domain_notes": {
+    "transitions": "انتقالات خفيفة بلا موسيقى"
    }
   },
   {
@@ -656,7 +695,7 @@
    "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
    "dependencies": [],
    "installation_method": "UNKNOWN",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "SKILL.md ب frontmatter name/description ثم تثبيت بـ scripts/install_skill.py (مجرّب: مدققنا يفحص frontmatter كل تشغيل)",
    "test_results": "Our 3 skills conform; validator enforces name/description/500-line rules. Apache-2.0 spec.",
    "quality_score": 88,
    "evidence_level": "DOCUMENTED",
@@ -708,7 +747,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -743,7 +783,7 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "shared",
     "engineering"
@@ -777,6 +817,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "يثبت كود/تعليمات طرف ثالث ومكرر مع agent-skills-spec المختبر وinstall_skill المحلي"
    }
   },
   {
@@ -843,7 +889,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -874,7 +921,7 @@
    "when_not_to_use": [],
    "maintenance_status": "UNKNOWN",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "engineering",
     "productivity"
@@ -906,6 +953,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "حزمة تعليمات عامة بلا اختبار عندنا ومكررة مع مهاراتنا المعتمدة؛ صفر استخدام موثق"
    }
   },
   {
@@ -974,7 +1027,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1041,7 +1095,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1107,7 +1162,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1173,7 +1229,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1212,7 +1269,8 @@
     "audio",
     "reels",
     "language-learning",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "id": "audar-tts",
    "name": "Audar-TTS-V1-Flash",
@@ -1243,11 +1301,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 90
+    "voice-generation": 90,
+    "ai-models": 84
    },
    "domain_notes": {
-    "voice-generation": "عربي أولاً GGUF خفيف CPU؛ ترخيص تجاري مدعى يحتاج قراءة كاملة قبل اعتماد."
-   }
+    "voice-generation": "عربي أولاً GGUF خفيف CPU؛ ترخيص تجاري مدعى يحتاج قراءة كاملة قبل اعتماد.",
+    "ai-models": "TTS عربي GGUF CPU، ترخيص مخصص يقرأ قبل تجاري"
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1285,7 +1346,8 @@
    "domains": [
     "audio",
     "reels",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "id": "voicetut-tts",
    "name": "VoiceTut-TTS",
@@ -1322,11 +1384,14 @@
     "reversible": false
    },
    "domain_priority": {
-    "voice-generation": 10
+    "voice-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "voice-generation": "مرفوض: أساس OmniVoice غير تجاري."
-   }
+    "voice-generation": "مرفوض: أساس OmniVoice غير تجاري.",
+    "ai-models": "TTS أوزان NC مقنعة — مرفوض"
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1364,7 +1429,8 @@
    "domains": [
     "audio",
     "language-learning",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "id": "fasih",
    "name": "Fasih",
@@ -1401,11 +1467,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 10
+    "voice-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "voice-generation": "مرفوض: حزم صوت غير تجارية."
-   }
+    "voice-generation": "مرفوض: حزم صوت غير تجارية.",
+    "ai-models": "TTS غير تجاري — مرفوض"
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1478,7 +1547,8 @@
     "decision": "DEPRECATED",
     "reason": "ثقيل GPU وصلاحيات واسعة؛ blender نفسه معلّق",
     "reversible": true
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -1514,7 +1584,8 @@
    "current_status": "REJECTED",
    "domains": [
     "audio",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "id": "tiny-voca",
    "name": "Tiny Voca",
@@ -1545,11 +1616,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 10
+    "voice-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "voice-generation": "مرفوض بجودة عربية عند المالك."
-   }
+    "voice-generation": "مرفوض بجودة عربية عند المالك.",
+    "ai-models": "TTS عربي جودة مرفوضة بسماع"
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -1599,7 +1673,8 @@
    "domains": [
     "animation",
     "reels",
-    "video"
+    "video",
+    "ready-templates"
    ],
    "id": "remotion",
    "name": "Remotion (Skills)",
@@ -1639,6 +1714,13 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "ready-templates": 40
+   },
+   "domain_notes": {
+    "ready-templates": "قوالب React لكن ترخيص شركة مدفوع فوق 3 أشخاص"
    }
   },
   {
@@ -1685,11 +1767,12 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "animation",
     "reels",
-    "video"
+    "video",
+    "ready-templates"
    ],
    "id": "motion-canvas",
    "name": "Motion Canvas",
@@ -1723,6 +1806,18 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "تطوير بطيء موثق 2026-12-22 وحلّ محله HyperFrames Apache-2.0 لقوالب HTML؛ قابل للعكس إن عاد نشطاً"
+   },
+   "domain_priority": {
+    "ready-templates": 60
+   },
+   "domain_notes": {
+    "ready-templates": "قوالب أنيميشن برمجية (بطيء التطوير، مهجور عندنا)"
    }
   },
   {
@@ -1747,7 +1842,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install motion (isolated import test 2026-12-22); pin version and verify license before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "import {animate} from 'motion'; animate(el,{x:100}) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK isolated 2026-12-22, MIT verified in package.json.",
    "quality_score": 83,
    "evidence_level": "TESTED",
@@ -1773,7 +1868,9 @@
    "domains": [
     "animation",
     "reels",
-    "video"
+    "video",
+    "hooks",
+    "transitions"
    ],
    "id": "motion",
    "name": "Motion",
@@ -1807,6 +1904,15 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "hooks": 72,
+    "transitions": 80
+   },
+   "domain_notes": {
+    "hooks": "حركة دخول ناعمة لعنصر الهوك",
+    "transitions": "انتقالات دخول/خروج ناعمة"
    }
   },
   {
@@ -1831,7 +1937,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install lottie-web (isolated import test 2026-12-22); pin version before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "lottie.loadAnimation({container,path:'anim.json',renderer:'svg'}) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK, MIT. Needs Lottie assets; asset licenses separate.",
    "quality_score": 80,
    "evidence_level": "TESTED",
@@ -1857,7 +1963,9 @@
    "domains": [
     "animation",
     "reels",
-    "video"
+    "video",
+    "ready-templates",
+    "transitions"
    ],
    "id": "lottie-web",
    "name": "Lottie Web",
@@ -1891,6 +1999,15 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "ready-templates": 78,
+    "transitions": 74
+   },
+   "domain_notes": {
+    "ready-templates": "أصول/قوالب Lottie متحركة خفيفة",
+    "transitions": "انتقالات Lottie جاهزة"
    }
   },
   {
@@ -1915,7 +2032,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install ola (isolated import test 2026-12-22); pin version before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "import Ola from 'ola'; const v=Ola({x:0}); v.set({x:100}) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK, MIT. Niche micro-utility.",
    "quality_score": 72,
    "evidence_level": "TESTED",
@@ -1975,7 +2092,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -1999,7 +2117,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install konva (isolated import test 2026-12-22); pin version before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "new Konva.Stage({container,width:1080,height:1920}) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK, MIT.",
    "quality_score": 80,
    "evidence_level": "TESTED",
@@ -2059,7 +2177,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -2083,7 +2202,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install two.js (isolated import test 2026-12-22); pin version before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "new Two({width:1080,height:1920}).appendTo(el) (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK, MIT.",
    "quality_score": 78,
    "evidence_level": "TESTED",
@@ -2142,7 +2261,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -2231,7 +2351,8 @@
     "decision": "DEPRECATED",
     "reason": "محرك tween صغير بدائل gsap/motion مختبرة",
     "reversible": true
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -2321,7 +2442,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -2345,7 +2467,7 @@
     "ffmpeg"
    ],
    "installation_method": "npm install gifenc (isolated import test 2026-12-22); pin version before production",
-   "usage_examples": "UNKNOWN",
+   "usage_examples": "import {GIFEncoder} from 'gifenc'; const gif=GIFEncoder() (مجرّب استيراد معزول 2026-12-22)",
    "test_results": "npm install+import OK, MIT. GIF niche; MP4 preferred for Reels.",
    "quality_score": 76,
    "evidence_level": "TESTED",
@@ -2405,7 +2527,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -2495,7 +2618,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -2583,7 +2707,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -2665,7 +2790,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-17"
   },
   {
    "version": "6.3.4 (PyPI, tested)",
@@ -2686,7 +2812,7 @@
     "python3"
    ],
    "installation_method": "pip install fsrs==6.3.4 in isolated venv (tested); pin version + hash for production",
-   "usage_examples": "Scheduler().review_card(Card(), Rating.Good) -> (card, log); card.due = next review",
+   "usage_examples": "from fsrs import Scheduler,Card,Rating; Scheduler().review_card(Card(),Rating.Good) (مجرّب venv معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated venv: fsrs 6.3.4 installed and run. Sequence Good,Good,Again,Good,Easy,Good gave intervals 0.007d,2d,0.007d,1d,4d,10d (Again correctly resets, Easy extends); stability 11.821, difficulty 6.479. 10k fresh-card reviews in 24.2s (~2.4ms each). No A/B against current in-app repetition yet, hence TESTED not APPROVED.",
    "quality_score": 85,
    "evidence_level": "TESTED",
@@ -2744,7 +2870,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -2790,7 +2917,7 @@
    ],
    "maintenance_status": "active (188 open issues)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "QUARANTINED",
    "domains": [
     "language-learning",
     "research",
@@ -2830,6 +2957,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "QUARANTINED",
+    "reason": "ترخيص أوزان .argosmodel UNKNOWN وجودة عربي غير مقاسة؛ لا استخدام حتى إثبات ترخيص الأوزان"
    }
   },
   {
@@ -2879,7 +3012,6 @@
    "domains": [
     "language-learning",
     "research",
-    "datasets",
     "localization"
    ],
    "id": "wiktextract",
@@ -2915,7 +3047,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -2995,7 +3128,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "1.0.0",
@@ -3016,9 +3150,7 @@
     "libvips binaries via npm"
    ],
    "installation_method": "npm install sharp (pin version)",
-   "usage_examples": [
-    "node sharp resize/composite to 1080x1920"
-   ],
+   "usage_examples": "node -e \"require('sharp')('in.png').resize(1080,1920).toFile('out.png')\" (مجرّب معزول 2026-12-22)",
    "test_results": "Isolated npm install + generated 1080x1920 PNG (33KB) 2026-12-22. Native binaries via npm - pin version.",
    "quality_score": 86,
    "evidence_level": "TESTED",
@@ -3075,7 +3207,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3114,7 +3247,7 @@
     "prebuilt napi binary via npm"
    ],
    "installation_method": "npm install @resvg/resvg-js@2.6.2 in isolated folder (tested); pin version + lockfile for production",
-   "usage_examples": "new Resvg(svg,{font:{fontFiles:[...],loadSystemFonts:false}}).render().asPng()",
+   "usage_examples": "new Resvg(svg,{font:{loadSystemFonts:false}}).render().asPng() (مجرّب معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated install + A/B vs sharp 0.35.6 on same 1080x540 SVG with diacritized Arabic (Noto Sans Arabic): both shaped Arabic/RTL/diacritics correctly on visual inspection. Warm 1080x1920 renders sub-second for both in a noisy shared-CPU env (resvg 465-1671ms, sharp 95-965ms) - no decisive speed winner claimed. resvg advantage: explicit font files = identical output across machines.",
    "quality_score": 84,
    "evidence_level": "TESTED",
@@ -3154,7 +3287,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3237,7 +3371,8 @@
     "decision": "DEPRECATED",
     "reason": "تشكيل عربي غير مثبت وبديل Chromium أقوى",
     "reversible": true
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3262,7 +3397,8 @@
    "domains": [
     "images",
     "design",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "Python background-removal tool (ONNX models: u2net/isnet/birefnet family) for cutouts in thumbnails/design assets.",
    "official_url": "https://github.com/danielgatis/rembg",
@@ -3316,6 +3452,13 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "ai-models": 72
+   },
+   "domain_notes": {
+    "ai-models": "إزالة خلفية ONNX MIT كود، أوزان كل نموذج منفصلة وبعضها NC"
    }
   },
   {
@@ -3398,7 +3541,8 @@
     "decision": "DEPRECATED",
     "reason": "تكرار Konva والعربية غير مثبتة",
     "reversible": true
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3484,7 +3628,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3567,7 +3712,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3644,7 +3790,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3726,7 +3873,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3766,7 +3914,7 @@
    "test_results": "Not tested: heavy stack, no payout route to validate against. Next: audit self-host requirements and whether it works without hosted Polar/Stripe.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "hosted route = fees + Stripe payout eligibility (Jordan unverified)",
@@ -3800,6 +3948,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "UNKNOWN",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "رسوم مستضافة وأهلية سحب أردنية غير مثبتة وحظر خدمات بشرية موثق بالاستشارة؛ صفر قيمة حالياً"
    }
   },
   {
@@ -3879,7 +4033,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3958,7 +4113,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -3994,7 +4150,7 @@
     "python3"
    ],
    "installation_method": "pip install trafilatura==2.4.0 in isolated venv (tested); pin version+hash for production",
-   "usage_examples": "trafilatura.extract(html) -> main text; CLI for URLs/sitemaps/feeds",
+   "usage_examples": "python3 -c \"import trafilatura;print(trafilatura.extract(html))\" (مجرّب venv معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated venv: trafilatura 2.4.0 extracted clean main text from synthetic EN and Arabic articles (nav/footer stripped, Arabic intact) in 0.003s; venv 45MB. No real-web A/B vs current fetch yet, hence TESTED not APPROVED.",
    "quality_score": 84,
    "evidence_level": "TESTED",
@@ -4033,7 +4189,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4105,7 +4262,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4145,7 +4303,7 @@
    "test_results": "Not tested this cycle (heavy browser deps). Next: isolated install size/RAM measure, one public page markdown vs trafilatura.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "heavy dependencies",
@@ -4179,6 +4337,12 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "2026-12-22",
+   "resolution": {
+    "date": "2026-12-23",
+    "action": "DEPRECATED",
+    "reason": "تبعيات ثقيلة ومخاطر anti-bot/شروط، وحلّ محله trafilatura المختبر 84 لاستخراج النص"
    }
   },
   {
@@ -4252,7 +4416,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4333,7 +4498,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4407,7 +4573,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4481,7 +4648,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4566,7 +4734,8 @@
     "decision": "DEPRECATED",
     "reason": "تكرار repomix الأقوى",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4650,7 +4819,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4724,7 +4894,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4797,7 +4968,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4822,7 +4994,8 @@
     "video",
     "engineering",
     "editing",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "hooks"
    ],
    "description": "Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.",
    "official_url": "https://github.com/Breakthrough/PySceneDetect",
@@ -4837,7 +5010,7 @@
     "numpy"
    ],
    "installation_method": "pip install scenedetect==0.7.4 in isolated venv (tested); pin version+hash for production",
-   "usage_examples": "scenedetect.detect(path, ContentDetector()) -> scene start/end list",
+   "usage_examples": "scenedetect -i reel.mp4 detect-content list-scenes (مجرّب venv معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated venv: synthetic 6s 320x568 video with cuts at 2s/4s detected exactly as (0-2,2-4,4-6) in ~9s wall incl. import; venv 371MB. No real-Reel A/B vs current QA yet, hence TESTED not APPROVED.",
    "quality_score": 80,
    "evidence_level": "TESTED",
@@ -4872,11 +5045,13 @@
    },
    "domain_priority": {
     "editing": 90,
-    "video-reverse-engineering": 90
+    "video-reverse-engineering": 90,
+    "hooks": 90
    },
    "domain_notes": {
     "editing": "كشف حدود المشاهد واللقطات الثابتة الطويلة؛ يعالج الملل البصري.",
-    "video-reverse-engineering": "تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات."
+    "video-reverse-engineering": "تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.",
+    "hooks": "كشف أول قطع وتوقيت تغير المشهد بالهوك"
    },
    "license_layers": {
     "code": "BSD-3-Clause (LICENSE verified 2026-12-22; 5,869 stars)",
@@ -4885,7 +5060,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -4909,7 +5085,10 @@
     "animation",
     "reels",
     "video",
-    "design"
+    "design",
+    "hooks",
+    "ready-templates",
+    "transitions"
    ],
    "description": "JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.",
    "official_url": "https://github.com/greensock/GSAP",
@@ -4922,7 +5101,7 @@
     "Node.js or browser"
    ],
    "installation_method": "npm i gsap@3.15.1 in isolated project (tested); pin exact version, never CDN @latest in production renders",
-   "usage_examples": "gsap.timeline({paused:true}).to(obj,{x:100,duration:2}); tl.seek(t) per frame",
+   "usage_examples": "gsap.timeline({paused:true}).to(obj,{x:100,duration:2}); tl.seek(t) لكل إطار (مجرّب معزول 2026-12-22)",
    "test_results": "2026-12-22 isolated npm install gsap 3.15.1 (6.4MB): paused timeline seek deterministic - x=57.81@0.5s, 87.50@1s, 100@2s with power2.out. No rendered-Reel A/B vs anime-js yet, hence TESTED not APPROVED.",
    "quality_score": 80,
    "evidence_level": "TESTED",
@@ -4961,6 +5140,17 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "2026-12-22",
+   "domain_priority": {
+    "hooks": 75,
+    "ready-templates": 80,
+    "transitions": 82
+   },
+   "domain_notes": {
+    "hooks": "أنيميشن دخول عنصر الهوك بحركة مقصودة",
+    "ready-templates": "قوالب حركة HTML/CSS قابلة للنسخ والتعديل",
+    "transitions": "انتقالات حركة مبرمجة بين المشاهد"
    }
   },
   {
@@ -5041,7 +5231,8 @@
     "decision": "DEPRECATED",
     "reason": "تداخل Konva/Three.js وWebGL على CPU مجهول",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_release": "UNKNOWN",
@@ -5065,7 +5256,8 @@
     "audio",
     "reels",
     "language",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "ai-models"
    ],
    "description": "Whisper ASR with forced-alignment word-level timestamps and optional diarization; candidate for Arabic caption sync QA.",
    "official_url": "https://github.com/m-bain/whisperX",
@@ -5113,10 +5305,12 @@
     "confidence": "UNKNOWN"
    },
    "domain_priority": {
-    "video-reverse-engineering": 75
+    "video-reverse-engineering": 75,
+    "ai-models": 70
    },
    "domain_notes": {
-    "video-reverse-engineering": "محاذاة قسرية بتوقيت كلمات أدق، لكنه ثقيل (torch) على CPU."
+    "video-reverse-engineering": "محاذاة قسرية بتوقيت كلمات أدق، لكنه ثقيل (torch) على CPU.",
+    "ai-models": "محاذاة كلمات BSD، torch ثقيل CPU غير مقاس"
    },
    "license_layers": {
     "code": "BSD-2-Clause code (LICENSE verified 2026-12-22; 27,063 stars); Whisper/alignment model weights have separate licenses per model",
@@ -5125,7 +5319,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "id": "libass",
@@ -5136,7 +5331,6 @@
    "domains": [
     "reels",
     "video",
-    "subtitles",
     "editing",
     "arabic-assets"
    ],
@@ -5182,7 +5376,7 @@
     "FFmpeg with --enable-libass and DejaVu Sans"
    ],
    "installation_method": "See https://github.com/libass/libass for FFmpeg with --enable-libass and DejaVu Sans",
-   "usage_examples": "ffmpeg -i input.mp4 -vf subtitles=ar.srt captioned.mp4",
+   "usage_examples": "ffmpeg -i input.mp4 -vf subtitles=ar.srt captioned.mp4 (مجرّب: benchmarks/VIDEO_CPU.md)",
    "test_results": "benchmarks/VIDEO_CPU.md",
    "evidence_level": "TESTED",
    "known_limitations": [
@@ -5221,7 +5415,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "ISC",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "id": "inkscape",
@@ -5278,7 +5473,7 @@
     "Inkscape CLI"
    ],
    "installation_method": "See https://inkscape.org/ for Inkscape CLI",
-   "usage_examples": "inkscape art.svg --export-filename=overlay.png",
+   "usage_examples": "inkscape art.svg --export-filename=overlay.png (موثق مجرّب 2026-12-22؛ CLI غير مثبت هنا)",
    "test_results": "benchmarks/VIDEO_CPU.md",
    "evidence_level": "TESTED",
    "known_limitations": [
@@ -5309,7 +5504,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "id": "imagemagick",
@@ -5365,7 +5561,7 @@
     "ImageMagick 7 CLI"
    ],
    "installation_method": "See https://imagemagick.org/license/ for ImageMagick 7 CLI",
-   "usage_examples": "magick source.png overlay.png -composite -resize 270x480 phone.png",
+   "usage_examples": "magick source.png overlay.png -composite -resize 270x480 phone.png (موثق مجرّب 2026-12-22؛ CLI غير مثبت هنا)",
    "test_results": "benchmarks/VIDEO_CPU.md",
    "evidence_level": "TESTED",
    "known_limitations": [
@@ -5396,7 +5592,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "id": "pillow",
@@ -5452,7 +5649,7 @@
     "Python 3 with Pillow and WebP support"
    ],
    "installation_method": "See https://pillow.readthedocs.io/en/stable/about.html for Python 3 with Pillow and WebP support",
-   "usage_examples": "python3 benchmarks/video_cpu.py",
+   "usage_examples": "python3 -c \"from PIL import Image,ImageDraw; im=Image.new('RGB',(270,480)); im.save('out.png')\" (مجرّب محلياً 2026-12-23 Pillow 10.2.0)",
    "test_results": "benchmarks/VIDEO_CPU.md",
    "evidence_level": "TESTED",
    "known_limitations": [
@@ -5483,7 +5680,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "id": "wan22-ti2v-5b",
@@ -5495,7 +5693,8 @@
     "reels",
     "video",
     "animation",
-    "video-generation"
+    "video-generation",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "DISCOVERED",
@@ -5560,11 +5759,14 @@
     "service": "local only"
    },
    "domain_priority": {
-    "video-generation": 96
+    "video-generation": 96,
+    "ai-models": 86
    },
    "domain_notes": {
-    "video-generation": "أحدث Wan؛ TI2V 5B أوزان Apache، GPU 24GB مثال رسمي، CPU غير مختبر."
-   }
+    "video-generation": "أحدث Wan؛ TI2V 5B أوزان Apache، GPU 24GB مثال رسمي، CPU غير مختبر.",
+    "ai-models": "توليد فيديو 5B Apache، مثال رسمي 24GB VRAM"
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -5588,7 +5790,8 @@
     "audio",
     "reels",
     "language-learning",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "description": "F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.",
    "official_url": "https://github.com/SWivid/Habibi-TTS",
@@ -5647,11 +5850,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 94
+    "voice-generation": 94,
+    "ai-models": 90
    },
    "domain_notes": {
-    "voice-generation": "عربي: فصحى+لهجات متخصصة Apache؛ Unified/SAU/UAE غير تجارية مستبعدة. استنساخ بمرجع مأذون فقط."
-   }
+    "voice-generation": "عربي: فصحى+لهجات متخصصة Apache؛ Unified/SAU/UAE غير تجارية مستبعدة. استنساخ بمرجع مأذون فقط.",
+    "ai-models": "TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -5676,7 +5882,8 @@
     "reels",
     "language",
     "quality-gates",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "ai-models"
    ],
    "description": "C/C++ port of OpenAI Whisper for fast local transcription/timestamps on CPU; lighter alternative to torch-based whisperx for Arabic caption-sync QA.",
    "official_url": "https://github.com/ggml-org/whisper.cpp",
@@ -5723,11 +5930,13 @@
    },
    "domain_priority": {
     "video-reverse-engineering": 88,
-    "quality-gates": 94
+    "quality-gates": 94,
+    "ai-models": 88
    },
    "domain_notes": {
     "video-reverse-engineering": "تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.",
-    "quality-gates": "بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر."
+    "quality-gates": "بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.",
+    "ai-models": "ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM"
    },
    "license_layers": {
     "code": "MIT code (LICENSE verified 2026-12-23; 56,376 stars); ggml Whisper model weights keep upstream Whisper MIT terms - verify exact model file before commercial use",
@@ -5736,7 +5945,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -5759,7 +5969,8 @@
    "domains": [
     "audio",
     "reels",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "description": "Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.",
    "official_url": "https://github.com/nipponjo/tts_arabic",
@@ -5812,11 +6023,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 10
+    "voice-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "voice-generation": "مرفوض: أوزان CC-BY-NC غير تجارية."
-   }
+    "voice-generation": "مرفوض: أوزان CC-BY-NC غير تجارية.",
+    "ai-models": "TTS أوزان CC-BY-NC — مرفوض"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -5900,7 +6114,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -5989,7 +6204,8 @@
     "decision": "DEPRECATED",
     "reason": "تكرار roborazzi وغير متوافق مع Robolectric؛ أرشفة قابلة للعكس",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -6063,7 +6279,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-21"
   },
   {
    "version": "UNKNOWN",
@@ -6145,7 +6362,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -6220,7 +6438,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-21"
   },
   {
    "version": "UNKNOWN",
@@ -6298,7 +6517,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -6382,7 +6602,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -6465,7 +6686,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -6509,7 +6731,6 @@
    "current_status": "UNDER_REVIEW",
    "domains": [
     "language-learning",
-    "datasets",
     "localization"
    ],
    "id": "tatoeba-corpus",
@@ -6545,7 +6766,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -6620,7 +6842,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -6693,7 +6916,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -6774,7 +6998,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "ISC (LICENSE verified 2026-12-23) with a Feather-derived MIT section in same LICENSE; keep notices",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -6848,7 +7073,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -6931,7 +7157,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "MIT (LICENSE verified 2026-12-23); python-bidi license to verify before shipping inside an app",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-17"
   },
   {
    "version": "UNKNOWN",
@@ -7015,7 +7242,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7097,7 +7325,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -7186,7 +7415,8 @@
     "decision": "DEPRECATED",
     "reason": "Lite المجاني بلا منصات ريلزاتنا؛ postiz البديل",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7275,7 +7505,8 @@
     "decision": "DEPRECATED",
     "reason": "ثقيل وتكرار listmonk لنشرة بسيطة",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7351,7 +7582,8 @@
     "decision": "DEPRECATED",
     "reason": "متجر ثقيل قيمة صفر بدخل $0",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7424,7 +7656,8 @@
     "decision": "DEPRECATED",
     "reason": "ترخيص مزدوج وميزات مدفوعة",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -7498,7 +7731,8 @@
     "decision": "DEPRECATED",
     "reason": "طلب BTC غير مثبت ومخاطر قانونية أردنية غير موثقة",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -7573,7 +7807,8 @@
     "decision": "DEPRECATED",
     "reason": "مالية شخصية لا دخل/فوترة أعمال",
     "reversible": true
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7643,7 +7878,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "2026.12.12 (local, verified)",
@@ -7691,8 +7927,9 @@
    "current_status": "UNDER_REVIEW",
    "domains": [
     "research",
-    "reels-video",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "video",
+    "hooks"
    ],
    "id": "yt-dlp",
    "name": "yt-dlp (video/audio metadata + captions downloader)",
@@ -7709,10 +7946,12 @@
    },
    "usage_stats": "",
    "domain_priority": {
-    "video-reverse-engineering": 95
+    "video-reverse-engineering": 95,
+    "hooks": 80
    },
    "domain_notes": {
-    "video-reverse-engineering": "جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى."
+    "video-reverse-engineering": "جلب بيانات وصفية وكابشن وصور مصغرة للتحليل البنيوي فقط، ضمن شروط المنصات والقانون؛ لا نسخ محتوى.",
+    "hooks": "بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط"
    },
    "license_layers": {
     "code": "Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23)",
@@ -7721,7 +7960,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7791,7 +8031,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -7870,7 +8111,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -7939,7 +8181,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -8006,7 +8249,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -8084,7 +8328,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "version": "UNKNOWN",
@@ -8156,7 +8401,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -8231,7 +8477,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "version": "UNKNOWN",
@@ -8301,7 +8548,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "version": "UNKNOWN",
@@ -8368,7 +8616,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "UNKNOWN"
   },
   {
    "last_release": "UNKNOWN",
@@ -8444,7 +8693,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8517,7 +8767,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8591,7 +8842,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8666,7 +8918,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8688,7 +8941,6 @@
    "version": "0.66.2 (Cargo.toml verified 2026-12-23)",
    "domains": [
     "mcp",
-    "skills",
     "engineering",
     "quality-gates"
    ],
@@ -8748,7 +9000,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8772,7 +9025,8 @@
     "reels",
     "video",
     "animation",
-    "editing"
+    "editing",
+    "hooks"
    ],
    "description": "Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.",
    "official_url": "https://github.com/WyattBlue/auto-editor",
@@ -8816,10 +9070,12 @@
     "confidence": "UNKNOWN"
    },
    "domain_priority": {
-    "editing": 95
+    "editing": 95,
+    "hooks": 70
    },
    "domain_notes": {
-    "editing": "قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية."
+    "editing": "قص السكتات والأجزاء الثابتة آلياً وتصدير خط زمني؛ يعالج صمتاً فوق 0.22 ثانية.",
+    "hooks": "قص سكتة البداية حتى يبدأ الهوك فوراً"
    },
    "license_layers": {
     "code": "Unlicense / public domain (LICENSE verified 2026-12-23)",
@@ -8828,7 +9084,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -8909,7 +9166,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-20"
   },
   {
    "last_release": "UNKNOWN",
@@ -8932,7 +9190,6 @@
    "domains": [
     "reels",
     "video",
-    "subtitles",
     "editing"
    ],
    "description": "Python library editing ASS/SRT/WebVTT/TTML subtitles incl. karaoke tags. 472 stars 2026-12-23. Relevant to RTL karaoke captions with libass.",
@@ -8989,7 +9246,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9014,7 +9272,8 @@
     "video",
     "audio",
     "language",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "ai-models"
    ],
    "description": "Whisper reimplementation on CTranslate2, word timestamps, CPU int8. 27,729 stars 2026-12-23. Lighter alternative to whisperx (torch) for caption sync; model weights license separate gate.",
    "official_url": "https://github.com/SYSTRAN/faster-whisper",
@@ -9060,10 +9319,12 @@
     "confidence": "UNKNOWN"
    },
    "domain_priority": {
-    "video-reverse-engineering": 92
+    "video-reverse-engineering": 92,
+    "ai-models": 87
    },
    "domain_notes": {
-    "video-reverse-engineering": "تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص."
+    "video-reverse-engineering": "تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص.",
+    "ai-models": "ASR Whisper int8 CPU MIT، أوزان Whisper MIT"
    },
    "license_layers": {
     "code": "MIT code (LICENSE verified 2026-12-23); Whisper model weights separate - verify per model before commercial use",
@@ -9072,7 +9333,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9096,7 +9358,8 @@
     "reels",
     "video",
     "animation",
-    "editing"
+    "editing",
+    "transitions"
    ],
    "description": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
    "official_url": "https://github.com/Zulko/moviepy",
@@ -9144,10 +9407,12 @@
     "confidence": "UNKNOWN"
    },
    "domain_priority": {
-    "editing": 60
+    "editing": 60,
+    "transitions": 70
    },
    "domain_notes": {
-    "editing": "تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً."
+    "editing": "تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً.",
+    "transitions": "دمج مقاطع بانتقالات برمجية بسيطة"
    },
    "license_layers": {
     "code": "MIT (LICENCE.txt + pyproject verified 2026-12-23)",
@@ -9156,7 +9421,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9180,7 +9446,8 @@
     "audio",
     "arabic-voice",
     "reels",
-    "voice-generation"
+    "voice-generation",
+    "ai-models"
    ],
    "description": "Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.",
    "official_url": "https://github.com/k2-fsa/sherpa-onnx",
@@ -9234,11 +9501,14 @@
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
    "domain_priority": {
-    "voice-generation": 85
+    "voice-generation": 85,
+    "ai-models": 86
    },
    "domain_notes": {
-    "voice-generation": "مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل."
-   }
+    "voice-generation": "مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.",
+    "ai-models": "محرك ASR/TTS/VAD ONNX CPU Apache، أوزان كل نموذج منفصلة"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9263,7 +9533,9 @@
     "arabic-voice",
     "reels",
     "quality-gates",
-    "video-reverse-engineering"
+    "video-reverse-engineering",
+    "hooks",
+    "ai-models"
    ],
    "description": "Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.",
    "official_url": "https://github.com/snakers4/silero-vad",
@@ -9309,11 +9581,15 @@
    },
    "domain_priority": {
     "video-reverse-engineering": 85,
-    "quality-gates": 92
+    "quality-gates": 92,
+    "hooks": 68,
+    "ai-models": 85
    },
    "domain_notes": {
     "video-reverse-engineering": "كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.",
-    "quality-gates": "بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ."
+    "quality-gates": "بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ.",
+    "hooks": "كشف بداية الكلام حتى لا يضيع الهوك بصمت",
+    "ai-models": "VAD كشف كلام خفيف MIT CPU"
    },
    "license_layers": {
     "code": "MIT (LICENSE verified 2026-12-23, code+model as shipped in repo)",
@@ -9322,7 +9598,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9406,7 +9683,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9484,7 +9762,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -9507,7 +9786,8 @@
    "domains": [
     "audio",
     "arabic-voice",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.",
    "official_url": "https://github.com/Rikorose/DeepFilterNet",
@@ -9559,6 +9839,13 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+   },
+   "last_activity": "2026-12-23",
+   "domain_priority": {
+    "ai-models": 72
+   },
+   "domain_notes": {
+    "ai-models": "إزالة ضجيج صوت MIT/Apache CPU غير مقاس"
    }
   },
   {
@@ -9645,7 +9932,8 @@
    },
    "domain_notes": {
     "voice-generation": "عربي/ألماني/إنجليزي خدمة مايكروسوفت غير رسمية؛ commercial=UNKNOWN، لا اعتماد تجاري/داخل تطبيق."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_verified": "2026-12-23",
@@ -9683,7 +9971,8 @@
    "domains": [
     "editing",
     "reels",
-    "video"
+    "video",
+    "transitions"
    ],
    "description": "KDE non-linear editor (MLT/Qt): multitrack timeline, proxy editing, subtitle/title tools, automatic project backups. Addresses Reels weakness: manual assembly/caption timing is slow and error-prone; a real timeline with proxies speeds hook/pacing fixes. External production tool only - GPL, never embedded in an app.",
    "official_url": "https://kdenlive.org",
@@ -9718,10 +10007,12 @@
    ],
    "maintenance_status": "active (26.12.0 released 2026-12-13)",
    "domain_priority": {
-    "editing": 80
+    "editing": 80,
+    "transitions": 72
    },
    "domain_notes": {
-    "editing": "محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL)."
+    "editing": "محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL).",
+    "transitions": "انتقالات خط زمني جاهزة بالمحرر"
    },
    "license_layers": {
     "code": "GPL-3.0 (parts GPL-2.0-or-later; verified 2026-12-23 via project/Wikipedia/Flathub listings)",
@@ -9730,7 +10021,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-13"
   },
   {
    "last_verified": "2026-12-23",
@@ -9768,7 +10060,8 @@
    "domains": [
     "editing",
     "reels",
-    "video"
+    "video",
+    "transitions"
    ],
    "description": "MLT/FFmpeg cross-platform editor, no watermark/account/paid tier, wide format support, audio meters/ducking. Addresses Reels weakness: fast timeline repair of pacing, loudness (-14 LUFS checks) and caption placement without paid tools. External production tool only - GPL, never embedded in an app. Bundled Elements assets: verify each asset license before commercial use; we use no music.",
    "official_url": "https://shotcut.org",
@@ -9803,10 +10096,12 @@
    ],
    "maintenance_status": "active (26.11.15 2026-11-15; commits 2026-12-22)",
    "domain_priority": {
-    "editing": 75
+    "editing": 75,
+    "transitions": 70
    },
    "domain_notes": {
-    "editing": "محرر خط زمني واسع الصيغ مع عدادات صوت؛ إصلاح جهارة وكابشن. خارجي فقط (GPL)."
+    "editing": "محرر خط زمني واسع الصيغ مع عدادات صوت؛ إصلاح جهارة وكابشن. خارجي فقط (GPL).",
+    "transitions": "انتقالات خط زمني جاهزة بالمحرر"
    },
    "license_layers": {
     "code": "GPL-3.0-or-later (COPYING; verified 2026-12-23, ~16k stars, last commit 2026-12-22)",
@@ -9815,7 +10110,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-22"
   },
   {
    "last_verified": "2026-12-23",
@@ -9899,7 +10195,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-10-28"
   },
   {
    "last_verified": "2026-12-23",
@@ -9923,7 +10220,8 @@
    "domains": [
     "video-reverse-engineering",
     "reels",
-    "quality-gates"
+    "quality-gates",
+    "ai-models"
    ],
    "description": "LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.",
    "official_url": "https://github.com/tesseract-ocr/tesseract",
@@ -9972,11 +10270,13 @@
    },
    "domain_priority": {
     "video-reverse-engineering": 80,
-    "quality-gates": 85
+    "quality-gates": 85,
+    "ai-models": 78
    },
    "domain_notes": {
     "video-reverse-engineering": "قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.",
-    "quality-gates": "بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته."
+    "quality-gates": "بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.",
+    "ai-models": "OCR عربي/ألماني Apache CPU خفيف"
    },
    "license_layers": {
     "code": "Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause",
@@ -9985,7 +10285,8 @@
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
-   }
+   },
+   "last_activity": "2026-12-19"
   },
   {
    "id": "comfyui",
@@ -9995,7 +10296,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10062,11 +10364,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 95
+    "image-generation": 95,
+    "ai-models": 88
    },
    "domain_notes": {
-    "image-generation": "مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع"
-   }
+    "image-generation": "مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع",
+    "ai-models": "واجهة توليد صورة GPL GPU-class، أوزان منفصلة"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "flux1-schnell",
@@ -10076,7 +10381,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10143,11 +10449,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 92
+    "image-generation": 92,
+    "ai-models": 86
    },
    "domain_notes": {
-    "image-generation": "صور بطل للمشهد بسرعة 1-4 خطوات؛ أوزان Apache تجارية"
-   }
+    "image-generation": "صور بطل للمشهد بسرعة 1-4 خطوات؛ أوزان Apache تجارية",
+    "ai-models": "توليد صورة Apache أوزان، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "qwen-image",
@@ -10157,7 +10466,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10223,11 +10533,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 90
+    "image-generation": 90,
+    "ai-models": 84
    },
    "domain_notes": {
-    "image-generation": "صور ونص داخل الصورة؛ أوزان Apache"
-   }
+    "image-generation": "صور ونص داخل الصورة؛ أوزان Apache",
+    "ai-models": "توليد صورة Apache أوزان، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "z-image-turbo",
@@ -10237,7 +10550,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10303,11 +10617,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 88
+    "image-generation": 88,
+    "ai-models": 82
    },
    "domain_notes": {
-    "image-generation": "صور سريعة عالية التقييم؛ أوزان Apache"
-   }
+    "image-generation": "صور سريعة عالية التقييم؛ أوزان Apache",
+    "ai-models": "توليد صورة Apache أوزان، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "sdxl",
@@ -10317,7 +10634,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10383,11 +10701,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 80
+    "image-generation": 80,
+    "ai-models": 70
    },
    "domain_notes": {
-    "image-generation": "بديل ناضج أخف؛ OpenRAIL تجاري بقيود استخدام"
-   }
+    "image-generation": "بديل ناضج أخف؛ OpenRAIL تجاري بقيود استخدام",
+    "ai-models": "توليد صورة OpenRAIL بقيود، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "wan21",
@@ -10397,7 +10718,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10463,11 +10785,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 94
+    "video-generation": 94,
+    "ai-models": 84
    },
    "domain_notes": {
-    "video-generation": "فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة"
-   }
+    "video-generation": "فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة",
+    "ai-models": "توليد فيديو Apache أوزان، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "cogvideox-2b",
@@ -10477,7 +10802,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10543,11 +10869,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 90
+    "video-generation": 90,
+    "ai-models": 80
    },
    "domain_notes": {
-    "video-generation": "أخف فيديو؛ 2B Apache صريح و5B مستبعد لترخيصه"
-   }
+    "video-generation": "أخف فيديو؛ 2B Apache صريح و5B مستبعد لترخيصه",
+    "ai-models": "توليد فيديو 2B Apache فقط، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "mochi1",
@@ -10557,7 +10886,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10623,11 +10953,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 82
+    "video-generation": 82,
+    "ai-models": 76
    },
    "domain_notes": {
-    "video-generation": "فيديو Apache كامل لكن ثقيل جداً"
-   }
+    "video-generation": "فيديو Apache كامل لكن ثقيل جداً",
+    "ai-models": "توليد فيديو Apache، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "open-sora",
@@ -10637,7 +10970,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10703,11 +11037,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 80
+    "video-generation": 80,
+    "ai-models": 74
    },
    "domain_notes": {
-    "video-generation": "إطار فيديو Apache ونجوم عالية؛ ثقيل تدريب/استدلال"
-   }
+    "video-generation": "إطار فيديو Apache ونجوم عالية؛ ثقيل تدريب/استدلال",
+    "ai-models": "توليد فيديو Apache ثقيل، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "ltx-video",
@@ -10717,7 +11054,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "UNDER_REVIEW",
@@ -10783,11 +11121,14 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 75
+    "video-generation": 75,
+    "ai-models": 68
    },
    "domain_notes": {
-    "video-generation": "فيديو سريع؛ ترخيص أوزان مشروط بسقف إيراد، حذر"
-   }
+    "video-generation": "فيديو سريع؛ ترخيص أوزان مشروط بسقف إيراد، حذر",
+    "ai-models": "توليد فيديو مشروط بسقف إيراد، GPU-class"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "flux1-dev",
@@ -10797,7 +11138,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "REJECTED",
@@ -10863,17 +11205,20 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 10
+    "image-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "image-generation": "مستبعد موثق: أوزان غير تجارية"
+    "image-generation": "مستبعد موثق: أوزان غير تجارية",
+    "ai-models": "توليد صورة غير تجاري صريح — مرفوض"
    },
    "resolution": {
     "date": "2026-12-23",
     "decision": "REJECTED",
     "reason": "أوزان غير تجارية",
     "reversible": false
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "sd35",
@@ -10883,7 +11228,8 @@
    "category": "image-generation",
    "domains": [
     "image-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "REJECTED",
@@ -10949,17 +11295,20 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "image-generation": 10
+    "image-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "image-generation": "مستبعد موثق: سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة"
+    "image-generation": "مستبعد موثق: سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة",
+    "ai-models": "توليد صورة سقف إيراد+تسجيل — مرفوض"
    },
    "resolution": {
     "date": "2026-12-23",
     "decision": "REJECTED",
     "reason": "سقف إيراد $1M + تسجيل؛ ليست مفتوحة نظيفة",
     "reversible": false
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "id": "hunyuan-video",
@@ -10969,7 +11318,8 @@
    "category": "video-generation",
    "domains": [
     "video-generation",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "type": "AI Model",
    "current_status": "REJECTED",
@@ -11035,17 +11385,20 @@
     "service": "local only; hosted APIs excluded"
    },
    "domain_priority": {
-    "video-generation": 10
+    "video-generation": 10,
+    "ai-models": 10
    },
    "domain_notes": {
-    "video-generation": "مستبعد موثق: ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين"
+    "video-generation": "مستبعد موثق: ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين",
+    "ai-models": "توليد فيديو ترخيص مخصص/مناطق — مرفوض"
    },
    "resolution": {
     "date": "2026-12-23",
     "decision": "REJECTED",
     "reason": "ترخيص Tencent مخصص يستبعد EU/UK/KR وسقف مستخدمين",
     "reversible": false
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11068,7 +11421,8 @@
    "domains": [
     "voice-generation",
     "audio",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning",
    "official_url": "https://github.com/SILMA-AI/silma-tts",
@@ -11125,11 +11479,14 @@
     "service": "local only"
    },
    "domain_priority": {
-    "voice-generation": 96
+    "voice-generation": 96,
+    "ai-models": 96
    },
    "domain_notes": {
-    "voice-generation": "عربي فصحى+إنجليزي، تشكيل كامل واستنساخ <8ث؛ كود MIT وأوزان Apache تجارية صريحة. مرشح صوت Saleem الأول محلياً."
-   }
+    "voice-generation": "عربي فصحى+إنجليزي، تشكيل كامل واستنساخ <8ث؛ كود MIT وأوزان Apache تجارية صريحة. مرشح صوت Saleem الأول محلياً.",
+    "ai-models": "TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11152,7 +11509,8 @@
    "domains": [
     "voice-generation",
     "audio",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "Multilingual TTS with cloning, Apache-2.0",
    "official_url": "https://github.com/QwenLM/Qwen3-TTS",
@@ -11208,11 +11566,14 @@
     "service": "local only"
    },
    "domain_priority": {
-    "voice-generation": 88
+    "voice-generation": 88,
+    "ai-models": 82
    },
    "domain_notes": {
-    "voice-generation": "10 لغات واستنساخ 3ث؛ Apache كود+أوزان. تحقق دعم العربية/الألمانية فعلياً قبل اعتماد."
-   }
+    "voice-generation": "10 لغات واستنساخ 3ث؛ Apache كود+أوزان. تحقق دعم العربية/الألمانية فعلياً قبل اعتماد.",
+    "ai-models": "TTS متعدد لغات Apache، حجم/عربي غير مقاس عندنا"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11235,7 +11596,8 @@
    "domains": [
     "voice-generation",
     "audio",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "82M TTS, 54 voices, 8 languages, CPU-friendly",
    "official_url": "https://github.com/hexgrad/kokoro",
@@ -11291,11 +11653,14 @@
     "service": "local only"
    },
    "domain_priority": {
-    "voice-generation": 86
+    "voice-generation": 86,
+    "ai-models": 80
    },
    "domain_notes": {
-    "voice-generation": "إنجليزي+7 لغات (لا عربي/ألماني)؛ Apache كامل وخفيف CPU. للإنجليزي فقط."
-   }
+    "voice-generation": "إنجليزي+7 لغات (لا عربي/ألماني)؛ Apache كامل وخفيف CPU. للإنجليزي فقط.",
+    "ai-models": "TTS إنجليزي 82M Apache، لا عربي/ألماني"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11318,7 +11683,8 @@
    "domains": [
     "voice-generation",
     "audio",
-    "reels"
+    "reels",
+    "ai-models"
    ],
    "description": "Fast local neural TTS, ONNX CPU, many voices",
    "official_url": "https://github.com/OHF-Voice/piper1-gpl",
@@ -11375,11 +11741,14 @@
     "service": "local only"
    },
    "domain_priority": {
-    "voice-generation": 72
+    "voice-generation": 72,
+    "ai-models": 60
    },
    "domain_notes": {
-    "voice-generation": "عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD."
-   }
+    "voice-generation": "عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD.",
+    "ai-models": "TTS محرك GPL وأصوات بتراخيص منفصلة، commercial=UNKNOWN لكل صوت"
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11461,7 +11830,8 @@
     "voice-generation": "استوديو صوت محلي استنساخ/دبلجة؛ الافتراضي OmniVoice غير تجاري ممنوع للربح، فقط بمحركات مرخصة منفصلة.",
     "audio": "دبلجة وتفريغ محلي؛ فحص ترخيص كل محرك قبل أي استخدام مدفوع.",
     "reels": "سير عمل دبلجة محتمل؛ لا صوت افتراضي للريلزات المربحة."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11540,7 +11910,8 @@
    "domain_notes": {
     "research": "منصة معرفة RAG على مستنداتنا من Tencent؛ ثقيلة وتحتاج نموذجاً مرخصاً منفصلاً.",
     "productivity": "قاعدة معرفة ووكي ذاتي؛ تجربة فقط إن قصّر بحثنا الحالي."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11618,7 +11989,8 @@
    "domain_notes": {
     "productivity": "إملاء صوتي محلي MIT؛ جودة العربية غير مقاسة بعد.",
     "audio": "تفريغ اجتماعات/ملاحظات محلياً؛ السحابي المدفوع خارج الاستخدام."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11700,7 +12072,8 @@
     "engineering": "هندسة عكسية قانونية عبر MCP؛ صلاحيات عالية وتدقيق قبل أي تشغيل.",
     "mcp": "خادم MCP لتحليل التطبيقات؛ عزل كامل وهدف مأذون فقط.",
     "video-reverse-engineering": "تحليل بنية برامج لا فيديو؛ تعلم بنيوي قانوني فقط."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11775,7 +12148,8 @@
    "domain_notes": {
     "video-generation": "واجهة MIT لكن التوليد مدفوع بمفاتيح مزودين؛ مرفوض لشرط المجانية.",
     "image-generation": "واجهة MIT لكن التوليد مدفوع؛ مرفوض."
-   }
+   },
+   "last_activity": "2026-12-15"
   },
   {
    "last_release": "UNKNOWN",
@@ -11849,7 +12223,8 @@
    "domain_notes": {
     "marketing": "كود MIT لكن بيانات البحث مدفوعة؛ مرفوض حالياً.",
     "audience-analytics": "بيانات SEO مدفوعة؛ لا مجانية فعلية."
-   }
+   },
+   "last_activity": "2026-12-21"
   },
   {
    "last_release": "UNKNOWN",
@@ -11921,7 +12296,8 @@
    },
    "domain_notes": {
     "productivity": "إدارة مشاريع ثقيلة بلا حاجة حالية؛ مرفوض قيمة صفر الآن."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -11996,7 +12372,8 @@
    "domain_notes": {
     "automation": "جدولة MIT لكن تحذير غير إنتاجي وبلا حاجة حالية؛ مؤجل/مرفوض.",
     "publishing-scheduling": "حجز مواعيد لا نشر محتوى؛ بلا حاجة الآن."
-   }
+   },
+   "last_activity": "2026-11-13"
   },
   {
    "last_release": "UNKNOWN",
@@ -12071,7 +12448,8 @@
    "domain_notes": {
     "automation": "دعم عملاء ثقيل وبلا عملاء حالياً؛ مرفوض الآن.",
     "marketing": "صندوق دعم؛ قيمة صفر قبل أول عميل."
-   }
+   },
+   "last_activity": "2026-12-23"
   },
   {
    "last_release": "UNKNOWN",
@@ -12146,7 +12524,573 @@
    "domain_notes": {
     "video": "مسجل شاشة؛ الاستخدام التجاري للمكتبي مدفوع وبلا حاجة حالية.",
     "editing": "تسجيل وتحرير خفيف؛ مدفوع تجارياً فمرفوض."
-   }
+   },
+   "last_activity": "2026-12-23"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT commercial allowed; per-file header governs",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npm install gl-transitions (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج مضيف WebGL/رندر؛ تحقق ترخيص كل انتقال بملفه",
+    "غير مختبر عندنا CPU بعد"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف"
+   ],
+   "when_not_to_use": [
+    "يحتاج مضيف WebGL/رندر؛ تحقق ترخيص كل انتقال بملفه",
+    "غير مختبر عندنا CPU بعد"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "transitions",
+    "editing",
+    "reels",
+    "animation"
+   ],
+   "id": "gl-transitions",
+   "name": "GL Transitions",
+   "type": "Library",
+   "category": "video",
+   "description": "مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف",
+   "official_url": "https://github.com/gl-transitions/gl-transitions",
+   "source_repository": "gl-transitions/gl-transitions",
+   "license": "MIT (per-transition header; two BSD)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "transitions": 90,
+    "editing": 85
+   },
+   "domain_notes": {
+    "transitions": "100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)",
+    "editing": "انتقالات GLSL داخل المونتاج"
+   },
+   "license_layers": {
+    "code": "MIT (per-transition header; two BSD)",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT commercial allowed",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "Use opencut-classic / opencut.app; isolated test only",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "بديل CapCut مفتوح MIT ~100k نجمة؛ classic للاستخدام اليوم وإعادة كتابة جارية"
+   ],
+   "when_not_to_use": [
+    "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ready-templates",
+    "editing",
+    "reels"
+   ],
+   "id": "opencut",
+   "name": "OpenCut",
+   "type": "Application",
+   "category": "video",
+   "description": "بديل CapCut مفتوح MIT ~100k نجمة؛ classic للاستخدام اليوم وإعادة كتابة جارية",
+   "official_url": "https://github.com/OpenCut-app/OpenCut",
+   "source_repository": "OpenCut-app/OpenCut",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "ready-templates": 88,
+    "editing": 82
+   },
+   "domain_notes": {
+    "ready-templates": "محرر/قوالب CapCut بديل مفتوح MIT (classic للاستخدام اليوم)",
+    "editing": "محرر خط زمني بديل CapCut"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+   ],
+   "when_not_to_use": [
+    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
+    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ready-templates",
+    "reels",
+    "video",
+    "animation",
+    "transitions"
+   ],
+   "id": "hyperframes",
+   "name": "HyperFrames",
+   "type": "Tool",
+   "category": "video",
+   "description": "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة",
+   "official_url": "https://github.com/heygen-com/hyperframes",
+   "source_repository": "heygen-com/hyperframes",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "ready-templates": 95,
+    "transitions": 85
+   },
+   "domain_notes": {
+    "ready-templates": "قوالب HTML/CSS فيديو جاهزة للوكلاء، Apache-2.0",
+    "transitions": "بلوكات انتقالات shader ضمن كتالوج القوالب"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "CC0 commercial allowed, attribution optional",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "Download zip from kenney.nl (verify License.txt CC0)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "مؤثرات واجهة قصيرة فقط؛ لا whoosh سينمائي",
+    "تحقق License.txt داخل الحزمة قبل الشحن"
+   ],
+   "primary_alternative": "ffmpeg",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح"
+   ],
+   "when_not_to_use": [
+    "مؤثرات واجهة قصيرة فقط؛ لا whoosh سينمائي",
+    "تحقق License.txt داخل الحزمة قبل الشحن"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "sfx-clean",
+    "audio",
+    "arabic-assets"
+   ],
+   "id": "kenney-ui-audio",
+   "name": "Kenney UI Audio",
+   "type": "Dataset",
+   "category": "video",
+   "description": "50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح",
+   "official_url": "https://kenney.nl/assets/ui-audio",
+   "source_repository": "Calinou/kenney-ui-audio",
+   "license": "CC0-1.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "sfx-clean": 95,
+    "arabic-assets": 88
+   },
+   "domain_notes": {
+    "sfx-clean": "50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح",
+    "arabic-assets": "مؤثرات CC0 تجارية صريحة"
+   },
+   "license_layers": {
+    "code": "CC0-1.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0 commercial allowed",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU Q4_K_M ~2.5GB file, ~4.2GB RAM @8k ctx (documented); GPU optional",
+   "dependencies": [],
+   "installation_method": "llama.cpp + Qwen3-4B-Q4_K_M.gguf (isolated)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit before running; weights license separate.",
+   "known_limitations": [
+    "سرعة CPU عندنا غير مقاسة",
+    "أضعف من السحابي للمراجعة اللغوية الدقيقة"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself (local)",
+   "fallback_instructions": "Keep cloud free quota / current method; candidate optional.",
+   "rollback_instructions": "Delete isolated model/runtime; production unchanged.",
+   "recommended_uses": [
+    "LLM متعدد لغات 4.02B، GGUF Q4_K_M ~2.5GB، Apache-2.0 أوزاناً"
+   ],
+   "when_not_to_use": [
+    "سرعة CPU عندنا غير مقاسة",
+    "أضعف من السحابي للمراجعة اللغوية الدقيقة"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "qwen3-4b",
+   "name": "Qwen3-4B",
+   "type": "AI Model",
+   "category": "video",
+   "description": "LLM متعدد لغات 4.02B، GGUF Q4_K_M ~2.5GB، Apache-2.0 أوزاناً",
+   "official_url": "https://huggingface.co/Qwen/Qwen3-4B",
+   "source_repository": "Qwen/Qwen3-4B",
+   "license": "Apache-2.0 (weights)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "ai-models": 92
+   },
+   "domain_notes": {
+    "ai-models": "LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0",
+    "data": "UNKNOWN - training data",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT commercial allowed",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU light; Q8 GGUF ~126MB (documented)",
+   "dependencies": [],
+   "installation_method": "sentence-transformers or GGUF Q8 (isolated)",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit before running; weights license separate.",
+   "known_limitations": [
+    "سياق 512 توكن فقط",
+    "جودة عربي عندنا غير مقاسة"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself (local)",
+   "fallback_instructions": "Keep cloud free quota / current method; candidate optional.",
+   "rollback_instructions": "Delete isolated model/runtime; production unchanged.",
+   "recommended_uses": [
+    "تضمين نصي 118M، 384 بعد، 100+ لغة منها عربي/ألماني، MIT"
+   ],
+   "when_not_to_use": [
+    "سياق 512 توكن فقط",
+    "جودة عربي عندنا غير مقاسة"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "multilingual-e5-small",
+   "name": "multilingual-e5-small",
+   "type": "AI Model",
+   "category": "video",
+   "description": "تضمين نصي 118M، 384 بعد، 100+ لغة منها عربي/ألماني، MIT",
+   "official_url": "https://huggingface.co/intfloat/multilingual-e5-small",
+   "source_repository": "intfloat/multilingual-e5-small",
+   "license": "MIT (weights)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "ai-models": 90
+   },
+   "domain_notes": {
+    "ai-models": "تضمين 118M عربي/ألماني 384d، Q8 ~126MB CPU، MIT أوزان"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "MIT",
+    "data": "UNKNOWN - training data",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT engine; model license separate per model",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU x86/ARM; RAM = model + KV cache",
+   "dependencies": [],
+   "installation_method": "Build pinned release isolated",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source/license documented 2026-12-23; audit before running; weights license separate.",
+   "known_limitations": [
+    "MIT للمحرك فقط لا للنموذج المحمل",
+    "بناء/إصدارات سريعة؛ ثبّت إصداراً"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself (local)",
+   "fallback_instructions": "Keep cloud free quota / current method; candidate optional.",
+   "rollback_instructions": "Delete isolated model/runtime; production unchanged.",
+   "recommended_uses": [
+    "محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً"
+   ],
+   "when_not_to_use": [
+    "MIT للمحرك فقط لا للنموذج المحمل",
+    "بناء/إصدارات سريعة؛ ثبّت إصداراً"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "llama-cpp",
+   "name": "llama.cpp",
+   "type": "Tool",
+   "category": "video",
+   "description": "محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً",
+   "official_url": "https://github.com/ggml-org/llama.cpp",
+   "source_repository": "ggml-org/llama.cpp",
+   "license": "MIT (engine only)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "ai-models": 94
+   },
+   "domain_notes": {
+    "ai-models": "محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "per-model - check separately",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
@@ -12198,7 +13142,69 @@
      "shifty"
     ],
     "added": "voice-generation silma/qwen3/kokoro/piper"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 86,
+    "resolved": [
+     "motion-canvas",
+     "argos-translate",
+     "polar",
+     "crawl4ai"
+    ],
+    "added": "hooks/ready-templates/transitions/sfx-clean: gl-transitions, opencut, hyperframes, kenney-ui-audio UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 86,
+    "resolved": [
+     "blender",
+     "vercel-skills-cli",
+     "obra-superpowers"
+    ],
+    "added": "ai-models: qwen3-4b, multilingual-e5-small, llama-cpp UNDER_REVIEW"
    }
   ]
- }
+ },
+ "domain_merges": [
+  {
+   "date": "2026-12-23",
+   "from": "reels-video",
+   "into": "video+video-reverse-engineering",
+   "reason": "قسم صغير مكرر (≤2) بلا مبرر مستقل؛ الأدوات موسومة أصلاً بأقسامها الأم"
+  },
+  {
+   "date": "2026-12-23",
+   "from": "skills",
+   "into": "engineering+mcp+quality-gates",
+   "reason": "قسم صغير مكرر (≤2) بلا مبرر مستقل؛ الأدوات موسومة أصلاً بأقسامها الأم"
+  },
+  {
+   "date": "2026-12-23",
+   "from": "datasets",
+   "into": "language-learning+localization",
+   "reason": "قسم صغير مكرر (≤2) بلا مبرر مستقل؛ الأدوات موسومة أصلاً بأقسامها الأم"
+  },
+  {
+   "date": "2026-12-23",
+   "from": "subtitles",
+   "into": "editing",
+   "reason": "قسم صغير مكرر (≤2) بلا مبرر مستقل؛ الأدوات موسومة أصلاً بأقسامها الأم"
+  },
+  {
+   "date": "2026-12-23",
+   "from": "advertising/security/analytics (مجلدات يتيمة بلا قدرات)",
+   "into": "marketing / quality-gates / audience-analytics",
+   "reason": "مجلدات فارغة من التوليد القديم"
+  }
+ ],
+ "domain_kept_small": [
+  {
+   "domain": "backup-recovery",
+   "count": 2,
+   "reason": "قسم أمر به المالك 2026-12-23 وله وظيفة مستقلة (استرداد) لا يغطيها قسم آخر"
+  }
+ ]
 }

@@ -1,4 +1,4 @@
-# MCP Registry (official community registry) — rank #97 overall
+# MCP Registry (official community registry) — rank #102 overall
 
 - **ID:** `mcp-registry` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=GitHub search (current) · secondary=awesome lists as leads only · offline=GitHub search / local registry
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** discover candidate MCP servers, then verify original repo/license/security before any install
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

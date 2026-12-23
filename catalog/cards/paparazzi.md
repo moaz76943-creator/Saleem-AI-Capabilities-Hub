@@ -1,4 +1,4 @@
-# Paparazzi (Android screen rendering without device) — rank #116 overall
+# Paparazzi (Android screen rendering without device) — rank #117 overall
 
 - **ID:** `paparazzi` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=roborazzi (UNDER_REVIEW, Robolectric-based) · secondary=maestro (UNDER_REVIEW, real device/emulator flows) · offline=itself after dependency download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
 - **Test results:** Not tested this cycle: no Java/Gradle in this VM. Next: same Arabic RTL Compose sample as Roborazzi A/B (shaping, diff, time). · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

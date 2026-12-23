@@ -1,4 +1,4 @@
-# Mautic (marketing automation) — rank #134 overall
+# Mautic (marketing automation) — rank #139 overall
 
 - **ID:** `mautic` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=listmonk (registered) + manual follow-up (current) · secondary=manual email · offline=listmonk
 - **Fallback:** Stay on listmonk/manual until a measured funnel gap exists. · **Rollback:** Export contacts/campaigns, stop instance, delete personal data per retention.
 - **Test results:** Not tested 2026-12-23: needs PHP/MySQL/SMTP stack. Next only if listmonk proves insufficient for a real funnel. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

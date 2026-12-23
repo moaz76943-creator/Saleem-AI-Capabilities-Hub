@@ -1,4 +1,4 @@
-# MCP TypeScript SDK (official) — rank #98 overall
+# MCP TypeScript SDK (official) — rank #103 overall
 
 - **ID:** `mcp-typescript-sdk` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=mcp-python-sdk (tested narrow) · secondary=fastmcp (registered) · offline=itself (local stdio)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: synthetic stdio server vs Python SDK on same tool. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

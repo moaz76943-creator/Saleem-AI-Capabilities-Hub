@@ -1,7 +1,7 @@
-# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #148 overall
+# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #155 overall
 
 - **ID:** `nipponjo-tts-arabic` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** audio, reels, voice-generation, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Light ONNX Arabic TTS (FastPitch/Mixer-TTS + Vocos, 4 speakers, offline) - attractive technically but weights are non-commercial, so rejected for monetized Reels; recorded to prevent rediscovery.
 - **Official source:** https://github.com/nipponjo/tts_arabic
 - **License:** MIT code (LICENSE verified 2026-12-23; 48 stars) BUT model weights CC BY-NC 4.0 non-commercial only (official HF model card + downstream Nutuq card, checked 2026-12-23) · **Commercial rights:** NOT allowed for commercial/monetized use (CC BY-NC 4.0 weights) - hard gate failure · **Output rights:** yours (transcribed audio keeps its own rights)
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=habibi-tts MSA specialized (Apache-2.0 weights, UNDER_REVIEW) · secondary=audar-tts (UNDER_REVIEW) · offline=current approved Arabic voice
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested: license gate fails before testing. No score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

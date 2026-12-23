@@ -15,5 +15,6 @@
 - **Alternatives:** primary=ImageMagick with WebP support · secondary=UNKNOWN · offline=ImageMagick with WebP support
 - **Fallback:** Keep original; use ImageMagick with WebP support · **Rollback:** Discard temporary output and keep prior pipeline.
 - **Test results:** benchmarks/VIDEO_CPU.md · **Security:** No independent security audit · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** python3 -c "from PIL import Image,ImageDraw; im=Image.new('RGB',(270,480)); im.save('out.png')" (مجرّب محلياً 2026-12-23 Pillow 10.2.0)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# edge-tts (Microsoft Edge online TTS client) — rank #72 overall
+# edge-tts (Microsoft Edge online TTS client) — rank #81 overall
 
 - **ID:** `edge-tts` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=habibi-tts specialized MSA weights Apache-2.0 candidate (registered, untested) · secondary=audar-tts (registered) · offline=habibi-tts local candidate (registered)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED this cycle (no text sent to the service); prior environment evidence: SSL failures. No score. Next: verify Microsoft terms from official source; test Habibi MSA local fallback. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** Arabic neural voiceover (Hamed) - current method, rights gate open
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

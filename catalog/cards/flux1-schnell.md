@@ -1,7 +1,7 @@
-# FLUX.1 schnell — rank #36 overall
+# FLUX.1 schnell — rank #39 overall
 
 - **ID:** `flux1-schnell` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** image-generation, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Fast distilled text-to-image, Apache-2.0 weights
 - **Official source:** https://github.com/black-forest-labs/flux
 - **License:** Apache-2.0 · **Commercial rights:** per license_layers; verify before shipping · **Output rights:** per weights license; verify
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=programmatic scenes (ffmpeg/manim/gsap) · secondary=UNKNOWN · offline=programmatic scenes
 - **Fallback:** Keep programmatic pipeline; generation is additive only · **Rollback:** Discard weights/output; prior pipeline unchanged
 - **Test results:** Not run; UNDER_REVIEW unscored until CPU test · **Security:** No independent security audit; pin revision + checksum weights · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

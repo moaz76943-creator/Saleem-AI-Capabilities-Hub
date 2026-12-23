@@ -1,6 +1,6 @@
-# Crawl4AI (LLM-friendly crawler) — rank #87 overall
+# Crawl4AI (LLM-friendly crawler) — rank #122 overall
 
-- **ID:** `crawl4ai` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `crawl4ai` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Open-source crawler/scraper producing LLM-ready markdown with Playwright JS rendering; self-hostable. Hosted Cloud credits are a separate paid/credit service = excluded.
 - **Official source:** https://github.com/unclecode/crawl4ai
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=trafilatura (light, no JS) · secondary=current browser tools · offline=trafilatura on saved HTML
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (heavy browser deps). Next: isolated install size/RAM measure, one public page markdown vs trafilatura. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# PixiJS (WebGL/WebGPU 2D engine) — rank #127 overall
+# PixiJS (WebGL/WebGPU 2D engine) — rank #131 overall
 
 - **ID:** `pixijs` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=konva · secondary=three-js · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle. Next: headless render of a particle scene to PNG sequence on CPU-only, measure fps/size vs Konva/Three.js. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

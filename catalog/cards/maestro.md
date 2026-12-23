@@ -1,4 +1,4 @@
-# Maestro — rank #78 overall
+# Maestro — rank #88 overall
 
 - **ID:** `maestro` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation, quality-gates · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=mobile-mcp (agent-driven, no repeatable YAML flows) · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested here: no Java/device test in this cycle. Next: isolated install audit, then one YAML smoke flow against a test APK on emulator. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

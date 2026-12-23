@@ -15,5 +15,6 @@
 - **Alternatives:** primary=repomix · secondary=manual targeted file selection · offline=itself (fully local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle. Next: A/B vs repomix on same synthetic repo: exclusions, token count accuracy, output size, speed. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

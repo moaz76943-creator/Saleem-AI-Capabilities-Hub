@@ -1,4 +1,4 @@
-# LanguageTool (open-source core) — rank #42 overall
+# LanguageTool (open-source core) — rank #48 overall
 
 - **ID:** `languagetool` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, productivity, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual/native review · secondary=hunspell dictionaries (spell only) · offline=standalone mode
 - **Fallback:** Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Not tested (no Java here). Next: isolated JVM, German case/article error sample, RAM/latency measure. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** POST /v2/check with language=de-DE
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

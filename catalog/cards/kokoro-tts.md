@@ -1,7 +1,7 @@
-# Kokoro-82M — rank #47 overall
+# Kokoro-82M — rank #54 overall
 
 - **ID:** `kokoro-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** voice-generation, audio, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** 82M TTS, 54 voices, 8 languages, CPU-friendly
 - **Official source:** https://github.com/hexgrad/kokoro
 - **License:** Apache-2.0 · **Commercial rights:** per license_layers · **Output rights:** yours (transcribed audio keeps its own rights)
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota) · secondary=audar-tts (UNDER_REVIEW) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not run locally yet; UNDER_REVIEW unscored · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

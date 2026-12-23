@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Our 3 skills conform; validator enforces name/description/500-line rules. Apache-2.0 spec. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** SKILL.md ب frontmatter name/description ثم تثبيت بـ scripts/install_skill.py (مجرّب: مدققنا يفحص frontmatter كل تشغيل)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

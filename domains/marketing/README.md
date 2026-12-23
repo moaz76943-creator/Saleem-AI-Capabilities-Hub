@@ -1,3 +1,17 @@
-# domains/marketing
+# قسم تسويق (`marketing`)
 
-فهرس مجال: ابحث بـ `python3 scripts/search_capabilities.py --domain marketing`. مصدر الحقيقة `registry/capabilities.json`؛ لا تكرار لملفات الأدوات بين المجالات.
+تسويق وإعلان وقياس حملات.
+
+مولّد آلياً من `registry/capabilities.json` — لا تحرره يدوياً.
+
+## أفضل 3
+
+1. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** [UNDER_REVIEW/unscored] — Google Chrome automated auditing for web pages: performance, SEO, accessibility, best practices. Local CLI against own/public pages.
+2. **[listmonk (newsletter/mailing list manager)](../../catalog/cards/listmonk.md)** [UNDER_REVIEW/unscored] — Self-hosted newsletter and mailing list manager, single Go binary + Postgres; needs own SMTP for sending.
+3. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** [UNDER_REVIEW/unscored] — 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
+
+## كيف تختار
+
+لا حسابات مهددة ولا بيانات مدفوعة مقنعة. المعتمد/المختبر بدرجة أولاً؛ unscored مرشح غير مختبر ليس توصية. تحقق الترخيص بطبقاته (كود/أوزان/بيانات/صوت/خط/خدمة) قبل أي استخدام تجاري أو داخل تطبيق.
+
+الترتيب الكامل من الأفضل للأقل مع وظيفة كل أداة: [RANKING.md](RANKING.md)

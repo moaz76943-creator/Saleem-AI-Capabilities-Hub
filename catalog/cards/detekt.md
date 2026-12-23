@@ -1,4 +1,4 @@
-# detekt (Kotlin static analysis) — rank #67 overall
+# detekt (Kotlin static analysis) — rank #75 overall
 
 - **ID:** `detekt` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, productivity, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Android Lint (bundled with Android Gradle Plugin) · secondary=UNKNOWN · offline=itself after pinned download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
 - **Test results:** Not tested this cycle: no Java in this VM. Next: pinned CLI on a synthetic Kotlin file with known smells, check findings/false positives and runtime. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

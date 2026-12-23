@@ -1,7 +1,7 @@
 # Anime.js — rank #15 overall
 
 - **ID:** `anime-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 82
-- **Domains:** animation, video, design · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
+- **Domains:** animation, video, design, transitions · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Lightweight JavaScript animation engine for DOM/SVG/objects.
 - **Official source:** https://animejs.com
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Installed isolated in /tmp 2026-12-22, import OK (Timer/createTimer/JSAnimation), MIT. Light CPU animation candidate; visual quality trial still needed. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** import {animate} from 'animejs'; animate('.el',{x:100}) (مجرّب استيراد معزول 2026-12-22)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

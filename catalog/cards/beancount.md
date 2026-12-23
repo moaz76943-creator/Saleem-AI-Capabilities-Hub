@@ -1,4 +1,4 @@
-# Beancount (double-entry text accounting) — rank #118 overall
+# Beancount (double-entry text accounting) — rank #119 overall
 
 - **ID:** `beancount` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=spreadsheet (current) · secondary=actual-budget (registered) · offline=itself (fully offline)
 - **Fallback:** Ledger is plain text: readable without the tool, zero lock-in. · **Rollback:** Delete venv; ledger files remain plain text.
 - **Test results:** TESTED light 2026-12-23: beancount 3.2.3 in throwaway venv; synthetic ledger (open Cash/Income, 50 USD service sale, balance assertion) passed bean-check, loader returned 4 entries 0 errors, Assets:Cash balance 50.00 USD. Venv deleted. Narrow scope = no score yet. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** bean-check ledger.beancount; loader.load_file + realization for balances
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

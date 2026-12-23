@@ -1,4 +1,4 @@
-# OxiPNG (PNG optimizer) — rank #104 overall
+# OxiPNG (PNG optimizer) — rank #107 overall
 
 - **ID:** `oxipng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, applications · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=sharp (PNG options) · secondary=imagemagick · offline=sharp
 - **Fallback:** Keep original PNG; optimizer works on copies. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Not tested (4,391 stars, updated 2026-12-22). Next: pinned binary vs sharp PNG on same asset, byte comparison. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** oxipng -o 4 --strip safe in.png
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

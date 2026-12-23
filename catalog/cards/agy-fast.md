@@ -1,4 +1,4 @@
-# agy-fast — rank #136 overall
+# agy-fast — rank #143 overall
 
 - **ID:** `agy-fast` · **Type:** Plugin · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, shared, engineering · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** MIT verified, but modifies agent/token behavior with unverified claims; quarantined until full script audit. Do not install. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

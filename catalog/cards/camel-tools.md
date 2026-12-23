@@ -1,4 +1,4 @@
-# CAMeL Tools (Arabic NLP suite) — rank #85 overall
+# CAMeL Tools (Arabic NLP suite) — rank #92 overall
 
 - **ID:** `camel-tools` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual diacritization + human review (current) · secondary=sherpa-onnx diacritization candidate · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: isolated install attempt failed on /tmp space (512MB tmpfs) before import; no score, no quality claim. Next: TMPDIR on home disk, dediac/normalize on diacritized sample, measure venv size/time. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** Arabic normalization, dediacritization, morphological analysis for script QA
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

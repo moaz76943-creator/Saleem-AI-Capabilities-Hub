@@ -1,4 +1,4 @@
-# LLMLingua (prompt/context compression) — rank #80 overall
+# LLMLingua (prompt/context compression) — rank #89 overall
 
 - **ID:** `llmlingua` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual summarization / rg-targeted excerpts (current) · secondary=repomix/code2prompt (registered) for code context · offline=manual excerpting
 - **Fallback:** Keep current excerpt/summarize workflow. · **Rollback:** Remove venv + checkpoint; no production dependency.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Risk: compression may drop Arabic/diacritics/numbers - must A/B on Arabic sample. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** compress long research notes/logs before an LLM call; token-cost reduction experiments
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

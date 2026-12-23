@@ -1,4 +1,4 @@
-# Lute v3 (Learning Using Texts) — rank #139 overall
+# Lute v3 (Learning Using Texts) — rank #146 overall
 
 - **ID:** `lute-v3` · **Type:** Application · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, applications · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=py-fsrs based custom repetition (tested here) · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested; license unverified is the blocker. Next: confirm license from repo/org, then isolated run with a German sample text. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

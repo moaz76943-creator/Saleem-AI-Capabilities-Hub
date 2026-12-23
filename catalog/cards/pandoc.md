@@ -1,4 +1,4 @@
-# Pandoc (document converter) — rank #68 overall
+# Pandoc (document converter) — rank #76 overall
 
 - **ID:** `pandoc` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=markitdown/docling (registered) for intake · secondary=manual conversion · offline=itself (offline)
 - **Fallback:** Keep current document workflow. · **Rollback:** Delete binary; documents unaffected.
 - **Test results:** NOT TESTED 2026-12-23 in this env: documented only, no score. Arabic RTL output quality unmeasured. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** Markdown reports to DOCX/EPUB/HTML for clients; docx intake to Markdown for agents
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

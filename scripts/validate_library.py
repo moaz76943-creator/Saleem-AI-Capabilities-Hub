@@ -29,7 +29,7 @@ def main():
         if c.get("current_status") in ("APPROVED","RECOMMENDED"):
             if s is None: errors.append(f"{cid}: approved without tested score")
             if c.get("cost_classification") in ("PAID","TRIAL_ONLY","UNKNOWN"): errors.append(f"{cid}: approved but not verified free")
-        for d in ("editing","video-reverse-engineering","quality-gates","publishing-scheduling","audience-analytics","arabic-assets","quota-tokens","backup-recovery","localization","image-generation","video-generation","voice-generation"):
+        for d in ("editing","video-reverse-engineering","quality-gates","publishing-scheduling","audience-analytics","arabic-assets","quota-tokens","backup-recovery","localization","image-generation","video-generation","voice-generation","hooks","ready-templates","transitions","sfx-clean","ai-models"):
             if d in (c.get("domains") or []):
                 pri=(c.get("domain_priority") or {}).get(d)
                 if not (isinstance(pri,(int,float)) and 0<=pri<=100): errors.append(f"{cid}: missing domain_priority[{d}] (ranking gate)")
@@ -78,6 +78,18 @@ def main():
             if not str(ll.get(k,"")).strip(): errors.append(f"{c.get('id')}: license_layers.{k} missing")
         if c.get("current_status") in ("APPROVED","RECOMMENDED") and "UNKNOWN" in str(ll.get("code","")):
             errors.append(f"{c.get('id')}: approved with UNKNOWN code license layer")
+    # merged-domain + staleness + example gates (2026-12-23)
+    for c in caps:
+        for d in (c.get("domains") or []):
+            if d in ("reels-video","skills","datasets","subtitles"):
+                errors.append(f"{c.get('id')}: merged domain {d} must not return (see registry domain_merges)")
+        la=str(c.get("last_activity","")).strip()
+        if la!="UNKNOWN" and not re.match(r"^20\d\d-\d\d-\d\d$",la):
+            errors.append(f"{c.get('id')}: last_activity must be ISO date or UNKNOWN, got {la!r}")
+        if c.get("current_status") in ("APPROVED","RECOMMENDED","TESTED"):
+            ue=str(c.get("usage_examples","")).strip()
+            if not ue or ue.upper().startswith("UNKNOWN"):
+                errors.append(f"{c.get('id')}: approved/tested without a tried usage example")
     # usage log parse gate
     ulp=os.path.join(ROOT,"registry/usage_log.jsonl")
     if os.path.exists(ulp):

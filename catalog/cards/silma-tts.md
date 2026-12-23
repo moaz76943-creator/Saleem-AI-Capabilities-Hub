@@ -1,7 +1,7 @@
 # SILMA TTS v1 — rank #27 overall
 
 - **ID:** `silma-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** voice-generation, audio, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning
 - **Official source:** https://github.com/SILMA-AI/silma-tts
 - **License:** MIT code · **Commercial rights:** per license_layers · **Output rights:** yours (transcribed audio keeps its own rights)
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota) · secondary=audar-tts (UNDER_REVIEW) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not run locally yet; UNDER_REVIEW unscored · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

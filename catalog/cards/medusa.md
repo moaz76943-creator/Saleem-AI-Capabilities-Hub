@@ -1,4 +1,4 @@
-# Medusa (headless commerce platform) — rank #126 overall
+# Medusa (headless commerce platform) — rank #129 overall
 
 - **ID:** `medusa` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=none registered (no own store yet) · secondary=Saleor (BSD-3 headless commerce, 23,676 stars) / Bagisto (Laravel, 28,596 stars) - documented not registered · offline=itself (self-hosted; checkout needs network payment provider)
 - **Fallback:** Keep previous stable version / current marketplace channel; library never auto-updates production. · **Rollback:** Remove isolated install and its DB volume; keep existing sales channel untouched.
 - **Test results:** Not tested: server stack not run this cycle. Next: isolated install, synthetic digital product, measure RAM/CPU, verify no enterprise code paths. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

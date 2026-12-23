@@ -1,4 +1,4 @@
-# Mobile MCP (mobile-next) — rank #101 overall
+# Mobile MCP (mobile-next) — rank #106 overall
 
 - **ID:** `mobile-mcp` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, mcp, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=maestro (repeatable YAML flows + bundled MCP) · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested here: no emulator/adb device in this cycle. Next: audit npm package, pin version, read-only device-list call against an emulator. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-17 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

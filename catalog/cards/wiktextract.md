@@ -1,7 +1,7 @@
-# Wiktextract / Kaikki — rank #62 overall
+# Wiktextract / Kaikki — rank #69 overall
 
 - **ID:** `wiktextract` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, research, datasets, localization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** language-learning, research, localization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
 - **Official source:** https://github.com/tatuylonen/wiktextract
 - **License:** MIT code (LICENSE verified 2026-12-22; 1,318 stars, updated 2026-12-20); Wiktionary data CC-BY-SA/GFDL - attribution + share-alike for data · **Commercial rights:** code allowed (MIT); data CC-BY-SA - commercial allowed with attribution/share-alike, verify per use · **Output rights:** CC-BY-SA for extracted Wiktionary data
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Tatoeba sentence data (CC-BY, 909-star repo, updated 2026-12-18) for example sentences · secondary=UNKNOWN · offline=downloaded extract (offline after fetch)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested. Next: fetch German Kaikki extract sample, check article/plural/IPA coverage for A1-B1 wordlist vs current data. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

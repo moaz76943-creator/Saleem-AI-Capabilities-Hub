@@ -1,4 +1,4 @@
-# Mixpost Lite (self-hosted social scheduler) — rank #115 overall
+# Mixpost Lite (self-hosted social scheduler) — rank #116 overall
 
 - **ID:** `mixpost` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, reels, publishing-scheduling · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=native platform schedulers (current method) · secondary=postiz (registered, AGPL, wider platforms) · offline=manual posting
 - **Fallback:** Native schedulers stay primary. · **Rollback:** Remove instance and revoke connected app tokens.
 - **Test results:** Not tested 2026-12-23: needs PHP stack + social OAuth. Compare vs postiz on platform coverage before any install. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

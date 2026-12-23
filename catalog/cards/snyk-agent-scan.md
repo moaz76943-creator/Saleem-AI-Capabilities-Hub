@@ -1,4 +1,4 @@
-# Snyk Agent Scan (MCP/skill security scanner) — rank #135 overall
+# Snyk Agent Scan (MCP/skill security scanner) — rank #140 overall
 
 - **ID:** `snyk-agent-scan` · **Type:** CLI Tool · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering, shared, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=nvidia-skillspector · secondary=manual source audit checklist · offline=nvidia-skillspector (static stage)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested: fails owner free-local gate (account, token, daily limit, cloud analysis). Revisit only if a fully local no-account mode ships. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN - not run (cloud/account gate)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

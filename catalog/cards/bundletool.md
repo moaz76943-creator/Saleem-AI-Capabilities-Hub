@@ -1,4 +1,4 @@
-# bundletool (Android App Bundle tool, Google) — rank #84 overall
+# bundletool (Android App Bundle tool, Google) — rank #91 overall
 
 - **ID:** `bundletool` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual APK/AAB zip inspection (current method) · secondary=UNKNOWN · offline=itself after pinned download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
 - **Test results:** Not tested this cycle: no Java in this VM. Next: pinned jar + checksum, get-size/inspect on a synthetic .aab, compare with manual zip listing. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-21 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Androguard (Android APK analysis) — rank #137 overall
+# Androguard (Android APK analysis) — rank #144 overall
 
 - **ID:** `androguard` · **Type:** Tool · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual APK zip/manifest inspection (current method) · secondary=bundletool (UNDER_REVIEW, AAB side) · offline=manual inspection
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
 - **Test results:** Not tested: quarantined before any install/run due to unpinned git dependencies and PyPI/repo version mismatch documented upstream. · **Security:** QUARANTINED · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-21 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

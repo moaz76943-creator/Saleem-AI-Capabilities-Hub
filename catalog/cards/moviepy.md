@@ -1,7 +1,7 @@
-# moviepy (Python video editing) — rank #81 overall
+# moviepy (Python video editing) — rank #82 overall
 
 - **ID:** `moviepy` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** reels, video, animation, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** reels, video, animation, editing, transitions · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
 - **Official source:** https://github.com/Zulko/moviepy
 - **License:** MIT (LICENCE.txt + pyproject verified 2026-12-23) · **Commercial rights:** allowed (MIT); bundled ffmpeg binary license separate · **Output rights:** yours (third-party content keeps its own copyright)
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=ffmpeg filtergraphs (registered, current) · secondary=remotion/motion-canvas (registered) · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: isolated render of 5s 1080x1920 synthetic vs ffmpeg baseline, time/RAM. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** programmatic compositing where ffmpeg filtergraphs get unwieldy
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

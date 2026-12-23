@@ -1,4 +1,4 @@
-# Actual Budget (local-first finance) — rank #117 overall
+# Actual Budget (local-first finance) — rank #118 overall
 
 - **ID:** `actual-budget` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=beancount (registered, text ledger) · secondary=spreadsheet (current) · offline=beancount
 - **Fallback:** Beancount/spreadsheet until volume justifies a UI. · **Rollback:** Export budget, stop server, delete data.
 - **Test results:** Not tested 2026-12-23. Firefly III (AGPL, PHP, 25,555 stars) noted as heavier alternative, not registered to avoid duplicate. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

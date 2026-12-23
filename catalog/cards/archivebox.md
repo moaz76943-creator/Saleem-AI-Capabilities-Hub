@@ -1,4 +1,4 @@
-# ArchiveBox (self-hosted web archiving) — rank #71 overall
+# ArchiveBox (self-hosted web archiving) — rank #80 overall
 
 - **ID:** `archivebox` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity, backup-recovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=save page text/PDF manually (current) · secondary=trafilatura extraction (registered) · offline=itself (snapshots offline)
 - **Fallback:** Manual text/PDF saves in workspace. · **Rollback:** Stop service; snapshots are plain files, delete archive dir.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** archive a source page before citing it; snapshot competitor page
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

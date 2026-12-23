@@ -1,7 +1,7 @@
-# CogVideoX-2B — rank #39 overall
+# CogVideoX-2B — rank #43 overall
 
 - **ID:** `cogvideox-2b` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** video-generation, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** video-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** 6s clips 720x480, ~4GB VRAM class
 - **Official source:** https://github.com/zai-org/CogVideo
 - **License:** Apache-2.0 (2B only) · **Commercial rights:** per license_layers; verify before shipping · **Output rights:** per weights license; verify
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=programmatic scenes (ffmpeg/manim/gsap) · secondary=UNKNOWN · offline=programmatic scenes
 - **Fallback:** Keep programmatic pipeline; generation is additive only · **Rollback:** Discard weights/output; prior pipeline unchanged
 - **Test results:** Not run; UNDER_REVIEW unscored until CPU test · **Security:** No independent security audit; pin revision + checksum weights · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# Taskwarrior (CLI task manager) — rank #111 overall
+# Taskwarrior (CLI task manager) — rank #112 overall
 
 - **ID:** `taskwarrior` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Markdown checklists + cron (current) · secondary=none registered · offline=itself (offline)
 - **Fallback:** Markdown/cron remains. · **Rollback:** Export JSON, remove binary/data dir.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** agent/human shared task queues with dependencies and due dates, scriptable JSON export
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

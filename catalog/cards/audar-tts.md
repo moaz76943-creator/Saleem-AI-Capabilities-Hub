@@ -1,7 +1,7 @@
-# Audar-TTS-V1-Flash — rank #38 overall
+# Audar-TTS-V1-Flash — rank #42 overall
 
 - **ID:** `audar-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, language-learning, voice-generation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
+- **Domains:** audio, reels, language-learning, voice-generation, ai-models · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
 - **Official source:** https://huggingface.co/audarai/Audar-TTS-V1-Flash
 - **License:** AudarAI Open License v1.0 (claimed commercial use allowed - verify) · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Hugging Face returned 429 on 2026-12-22; license/size unverified, download not attempted. Retry in later hourly cycle. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

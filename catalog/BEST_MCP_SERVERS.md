@@ -1,6 +1,6 @@
 # Best MCP Servers
 
-مولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف. 
+مولّد آلياً من `registry/capabilities.json` بـ `scripts/generate_indexes.py` — لا تحرره يدوياً. معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف. 
 
 - **sculta** [MCP Server/SECURITY_REVIEWED/unscored] Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified. (license: GPL-3.0 (LICENSE file verified); cost: FREE_OPEN_SOURCE_LOCAL; evidence: UNVERIFIED; https://github.com/wrong-nebula/sculta)
 - **rea-reverse-engineer-anything** [MCP Server/UNDER_REVIEW/unscored] MCP/CLI for lawful reverse engineering of binaries, Electron/JS, .NET, websites with evidence (license: MIT; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/morluto/rea)

@@ -1,4 +1,4 @@
-# SVGO (SVG optimizer) — rank #110 overall
+# SVGO (SVG optimizer) — rank #111 overall
 
 - **ID:** `svgo` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels, marketing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual minify · secondary=inkscape export cleanup · offline=inkscape
 - **Fallback:** Keep original SVG; optimization is a copy, delete output to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Tested 2026-12-23 isolated /tmp: synthetic SVG 185->132 bytes (-28.6%), rect converted to path, comment removed; env deleted after. 22,884 stars. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** npx svgo in.svg -o out.svg
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

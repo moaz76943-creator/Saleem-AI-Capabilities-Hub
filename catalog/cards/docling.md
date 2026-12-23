@@ -1,4 +1,4 @@
-# Docling (document understanding) — rank #89 overall
+# Docling (document understanding) — rank #94 overall
 
 - **ID:** `docling` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=markitdown (lighter) · secondary=trafilatura (web HTML only) · offline=itself after weights are pinned locally
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (heavy ML deps). Next: isolated install size/RAM/time on synthetic Arabic+English PDF with tables vs markitdown. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

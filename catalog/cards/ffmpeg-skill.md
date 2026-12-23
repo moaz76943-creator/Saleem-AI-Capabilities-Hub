@@ -1,4 +1,4 @@
-# ffmpeg-skill — rank #138 overall
+# ffmpeg-skill — rank #145 overall
 
 - **ID:** `ffmpeg-skill` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, reels, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** MIT + strong SECURITY.md, but the npm package failed our environment execution-risk check on 2026-12-22 and was NOT extracted/run. Quarantined until owner explicitly approves processing it. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

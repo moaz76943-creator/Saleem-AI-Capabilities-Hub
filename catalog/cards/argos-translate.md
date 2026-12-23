@@ -1,6 +1,6 @@
-# Argos Translate — rank #79 overall
+# Argos Translate — rank #142 overall
 
-- **ID:** `argos-translate` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `argos-translate` · **Type:** Library · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research, productivity, localization · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Open-source offline machine translation library (Python, OpenNMT-based); downloadable language-pair models run fully locally.
 - **Official source:** https://github.com/argosopentech/argos-translate
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=LibreTranslate (AGPL-3.0 verified 2026-12-22, 18,110 stars; self-hosted API over Argos models) · secondary=UNKNOWN · offline=itself (fully offline after models)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** Not tested: heavy deps + per-model license audit pending. Next: isolated install, one de->ar/en pair, quality sample vs current translation route. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

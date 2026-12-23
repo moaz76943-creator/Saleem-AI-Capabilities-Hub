@@ -1,4 +1,4 @@
-# Saleor (headless commerce API) — rank #129 overall
+# Saleor (headless commerce API) — rank #133 overall
 
 - **ID:** `saleor` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=medusa (registered) · secondary=marketplace platforms (current) · offline=manual orders + invoiceplane (registered)
 - **Fallback:** Stay on marketplaces/manual until a store is justified by real orders. · **Rollback:** Export catalog/orders, stop stack, revoke gateway keys.
 - **Test results:** Not tested 2026-12-23: full stack too heavy for a light cycle. Medusa (registered) stays first candidate; Saleor only if Medusa fails a measured requirement. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

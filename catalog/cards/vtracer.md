@@ -15,5 +15,6 @@
 - **Alternatives:** primary=inkscape (trace bitmap) · secondary=potrace (mono) · offline=inkscape
 - **Fallback:** Keep Inkscape tracing; remove binary to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Not tested (no Rust toolchain check this cycle; 7,839 stars, updated 2026-12-23). Next: pinned binary on synthetic diagram PNG, path count/size vs Inkscape trace. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** vtracer --input in.png --output out.svg
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

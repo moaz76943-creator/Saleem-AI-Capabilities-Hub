@@ -15,5 +15,6 @@
 - **Alternatives:** primary=current browser fetch tools · secondary=Crawl4AI (JS-heavy pages, heavier) · offline=itself on saved HTML (fully offline extraction)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** 2026-12-22 isolated venv: trafilatura 2.4.0 extracted clean main text from synthetic EN and Arabic articles (nav/footer stripped, Arabic intact) in 0.003s; venv 45MB. No real-web A/B vs current fetch yet, hence TESTED not APPROVED. · **Security:** SECURITY_REVIEWED (local extraction; fetching arbitrary URLs = SSRF/robots care, never feed private URLs) · **Next review:** 2026-12-29
+- **Last activity:** 2026-12-22 · **Example:** python3 -c "import trafilatura;print(trafilatura.extract(html))" (مجرّب venv معزول 2026-12-22)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

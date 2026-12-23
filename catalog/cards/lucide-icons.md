@@ -1,4 +1,4 @@
-# Lucide Icons (SVG icon set) — rank #49 overall
+# Lucide Icons (SVG icon set) — rank #57 overall
 
 - **ID:** `lucide-icons` · **Type:** Dataset · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, applications, marketing, arabic-assets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=tabler-icons (MIT, 7000+ icons, 23,102 stars - documented, not separately registered) · secondary=custom drawing in inkscape · offline=tabler-icons
 - **Fallback:** Swap icon files; no runtime dependency to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Not tested (26,684 stars, updated 2026-12-23). Next: render 3 icons via resvg at 1080px, check stroke scaling. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** inline SVG with stroke=currentColor
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

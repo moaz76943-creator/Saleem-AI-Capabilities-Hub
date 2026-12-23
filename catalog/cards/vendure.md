@@ -1,4 +1,4 @@
-# Vendure (headless commerce) — rank #133 overall
+# Vendure (headless commerce) — rank #137 overall
 
 - **ID:** `vendure` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=medusa (registered) · secondary=saleor (registered) · offline=manual orders
 - **Fallback:** Prefer Medusa/Saleor unless Vendure proves a measured advantage under GPL terms. · **Rollback:** Export data, stop stack, revoke keys.
 - **Test results:** Not tested 2026-12-23. Ranked below Medusa/Saleor due to dual-license feature-gating risk. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

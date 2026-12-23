@@ -1,7 +1,7 @@
-# Tesseract OCR (on-screen text extraction) — rank #52 overall
+# Tesseract OCR (on-screen text extraction) — rank #59 overall
 
 - **ID:** `tesseract-ocr` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** video-reverse-engineering, reels, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** video-reverse-engineering, reels, quality-gates, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** LSTM OCR engine, 100+ languages incl. Arabic (ara traineddata). Reverse-engineering use: extract burned-in captions/hook text from keyframes of successful Reels to learn structure (timing, word count, placement) - structural learning only, never copying protected content. Also a caption QA gate on our own frames.
 - **Official source:** https://github.com/tesseract-ocr/tesseract
 - **License:** Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause · **Commercial rights:** allowed (Apache-2.0, incl. embedding with notices) · **Output rights:** yours (recognized text; source media rights separate)
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual keyframe reading · secondary=docling OCR (registered, weights gate) · offline=itself (local)
 - **Fallback:** Manual reading of keyframes; library never auto-updates production. · **Rollback:** Remove isolated install; existing pipeline untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: Arabic caption frames (Cairo/Tajawal bold, karaoke highlight) accuracy vs ground truth. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-19 · **Example:** OCR hook frame + caption frames from a Reel contact sheet; verify our burned captions match script
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

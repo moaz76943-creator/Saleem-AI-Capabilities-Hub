@@ -1,6 +1,6 @@
 # Best in arabic-voice — مرتب من الأفضل للأقل
 
-معيار الترتيب (دائم): 1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
+معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
 
 1. **[CAMeL Tools (Arabic NLP suite)](../../catalog/cards/camel-tools.md)** (`camel-tools`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.
 2. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** (`deepfilternet`) [UNDER_REVIEW/unscored] ترخيص: MIT OR Apache-2.0 dual — وظيفته هنا: Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.

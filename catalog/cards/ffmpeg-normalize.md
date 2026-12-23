@@ -1,4 +1,4 @@
-# ffmpeg-normalize (EBU R128 loudness normalization) — rank #40 overall
+# ffmpeg-normalize (EBU R128 loudness normalization) — rank #44 overall
 
 - **ID:** `ffmpeg-normalize` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video, audio, editing · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=ffmpeg loudnorm two-pass manual (registered ffmpeg) · secondary=ffmpeg dynaudnorm · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** TESTED narrow 2026-12-23: isolated venv, synthetic quiet sine normalized to target -14, measured input_i=-14.05 LUFS via ffmpeg loudnorm analysis. No score (synthetic tone, not speech). · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-20 · **Example:** ffmpeg-normalize voice.wav -t -14 -o voice_norm.wav
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

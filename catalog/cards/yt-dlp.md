@@ -1,7 +1,7 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #31 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #33 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** research, reels-video, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** research, video-reverse-engineering, video, hooks · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** Feature-rich CLI downloader/extractor for YouTube and 1000+ sites: metadata JSON, subtitles/captions, thumbnails, formats - the token-cheap research pipeline base (metadata/captions excerpts, no full downloads).
 - **Official source:** https://github.com/yt-dlp/yt-dlp
 - **License:** Unlicense / public domain (LICENSE verified 2026-12-23; 217,626 stars; updated 2026-12-23) · **Commercial rights:** Public domain code; downloaded media/captions keep their own copyright - research/fair-use only, never republish others content · **Output rights:** Metadata you extract is factual; media belongs to its owners
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=browser search/open (current for pages) · secondary=trafilatura (registered, articles) · offline=none
 - **Fallback:** Fall back to browser search + page text; captions via site UI. · **Rollback:** Delete binary/venv; extracted JSON/text files remain.
 - **Test results:** IN USE + light test 2026-12-23: local 2026.12.12 binary verified (--version, extractor list); already the base of the YouTube tools-research pipeline (metadata/captions excerpts). No score yet (no A/B vs alternative). · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** yt-dlp --dump-json --skip-download <url>; yt-dlp --write-auto-subs --sub-lang ar,en --skip-download <url>
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

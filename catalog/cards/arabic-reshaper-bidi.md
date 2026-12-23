@@ -1,4 +1,4 @@
-# python-arabic-reshaper + python-bidi — rank #140 overall
+# python-arabic-reshaper + python-bidi — rank #147 overall
 
 - **ID:** `arabic-reshaper-bidi` · **Type:** Library · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels, language-learning, arabic-assets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Pillow with libraqm (proper shaping) · secondary=resvg/harfbuzz text layout · offline=libraqm
 - **Fallback:** Remove venv; rendering pipeline unchanged. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Tested 2026-12-23 isolated venv: Arabic question reshaped to presentation forms with correct visual order (verified codepoints FB50-FEFF); env deleted. 453 stars. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-17 · **Example:** get_display(arabic_reshaper.reshape(text)) then draw with Pillow
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# LosslessCut (lossless trim/merge) — rank #48 overall
+# LosslessCut (lossless trim/merge) — rank #56 overall
 
 - **ID:** `losslesscut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=ffmpeg stream copy (registered ffmpeg) · secondary=auto-editor (registered) · offline=itself (local)
 - **Fallback:** Keep current ffmpeg/programmatic pipeline; library never auto-updates production. · **Rollback:** Uninstall isolated copy; existing pipeline untouched.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. Next: keyframe cut accuracy on Reel clips, merge A/V sync check, time vs ffmpeg stream-copy commands. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-10-28 · **Example:** Extract best 30-40s segment, merge scene clips, remux captions without quality loss
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

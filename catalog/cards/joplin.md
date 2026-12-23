@@ -1,4 +1,4 @@
-# Joplin (local-first notes) — rank #122 overall
+# Joplin (local-first notes) — rank #125 overall
 
 - **ID:** `joplin` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=plain Markdown files in workspace (current) · secondary=none registered · offline=Markdown files
 - **Fallback:** Plain Markdown remains source of truth. · **Rollback:** Export Markdown, uninstall; notes stay readable.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** personal research/learning notes with Markdown export; CLI for agent-readable notes
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

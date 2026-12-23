@@ -15,5 +15,6 @@
 - **Alternatives:** primary=plain notes · secondary=UNKNOWN · offline=template alone
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code) · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** python3 skills/shared/agent-handoff-resume/scripts/handoff_check.py RESUME.md (مجرّب: اختبارات good/bad/secret في tests/test_skills.py)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

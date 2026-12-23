@@ -1,4 +1,4 @@
-# Miniflux (RSS feed reader) — rank #100 overall
+# Miniflux (RSS feed reader) — rank #105 overall
 
 - **ID:** `miniflux` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=manual checks (current) · secondary=changedetection-io (registered) · offline=none
 - **Fallback:** Manual/cron checks. · **Rollback:** Stop service, drop DB; OPML export keeps feed list.
 - **Test results:** NOT TESTED 2026-12-23: documented only, no score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** follow tool release feeds, Arabic/German learning blogs, competitor blogs
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

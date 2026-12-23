@@ -1,4 +1,4 @@
-# Roborazzi (JVM Android screenshot testing) — rank #73 overall
+# Roborazzi (JVM Android screenshot testing) — rank #83 overall
 
 - **ID:** `roborazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=paparazzi (UNDER_REVIEW, layoutlib-based, no Robolectric) · secondary=maestro (UNDER_REVIEW, real device/emulator flows) · offline=itself after dependency download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
 - **Test results:** Not tested this cycle: no Java/Gradle in this VM. Next: isolated sample Compose screen (Arabic RTL text) screenshot vs Paparazzi, render time/RAM, diff sensitivity. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

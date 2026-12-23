@@ -1,4 +1,4 @@
-# BTCPay Server (Bitcoin payments) — rank #119 overall
+# BTCPay Server (Bitcoin payments) — rank #121 overall
 
 - **ID:** `btcpay-server` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=marketplace/platform payouts (current) · secondary=polar/lago (registered) · offline=manual invoicing
 - **Fallback:** Do not deploy without proven buyer demand + owner legal/tax decision. · **Rollback:** Sweep funds to cold wallet, revoke API keys, stop stack.
 - **Test results:** Not tested 2026-12-23 and not planned: no evidence buyers want BTC payment; custody/legal risks outweigh. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# InvoicePlane (self-hosted invoicing) — rank #121 overall
+# InvoicePlane (self-hosted invoicing) — rank #124 overall
 
 - **ID:** `invoiceplane` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=none registered (no invoicing tool yet) · secondary=Akaunting (accounting, 10,405 stars, license to verify) - documented not registered · offline=itself (self-hosted)
 - **Fallback:** Keep previous stable version / current marketplace channel; library never auto-updates production. · **Rollback:** Remove isolated install and its DB volume; keep existing sales channel untouched.
 - **Test results:** Not tested this cycle. Next: isolated install with synthetic client/invoice, PDF export check, backup/restore test. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

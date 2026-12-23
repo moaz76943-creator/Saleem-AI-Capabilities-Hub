@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Pillow alpha_composite and thumbnail · secondary=UNKNOWN · offline=Pillow alpha_composite and thumbnail
 - **Fallback:** Keep original; use Pillow alpha_composite and thumbnail · **Rollback:** Discard temporary output and keep prior pipeline.
 - **Test results:** benchmarks/VIDEO_CPU.md · **Security:** No independent security audit · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** magick source.png overlay.png -composite -resize 270x480 phone.png (موثق مجرّب 2026-12-22؛ CLI غير مثبت هنا)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# wordfreq — rank #75 overall
+# wordfreq — rank #85 overall
 
 - **ID:** `wordfreq` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=wiktextract/Wiktionary data · secondary=SUBTLEX-DE direct (license check needed) · offline=UNKNOWN
 - **Fallback:** Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
 - **Test results:** Not tested. Next: isolated install, German top-1000 sanity vs CEFR lists, Arabic coverage check. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** UNKNOWN · **Example:** word_frequency(word, lang) / top_n_list(lang, n)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

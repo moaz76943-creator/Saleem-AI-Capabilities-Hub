@@ -1,4 +1,4 @@
-# Shlink (self-hosted URL shortener + visit stats) — rank #60 overall
+# Shlink (self-hosted URL shortener + visit stats) — rank #67 overall
 
 - **ID:** `shlink` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=plain full URLs with UTM parameters (current) · secondary=platform-native links · offline=UTM parameters in plain URLs
 - **Fallback:** Plain UTM URLs remain primary until Shlink proves deliverability-safe. · **Rollback:** Stop instance; published short links would break - keep redirects exported.
 - **Test results:** Not tested 2026-12-23: no PHP stack here. Next: isolated pinned install, create link, verify redirect + stats + no external calls. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

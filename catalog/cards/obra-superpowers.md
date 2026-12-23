@@ -1,6 +1,6 @@
-# Superpowers (obra) — rank #103 overall
+# Superpowers (obra) — rank #130 overall
 
-- **ID:** `obra-superpowers` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `obra-superpowers` · **Type:** Agent Skill · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
 - **What it solves:** Development-workflow skills collection/plugin. Candidate only; needs A/B test before adoption.
 - **Official source:** https://github.com/obra/superpowers
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=UNKNOWN
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** MIT documented; not installed; instruction-content audit required before adoption. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -1,4 +1,4 @@
-# eSpeak NG (formant speech synthesizer) — rank #56 overall
+# eSpeak NG (formant speech synthesizer) — rank #63 overall
 
 - **ID:** `espeak-ng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, quality-gates, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,5 +15,6 @@
 - **Alternatives:** primary=human listening + ASR WER gate · secondary=camel-tools morphology · offline=itself (local)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** NOT TESTED 2026-12-23: not installed in this environment, no score. Next: pinned binary, Arabic diacritized sentence IPA output vs expected phonemes. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-23 · **Example:** Arabic phoneme output (--ipa) to sanity-check diacritized script before TTS
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -15,5 +15,6 @@
 - **Alternatives:** primary=sharp (TESTED 86; raster ops + SVG via librsvg/pango, system-font dependent) · secondary=ffmpeg drawtext / Manim text (video-side) · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** 2026-12-22 isolated install + A/B vs sharp 0.35.6 on same 1080x540 SVG with diacritized Arabic (Noto Sans Arabic): both shaped Arabic/RTL/diacritics correctly on visual inspection. Warm 1080x1920 renders sub-second for both in a noisy shared-CPU env (resvg 465-1671ms, sharp 95-965ms) - no decisive speed winner claimed. resvg advantage: explicit font files = identical output across machines. · **Security:** SECURITY_REVIEWED (own test render only; native prebuilt binary - pin version, audit before production) · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** new Resvg(svg,{font:{loadSystemFonts:false}}).render().asPng() (مجرّب معزول 2026-12-22)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

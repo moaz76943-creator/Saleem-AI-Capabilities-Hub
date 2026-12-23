@@ -15,5 +15,6 @@
 - **Alternatives:** primary=Pillow ImageDraw for simple shapes · secondary=UNKNOWN · offline=Pillow ImageDraw for simple shapes
 - **Fallback:** Keep original; use Pillow ImageDraw for simple shapes · **Rollback:** Discard temporary output and keep prior pipeline.
 - **Test results:** benchmarks/VIDEO_CPU.md · **Security:** No independent security audit · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** inkscape art.svg --export-filename=overlay.png (موثق مجرّب 2026-12-22؛ CLI غير مثبت هنا)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -74,3 +74,40 @@ class Library(unittest.TestCase):
                          capture_output=True,text=True)
         self.assertEqual(r.returncode,0,r.stdout+r.stderr)
 if __name__=="__main__": unittest.main()
+
+class RecommendProblems(unittest.TestCase):
+    def top(self,q):
+        sys.path.insert(0,os.path.join(ROOT,"scripts"))
+        import recommend as rc
+        scored,domains,warnings=rc.recommend(q,top=3)
+        return [c["id"] for _,c,_ in scored],warnings
+    def test_real_problems(self):
+        cases={"قص سكتات من ريلز":{"auto-editor","ffmpeg"},
+               "صوت عربي تجاري":{"silma-tts"},
+               "كابشن كاراوكي عربي":{"libass"},
+               "تحليل ريلز ناجح":{"pyscenedetect","ffmpeg","reels-visual-critic"},
+               "توليد صورة":{"comfyui","flux1-schnell"},
+               "هوك أول ثانيتين":{"reels-visual-critic"},
+               "نموذج لغوي محلي":{"llama-cpp","qwen3-4b"}}
+        for q,expect in cases.items():
+            ids,w=self.top(q); self.assertTrue(ids and ids[0] in expect,f"{q} -> {ids}"); self.assertTrue(w)
+class Staleness(unittest.TestCase):
+    def test_stale_and_unknown(self):
+        sys.path.insert(0,os.path.join(ROOT,"scripts"))
+        import staleness,datetime
+        today=datetime.date(2026,12,23)
+        self.assertTrue(staleness.is_stale({"last_activity":"2024-01-01"},today))
+        self.assertFalse(staleness.is_stale({"last_activity":"2026-12-01"},today))
+        self.assertFalse(staleness.is_stale({"last_activity":"UNKNOWN"},today))
+class DomainPages(unittest.TestCase):
+    def test_arabic_readmes_and_merges(self):
+        caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json")))["capabilities"]
+        domains={d for c in caps for d in c["domains"]}
+        for d in domains:
+            p=os.path.join(ROOT,"domains",d,"README.md")
+            self.assertTrue(os.path.exists(p),d)
+            t=open(p,encoding="utf-8").read()
+            self.assertIn("أفضل 3",t); self.assertIn("RANKING.md",t)
+        for gone in ("reels-video","skills","datasets","subtitles","advertising","security","analytics"):
+            self.assertNotIn(gone,domains)
+            self.assertFalse(os.path.isdir(os.path.join(ROOT,"domains",gone)),gone)

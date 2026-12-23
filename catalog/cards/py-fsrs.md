@@ -15,5 +15,6 @@
 - **Alternatives:** primary=fsrs4anki / Anki built-in FSRS (same algorithm, app-bound) · secondary=SM-2 style fixed intervals (simpler, less adaptive) · offline=itself (fully offline)
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** 2026-12-22 isolated venv: fsrs 6.3.4 installed and run. Sequence Good,Good,Again,Good,Easy,Good gave intervals 0.007d,2d,0.007d,1d,4d,10d (Again correctly resets, Easy extends); stability 11.821, difficulty 6.479. 10k fresh-card reviews in 24.2s (~2.4ms each). No A/B against current in-app repetition yet, hence TESTED not APPROVED. · **Security:** SECURITY_REVIEWED (small pure-Python scheduler; still pin version) · **Next review:** 2026-12-29
+- **Last activity:** UNKNOWN · **Example:** from fsrs import Scheduler,Card,Rating; Scheduler().review_card(Card(),Rating.Good) (مجرّب venv معزول 2026-12-22)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
