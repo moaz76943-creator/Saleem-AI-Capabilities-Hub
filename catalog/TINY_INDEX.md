@@ -37,11 +37,15 @@
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
 - btcpay-server [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/btcpay-server.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
+- camel-tools [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/changedetection-io.md
 - code2prompt [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/code2prompt.md
 - crawl4ai [Library/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/crawl4ai.md
+- deepfilternet [Model/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/deepfilternet.md
 - detekt [Tool/UNDER_REVIEW/unscored] applications,android,productivity -> catalog/cards/detekt.md
 - docling [Library/UNDER_REVIEW/unscored] productivity,research,language -> catalog/cards/docling.md
+- edge-tts [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/edge-tts.md
+- espeak-ng [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/espeak-ng.md
 - fabric-js [Programming Library/UNDER_REVIEW/unscored] images,design,applications -> catalog/cards/fabric-js.md
 - fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
 - faster-whisper [Library/UNDER_REVIEW/unscored] reels,video,audio,language -> catalog/cards/faster-whisper.md
@@ -95,8 +99,10 @@
 - satori [Library/UNDER_REVIEW/unscored] images,design,marketing -> catalog/cards/satori.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md
+- sherpa-onnx [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/sherpa-onnx.md
 - shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/shlink.md
+- silero-vad [Model/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/silero-vad.md
 - snyk-agent-scan [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering,shared -> catalog/cards/snyk-agent-scan.md
 - sqlite-utils [Tool/UNDER_REVIEW/unscored] productivity,research,language-learning -> catalog/cards/sqlite-utils.md
 - svgo [Tool/UNDER_REVIEW/unscored] images,design,reels,marketing -> catalog/cards/svgo.md

@@ -7763,6 +7763,413 @@
         "time_saved": "UNKNOWN",
         "confidence": "UNKNOWN"
       }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (model license may restrict)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "sherpa-onnx",
+      "name": "sherpa-onnx (offline speech runtime)",
+      "type": "Library",
+      "category": "speech-runtime",
+      "version": "2.0.4 (PyPI verified 2026-12-23)",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.",
+      "official_url": "https://github.com/k2-fsa/sherpa-onnx",
+      "source_repository": "https://github.com/k2-fsa/sherpa-onnx",
+      "license": "Apache-2.0 (LICENSE verified 2026-12-23); model weights separate per model",
+      "commercial_rights": "code allowed (Apache-2.0); each model weights must be verified before commercial use",
+      "required_permissions": "LOW local files; no network needed at runtime",
+      "hardware_requirements": "CPU-only onnxruntime; venv 64MB measured import test; model sizes vary",
+      "dependencies": [
+        "sherpa-onnx-core",
+        "onnxruntime (bundled via core)"
+      ],
+      "installation_method": "pip pinned sherpa-onnx==2.0.4 isolated; download only license-verified models with checksums",
+      "usage_examples": "offline Arabic ASR/VAD/diacritization candidates on CPU; Android embedding possible",
+      "test_results": "LIGHT TEST 2026-12-23: sherpa-onnx==2.0.4 isolated venv (64MB) imported OK, OfflineDiacritization/VAD/ASR configs present; venv deleted. No model run, no score. Next: license-verified Arabic model vs whisper-cpp on same clip (WER/time/RAM).",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "Arabic model quality unmeasured",
+        "model zoo licenses vary",
+        "720 open issues 2026-12-23"
+      ],
+      "primary_alternative": "whisper-cpp/faster-whisper (registered)",
+      "secondary_alternative": "whisperx (registered)",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "evaluate Arabic diacritization/ASR models offline"
+      ],
+      "when_not_to_use": [
+        "any model whose weights license is unverified or non-commercial"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "silero-vad",
+      "name": "Silero VAD (voice activity detection)",
+      "type": "Model",
+      "category": "voice-activity-detection",
+      "version": "6.3 (PyPI verified 2026-12-23)",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.",
+      "official_url": "https://github.com/snakers4/silero-vad",
+      "source_repository": "https://github.com/snakers4/silero-vad",
+      "license": "MIT (LICENSE verified 2026-12-23, code+model as shipped in repo)",
+      "commercial_rights": "allowed (MIT) as documented; re-verify model file provenance before shipping in app",
+      "required_permissions": "LOW local audio files",
+      "hardware_requirements": "CPU; torch dependency heavy, ONNX route preferred; unmeasured",
+      "dependencies": [
+        "torch>=1.12 (base)",
+        "onnxruntime (onnx-cpu extra)"
+      ],
+      "installation_method": "UNKNOWN - pinned version isolated, prefer ONNX model file with checksum over torch stack",
+      "usage_examples": "detect speech segments to cut >0.22s silence without clipping sentence starts",
+      "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: ONNX model pinned+checksum on synthetic speech/silence vs ffmpeg silencedetect, boundary error ms.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "torch weight for a tiny model",
+        "Arabic speech segment accuracy unmeasured"
+      ],
+      "primary_alternative": "ffmpeg silencedetect/auto-editor (registered)",
+      "secondary_alternative": "sherpa-onnx VAD",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "A/B silence trimming vs ffmpeg on Arabic voiceover"
+      ],
+      "when_not_to_use": [
+        "when ffmpeg silencedetect already meets the measured need"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "espeak-ng",
+      "name": "eSpeak NG (formant speech synthesizer)",
+      "type": "Tool",
+      "category": "text-to-speech",
+      "version": "UNKNOWN",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.",
+      "official_url": "https://github.com/espeak-ng/espeak-ng",
+      "source_repository": "https://github.com/espeak-ng/espeak-ng",
+      "license": "GPL-3.0 (COPYING verified 2026-12-23)",
+      "commercial_rights": "GPL-3.0 copyleft: use as external tool; do not embed/link into a shipped app without license review",
+      "required_permissions": "LOW local text/audio",
+      "hardware_requirements": "tiny CPU, no GPU",
+      "dependencies": [
+        "C library / CLI binary"
+      ],
+      "installation_method": "UNKNOWN - distro package or pinned release binary with checksum, isolated",
+      "usage_examples": "Arabic phoneme output (--ipa) to sanity-check diacritized script before TTS",
+      "test_results": "NOT TESTED 2026-12-23: not installed in this environment, no score. Next: pinned binary, Arabic diacritized sentence IPA output vs expected phonemes.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "robotic voice, never final Reel audio",
+        "Arabic phoneme accuracy unmeasured"
+      ],
+      "primary_alternative": "human listening + ASR WER gate",
+      "secondary_alternative": "camel-tools morphology",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "pronunciation QA phoneme reference"
+      ],
+      "when_not_to_use": [
+        "final voiceover",
+        "embedding in commercial app without GPL review"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (data license may restrict)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "camel-tools",
+      "name": "CAMeL Tools (Arabic NLP suite)",
+      "type": "Library",
+      "category": "arabic-nlp",
+      "version": "1.6.0 (PyPI verified 2026-12-23)",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.",
+      "official_url": "https://github.com/CAMeL-Lab/camel_tools",
+      "source_repository": "https://github.com/CAMeL-Lab/camel_tools",
+      "license": "MIT code (LICENSE verified 2026-12-23, NYU Abu Dhabi); datasets/models separate",
+      "commercial_rights": "code allowed (MIT); each data package/model license must be verified before commercial/app use",
+      "required_permissions": "MEDIUM downloads data packages - pin and audit each; local text only",
+      "hardware_requirements": "heavy Python stack (torch, transformers, pandas, sklearn); CPU unmeasured",
+      "dependencies": [
+        "torch>=2.0",
+        "transformers>=4.44",
+        "scikit-learn",
+        "pandas",
+        "camel-kenlm"
+      ],
+      "installation_method": "UNKNOWN - pinned camel-tools==1.6.0 isolated with TMPDIR on large disk; audit data downloads",
+      "usage_examples": "Arabic normalization, dediacritization, morphological analysis for script QA",
+      "test_results": "NOT TESTED 2026-12-23: isolated install attempt failed on /tmp space (512MB tmpfs) before import; no score, no quality claim. Next: TMPDIR on home disk, dediac/normalize on diacritized sample, measure venv size/time.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "install failed here: /tmp 512MB tmpfs too small for deps (environment limit, not proven defect)",
+        "data licenses separate"
+      ],
+      "primary_alternative": "manual diacritization + human review (current)",
+      "secondary_alternative": "sherpa-onnx diacritization candidate",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "offline Arabic script QA experiments"
+      ],
+      "when_not_to_use": [
+        "lightweight app embedding",
+        "unverified data packages"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "yours (weights license may restrict)",
+      "usage_limits": "unlimited local",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "id": "deepfilternet",
+      "name": "DeepFilterNet (speech enhancement)",
+      "type": "Model",
+      "category": "speech-enhancement",
+      "version": "0.5.6 (PyPI verified 2026-12-23)",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.",
+      "official_url": "https://github.com/Rikorose/DeepFilterNet",
+      "source_repository": "https://github.com/Rikorose/DeepFilterNet",
+      "license": "MIT OR Apache-2.0 dual (LICENSE verified 2026-12-23); weights separate gate",
+      "commercial_rights": "code allowed (MIT/Apache-2.0); verify weights before commercial use",
+      "required_permissions": "LOW local audio; model download pinned+checksum",
+      "hardware_requirements": "CPU inference claimed; unmeasured; numpy<2 pin",
+      "dependencies": [
+        "deepfilterlib==0.5.6",
+        "numpy>=1.22,<2.0",
+        "loguru"
+      ],
+      "installation_method": "UNKNOWN - pinned deepfilternet==0.5.6 isolated; audit deepfilterlib binary wheel",
+      "usage_examples": "denoise owner-recorded voice before Reel mix (only with documented consent)",
+      "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: pinned install, synthetic speech+noise vs ffmpeg afftdn, SNR/artifact listening gate.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "Arabic speech artifacts unmeasured",
+        "numpy<2 conflicts with newer stacks"
+      ],
+      "primary_alternative": "ffmpeg afftdn/anlmdn filters",
+      "secondary_alternative": "sherpa-onnx enhancement candidate",
+      "offline_alternative": "itself (local)",
+      "recommended_uses": [
+        "A/B denoise on noisy synthetic speech"
+      ],
+      "when_not_to_use": [
+        "clean TTS output that needs no denoising"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
+    },
+    {
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "output_rights": "UNKNOWN for commercial use",
+      "usage_limits": "undocumented service limits; rate/block risk",
+      "supported_platforms": [
+        "Linux"
+      ],
+      "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+      "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+      "next_review": "2026-12-30",
+      "local_path": "",
+      "cost_classification": "FREE_LIMITED",
+      "id": "edge-tts",
+      "name": "edge-tts (Microsoft Edge online TTS client)",
+      "type": "Tool",
+      "category": "text-to-speech",
+      "version": "7.4.2 (PyPI verified 2026-12-23)",
+      "domains": [
+        "audio",
+        "arabic-voice",
+        "reels"
+      ],
+      "description": "CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment.",
+      "official_url": "https://github.com/rany2/edge-tts",
+      "source_repository": "https://github.com/rany2/edge-tts",
+      "license": "LGPLv3 client (LICENSE verified 2026-12-23; srt.py MIT); Microsoft service/voices NOT open source",
+      "commercial_rights": "UNKNOWN - unofficial endpoint, no documented commercial license for generated audio; do not assume monetization rights",
+      "required_permissions": "HIGH network: full script text leaves machine to Microsoft endpoint; no account",
+      "hardware_requirements": "network required; tiny local client",
+      "dependencies": [
+        "aiohttp",
+        "certifi",
+        "tabulate"
+      ],
+      "installation_method": "pip pinned edge-tts==7.4.2 isolated; never send private text",
+      "usage_examples": "Arabic neural voiceover (Hamed) - current method, rights gate open",
+      "test_results": "NOT TESTED this cycle (no text sent to the service); prior environment evidence: SSL failures. No score. Next: verify Microsoft terms from official source; test Habibi MSA local fallback.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "current_status": "UNDER_REVIEW",
+      "security_status": "UNDER_REVIEW",
+      "known_limitations": [
+        "unofficial endpoint can break/block anytime",
+        "commercial rights unverified",
+        "SSL failures observed here",
+        "not offline"
+      ],
+      "primary_alternative": "habibi-tts specialized MSA weights Apache-2.0 candidate (registered, untested)",
+      "secondary_alternative": "audar-tts (registered)",
+      "offline_alternative": "habibi-tts local candidate (registered)",
+      "recommended_uses": [
+        "current voice only while a licensed local fallback is tested"
+      ],
+      "when_not_to_use": [
+        "private/confidential text",
+        "assuming monetization rights",
+        "sole production dependency without fallback"
+      ],
+      "maintenance_status": "active (updated 2026-12-23)",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": {
+        "confidence": "UNKNOWN",
+        "failures": 0,
+        "successes": 0,
+        "tests_run": 0,
+        "time_saved": "UNKNOWN"
+      }
     }
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

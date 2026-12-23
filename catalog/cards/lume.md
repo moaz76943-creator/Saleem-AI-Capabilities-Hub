@@ -1,4 +1,4 @@
-# Lume — rank #60 overall
+# Lume — rank #64 overall
 
 - **ID:** `lume` · **Type:** Programming Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

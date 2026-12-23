@@ -1,0 +1,8 @@
+# Best in arabic-voice — مرتب من الأفضل للأقل
+
+1. **[camel-tools](../../catalog/cards/camel-tools.md)** [Library/UNDER_REVIEW/unscored] NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.
+2. **[deepfilternet](../../catalog/cards/deepfilternet.md)** [Model/UNDER_REVIEW/unscored] Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.
+3. **[edge-tts](../../catalog/cards/edge-tts.md)** [Tool/UNDER_REVIEW/unscored] CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment.
+4. **[espeak-ng](../../catalog/cards/espeak-ng.md)** [Tool/UNDER_REVIEW/unscored] Open-source formant TTS, 100+ languages incl. Arabic; robotic quality, not a Reel voice. Value: offline phoneme transcription for pronunciation QA. 7,134 stars 2026-12-23.
+5. **[sherpa-onnx](../../catalog/cards/sherpa-onnx.md)** [Library/UNDER_REVIEW/unscored] Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.
+6. **[silero-vad](../../catalog/cards/silero-vad.md)** [Model/UNDER_REVIEW/unscored] Pre-trained VAD for trimming silence / segmenting speech before alignment. 10,962 stars 2026-12-23. PyPI base package still requires torch; onnx-cpu extra adds onnxruntime.

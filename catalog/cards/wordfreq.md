@@ -1,4 +1,4 @@
-# wordfreq — rank #115 overall
+# wordfreq — rank #121 overall
 
 - **ID:** `wordfreq` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
