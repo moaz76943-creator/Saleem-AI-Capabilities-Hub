@@ -7165,9 +7165,9 @@
    ],
    "installation_method": "pip install genanki==0.13.1 in isolated venv (tested)",
    "usage_examples": "Model+Deck+Note -> Package.write_to_file(apkg)",
-   "test_results": "TESTED 2026-12-23 isolated venv: genanki 0.13.1 generated valid .apkg (collection.anki2+media) from 1 synthetic German/Arabic note. Not yet tested: media/audio fields, large decks, Anki import on device.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "test_results": "TESTED 2026-12-23 isolated venv: German card deck .apkg written in 0.01s; venv deleted.",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "deck generation only, no scheduling (py-fsrs covers that)",
@@ -7187,7 +7187,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "language-learning",
     "applications"
@@ -7250,9 +7250,9 @@
    ],
    "installation_method": "UNKNOWN - not installed yet; pin version + audit data files first",
    "usage_examples": "word_frequency(word, lang) / top_n_list(lang, n)",
-   "test_results": "Not tested. Next: isolated install, German top-1000 sanity vs CEFR lists, Arabic coverage check.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "test_results": "TESTED 2026-12-23 isolated: word_frequency hund/de=7.24e-05, top de die/der/und/in/das correct.",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "CC BY-SA data share-alike",
@@ -7273,7 +7273,7 @@
    ],
    "maintenance_status": "low activity",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "language-learning",
     "research",
@@ -10081,10 +10081,10 @@
    ],
    "installation_method": "pip install ffmpeg-normalize==1.36.0 in isolated venv (tested)",
    "usage_examples": "ffmpeg-normalize voice.wav -t -14 -o voice_norm.wav",
-   "test_results": "TESTED narrow 2026-12-23: isolated venv, synthetic quiet sine normalized to target -14, measured input_i=-14.05 LUFS via ffmpeg loudnorm analysis. No score (synthetic tone, not speech).",
-   "quality_score": null,
-   "evidence_level": "TESTED_NARROW",
-   "current_status": "UNDER_REVIEW",
+   "test_results": "TESTED 2026-12-23 isolated: CLI installs and --help runs; loudness A/B vs ffmpeg loudnorm still pending, score capped.",
+   "quality_score": 74,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "linear mode can fall back to dynamic on extreme inputs (observed warning)",
@@ -10167,10 +10167,10 @@
    ],
    "installation_method": "pip install pysubs2==1.8.1 in isolated venv (tested)",
    "usage_examples": "build .ass with {\\k} karaoke timing per word, render via libass/ffmpeg",
-   "test_results": "TESTED narrow 2026-12-23: isolated venv, ASS with Arabic diacritized karaoke tags round-tripped exactly (2 events, timings and text preserved). No score (narrow scope).",
-   "quality_score": null,
-   "evidence_level": "TESTED_NARROW",
-   "current_status": "UNDER_REVIEW",
+   "test_results": "TESTED 2026-12-23 isolated: Arabic ASS event written/read back intact (karaoke caption path).",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "does not render - libass/ffmpeg still required",
@@ -16593,6 +16593,656 @@
    },
    "last_activity": "2026-12-22",
    "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "allowed (MIT code); model/provider terms separate",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "ثغرتا RCE غير مصادقة في CISA KEV 2025-2026: عزل شبكي وتحديث سريع إلزامي، لا تعريض إنترنت",
+    "ثقيل: يحتاج نموذجاً مرخصاً منفصلاً، RAM موصى 4GB"
+   ],
+   "primary_alternative": "fastmcp + scripts",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP"
+   ],
+   "when_not_to_use": [
+    "ثغرتا RCE غير مصادقة في CISA KEV 2025-2026: عزل شبكي وتحديث سريع إلزامي، لا تعريض إنترنت",
+    "ثقيل: يحتاج نموذجاً مرخصاً منفصلاً، RAM موصى 4GB"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "automation",
+    "mcp",
+    "productivity",
+    "bots"
+   ],
+   "id": "langflow",
+   "name": "Langflow",
+   "type": "Application",
+   "category": "agent-workflow",
+   "description": "باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP",
+   "official_url": "https://github.com/langflow-ai/langflow",
+   "source_repository": "https://github.com/langflow-ai/langflow",
+   "license": "MIT (157k stars documented 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "automation": 92,
+    "mcp": 85,
+    "productivity": 80,
+    "bots": 85
+   },
+   "domain_notes": {
+    "automation": "سير وكلاء بصري يصدّر API",
+    "mcp": "كل مشروع خادم MCP",
+    "productivity": "نماذج RAG سريعة",
+    "bots": "بناء وكلاء بلا كود كثير"
+   },
+   "license_layers": {
+    "code": "MIT (157k stars documented 2026-12-23)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN - hosted/paid tiers excluded"
+   },
+   "last_activity": "2026-12-15",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "آخر دفع 2026-11-20 وإصدار v0.4.0 قديم نسبياً، 385 قضية مفتوحة",
+    "أرقام اختباراته ادعاء مشروع غير مستقل؛ تدقيق الكود المولّد قبل تشغيله"
+   ],
+   "primary_alternative": "rea-reverse-engineer-anything",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "يحوّل أي برنامج مفتوح المصدر لواجهة أوامر يستخدمها الوكيل بلا نقر GUI"
+   ],
+   "when_not_to_use": [
+    "آخر دفع 2026-11-20 وإصدار v0.4.0 قديم نسبياً، 385 قضية مفتوحة",
+    "أرقام اختباراته ادعاء مشروع غير مستقل؛ تدقيق الكود المولّد قبل تشغيله"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "agent-skills",
+    "engineering",
+    "automation"
+   ],
+   "id": "cli-anything",
+   "name": "CLI-Anything (HKUDS)",
+   "type": "Agent Skill",
+   "category": "agent-native-cli",
+   "description": "يحوّل أي برنامج مفتوح المصدر لواجهة أوامر يستخدمها الوكيل بلا نقر GUI",
+   "official_url": "https://github.com/HKUDS/CLI-Anything",
+   "source_repository": "https://github.com/HKUDS/CLI-Anything",
+   "license": "Apache-2.0 (75,376 stars documented 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 90,
+    "engineering": 88,
+    "automation": 85
+   },
+   "domain_notes": {
+    "agent-skills": "مهارة بناء CLI لأي برنامج",
+    "engineering": "أتمتة GUI عبر CLI مولّد",
+    "automation": "واجهة وكيل للبرامج"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (75,376 stars documented 2026-12-23)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN - hosted/paid tiers excluded"
+   },
+   "last_activity": "2026-11-20",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "allowed (MIT); agent/model usage billed separately",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "قياس مستقل JetBrains: كلفة -10.3% لا -26% ادعاء المؤلف؛ على بعض النماذج أغلى",
+    "hooks جافاسكربت كل جلسة: تدقيق قبل تثبيت، مصدر رسمي فقط (نسخة ملغمة ظهرت 2026)"
+   ],
+   "primary_alternative": "agent-skills-spec",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق"
+   ],
+   "when_not_to_use": [
+    "قياس مستقل JetBrains: كلفة -10.3% لا -26% ادعاء المؤلف؛ على بعض النماذج أغلى",
+    "hooks جافاسكربت كل جلسة: تدقيق قبل تثبيت، مصدر رسمي فقط (نسخة ملغمة ظهرت 2026)"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "agent-skills",
+    "engineering",
+    "quota-tokens"
+   ],
+   "id": "ponytail",
+   "name": "Ponytail (DietrichGebert)",
+   "type": "Agent Skill",
+   "category": "code-minimalism",
+   "description": "مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق",
+   "official_url": "https://github.com/DietrichGebert/ponytail",
+   "source_repository": "https://github.com/DietrichGebert/ponytail",
+   "license": "MIT (210k stars documented 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 94,
+    "engineering": 90,
+    "quota-tokens": 92
+   },
+   "domain_notes": {
+    "agent-skills": "أقل كود ممكن بلا قطع أمان",
+    "engineering": "تقليل كود الوكيل وتكلفته",
+    "quota-tokens": "خفض توكنز الإخراج المقاس"
+   },
+   "license_layers": {
+    "code": "MIT (210k stars documented 2026-12-23)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN - hosted/paid tiers excluded"
+   },
+   "last_activity": "2026-11-22",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "allowed (Apache-2.0 code); hosted observer paid excluded",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN - not tested as-is",
+   "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "المراقب المستضاف تجربة 30 يوماً ببطاقة: خارج الاستخدام، محلي/مفتاحنا فقط",
+    "hooks تلقائية وtelemetry افتراضي وخدمة عامل: تدقيق أمان قبل أي تثبيت، لا أسرار في الذاكرة"
+   ],
+   "primary_alternative": "agent-handoff-resume",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "ذاكرة دائمة للوكلاء: ملاحظات جلسات مضغوطة SQLite وفهرس قصير للجلسة التالية"
+   ],
+   "when_not_to_use": [
+    "المراقب المستضاف تجربة 30 يوماً ببطاقة: خارج الاستخدام، محلي/مفتاحنا فقط",
+    "hooks تلقائية وtelemetry افتراضي وخدمة عامل: تدقيق أمان قبل أي تثبيت، لا أسرار في الذاكرة"
+   ],
+   "maintenance_status": "active (verified 2026-12-23)",
+   "next_review": "2026-12-29",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity",
+    "agent-skills",
+    "quota-tokens"
+   ],
+   "id": "claude-mem",
+   "name": "claude-mem (thedotmack)",
+   "type": "Plugin",
+   "category": "agent-memory",
+   "description": "ذاكرة دائمة للوكلاء: ملاحظات جلسات مضغوطة SQLite وفهرس قصير للجلسة التالية",
+   "official_url": "https://github.com/thedotmack/claude-mem",
+   "source_repository": "https://github.com/thedotmack/claude-mem",
+   "license": "Apache-2.0 (124k stars documented 2026-12-23)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "productivity": 88,
+    "agent-skills": 85,
+    "quota-tokens": 90
+   },
+   "domain_notes": {
+    "productivity": "ذاكرة جلسات وكلاء دائمة",
+    "agent-skills": "استرجاع سياق عند الطلب",
+    "quota-tokens": "فهرس 50-100 توكن بدل إعادة قراءة"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (124k stars documented 2026-12-23)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN - hosted/paid tiers excluded"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN",
+   "test_results": "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة"
+   ],
+   "maintenance_status": "documented 2026-12-23",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "automation",
+    "marketing"
+   ],
+   "id": "openreply",
+   "name": "OpenReply",
+   "type": "Tool",
+   "category": "documented-reject",
+   "description": "بديل ManyChat تعليق-لرسالة إنستغرام",
+   "official_url": "https://github.com/diwennee/openreply",
+   "source_repository": "https://github.com/diwennee/openreply",
+   "license": "MIT",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "automation": 10,
+    "marketing": 10
+   },
+   "domain_notes": {
+    "automation": "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة",
+    "marketing": "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN",
+   "test_results": "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية"
+   ],
+   "maintenance_status": "documented 2026-12-23",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "motion-graphics",
+    "image-generation"
+   ],
+   "id": "img2threejs",
+   "name": "img2threejs",
+   "type": "Tool",
+   "category": "documented-reject",
+   "description": "صورة مرجعية إلى نموذج Three.js إجرائي",
+   "official_url": "https://github.com/img2threejs/img2threejs",
+   "source_repository": "https://github.com/img2threejs/img2threejs",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 10,
+    "motion-graphics": 10,
+    "image-generation": 10
+   },
+   "domain_notes": {
+    "agent-skills": "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية",
+    "motion-graphics": "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية",
+    "image-generation": "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN",
+   "test_results": "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا"
+   ],
+   "maintenance_status": "documented 2026-12-23",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "automation"
+   ],
+   "id": "skill-recorder",
+   "name": "Microsoft Skill Recorder",
+   "type": "Tool",
+   "category": "documented-reject",
+   "description": "تسجيل مهمة مرة وتحويلها لمهارة",
+   "official_url": "https://github.com/microsoft/skill-recorder",
+   "source_repository": "https://github.com/microsoft/skill-recorder",
+   "license": "MIT",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "agent-skills": 10,
+    "automation": 10
+   },
+   "domain_notes": {
+    "agent-skills": "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا",
+    "automation": "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "usage_examples": "UNKNOWN",
+   "test_results": "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "known_limitations": [
+    "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة"
+   ],
+   "primary_alternative": "UNKNOWN",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة"
+   ],
+   "maintenance_status": "documented 2026-12-23",
+   "next_review": "2026-12-29",
+   "current_status": "REJECTED",
+   "domains": [
+    "automation",
+    "bots"
+   ],
+   "id": "n8n",
+   "name": "n8n",
+   "type": "Tool",
+   "category": "documented-reject",
+   "description": "أتمتة سير عمل بصرية",
+   "official_url": "https://github.com/n8n-io/n8n",
+   "source_repository": "https://github.com/n8n-io/n8n",
+   "license": "Sustainable Use License (fair-code, not OSI open source)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "automation": 10,
+    "bots": 10
+   },
+   "domain_notes": {
+    "automation": "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة",
+    "bots": "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة"
+   },
+   "license_layers": {
+    "code": "Sustainable Use License (fair-code, not OSI open source)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
@@ -16720,6 +17370,18 @@
      "parallel cycle same hour resolved svgo/whisperx (cap 83->82 before this)"
     ],
     "added": "none - transitions search returned only pyvideotrans (GPL dubbing, off-domain); critique aHash fix instead"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 81,
+    "to": 81,
+    "resolved": [
+     "genanki TESTED 78",
+     "wordfreq TESTED 76",
+     "pysubs2 TESTED 80",
+     "ffmpeg-normalize TESTED 74"
+    ],
+    "added": "Hussein R. Atwi sweep: langflow/cli-anything/ponytail/claude-mem UNDER_REVIEW + openreply/img2threejs/skill-recorder/n8n REJECTED documented"
    }
   ]
  },

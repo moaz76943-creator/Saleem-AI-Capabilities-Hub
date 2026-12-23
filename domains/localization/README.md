@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[LanguageTool (open-source core)](../../catalog/cards/languagetool.md)** [UNDER_REVIEW/unscored] — فحص قواعد وأسلوب ألماني/عربي ذاتي الاستضافة؛ بوابة نصوص لغوية.
-2. **[Tatoeba Corpus (sentence pairs)](../../catalog/cards/tatoeba-corpus.md)** [UNDER_REVIEW/unscored] — جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر.
-3. **[Wiktextract / Kaikki](../../catalog/cards/wiktextract.md)** [UNDER_REVIEW/unscored] — استخراج بيانات قاموس منظمة من Wiktionary؛ انتبه عدوى CC BY-SA عند الدمج المغلق.
+1. **[wordfreq](../../catalog/cards/wordfreq.md)** [TESTED/76] — تكرار كلمات ألماني/عربي لترتيب مفردات بالأهمية؛ تحقق ترخيص البيانات منفصلاً.
+2. **[LanguageTool (open-source core)](../../catalog/cards/languagetool.md)** [UNDER_REVIEW/unscored] — فحص قواعد وأسلوب ألماني/عربي ذاتي الاستضافة؛ بوابة نصوص لغوية.
+3. **[Tatoeba Corpus (sentence pairs)](../../catalog/cards/tatoeba-corpus.md)** [UNDER_REVIEW/unscored] — جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر.
 
 ## كيف تختار
 

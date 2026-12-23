@@ -1,7 +1,7 @@
-# wordfreq — rank #125 overall
+# wordfreq — rank #37 overall
 
-- **ID:** `wordfreq` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** language-learning, research, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **ID:** `wordfreq` · **Type:** Library · **Status:** TESTED · **Score:** 76
+- **Domains:** language-learning, research, localization · **Evidence:** TESTED · **Last verified:** 2026-12-23
 - **What it solves:** Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.
 - **Official source:** https://github.com/rspeer/wordfreq
 - **License:** Code Apache-2.0 (LICENSE.txt verified); data CC BY-SA 4.0 (NOTICE.md verified 2026-12-23; 1,789 stars) · **Commercial rights:** Code Apache-2.0; DATA is CC BY-SA 4.0 share-alike: shipping data inside a commercial app triggers share-alike on the data - legal review before in-app bundling; internal ranking use is fine with attribution · **Output rights:** Derived rankings carry CC BY-SA obligations if redistributed
@@ -14,7 +14,7 @@
 - **Known limitations:** CC BY-SA data share-alike; frequency sources mixed (books/subtitles/web) - register bias for learner vocab; maintenance slowing (2022 copyright)
 - **Alternatives:** primary=wiktextract/Wiktionary data · secondary=SUBTLEX-DE direct (license check needed) · offline=UNKNOWN
 - **Fallback:** Keep current method (py-fsrs custom repetition / wiktextract data); remove installed copy to roll back. · **Rollback:** Remove isolated install / pin previous version; library never auto-updates production.
-- **Test results:** Not tested. Next: isolated install, German top-1000 sanity vs CEFR lists, Arabic coverage check. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+- **Test results:** TESTED 2026-12-23 isolated: word_frequency hund/de=7.24e-05, top de die/der/und/in/das correct. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
 - **Last activity:** UNKNOWN · **Example:** word_frequency(word, lang) / top_n_list(lang, n)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

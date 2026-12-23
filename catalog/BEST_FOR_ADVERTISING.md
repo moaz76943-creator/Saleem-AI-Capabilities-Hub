@@ -15,3 +15,4 @@
 - **satori** [Library/DEPRECATED/unscored] Vercel library converting HTML/CSS (JSX-like) to SVG, built for OG/social images; pair with resvg/sharp to rasterize. (license: MPL-2.0 (LICENSE file verified 2026-12-22; 14,316 stars); cost: FREE_OPEN_SOURCE_LOCAL; evidence: UNVERIFIED; https://github.com/vercel/satori)
 - **openseo** [Application/REJECTED/unscored] SEO suite alternative to Semrush/Ahrefs with MCP (license: MIT code; DataForSEO data paid per query; cost: PAID; evidence: DOCUMENTED; https://github.com/every-app/open-seo)
 - **chatwoot** [Application/REJECTED/unscored] Omnichannel customer support inbox (license: MIT core; enterprise/ paid license; cost: FREE_OPEN_SOURCE_LOCAL; evidence: DOCUMENTED; https://github.com/chatwoot/chatwoot)
+- **openreply** [Tool/REJECTED/unscored] بديل ManyChat تعليق-لرسالة إنستغرام (license: MIT; cost: FREE_LIMITED; evidence: DOCUMENTED; https://github.com/diwennee/openreply)

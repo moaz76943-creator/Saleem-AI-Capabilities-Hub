@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[Maestro](../../catalog/cards/maestro.md)** [UNDER_REVIEW/unscored] — Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
-2. **[Mobile MCP (mobile-next)](../../catalog/cards/mobile-mcp.md)** [UNDER_REVIEW/unscored] — MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
-3. **[Roborazzi (JVM Android screenshot testing)](../../catalog/cards/roborazzi.md)** [UNDER_REVIEW/unscored] — Screenshot testing for Android on the JVM via Robolectric Native Graphics: capture Compose/View screens in local unit tests, no emulator or device.
+1. **[Langflow](../../catalog/cards/langflow.md)** [UNDER_REVIEW/unscored] — سير وكلاء بصري يصدّر API
+2. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** [UNDER_REVIEW/unscored] — واجهة وكيل للبرامج
+3. **[Maestro](../../catalog/cards/maestro.md)** [UNDER_REVIEW/unscored] — Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
 
 ## كيف تختار
 
