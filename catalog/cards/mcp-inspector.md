@@ -1,6 +1,6 @@
-# MCP Inspector (official) — rank #115 overall
+# MCP Inspector (official) — rank #118 overall
 
-- **ID:** `mcp-inspector` · **Type:** CLI Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `mcp-inspector` · **Type:** CLI Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22
 - **What it solves:** Official deterministic testing/debugging tools for MCP servers (tools, resources, prompts).
 - **Official source:** https://github.com/modelcontextprotocol/inspector
@@ -11,10 +11,10 @@
 - **Install:** UNKNOWN - pin audited release, verify checksum, never npx @latest blindly
 - **Recommended for:** pre-adoption MCP server inspection; tool schema verification
 - **Avoid when:** untrusted servers outside isolation; with real account credentials
-- **Known limitations:** executes server under test - sandbox required; web UI port must stay localhost-only
+- **Known limitations:** ينفذ الخادم المفحوص: عزل إلزامي; واجهة ويب localhost فقط; ثبّت إصداراً حديثاً >=2.20.0
 - **Alternatives:** primary=manual JSON-RPC calls · secondary=MCPJam inspector (unreviewed) · offline=itself (local, for local servers)
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
-- **Test results:** Not tested this cycle. Next: inspect a synthetic local MCP server (list tools, call one read-only tool) in isolation. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
+- **Test results:** Version verified 2026-12-23: npm latest 2.20.0 (CVE-2025-49596 affected <0.14.1 only). Not run here; pin >=2.20.0, localhost-only, sandbox server under test. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-29
 - **Last activity:** 2026-12-22 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -6,7 +6,8 @@
 
 ## أفضل 3
 
-1. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
+1. **[Excel MCP Server](../../catalog/cards/excel-mcp-server.md)** [TESTED/80] — كتالوجات متاجر Excel مباشرة
+2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
 
 ## كيف تختار
 

@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[Langflow](../../catalog/cards/langflow.md)** [UNDER_REVIEW/unscored] — سير وكلاء بصري يصدّر API
-2. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** [UNDER_REVIEW/unscored] — واجهة وكيل للبرامج
-3. **[Maestro](../../catalog/cards/maestro.md)** [UNDER_REVIEW/unscored] — Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
+1. **[Excel MCP Server](../../catalog/cards/excel-mcp-server.md)** [TESTED/80] — CSV/Excel آلياً
+2. **[Langflow](../../catalog/cards/langflow.md)** [UNDER_REVIEW/unscored] — سير وكلاء بصري يصدّر API
+3. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** [UNDER_REVIEW/unscored] — واجهة وكيل للبرامج
 
 ## كيف تختار
 

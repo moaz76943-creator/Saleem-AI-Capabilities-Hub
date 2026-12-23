@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[Langflow](../../catalog/cards/langflow.md)** [UNDER_REVIEW/unscored] — كل مشروع خادم MCP
-2. **[agnix (agent config linter)](../../catalog/cards/agnix.md)** [UNDER_REVIEW/unscored] — Rust linter/LSP validating CLAUDE.md, AGENTS.md, SKILL.md, hooks and MCP configs (788 rules claimed). 529 stars 2026-12-23. Audit helper candidate.
-3. **[FastMCP (Python MCP framework)](../../catalog/cards/fastmcp.md)** [UNDER_REVIEW/unscored] — Pythonic framework to build MCP servers and clients (Prefect).
+1. **[Excel MCP Server](../../catalog/cards/excel-mcp-server.md)** [TESTED/80] — 46 أداة Excel للوكيل
+2. **[FastMCP (Python MCP framework)](../../catalog/cards/fastmcp.md)** [TESTED/78] — Pythonic framework to build MCP servers and clients (Prefect).
+3. **[Langflow](../../catalog/cards/langflow.md)** [UNDER_REVIEW/unscored] — كل مشروع خادم MCP
 
 ## كيف تختار
 

@@ -1,4 +1,4 @@
-# WeKnora (Tencent) — rank #129 overall
+# WeKnora (Tencent) — rank #132 overall
 
 - **ID:** `weknora` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
