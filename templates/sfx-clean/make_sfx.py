@@ -20,19 +20,19 @@ def _env(n, attack=0.005, decay_pow=2.0):
     return [min(1.0, i / a) * (1 - i / n) ** decay_pow for i in range(n)]
 
 def pop(dur=0.12):
-    n = int(dur * SR); out = []; phase = 0.0
+    n = int(dur * SR); out = []; phase = 0.0; env = _env(n)
     for i in range(n):
         t = i / SR; f = 620 * (180 / 620) ** (t / dur)  # pitch drop
         phase += 2 * math.pi * f / SR
-        out.append(math.sin(phase) * _env(n)[i])
+        out.append(math.sin(phase) * env[i])
     return out
 
 def tick(dur=0.035):
-    n = int(dur * SR); rnd = random.Random(7); out = []; lp = 0.0
+    n = int(dur * SR); rnd = random.Random(7); out = []; lp = 0.0; env = _env(n, 0.001, 3.0)
     for i in range(n):
         t = i / SR
         lp += 0.35 * (rnd.uniform(-1, 1) - lp)  # softened noise click
-        out.append((lp * 0.7 + 0.5 * math.sin(2 * math.pi * 2100 * t)) * _env(n, 0.001, 3.0)[i])
+        out.append((lp * 0.7 + 0.5 * math.sin(2 * math.pi * 2100 * t)) * env[i])
     return out
 
 def whoosh(dur=0.35):

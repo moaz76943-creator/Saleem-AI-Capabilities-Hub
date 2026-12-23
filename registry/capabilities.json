@@ -7491,7 +7491,7 @@
       "last_activity": "UNKNOWN"
     },
     {
-      "version": "UNKNOWN",
+      "version": "1.0.0 (PyPI wheel, isolated venv 19MB)",
       "last_release": "UNKNOWN",
       "last_verified": "2026-12-23",
       "commercial_rights": "MIT allows commercial use with notice",
@@ -7505,15 +7505,16 @@
       "required_permissions": "none",
       "hardware_requirements": "CPU only, light",
       "dependencies": [],
-      "installation_method": "cargo install vtracer (pin version) or audited release binary with checksum",
-      "usage_examples": "vtracer --input in.png --output out.svg",
-      "test_results": "Not tested (no Rust toolchain check this cycle; 7,839 stars, updated 2026-12-23). Next: pinned binary on synthetic diagram PNG, path count/size vs Inkscape trace.",
-      "quality_score": null,
-      "evidence_level": "DOCUMENTED",
-      "security_status": "UNDER_REVIEW",
+      "installation_method": "pip install vtracer==1.0.0 (isolated venv; pin version)",
+      "usage_examples": "python3 -c \"import vtracer; vtracer.convert_file('hook.png','hook.svg')\" (مجرّب 2026-12-23: PNG مسطح 540x960 -> SVG 1070B، 3 مسارات، 0.52ث)",
+      "test_results": "Isolated 2026-12-23: vtracer 1.0.0 convert_file on synthetic flat 540x960 hook PNG -> 1070-byte SVG, 3 paths, 0.52s, venv 19MB. First attempt used a non-existent API name (our misuse, corrected via module dir()). Score capped 76: flat synthetic only, photo/gradient untested.",
+      "quality_score": 76,
+      "evidence_level": "TESTED",
+      "security_status": "SECURITY_REVIEWED (isolated venv, local file conversion, no network in test)",
       "known_limitations": [
         "photo-like images produce huge path counts",
-        "color clustering quality varies"
+        "color clustering quality varies",
+        "tested on flat synthetic diagram only"
       ],
       "primary_alternative": "inkscape (trace bitmap)",
       "secondary_alternative": "potrace (mono)",
@@ -7530,7 +7531,7 @@
       ],
       "maintenance_status": "active (updated 2026-12-23)",
       "next_review": "2026-12-30",
-      "current_status": "UNDER_REVIEW",
+      "current_status": "TESTED",
       "domains": [
         "images",
         "design",
@@ -18405,6 +18406,174 @@
         "service": "UNKNOWN - local only"
       },
       "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "1.4.1 (npm, isolated)",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "Unlicense (public domain dedication); generated sounds unrestricted per project site",
+      "output_rights": "yours (synthesized, no samples)",
+      "usage_limits": "local library; Pro web extras are paid and not used",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [
+        "node"
+      ],
+      "installation_method": "npm install jsfxr@1.4.1 (isolated; 72KB node_modules measured)",
+      "usage_examples": "node: import {sfxr} from 'jsfxr'; sfxr.toBuffer(sfxr.generate('click')) -> 8-bit unsigned samples (مجرّب 2026-12-23، 20 توليداً لكل preset)",
+      "test_results": "Isolated 2026-12-23: jsfxr@1.4.1, 72KB. 20 random generations each: click duration 0.002-0.633s (median 0.081), blipSelect 0.025-0.133s, pickupCoin 0.046-0.561s; peaks reached 1.0 (clipping risk); 8-bit unsigned buffer. Correct use: serialize one fixed parameter set, reject >0.35s, peak-normalize to -12dBFS before mixing. No whoosh/pop; retro tonal character may read as musical - human/Gemini ear gate required. Score capped 66.",
+      "quality_score": 66,
+      "evidence_level": "TESTED",
+      "security_status": "SECURITY_REVIEWED (isolated npm install, no network calls in generation test)",
+      "known_limitations": [
+        "random presets: uncontrolled duration/peak - serialize fixed params",
+        "8-bit retro tonal sounds; no whoosh/pop",
+        "tonal presets can read as music - ear gate before Reels use"
+      ],
+      "primary_alternative": "templates/sfx-clean (own deterministic pop/tick/whoosh/ding)",
+      "secondary_alternative": "kenney-ui-audio (CC0 clicks, untested locally)",
+      "offline_alternative": "templates/sfx-clean",
+      "fallback_instructions": "Use templates/sfx-clean deterministic SFX; jsfxr is optional retro flavour only.",
+      "rollback_instructions": "Remove isolated npm package; production pipeline unchanged.",
+      "recommended_uses": [
+        "retro click/blip flavour with serialized fixed params + normalization"
+      ],
+      "when_not_to_use": [
+        "whoosh/pop transitions (use templates/sfx-clean)",
+        "unserialized random presets in production",
+        "any preset a listener could hear as music"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-30",
+      "current_status": "TESTED",
+      "domains": [
+        "sfx-clean",
+        "audio"
+      ],
+      "id": "jsfxr",
+      "name": "jsfxr (procedural 8-bit SFX)",
+      "type": "Tool",
+      "category": "audio",
+      "description": "مكتبة JS تولّد مؤثرات 8-bit إجرائياً (click/blip) بلا عيّنات؛ Unlicense، 72KB، لكن presets عشوائية المدة/الذروة وتحتاج تثبيت معاملات وتطبيعاً",
+      "official_url": "https://github.com/chr15m/jsfxr",
+      "source_repository": "https://github.com/chr15m/jsfxr",
+      "license": "Unlicense",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "VERIFIED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "sfx-clean": 60,
+        "audio": 55
+      },
+      "domain_notes": {
+        "sfx-clean": "click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop",
+        "audio": "توليد SFX إجرائي خفيف 72KB بلا عيّنات"
+      },
+      "license_layers": {
+        "code": "Unlicense",
+        "weights": "n/a",
+        "data": "n/a",
+        "audio": "synthesized output, unrestricted",
+        "fonts": "n/a",
+        "service": "n/a - local"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN (pin commit before test)",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "MIT code; README: every sound it makes is yours to use (verify LICENSE + recording provenance before commercial reliance)",
+      "output_rights": "yours per README (unverified for learned-from-recording designs)",
+      "usage_limits": "local CPU; base install ~350MB (numpy/scipy/soundfile/soxr/numba); listen extra downloads ~1.1GB models - excluded until weights licenses audited",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [
+        "python>=3.10",
+        "numpy",
+        "scipy",
+        "soundfile",
+        "soxr",
+        "numba"
+      ],
+      "installation_method": "pip install 'earshot @ git+https://github.com/Leonxlnx/earshot@<pinned-commit>' isolated only; PyPI name belongs to another project",
+      "usage_examples": "UNKNOWN - not tested yet",
+      "test_results": "Not tested locally. Documented 2026-12-23 from official repo: MIT, 7,706 stars, created 2026-10-15 (young), 922 designs incl. whoosh/interface/foley, 309 learned from 692 public-domain recordings (provenance audit required), includes 3 music loops (exclude - no music rule), listen models CLAP/AST weights licenses separate. No score before isolated test + provenance/security audit.",
+      "quality_score": null,
+      "evidence_level": "DOCUMENTED",
+      "security_status": "UNDER_REVIEW - young repo, git-install supply chain, pin commit + audit scripts/deps/network before running",
+      "known_limitations": [
+        "young project (2026-10-15); star growth is discovery signal only",
+        "base install ~350MB; listen extra ~2.2GB on disk",
+        "learned-from-recording provenance must be audited per design",
+        "catalogue includes music loops - never use for Reels"
+      ],
+      "primary_alternative": "templates/sfx-clean + kenney-ui-audio",
+      "secondary_alternative": "jsfxr (retro click only)",
+      "offline_alternative": "templates/sfx-clean",
+      "fallback_instructions": "Keep templates/sfx-clean/Kenney; earshot optional after audit+test.",
+      "rollback_instructions": "Remove isolated npm package; production pipeline unchanged.",
+      "recommended_uses": [
+        "candidate whoosh/foley/interface SFX by description, CPU-only, after audit"
+      ],
+      "when_not_to_use": [
+        "music loops or tonal designs for Reels",
+        "listen extra before weights-license audit",
+        "unpinned git install"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-30",
+      "current_status": "UNDER_REVIEW",
+      "domains": [
+        "sfx-clean",
+        "audio"
+      ],
+      "id": "earshot",
+      "name": "earshot (procedural SFX by description)",
+      "type": "Tool",
+      "category": "audio",
+      "description": "مرشح: 922 تصميم مؤثر صوتي يُرندر بالكود CPU-only (whoosh/واجهة/foley) MIT؛ مشروع فتي وثقيل ~350MB ويحتاج تدقيق مصدر التسجيلات قبل أي اعتماد",
+      "official_url": "https://github.com/Leonxlnx/earshot",
+      "source_repository": "https://github.com/Leonxlnx/earshot",
+      "license": "MIT",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED"
+      },
+      "usage_stats": "not used yet",
+      "domain_priority": {
+        "sfx-clean": 85,
+        "audio": 65
+      },
+      "domain_notes": {
+        "sfx-clean": "مرشح whoosh/foley بالوصف بعد تدقيق المصدر والأمان؛ استبعد حلقات الموسيقى",
+        "audio": "SFX إجرائي بالوصف CPU-only، ثقيل التثبيت"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN - listen-extra CLAP/AST weights, audit before use",
+        "data": "public-domain recordings claimed, provenance UNKNOWN per design",
+        "audio": "output yours per README, unverified",
+        "fonts": "n/a",
+        "service": "n/a - local (optional Gemini critique extra excluded)"
+      },
+      "last_activity": "2026-12-19",
       "cpu_only_supported": true
     }
   ],

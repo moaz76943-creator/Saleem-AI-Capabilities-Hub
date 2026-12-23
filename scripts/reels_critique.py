@@ -39,6 +39,14 @@ def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
     return events,maxd
 def critique(path):
     m=probe(path); defects=[]
+    if not m["duration_s"] or not m["width"]:
+        # Found 2026-12-23: a missing file scored 100 with zero defects.
+        m.update({"freeze_starts_s":[],"silences_over_0.22s":0,"silence_total_s":0,
+                  "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
+                  "loudness_lufs":None,"score_proxy":0,
+                  "defects":[{"defect":"unreadable or missing input (no video stream/duration)",
+                              "repair":"fix the path/render first; never trust a score for an unprobed file"}]})
+        return m
     if m["duration_s"] and m["duration_s"]<25: defects.append(("duration<25s (sample/proxy only)","extend to 30-40s for production"))
     if m["width"] and m["height"] and m["width"]>=m["height"]: defects.append(("not vertical","render 1080x1920"))
     r=run(["ffmpeg","-i",path,"-vf","freezedetect=n=-60dB:d=1.5","-f","null","-"])

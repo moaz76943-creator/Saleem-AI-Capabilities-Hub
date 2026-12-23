@@ -1,4 +1,4 @@
-# Chatwoot — rank #201 overall
+# Chatwoot — rank #203 overall
 
 - **ID:** `chatwoot` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, marketing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

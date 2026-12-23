@@ -1,4 +1,4 @@
-# Higgsfield Seedance Shot Prompt — rank #193 overall
+# Higgsfield Seedance Shot Prompt — rank #195 overall
 
 - **ID:** `higgsfield-seedance-shot-prompt` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

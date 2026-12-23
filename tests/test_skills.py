@@ -133,3 +133,18 @@ class AHashSemantic(unittest.TestCase):
             subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i","color=0x1a5276:s=160x284:d=4:r=10","-y",one],check=True)
             ev,_=rc.ahash_semantic_changes(cut); self.assertTrue(ev,ev)
             ev1,_=rc.ahash_semantic_changes(one); self.assertEqual(ev1,[])
+class CritiqueMissingInput(unittest.TestCase):
+    def test_missing_file_scores_zero_not_100(self):
+        # 2026-12-23: missing file returned score_proxy=100, zero defects
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        r=rc.critique("/nonexistent/definitely-missing.mp4")
+        self.assertEqual(r["score_proxy"],0); self.assertTrue(r["defects"])
+class SfxCleanTemplate(unittest.TestCase):
+    def test_fixed_durations_and_peak(self):
+        sys.path.insert(0,os.path.join(ROOT,"templates/sfx-clean")); import make_sfx as ms
+        with tempfile.TemporaryDirectory() as d:
+            for name,fn in ms.SOUNDS.items():
+                m=ms.write_wav(os.path.join(d,name+".wav"),fn())
+                self.assertLessEqual(m["duration_s"],0.40,name)
+                self.assertAlmostEqual(m["peak_dbfs"],-12.0,places=1)
+                self.assertLess(m["rms_dbfs"],-18,name)  # under voice, never over it

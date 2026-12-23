@@ -36,3 +36,6 @@
 {"date":"2026-12-23","id":"svgo","result":"success","note":"resolved TESTED 78 isolated -28.6%"}
 {"date": "2026-12-23", "id": "hyperframes", "result": "partial", "note": "init+lint measured 2026-12-23; render untested (no Chrome)"}
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "xfade transitions A/B vs dry cut 2026-12-23; critique aHash detector"}
+{"date": "2026-12-23", "id": "vtracer", "result": "success", "note": "isolated 1.0.0 flat hook PNG->SVG 1070B 3 paths 0.52s cycle 16:26"}
+{"date": "2026-12-23", "id": "jsfxr", "result": "partial", "note": "isolated 1.4.1 random presets uncontrolled duration/peak; correct use serialize+normalize cycle 16:26"}
+{"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "sfx proxy mix whoosh/pop peak -11.71dBTP cycle 16:26"}
