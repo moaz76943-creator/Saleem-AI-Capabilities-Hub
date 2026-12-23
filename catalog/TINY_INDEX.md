@@ -26,6 +26,7 @@
 - agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
+- arabic-reshaper-bidi [Library/UNDER_REVIEW/unscored] images,design,reels,language-learning -> catalog/cards/arabic-reshaper-bidi.md
 - argos-translate [Library/UNDER_REVIEW/unscored] language-learning,research,productivity -> catalog/cards/argos-translate.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
@@ -44,6 +45,7 @@
 - lago [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/lago.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity -> catalog/cards/languagetool.md
 - listmonk [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/listmonk.md
+- lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing -> catalog/cards/lucide-icons.md
 - lume [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/lume.md
 - lute-v3 [Application/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/lute-v3.md
 - maestro [Tool/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/maestro.md
@@ -57,6 +59,7 @@
 - nipponjo-tts-arabic [Model/REJECTED/unscored] audio,reels -> catalog/cards/nipponjo-tts-arabic.md
 - obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
+- oxipng [Tool/UNDER_REVIEW/unscored] images,design,applications -> catalog/cards/oxipng.md
 - paparazzi [Library/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/paparazzi.md
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
 - polar [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/polar.md
@@ -70,12 +73,14 @@
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md
 - shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
 - snyk-agent-scan [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering,shared -> catalog/cards/snyk-agent-scan.md
+- svgo [Tool/UNDER_REVIEW/unscored] images,design,reels,marketing -> catalog/cards/svgo.md
 - tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,datasets -> catalog/cards/tatoeba-corpus.md
 - tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
 - tweenjs [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/tweenjs.md
 - umami [Application/UNDER_REVIEW/unscored] marketing,research -> catalog/cards/umami.md
 - vercel-skills-cli [Tool/UNDER_REVIEW/unscored] shared,engineering -> catalog/cards/vercel-skills-cli.md
 - voicetut-tts [AI Model/UNDER_REVIEW/unscored] audio,reels -> catalog/cards/voicetut-tts.md
+- vtracer [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/vtracer.md
 - wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation -> catalog/cards/wan22-ti2v-5b.md
 - whisper-cpp [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisper-cpp.md
 - whisperx [Library/UNDER_REVIEW/unscored] audio,reels,language -> catalog/cards/whisperx.md

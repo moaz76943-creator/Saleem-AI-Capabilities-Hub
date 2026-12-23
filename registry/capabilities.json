@@ -5575,6 +5575,337 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT allows commercial use with notice",
+   "output_rights": "No restriction from tool; input asset rights apply",
+   "usage_limits": "local CLI/library, no quotas",
+   "supported_platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "CPU only, light",
+   "dependencies": [],
+   "installation_method": "cargo install vtracer (pin version) or audited release binary with checksum",
+   "usage_examples": "vtracer --input in.png --output out.svg",
+   "test_results": "Not tested (no Rust toolchain check this cycle; 7,839 stars, updated 2026-12-23). Next: pinned binary on synthetic diagram PNG, path count/size vs Inkscape trace.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "photo-like images produce huge path counts",
+    "color clustering quality varies"
+   ],
+   "primary_alternative": "inkscape (trace bitmap)",
+   "secondary_alternative": "potrace (mono)",
+   "offline_alternative": "inkscape",
+   "fallback_instructions": "Keep Inkscape tracing; remove binary to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "vectorize flat diagrams/icons for Reels",
+    "scalable thumbnails"
+   ],
+   "when_not_to_use": [
+    "photorealistic images",
+    "unlicensed input images"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "images",
+    "design",
+    "reels"
+   ],
+   "id": "vtracer",
+   "name": "VTracer (raster to SVG)",
+   "type": "Tool",
+   "category": "vectorization",
+   "description": "Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.",
+   "official_url": "https://github.com/visioncortex/vtracer",
+   "source_repository": "https://github.com/visioncortex/vtracer",
+   "license": "MIT (LICENSE file verified 2026-12-23); output SVG is user's own asset - input image rights remain separate",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT allows commercial use with notice",
+   "output_rights": "Optimized SVG keeps input asset rights",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Node)"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "Node, trivial CPU",
+   "dependencies": [
+    "node"
+   ],
+   "installation_method": "npx svgo@4 (pin exact version in projects)",
+   "usage_examples": "npx svgo in.svg -o out.svg",
+   "test_results": "Tested 2026-12-23 isolated /tmp: synthetic SVG 185->132 bytes (-28.6%), rect converted to path, comment removed; env deleted after. 22,884 stars.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "aggressive plugins can break animations/IDs - use safe preset for animated SVG"
+   ],
+   "primary_alternative": "manual minify",
+   "secondary_alternative": "inkscape export cleanup",
+   "offline_alternative": "inkscape",
+   "fallback_instructions": "Keep original SVG; optimization is a copy, delete output to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "shrink icon/diagram SVG before embedding in Reels/apps"
+   ],
+   "when_not_to_use": [
+    "animated SVG without plugin review"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "images",
+    "design",
+    "reels",
+    "marketing"
+   ],
+   "id": "svgo",
+   "name": "SVGO (SVG optimizer)",
+   "type": "Tool",
+   "category": "svg-optimization",
+   "description": "Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.",
+   "official_url": "https://github.com/svg/svgo",
+   "source_repository": "https://github.com/svg/svgo",
+   "license": "MIT (LICENSE verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "ISC/MIT allow commercial use with notice",
+   "output_rights": "Icons usable commercially with notice kept",
+   "usage_limits": "local files, no quotas",
+   "supported_platforms": [
+    "any (SVG)"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "none",
+   "dependencies": [],
+   "installation_method": "download individual SVGs from repo release (pin tag) - do not hotlink",
+   "usage_examples": "inline SVG with stroke=currentColor",
+   "test_results": "Not tested (26,684 stars, updated 2026-12-23). Next: render 3 icons via resvg at 1080px, check stroke scaling.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "stroke style only, no filled variants for most",
+    "brand icons limited/removed by policy"
+   ],
+   "primary_alternative": "tabler-icons (MIT, 7000+ icons, 23,102 stars - documented, not separately registered)",
+   "secondary_alternative": "custom drawing in inkscape",
+   "offline_alternative": "tabler-icons",
+   "fallback_instructions": "Swap icon files; no runtime dependency to roll back.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "app UI icons",
+    "Reels diagram pictograms",
+    "store listing graphics"
+   ],
+   "when_not_to_use": [
+    "as a logo/trademark"
+   ],
+   "maintenance_status": "active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "images",
+    "design",
+    "applications",
+    "marketing"
+   ],
+   "id": "lucide-icons",
+   "name": "Lucide Icons (SVG icon set)",
+   "type": "Dataset",
+   "category": "icons",
+   "description": "2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.",
+   "official_url": "https://github.com/lucide-icons/lucide",
+   "source_repository": "https://github.com/lucide-icons/lucide",
+   "license": "ISC (LICENSE verified 2026-12-23) with a Feather-derived MIT section in same LICENSE; keep notices",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT allows commercial use with notice",
+   "output_rights": "Lossless output keeps input rights",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "CPU only",
+   "dependencies": [],
+   "installation_method": "audited release binary with checksum or cargo install oxipng (pin version)",
+   "usage_examples": "oxipng -o 4 --strip safe in.png",
+   "test_results": "Not tested (4,391 stars, updated 2026-12-22). Next: pinned binary vs sharp PNG on same asset, byte comparison.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "lossless only - lossy needs sharp/quantizers",
+    "high -o levels slow on large images"
+   ],
+   "primary_alternative": "sharp (PNG options)",
+   "secondary_alternative": "imagemagick",
+   "offline_alternative": "sharp",
+   "fallback_instructions": "Keep original PNG; optimizer works on copies.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "shrink APK/store PNG assets",
+    "thumbnail weight"
+   ],
+   "when_not_to_use": [
+    "when lossy WebP/AVIF is acceptable and smaller"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "images",
+    "design",
+    "applications"
+   ],
+   "id": "oxipng",
+   "name": "OxiPNG (PNG optimizer)",
+   "type": "Tool",
+   "category": "image-compression",
+   "description": "Multithreaded lossless PNG optimizer in Rust; shrinks app/store/Reels PNG assets without quality loss.",
+   "official_url": "https://github.com/oxipng/oxipng",
+   "source_repository": "https://github.com/oxipng/oxipng",
+   "license": "MIT (LICENSE verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "reshaper MIT commercial OK; bidi verify separately before in-app use",
+   "output_rights": "Rendered text is user's",
+   "usage_limits": "local library, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "none",
+   "hardware_requirements": "trivial",
+   "dependencies": [
+    "python-bidi"
+   ],
+   "installation_method": "pip install arabic-reshaper==3.1.0 python-bidi==0.6.12 (isolated venv)",
+   "usage_examples": "get_display(arabic_reshaper.reshape(text)) then draw with Pillow",
+   "test_results": "Tested 2026-12-23 isolated venv: Arabic question reshaped to presentation forms with correct visual order (verified codepoints FB50-FEFF); env deleted. 453 stars.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "presentation-form hack: breaks search/copy, diacritics (tashkeel) placement imperfect - prefer libraqm/HarfBuzz shaping where available",
+    "mixed numbers/Latin need care"
+   ],
+   "primary_alternative": "Pillow with libraqm (proper shaping)",
+   "secondary_alternative": "resvg/harfbuzz text layout",
+   "offline_alternative": "libraqm",
+   "fallback_instructions": "Remove venv; rendering pipeline unchanged.",
+   "rollback_instructions": "Remove isolated install / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "Arabic captions on Pillow-generated covers when libraqm unavailable"
+   ],
+   "when_not_to_use": [
+    "tashkeel-critical religious/educational text",
+    "inside shipped app before python-bidi license check"
+   ],
+   "maintenance_status": "maintained (updated 2026-12-17)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "images",
+    "design",
+    "reels",
+    "language-learning"
+   ],
+   "id": "arabic-reshaper-bidi",
+   "name": "python-arabic-reshaper + python-bidi",
+   "type": "Library",
+   "category": "arabic-text-rendering",
+   "description": "Reshapes Arabic letters to presentation forms + bidi ordering for renderers without Arabic shaping (e.g. Pillow without libraqm, some game/canvas engines).",
+   "official_url": "https://github.com/mpcabd/python-arabic-reshaper",
+   "source_repository": "https://github.com/mpcabd/python-arabic-reshaper",
+   "license": "MIT (LICENSE verified 2026-12-23); python-bidi license to verify before shipping inside an app",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

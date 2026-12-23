@@ -1,4 +1,4 @@
-# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #56 overall
+# nipponjo tts_arabic (Arabic ONNX TTS) - REJECTED non-commercial weights — rank #58 overall
 
 - **ID:** `nipponjo-tts-arabic` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
