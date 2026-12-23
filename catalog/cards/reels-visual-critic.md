@@ -1,7 +1,7 @@
 # Reels Visual Critic — rank #11 overall
 
 - **ID:** `reels-visual-critic` · **Type:** Agent Skill · **Status:** APPROVED · **Score:** 84
-- **Domains:** reels, video, shared, quality-gates, video-reverse-engineering, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-22
+- **Domains:** reels, video, shared, quality-gates, video-reverse-engineering, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-23
 - **What it solves:** Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
 - **Official source:** skills/reels/reels-visual-critic
 - **License:** MIT · **Commercial rights:** allowed (MIT) · **Output rights:** yours
@@ -11,7 +11,7 @@
 - **Install:** scripts/install_skill.py reels-visual-critic --platform <p> --apply
 - **Recommended for:** pre-approval Reel review
 - **Avoid when:** guaranteeing views
-- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far; cut offset -0.5s found 2026-12-23 and fixed (i+1)*0.5; retest pending
+- **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far; cut offset -0.5s fixed and retested 2026-12-23: known cut at 2.0s reported exactly 2.0 (benchmarks/RESULTS-2026-12-23-visual-critic-retest.md)
 - **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
 - **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29

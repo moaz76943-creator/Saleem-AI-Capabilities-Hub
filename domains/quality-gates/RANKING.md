@@ -4,10 +4,10 @@
 
 1. **[Language Data Audit](../../catalog/cards/language-data-audit.md)** (`language-data-audit`) [APPROVED/88] ترخيص: MIT — وظيفته هنا: تدقيق بيانات لغوية قراءة-فقط مع إثبات عدم التغيير بالبصمة.
 2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** (`reels-visual-critic`) [APPROVED/84] ترخيص: MIT — وظيفته هنا: بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع.
-3. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
-4. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ.
-5. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.
-6. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** (`imagehash`) [UNDER_REVIEW/unscored] ترخيص: BSD-2-Clause — وظيفته هنا: بوابة جمود/تغيّر إطارات رخيصة قبل النشر بجانب pyscenedetect
+3. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** (`imagehash`) [TESTED/78] ترخيص: BSD-2-Clause — وظيفته هنا: بوابة جمود/تغيّر إطارات رخيصة قبل النشر بجانب pyscenedetect
+4. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
+5. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بوابة صمت/تقطيع كلام قبل المحاذاة؛ يمنع سكتات قاتلة للاحتفاظ.
+6. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.
 7. **[eSpeak NG (formant speech synthesizer)](../../catalog/cards/espeak-ng.md)** (`espeak-ng`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز.
 8. **[agnix (agent config linter)](../../catalog/cards/agnix.md)** (`agnix`) [UNDER_REVIEW/unscored] ترخيص: MIT OR Apache-2.0 — وظيفته هنا: فحص ملفات تعليمات الوكلاء ومهارات MCP؛ يمنع تعليمات مكسورة.
 9. **[detekt (Kotlin static analysis)](../../catalog/cards/detekt.md)** (`detekt`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد.

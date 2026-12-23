@@ -23,6 +23,7 @@
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
 - lottie-web [Programming Library/TESTED/80] animation,reels,video,ready-templates,transitions,motion-graphics -> catalog/cards/lottie-web.md
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
+- imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
@@ -57,7 +58,6 @@
 - multilingual-e5-small [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/multilingual-e5-small.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
-- imagehash [Library/UNDER_REVIEW/unscored] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
 - opencut [Application/UNDER_REVIEW/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - pysubs2 [Library/UNDER_REVIEW/unscored] reels,video,editing -> catalog/cards/pysubs2.md

@@ -7,7 +7,7 @@
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-23",
    "commercial_rights": "allowed (MIT)",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -34,7 +34,7 @@
    "known_limitations": [
     "no music/beauty/pronunciation detection",
     "synthetic-video test only so far",
-    "cut offset -0.5s found 2026-12-23 and fixed (i+1)*0.5; retest pending"
+    "cut offset -0.5s fixed and retested 2026-12-23: known cut at 2.0s reported exactly 2.0 (benchmarks/RESULTS-2026-12-23-visual-critic-retest.md)"
    ],
    "primary_alternative": "manual viewing checklist",
    "secondary_alternative": "UNKNOWN",
@@ -79,8 +79,8 @@
     "Codex": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 9,
-    "successes": 8,
+    "tests_run": 10,
+    "successes": 9,
     "failures": 1,
     "time_saved": "UNKNOWN (not measured)",
     "confidence": "medium (real+synthetic; fg-static blind spot confirmed)"
@@ -13298,8 +13298,8 @@
     "quality-gates",
     "video-reverse-engineering"
    ],
-   "current_status": "UNDER_REVIEW",
-   "quality_score": null,
+   "current_status": "TESTED",
+   "quality_score": 78,
    "license": "BSD-2-Clause (GitHub SPDX + PyPI license field verified 2026-12-23; version 5.0.3)",
    "commercial_rights": "allowed (BSD-2-Clause) incl. shipping in app with notice",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
@@ -13320,9 +13320,9 @@
     "PyWavelets"
    ],
    "installation_method": "pip install imagehash==5.0.3 in isolated venv (tested 2026-12-23, venv deleted after)",
-   "usage_examples": "phash distance between frames at 0/0.5/1/1.5/2s of a Reel: near-0 = static hook risk; large jump = meaning change. Synthetic test 2026-12-23: caption-bar change 12/64, object moved 28/64, new scene 38/64, brightness-only +25 = 2/64 (robust).",
-   "test_results": "ISOLATED TEST 2026-12-23 (synthetic 540x960 frames, venv deleted): pHash hamming A->caption-change 12/64, A->object-moved 28/64, A->new-scene 38/64, A->brightness-only 2/64; 5 frames 203ms. A/B vs scikit-image 0.26.0 SSIM same frames: SSIM missed caption change (0.9751) and false-alarmed on brightness (0.8573) = pHash better meaning-change proxy and far lighter. No score: synthetic only, real-Reel retention correlation unmeasured.",
-   "evidence_level": "TESTED_SYNTHETIC",
+   "usage_examples": "pip install imagehash==5.0.3 (isolated venv); from PIL import Image; import imagehash; d=imagehash.phash(Image.open('frame_a.png'))-imagehash.phash(Image.open('frame_b.png'))  # hamming/64: caption-change 12, object-moved 28, new-scene 38, brightness-only 2 (2026-12-23 synthetic A/B; calibrate threshold on real Reels before gating)",
+   "test_results": "ISOLATED TEST 2026-12-23 (synthetic 540x960 frames, venv deleted): pHash hamming A->caption-change 12/64, A->object-moved 28/64, A->new-scene 38/64, A->brightness-only 2/64; 5 frames 203ms. A/B vs scikit-image 0.26.0 SSIM same frames: SSIM missed caption change (0.9751) and false-alarmed on brightness (0.8573) = pHash better meaning-change proxy and far lighter. No score: synthetic only, real-Reel retention correlation unmeasured. PROMOTED TESTED 78 on 2026-12-23 (ready-templates cycle): same A/B evidence; score capped <81 because synthetic frames only and retention correlation unmeasured; excellent candidate kept, not removed for non-use.",
+   "evidence_level": "TESTED_LOCAL",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "proxy only: measures pixel-structure change, not comprehension or retention",
@@ -14379,7 +14379,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 86,
+  "under_review_cap": 85,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -14462,6 +14462,15 @@
      "markitdown TESTED 80"
     ],
     "added": "simulation/critique/viral/top-discovery: moneyprinterturbo/openmontage/concat-editor/rea-video/transformers UNDER_REVIEW + jellykit REJECTED"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 86,
+    "to": 85,
+    "resolved": [
+     "imagehash TESTED 78 (A/B vs SSIM evidence)"
+    ],
+    "added": "none - OpenMotion documented-rejected (Apache core but BYOK paid-model funnel + duplicate of hyperframes/opencut/concat); motiontemplates/all unknown license"
    }
   ]
  },

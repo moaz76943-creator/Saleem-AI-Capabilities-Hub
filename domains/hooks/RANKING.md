@@ -8,6 +8,6 @@
 4. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: حركة دخول ناعمة لعنصر الهوك
 5. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: كشف أول قطع وتوقيت تغير المشهد بالهوك
 6. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: أنيميشن دخول عنصر الهوك بحركة مقصودة
-7. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط
-8. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** (`imagehash`) [UNDER_REVIEW/unscored] ترخيص: BSD-2-Clause — وظيفته هنا: قياس تغيّر المعنى البصري أول ثانيتين بمسافة pHash؛ قرب الصفر = هوك جامد خطر
+7. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** (`imagehash`) [TESTED/78] ترخيص: BSD-2-Clause — وظيفته هنا: قياس تغيّر المعنى البصري أول ثانيتين بمسافة pHash؛ قرب الصفر = هوك جامد خطر
+8. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات/إطارات ريلز ناجح لتحليل هوكه بنيوياً فقط
 9. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: كشف بداية الكلام حتى لا يضيع الهوك بصمت

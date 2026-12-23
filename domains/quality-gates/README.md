@@ -8,7 +8,7 @@
 
 1. **[Language Data Audit](../../catalog/cards/language-data-audit.md)** [APPROVED/88] — تدقيق بيانات لغوية قراءة-فقط مع إثبات عدم التغيير بالبصمة.
 2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع.
-3. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** [UNDER_REVIEW/unscored] — بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
+3. **[ImageHash (perceptual image hashing)](../../catalog/cards/imagehash.md)** [TESTED/78] — بوابة جمود/تغيّر إطارات رخيصة قبل النشر بجانب pyscenedetect
 
 ## كيف تختار
 

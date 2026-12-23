@@ -27,3 +27,4 @@
 {"date": "2026-12-23", "id": "sqlite-utils", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
 {"date": "2026-12-23", "id": "markitdown", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
+{"date":"2026-12-23","id":"imagehash","result":"success","note":"promoted TESTED 78 ready-templates cycle; hook template A/B 30->70"}

@@ -1,4 +1,4 @@
-# Silero VAD (voice activity detection) — rank #51 overall
+# Silero VAD (voice activity detection) — rank #52 overall
 
 - **ID:** `silero-vad` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, quality-gates, video-reverse-engineering, hooks, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

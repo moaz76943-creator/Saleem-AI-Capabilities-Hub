@@ -1,0 +1,21 @@
+{
+ "channel": "stable",
+ "date": "2026-12-23",
+ "registry_sha256": "4d53d417b08e5e769376706284f8e37b1bd120877f5f0279b333000351fc57b0",
+ "capabilities": 173,
+ "statuses": {
+  "APPROVED": 3,
+  "TESTED": 27,
+  "DEPRECATED": 34,
+  "QUARANTINED": 6,
+  "SECURITY_REVIEWED": 2,
+  "UNDER_REVIEW": 85,
+  "REJECTED": 15,
+  "DISCOVERED": 1
+ },
+ "approved": [
+  "agent-handoff-resume",
+  "language-data-audit",
+  "reels-visual-critic"
+ ]
+}
