@@ -1,4 +1,4 @@
-# PySceneDetect (scene cut detection) — rank #18 overall
+# PySceneDetect (scene cut detection) — rank #20 overall
 
 - **ID:** `pyscenedetect` · **Type:** Library · **Status:** TESTED · **Score:** 82
 - **Domains:** reels, video, engineering, editing, video-reverse-engineering, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-23

@@ -6,8 +6,9 @@
 
 ## أفضل 3
 
-1. **[Excel MCP Server](../../catalog/cards/excel-mcp-server.md)** [TESTED/80] — كتالوجات متاجر Excel مباشرة
-2. **[Shlink (self-hosted URL shortener + visit stats)](../../catalog/cards/shlink.md)** [UNDER_REVIEW/unscored] — Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.
+1. **[Polars](../../catalog/cards/polars.md)** [TESTED/86] — محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust
+2. **[DuckDB](../../catalog/cards/duckdb.md)** [TESTED/85] — SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات
+3. **[RapidFuzz](../../catalog/cards/rapidfuzz.md)** [TESTED/82] — مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب
 
 ## كيف تختار
 

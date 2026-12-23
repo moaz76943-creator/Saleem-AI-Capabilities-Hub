@@ -1,4 +1,4 @@
-# sqlite-utils (SQLite CLI/Python) — rank #13 overall
+# sqlite-utils (SQLite CLI/Python) — rank #15 overall
 
 - **ID:** `sqlite-utils` · **Type:** Tool · **Status:** TESTED · **Score:** 84
 - **Domains:** productivity, research, language-learning, audience-analytics, simulation · **Evidence:** TESTED · **Last verified:** 2026-12-23

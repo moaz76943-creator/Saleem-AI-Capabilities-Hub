@@ -1,4 +1,4 @@
-# Motion — rank #16 overall
+# Motion — rank #18 overall
 
 - **ID:** `motion` · **Type:** Programming Library · **Status:** TESTED · **Score:** 83
 - **Domains:** animation, reels, video, hooks, transitions, motion-graphics · **Evidence:** TESTED · **Last verified:** 2026-12-22

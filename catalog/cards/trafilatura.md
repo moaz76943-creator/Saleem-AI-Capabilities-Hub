@@ -1,4 +1,4 @@
-# Trafilatura (web text extraction) — rank #15 overall
+# Trafilatura (web text extraction) — rank #17 overall
 
 - **ID:** `trafilatura` · **Type:** Library · **Status:** TESTED · **Score:** 84
 - **Domains:** research, productivity, reels · **Evidence:** TESTED · **Last verified:** 2026-12-22

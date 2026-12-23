@@ -1,4 +1,4 @@
-# mo.js — rank #45 overall
+# mo.js — rank #49 overall
 
 - **ID:** `mojs` · **Type:** Programming Library · **Status:** TESTED · **Score:** 68
 - **Domains:** motion-graphics, animation, reels · **Evidence:** TESTED · **Last verified:** 2026-12-23

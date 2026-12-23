@@ -1,4 +1,4 @@
-# Manim Community — rank #6 overall
+# Manim Community — rank #8 overall
 
 - **ID:** `manim` · **Type:** Programming Library · **Status:** TESTED · **Score:** 85
 - **Domains:** animation, video, reels, ready-templates, viral-reels-makers, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

@@ -1,4 +1,4 @@
-# Pandoc (document converter) — rank #111 overall
+# Pandoc (document converter) — rank #115 overall
 
 - **ID:** `pandoc` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

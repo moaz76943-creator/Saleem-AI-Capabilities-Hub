@@ -1,4 +1,4 @@
-# OpenCut — rank #80 overall
+# OpenCut — rank #84 overall
 
 - **ID:** `opencut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ready-templates, editing, reels, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# auto-editor (automatic silence/loudness cutting) — rank #9 overall
+# auto-editor (automatic silence/loudness cutting) — rank #11 overall
 
 - **ID:** `auto-editor` · **Type:** Tool · **Status:** TESTED · **Score:** 84
 - **Domains:** reels, video, animation, editing, hooks, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-23

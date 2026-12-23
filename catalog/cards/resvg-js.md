@@ -1,4 +1,4 @@
-# @resvg/resvg-js (resvg SVG renderer) — rank #12 overall
+# @resvg/resvg-js (resvg SVG renderer) — rank #14 overall
 
 - **ID:** `resvg-js` · **Type:** Library · **Status:** TESTED · **Score:** 84
 - **Domains:** images, design, reels · **Evidence:** TESTED · **Last verified:** 2026-12-22

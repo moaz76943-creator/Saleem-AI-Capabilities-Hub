@@ -3,7 +3,9 @@
 - agent-skills-spec [Documentation and Knowledge System/TESTED/88] shared,engineering,productivity,agent-skills -> catalog/cards/agent-skills-spec.md
 - language-data-audit [Agent Skill/APPROVED/88] language-learning,applications,images,quality-gates -> catalog/cards/language-data-audit.md
 - agent-handoff-resume [Agent Skill/APPROVED/86] shared,productivity,engineering,backup-recovery -> catalog/cards/agent-handoff-resume.md
+- polars [Programming Library/TESTED/86] monetization,productivity,automation -> catalog/cards/polars.md
 - sharp [Programming Library/TESTED/86] images,design,reels -> catalog/cards/sharp.md
+- duckdb [Tool/TESTED/85] monetization,productivity,automation -> catalog/cards/duckdb.md
 - manim [Programming Library/TESTED/85] animation,video,reels,ready-templates,viral-reels-makers,motion-graphics -> catalog/cards/manim.md
 - pillow [Programming Library/TESTED/85] images,applications,reels,language-learning -> catalog/cards/pillow.md
 - py-fsrs [Library/TESTED/85] language-learning,productivity,applications -> catalog/cards/py-fsrs.md
@@ -17,6 +19,7 @@
 - motion [Programming Library/TESTED/83] animation,reels,video,hooks,transitions,motion-graphics -> catalog/cards/motion.md
 - anime-js [Programming Library/TESTED/82] animation,video,design,transitions,motion-graphics,design-styles -> catalog/cards/anime-js.md
 - pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
+- rapidfuzz [Programming Library/TESTED/82] monetization,productivity,automation -> catalog/cards/rapidfuzz.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
@@ -37,6 +40,7 @@
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md

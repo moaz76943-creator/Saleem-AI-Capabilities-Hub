@@ -1,4 +1,4 @@
-# ImageMagick — rank #10 overall
+# ImageMagick — rank #12 overall
 
 - **ID:** `imagemagick` · **Type:** Tool · **Status:** TESTED · **Score:** 84
 - **Domains:** reels, video, images, applications · **Evidence:** TESTED · **Last verified:** 2026-12-22

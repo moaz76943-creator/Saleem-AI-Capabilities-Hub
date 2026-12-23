@@ -1,4 +1,4 @@
-# OxiPNG (PNG optimizer) — rank #130 overall
+# OxiPNG (PNG optimizer) — rank #134 overall
 
 - **ID:** `oxipng` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, applications · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# Pillow — rank #7 overall
+# Pillow — rank #9 overall
 
 - **ID:** `pillow` · **Type:** Programming Library · **Status:** TESTED · **Score:** 85
 - **Domains:** images, applications, reels, language-learning · **Evidence:** TESTED · **Last verified:** 2026-12-22

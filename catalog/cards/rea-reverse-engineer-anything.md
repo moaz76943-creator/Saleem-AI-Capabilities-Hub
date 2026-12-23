@@ -1,4 +1,4 @@
-# REA: Reverse Engineer Anything (morluto/rea) — rank #113 overall
+# REA: Reverse Engineer Anything (morluto/rea) — rank #117 overall
 
 - **ID:** `rea-reverse-engineer-anything` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering, mcp, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 2. **[Agent Handoff & Resume](../../catalog/cards/agent-handoff-resume.md)** [APPROVED/86] — Compact resume file + validator for handoff between models/accounts/chats.
-3. **[py-fsrs (FSRS scheduler)](../../catalog/cards/py-fsrs.md)** [TESTED/85] — Python implementation of FSRS (Free Spaced Repetition Scheduler): schedules flashcard reviews from stability/difficulty memory model; same algorithm family Anki adopted.
+3. **[Polars](../../catalog/cards/polars.md)** [TESTED/86] — محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust
 
 ## كيف تختار
 

@@ -17263,14 +17263,18 @@
       "dependencies": [],
       "installation_method": "pip install excel-mcp-server (isolated venv, pin version)",
       "usage_examples": "excel-mcp-server stdio (EXCEL_FILES_PATH=<isolated dir>)",
-      "test_results": "Isolated test 2026-12-23: pip install 110s, venv 89MB, stdio server listed 46 tools, create_workbook produced valid 4,755-byte xlsx; startup+call ~9s (slow). Arabic RTL untested.",
+      "test_results": "Isolated test 2026-12-23: pip install 110s, venv 89MB, stdio server listed 46 tools, create_workbook produced valid 4,755-byte xlsx; startup+call ~9s (slow). Arabic RTL untested. Catalog benchmark 2026-12-23 (50/200/1000 messy synthetic products, Arabic/English): MCP warm 4.68/2.98/9.33s vs openpyxl/pandas 0.095/0.205/1.232s (10-44x slower), cold start 9.8-26.3s, equal output quality because cleaning logic was ours; native remove_duplicates removed 0/35 near-duplicates at 200; ~23.8k context tokens for a $1/50 task. VERDICT: NOT adopted as catalog engine for $1/50 service (~55/100 for that use); optional narrow interactive editor only with --allow-dir and reduced --tools.",
       "quality_score": 80,
       "evidence_level": "TESTED",
       "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
       "known_limitations": [
         "بدء بطيء ~9ث",
         "46 أداة تستهلك سياقاً: فعّل عند الحاجة فقط",
-        "العربية RTL غير مختبرة"
+        "العربية RTL غير مختبرة",
+        "لا ينظف كتالوجاً وحده: تكرار قريب 0/35",
+        "أبطأ 10-44x من openpyxl/pandas في خط الكتالوج",
+        "حقن صيغ: =2+2 تُخزن صيغة",
+        "فرز بأسماء الترويسات فشل"
       ],
       "primary_alternative": "openpyxl/pandas scripts",
       "secondary_alternative": "UNKNOWN",
@@ -17278,12 +17282,13 @@
       "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
       "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
       "recommended_uses": [
-        "كتالوجات متاجر Excel",
-        "تقارير جداول للوكيل"
+        "تحرير/فحص ملف Excel واحد غير قياسي تفاعلياً (pivot/رسم/إصلاح موضعي)"
       ],
       "when_not_to_use": [
         "بدء بطيء ~9ث",
-        "فعّل عند الحاجة فقط لاستهلاك السياق"
+        "فعّل عند الحاجة فقط لاستهلاك السياق",
+        "محرك خدمة كتالوجات $1/50",
+        "تنظيف دفعات منتجات"
       ],
       "maintenance_status": "active (verified 2026-12-23)",
       "next_review": "2026-12-29",
@@ -17314,13 +17319,13 @@
       "domain_priority": {
         "mcp": 90,
         "productivity": 85,
-        "monetization": 88,
+        "monetization": 40,
         "automation": 80
       },
       "domain_notes": {
         "mcp": "46 أداة Excel للوكيل",
         "productivity": "تحرير جداول بلا واجهة",
-        "monetization": "كتالوجات متاجر Excel مباشرة",
+        "monetization": "اختياري ضيق فقط؛ مرفوض محركاً لكتالوجات $1/50 بالقياس",
         "automation": "CSV/Excel آلياً"
       },
       "license_layers": {
@@ -18073,6 +18078,334 @@
       },
       "last_activity": "2026-12-23",
       "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code)",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "pip install polars (isolated venv, pin version)",
+      "usage_examples": "pl.read_csv(...).unique(subset=[\"sku\"])",
+      "test_results": "Isolated test 2026-12-23: 1000 messy rows dedupe by SKU to 800 in 0.004s.",
+      "quality_score": 86,
+      "evidence_level": "TESTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "اختبار مصغر واحد؛ اعتماد أوسع بعد كتالوج حقيقي"
+      ],
+      "primary_alternative": "openpyxl/pandas scripts",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "openpyxl/pandas scripts",
+      "fallback_instructions": "Keep openpyxl/pandas catalog script; candidate optional.",
+      "rollback_instructions": "Remove isolated install; catalog pipeline unchanged.",
+      "recommended_uses": [
+        "محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust"
+      ],
+      "when_not_to_use": [
+        "بدون فحص عينة قبل التسليم"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "TESTED",
+      "domains": [
+        "monetization",
+        "productivity",
+        "automation"
+      ],
+      "id": "polars",
+      "name": "Polars",
+      "type": "Programming Library",
+      "category": "dataframe",
+      "description": "محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust",
+      "official_url": "https://github.com/pola-rs/polars",
+      "source_repository": "https://github.com/pola-rs/polars",
+      "license": "MIT (40,857 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "tested 2026-12-23 catalog benchmark",
+      "domain_priority": {
+        "monetization": 95,
+        "productivity": 85,
+        "automation": 85
+      },
+      "domain_notes": {
+        "monetization": "محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust",
+        "productivity": "محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust",
+        "automation": "محرك تنظيف كتالوجات: CSV/Excel وتوحيد أسعار وdedupe بسرعة Rust"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN - local only"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code)",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "pip install duckdb (isolated venv, pin version)",
+      "usage_examples": "duckdb.sql(\"select count(distinct sku) from catalog\")",
+      "test_results": "Isolated test 2026-12-23: distinct SKU count over 1000 rows correct in 0.09s.",
+      "quality_score": 85,
+      "evidence_level": "TESTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "اختبار مصغر واحد؛ اعتماد أوسع بعد كتالوج حقيقي"
+      ],
+      "primary_alternative": "openpyxl/pandas scripts",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "openpyxl/pandas scripts",
+      "fallback_instructions": "Keep openpyxl/pandas catalog script; candidate optional.",
+      "rollback_instructions": "Remove isolated install; catalog pipeline unchanged.",
+      "recommended_uses": [
+        "SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات"
+      ],
+      "when_not_to_use": [
+        "بدون فحص عينة قبل التسليم"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "TESTED",
+      "domains": [
+        "monetization",
+        "productivity",
+        "automation"
+      ],
+      "id": "duckdb",
+      "name": "DuckDB",
+      "type": "Tool",
+      "category": "sql-analytics",
+      "description": "SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات",
+      "official_url": "https://github.com/duckdb/duckdb",
+      "source_repository": "https://github.com/duckdb/duckdb",
+      "license": "MIT (44,332 stars verified 2026-12-23)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "tested 2026-12-23 catalog benchmark",
+      "domain_priority": {
+        "monetization": 95,
+        "productivity": 85,
+        "automation": 85
+      },
+      "domain_notes": {
+        "monetization": "SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات",
+        "productivity": "SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات",
+        "automation": "SQL على CSV/Excel: كشف تكرار SKU ومقارنة كتالوجين وتقارير فروقات"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN - local only"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (MIT code)",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "pip install rapidfuzz (isolated venv, pin version)",
+      "usage_examples": "fuzz.ratio(a,b)",
+      "test_results": "Isolated test 2026-12-23: Arabic title pair with hamza difference scored 93.3.",
+      "quality_score": 82,
+      "evidence_level": "TESTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "اختبار مصغر واحد؛ اعتماد أوسع بعد كتالوج حقيقي"
+      ],
+      "primary_alternative": "openpyxl/pandas scripts",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "openpyxl/pandas scripts",
+      "fallback_instructions": "Keep openpyxl/pandas catalog script; candidate optional.",
+      "rollback_instructions": "Remove isolated install; catalog pipeline unchanged.",
+      "recommended_uses": [
+        "مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب"
+      ],
+      "when_not_to_use": [
+        "بدون فحص عينة قبل التسليم"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "TESTED",
+      "domains": [
+        "monetization",
+        "productivity",
+        "automation"
+      ],
+      "id": "rapidfuzz",
+      "name": "RapidFuzz",
+      "type": "Programming Library",
+      "category": "fuzzy-matching",
+      "description": "مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب",
+      "official_url": "https://github.com/rapidfuzz/RapidFuzz",
+      "source_repository": "https://github.com/rapidfuzz/RapidFuzz",
+      "license": "MIT (4,262 stars verified 2026-12-22)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "tested 2026-12-23 catalog benchmark",
+      "domain_priority": {
+        "monetization": 95,
+        "productivity": 85,
+        "automation": 85
+      },
+      "domain_notes": {
+        "monetization": "مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب",
+        "productivity": "مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب",
+        "automation": "مطابقة fuzzy لعناوين/SKU عربي-إنجليزي قبل دمج التكرار القريب"
+      },
+      "license_layers": {
+        "code": "MIT",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN - local only"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
+    },
+    {
+      "version": "UNKNOWN",
+      "last_release": "UNKNOWN",
+      "last_verified": "2026-12-23",
+      "commercial_rights": "allowed (BSD-3-Clause code)",
+      "output_rights": "UNKNOWN",
+      "usage_limits": "UNKNOWN",
+      "supported_platforms": [
+        "Linux",
+        "Windows",
+        "macOS",
+        "Android/Termux"
+      ],
+      "required_permissions": "UNKNOWN - verify least-privilege before install",
+      "hardware_requirements": "CPU; scales with resolution/filters",
+      "dependencies": [],
+      "installation_method": "pip install price-parser (isolated venv, pin version)",
+      "usage_examples": "Price.fromstring(\"$1,299.00\")",
+      "test_results": "Isolated test 2026-12-23: $1,299.00 parsed correctly; Arabic-Indic ١٢٫٥٠ ر.س parsed as 12 only (decimal lost) - Arabic prices need our normalizer first.",
+      "quality_score": 76,
+      "evidence_level": "TESTED",
+      "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+      "known_limitations": [
+        "اختبار مصغر واحد؛ اعتماد أوسع بعد كتالوج حقيقي"
+      ],
+      "primary_alternative": "openpyxl/pandas scripts",
+      "secondary_alternative": "UNKNOWN",
+      "offline_alternative": "openpyxl/pandas scripts",
+      "fallback_instructions": "Keep openpyxl/pandas catalog script; candidate optional.",
+      "rollback_instructions": "Remove isolated install; catalog pipeline unchanged.",
+      "recommended_uses": [
+        "استخراج مبلغ وعملة من نصوص أسعار فوضوية"
+      ],
+      "when_not_to_use": [
+        "بدون فحص عينة قبل التسليم"
+      ],
+      "maintenance_status": "active (verified 2026-12-23)",
+      "next_review": "2026-12-29",
+      "current_status": "TESTED",
+      "domains": [
+        "monetization",
+        "productivity",
+        "automation"
+      ],
+      "id": "price-parser",
+      "name": "price-parser",
+      "type": "Programming Library",
+      "category": "price-parsing",
+      "description": "استخراج مبلغ وعملة من نصوص أسعار فوضوية",
+      "official_url": "https://github.com/scrapinghub/price-parser",
+      "source_repository": "https://github.com/scrapinghub/price-parser",
+      "license": "BSD-3-Clause (355 stars verified 2026-11-02)",
+      "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+      "local_path": "",
+      "compatibility_evidence": {
+        "Linux": "DOCUMENTED",
+        "Windows": "DOCUMENTED",
+        "macOS": "DOCUMENTED",
+        "Android/Termux": "DOCUMENTED"
+      },
+      "usage_stats": "tested 2026-12-23 catalog benchmark",
+      "domain_priority": {
+        "monetization": 95,
+        "productivity": 85,
+        "automation": 85
+      },
+      "domain_notes": {
+        "monetization": "استخراج مبلغ وعملة من نصوص أسعار فوضوية",
+        "productivity": "استخراج مبلغ وعملة من نصوص أسعار فوضوية",
+        "automation": "استخراج مبلغ وعملة من نصوص أسعار فوضوية"
+      },
+      "license_layers": {
+        "code": "BSD-3-Clause",
+        "weights": "UNKNOWN",
+        "data": "UNKNOWN",
+        "audio": "UNKNOWN",
+        "fonts": "UNKNOWN",
+        "service": "UNKNOWN - local only"
+      },
+      "last_activity": "2026-12-23",
+      "cpu_only_supported": true
     }
   ],
   "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
@@ -18234,6 +18567,15 @@
           "mojs TESTED 68 browser-only"
         ],
         "added": "Thakaa Yarbah sweep: reel-studio/archify/hallmark UNDER_REVIEW + freellmapi REJECTED"
+      },
+      {
+        "date": "2026-12-23",
+        "from": 81,
+        "to": 81,
+        "resolved": [
+          "excel-mcp-server verdict: NOT catalog engine (benchmark 50/200/1000)"
+        ],
+        "added": "store-catalog tools TESTED: polars/duckdb/rapidfuzz/price-parser; openrefine/qsv/splink/birefnet documented candidates in daily-log (WIP cap)"
       }
     ]
   },

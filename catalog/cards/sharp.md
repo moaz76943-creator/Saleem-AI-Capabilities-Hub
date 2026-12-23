@@ -1,4 +1,4 @@
-# sharp — rank #5 overall
+# sharp — rank #6 overall
 
 - **ID:** `sharp` · **Type:** Programming Library · **Status:** TESTED · **Score:** 86
 - **Domains:** images, design, reels · **Evidence:** TESTED · **Last verified:** 2026-12-22
