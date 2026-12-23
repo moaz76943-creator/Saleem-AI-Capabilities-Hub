@@ -11,6 +11,7 @@
 9. **[habibi-tts](../../catalog/cards/habibi-tts.md)** [Model/UNDER_REVIEW/unscored] F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 10. **[languagetool](../../catalog/cards/languagetool.md)** [Application/UNDER_REVIEW/unscored] Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.
 11. **[lute-v3](../../catalog/cards/lute-v3.md)** [Application/UNDER_REVIEW/unscored] Self-hosted reading-based language learning app: import texts, click words for dictionary lookup, track known/learning vocabulary.
-12. **[tatoeba-corpus](../../catalog/cards/tatoeba-corpus.md)** [Dataset/UNDER_REVIEW/unscored] Community example sentences with translations (German/Arabic pairs available), weekly downloadable exports.
-13. **[wiktextract](../../catalog/cards/wiktextract.md)** [Tool/UNDER_REVIEW/unscored] Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
-14. **[wordfreq](../../catalog/cards/wordfreq.md)** [Library/UNDER_REVIEW/unscored] Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.
+12. **[sqlite-utils](../../catalog/cards/sqlite-utils.md)** [Tool/UNDER_REVIEW/unscored] CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.
+13. **[tatoeba-corpus](../../catalog/cards/tatoeba-corpus.md)** [Dataset/UNDER_REVIEW/unscored] Community example sentences with translations (German/Arabic pairs available), weekly downloadable exports.
+14. **[wiktextract](../../catalog/cards/wiktextract.md)** [Tool/UNDER_REVIEW/unscored] Parses Wiktionary dumps into structured multilingual dictionary data (senses, forms, IPA, etymology); Kaikki.org publishes ready extracts incl. German.
+15. **[wordfreq](../../catalog/cards/wordfreq.md)** [Library/UNDER_REVIEW/unscored] Word frequency database for many languages (incl. German/Arabic) for ranking vocabulary by usefulness.

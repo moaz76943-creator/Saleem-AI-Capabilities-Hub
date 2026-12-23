@@ -47,10 +47,12 @@
 - genanki [Library/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/genanki.md
 - habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/habibi-tts.md
 - invoiceplane [Application/UNDER_REVIEW/unscored] monetization,productivity -> catalog/cards/invoiceplane.md
+- joplin [Application/UNDER_REVIEW/unscored] productivity -> catalog/cards/joplin.md
 - lago [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/lago.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity -> catalog/cards/languagetool.md
 - lighthouse [Tool/UNDER_REVIEW/unscored] marketing,applications,productivity -> catalog/cards/lighthouse.md
 - listmonk [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/listmonk.md
+- llmlingua [Library/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/llmlingua.md
 - lucide-icons [Dataset/UNDER_REVIEW/unscored] images,design,applications,marketing -> catalog/cards/lucide-icons.md
 - lume [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/lume.md
 - lute-v3 [Application/UNDER_REVIEW/unscored] language-learning,applications -> catalog/cards/lute-v3.md
@@ -69,6 +71,7 @@
 - obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
 - oxipng [Tool/UNDER_REVIEW/unscored] images,design,applications -> catalog/cards/oxipng.md
+- pandoc [Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/pandoc.md
 - paparazzi [Library/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/paparazzi.md
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
 - polar [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/polar.md
@@ -85,7 +88,9 @@
 - shifty [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/shifty.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization -> catalog/cards/shlink.md
 - snyk-agent-scan [CLI Tool/UNDER_REVIEW/unscored] mcp,engineering,shared -> catalog/cards/snyk-agent-scan.md
+- sqlite-utils [Tool/UNDER_REVIEW/unscored] productivity,research,language-learning -> catalog/cards/sqlite-utils.md
 - svgo [Tool/UNDER_REVIEW/unscored] images,design,reels,marketing -> catalog/cards/svgo.md
+- taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
 - tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,datasets -> catalog/cards/tatoeba-corpus.md
 - tiny-voca [AI Model/REJECTED/unscored] audio -> catalog/cards/tiny-voca.md
 - tweenjs [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/tweenjs.md

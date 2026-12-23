@@ -1,4 +1,4 @@
-# Lighthouse (web audit: performance/SEO/accessibility) — rank #51 overall
+# Lighthouse (web audit: performance/SEO/accessibility) — rank #52 overall
 
 - **ID:** `lighthouse` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, applications, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

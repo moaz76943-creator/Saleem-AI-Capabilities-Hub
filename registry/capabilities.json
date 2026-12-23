@@ -6790,6 +6790,313 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT code; model weights (e.g. LLMLingua-2 checkpoints on HF) need separate license check before any commercial use",
+   "output_rights": "Compressed text derived from your input",
+   "usage_limits": "local, no quotas; needs a small LM checkpoint download",
+   "supported_platforms": [
+    "Linux (Python, torch)"
+   ],
+   "required_permissions": "MEDIUM: downloads model weights from HF, runs torch locally; pin checkpoint + hash, isolate",
+   "hardware_requirements": "CPU possible for small compressor; speed/RAM unmeasured on 4vCPU/8GB",
+   "dependencies": [
+    "python",
+    "torch",
+    "transformers",
+    "compressor checkpoint (license gate)"
+   ],
+   "installation_method": "pip pinned in isolated venv; NOT installed - weights license + CPU cost first",
+   "usage_examples": "compress long research notes/logs before an LLM call; token-cost reduction experiments",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Risk: compression may drop Arabic/diacritics/numbers - must A/B on Arabic sample.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "weights license unverified",
+    "may silently drop critical details (numbers, diacritics)",
+    "torch heavy"
+   ],
+   "primary_alternative": "manual summarization / rg-targeted excerpts (current)",
+   "secondary_alternative": "repomix/code2prompt (registered) for code context",
+   "offline_alternative": "manual excerpting",
+   "fallback_instructions": "Keep current excerpt/summarize workflow.",
+   "rollback_instructions": "Remove venv + checkpoint; no production dependency.",
+   "recommended_uses": [
+    "token-cost experiments on long non-critical context"
+   ],
+   "when_not_to_use": [
+    "contracts, prices, diacritized Arabic, anything where dropped tokens change meaning",
+    "before weights license verified"
+   ],
+   "maintenance_status": "active (updated 2026-12-22)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity",
+    "research"
+   ],
+   "id": "llmlingua",
+   "name": "LLMLingua (prompt/context compression)",
+   "type": "Library",
+   "category": "context-compression",
+   "description": "Microsoft prompt compression (LLMLingua/LLMLingua-2/LongLLMLingua): shrink long context before sending to an LLM, claims up to 20x with small loss. 7,132 stars 2026-12-23.",
+   "official_url": "https://github.com/microsoft/LLMLingua",
+   "source_repository": "https://github.com/microsoft/LLMLingua",
+   "license": "MIT code (LICENSE verified 2026-12-23); compressor model weights license NOT yet verified - separate gate",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "AGPL: use freely; distributing modified versions triggers source obligations - do not embed in a sold app without review",
+   "output_rights": "Your notes are yours; Markdown export",
+   "usage_limits": "local free; Joplin Cloud paid = excluded; sync via own storage only",
+   "supported_platforms": [
+    "Linux",
+    "Android",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "MEDIUM: local files + optional sync credentials; keep sync target private, E2E on",
+   "hardware_requirements": "Electron desktop moderate; CLI light",
+   "dependencies": [
+    "(app) or node for CLI"
+   ],
+   "installation_method": "official release pinned + checksum; NOT installed",
+   "usage_examples": "personal research/learning notes with Markdown export; CLI for agent-readable notes",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "AGPL embedding limits",
+    "Electron weight",
+    "sync conflicts need discipline"
+   ],
+   "primary_alternative": "plain Markdown files in workspace (current)",
+   "secondary_alternative": "none registered",
+   "offline_alternative": "Markdown files",
+   "fallback_instructions": "Plain Markdown remains source of truth.",
+   "rollback_instructions": "Export Markdown, uninstall; notes stay readable.",
+   "recommended_uses": [
+    "personal notes needing mobile sync without paid cloud"
+   ],
+   "when_not_to_use": [
+    "embedding in commercial app",
+    "storing secrets unencrypted"
+   ],
+   "maintenance_status": "very active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity"
+   ],
+   "id": "joplin",
+   "name": "Joplin (local-first notes)",
+   "type": "Application",
+   "category": "notes",
+   "description": "Privacy-focused note app (Markdown, E2E-encrypted sync via own WebDAV/Nextcloud/filesystem), Linux/Android. 57,785 stars 2026-12-23. Joplin Cloud is paid - excluded, self-sync only.",
+   "official_url": "https://github.com/laurent22/joplin",
+   "source_repository": "https://github.com/laurent22/joplin",
+   "license": "AGPL-3.0-or-later default, some subdirs own LICENSE (LICENSE verified 2026-12-23); server subdir separate",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Android": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "GPL tool: running it to convert your documents is fine; do not bundle modified pandoc into a sold app without GPL compliance",
+   "output_rights": "Converted documents are yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (static binary)"
+   ],
+   "required_permissions": "LOW: local file conversion; filters (Lua) are code - audit before running third-party filters",
+   "hardware_requirements": "light; PDF via LaTeX heavy if used",
+   "dependencies": [
+    "(single binary); LaTeX only for PDF"
+   ],
+   "installation_method": "pinned official binary + checksum; NOT installed in this env (which pandoc: absent)",
+   "usage_examples": "Markdown reports to DOCX/EPUB/HTML for clients; docx intake to Markdown for agents",
+   "test_results": "NOT TESTED 2026-12-23 in this env: documented only, no score. Arabic RTL output quality unmeasured.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "Arabic RTL shaping in DOCX/PDF needs sample test",
+    "PDF needs LaTeX stack"
+   ],
+   "primary_alternative": "markitdown/docling (registered) for intake",
+   "secondary_alternative": "manual conversion",
+   "offline_alternative": "itself (offline)",
+   "fallback_instructions": "Keep current document workflow.",
+   "rollback_instructions": "Delete binary; documents unaffected.",
+   "recommended_uses": [
+    "report format conversion",
+    "client deliverables from Markdown"
+   ],
+   "when_not_to_use": [
+    "un-audited third-party Lua filters",
+    "bundling into sold app"
+   ],
+   "maintenance_status": "very active (updated 2026-12-23)",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity",
+    "research"
+   ],
+   "id": "pandoc",
+   "name": "Pandoc (document converter)",
+   "type": "Tool",
+   "category": "document-conversion",
+   "description": "Universal document converter: Markdown<->HTML/DOCX/PDF(via LaTeX)/EPUB/ODT etc. 47,353 stars 2026-12-23.",
+   "official_url": "https://github.com/jgm/pandoc",
+   "source_repository": "https://github.com/jgm/pandoc",
+   "license": "GPL-2.0-or-later (COPYING.md verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "Apache-2.0, commercial use allowed",
+   "output_rights": "Your databases/data are yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local files only; plugins are code - audit before install",
+   "hardware_requirements": "very light",
+   "dependencies": [
+    "python",
+    "sqlite3"
+   ],
+   "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
+   "usage_examples": "vocabulary/dataset tables, outreach dedupe checks, log analysis with SQL",
+   "test_results": "TESTED 2026-12-23 isolated venv (deleted after): sqlite-utils 3.39 inserted 2-row German/Arabic JSON into SQLite, query count=2 correct. Narrow scope, no score.",
+   "quality_score": null,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "single-writer SQLite limits",
+    "plugins need audit"
+   ],
+   "primary_alternative": "python sqlite3 stdlib (current)",
+   "secondary_alternative": "Datasette (not registered)",
+   "offline_alternative": "sqlite3 CLI",
+   "fallback_instructions": "Stdlib sqlite3 scripts.",
+   "rollback_instructions": "Remove venv; .db files standard SQLite.",
+   "recommended_uses": [
+    "quick local dataset building/querying",
+    "dedupe/FTS over notes and ledgers"
+   ],
+   "when_not_to_use": [
+    "multi-writer production DB",
+    "un-audited plugins"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity",
+    "research",
+    "language-learning"
+   ],
+   "id": "sqlite-utils",
+   "name": "sqlite-utils (SQLite CLI/Python)",
+   "type": "Tool",
+   "category": "data-productivity",
+   "description": "CLI + Python library to insert/query/transform SQLite from JSON/CSV: quick local datasets, dedupe, FTS. 2,293 stars 2026-12-23.",
+   "official_url": "https://github.com/simonw/sqlite-utils",
+   "source_repository": "https://github.com/simonw/sqlite-utils",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": ""
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "commercial_rights": "MIT, commercial use allowed",
+   "output_rights": "Your task data yours (local DB, export JSON)",
+   "usage_limits": "local, no quotas; sync server self-host only",
+   "supported_platforms": [
+    "Linux (C++ binary)"
+   ],
+   "required_permissions": "LOW local; hooks are scripts - audit before enabling; sync credentials private",
+   "hardware_requirements": "very light",
+   "dependencies": [
+    "(binary)"
+   ],
+   "installation_method": "pinned release/distro package; NOT installed",
+   "usage_examples": "agent/human shared task queues with dependencies and due dates, scriptable JSON export",
+   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "learning curve",
+    "sync setup complexity",
+    "hooks = code execution"
+   ],
+   "primary_alternative": "Markdown checklists + cron (current)",
+   "secondary_alternative": "none registered",
+   "offline_alternative": "itself (offline)",
+   "fallback_instructions": "Markdown/cron remains.",
+   "rollback_instructions": "Export JSON, remove binary/data dir.",
+   "recommended_uses": [
+    "structured personal/agent task queues"
+   ],
+   "when_not_to_use": [
+    "un-audited hooks",
+    "replacing working cron/reminders without measured gain"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity"
+   ],
+   "id": "taskwarrior",
+   "name": "Taskwarrior (CLI task manager)",
+   "type": "Tool",
+   "category": "task-management",
+   "description": "CLI task manager with dependencies, recurrence, reports, sync (TaskChampion). 6,216 stars 2026-12-23.",
+   "official_url": "https://github.com/GothenburgBitFactory/taskwarrior",
+   "source_repository": "https://github.com/GothenburgBitFactory/taskwarrior",
+   "license": "MIT (LICENSE verified 2026-12-23)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": ""
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"
