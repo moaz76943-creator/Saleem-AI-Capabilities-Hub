@@ -28,3 +28,7 @@
 {"date": "2026-12-23", "id": "markitdown", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
 {"date": "2026-12-23", "id": "ffmpeg", "result": "success", "note": "million-reel simulation cycle 2026-12-23 measured test"}
 {"date":"2026-12-23","id":"imagehash","result":"success","note":"promoted TESTED 78 ready-templates cycle; hook template A/B 30->70"}
+{"date": "2026-12-23", "id": "silero-vad", "result": "success", "note": "ONNX test 0.52s"}
+{"date": "2026-12-23", "id": "librosa", "result": "success", "note": "RMS tempo test"}
+{"date": "2026-12-23", "id": "faster-whisper", "result": "partial", "note": "PyAV bug workaround"}
+{"date": "2026-12-23", "id": "rapidocr", "result": "failure", "note": "Arabic garbled default model"}

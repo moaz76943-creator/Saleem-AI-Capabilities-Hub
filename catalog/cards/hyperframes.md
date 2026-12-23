@@ -1,4 +1,4 @@
-# HyperFrames — rank #33 overall
+# HyperFrames — rank #38 overall
 
 - **ID:** `hyperframes` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ready-templates, reels, video, animation, transitions, viral-reels-makers, top-discovery, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

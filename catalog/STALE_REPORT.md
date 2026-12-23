@@ -2,16 +2,15 @@
 
 مولّد آلياً. الخاملة ⏳ تنزل آخر طبقتها في كل RANKING. UNKNOWN لا يعني خاملة؛ يعني نشاطاً يحتاج تحققاً بالدورة.
 
-## خاملة (0)
+## خاملة (1)
 
-- لا خاملة موثقة حالياً.
+- transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 
-## نشاط غير موثق UNKNOWN (60)
+## نشاط غير موثق UNKNOWN (59)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
 - agent-handoff-resume [APPROVED]
-- ffmpeg [TESTED]
 - manim [TESTED]
 - blender [DEPRECATED]
 - three-js [TESTED]

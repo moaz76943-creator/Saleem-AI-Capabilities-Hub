@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[OpenWhispr](../../catalog/cards/openwhispr.md)** [UNDER_REVIEW/unscored] — تفريغ اجتماعات/ملاحظات محلياً؛ السحابي المدفوع خارج الاستخدام.
-2. **[VoiceStudio (debpalash)](../../catalog/cards/voicestudio.md)** [UNDER_REVIEW/unscored] — دبلجة وتفريغ محلي؛ فحص ترخيص كل محرك قبل أي استخدام مدفوع.
-3. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** [UNDER_REVIEW/unscored] — Arabic-first expressive zero-shot TTS, 553M params, GGUF quantizations, synthetic demo voices. Claimed free commercial license - verify text.
+1. **[pyloudnorm (loudness meter)](../../catalog/cards/pyloudnorm.md)** [TESTED/80] — قياس جهارة الريلز الناجح LUFS لمقارنتها بريلزنا
+2. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
+3. **[librosa (audio analysis)](../../catalog/cards/librosa.md)** [TESTED/74] — تحليل إيقاع الصوت والسكتات والطاقة بالريلز الناجح
 
 ## كيف تختار
 

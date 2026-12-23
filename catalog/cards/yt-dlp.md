@@ -1,4 +1,4 @@
-# yt-dlp (video/audio metadata + captions downloader) — rank #27 overall
+# yt-dlp (video/audio metadata + captions downloader) — rank #30 overall
 
 - **ID:** `yt-dlp` · **Type:** Tool · **Status:** TESTED · **Score:** 78
 - **Domains:** research, video-reverse-engineering, video, hooks, simulation, top-discovery · **Evidence:** TESTED · **Last verified:** 2026-12-23
@@ -15,6 +15,6 @@
 - **Alternatives:** primary=browser search/open (current for pages) · secondary=trafilatura (registered, articles) · offline=none
 - **Fallback:** Fall back to browser search + page text; captions via site UI. · **Rollback:** Delete binary/venv; extracted JSON/text files remain.
 - **Test results:** TESTED 2026-12-23: ytsearch8 Arabic topic metadata 8/8 with view_count+duration in 20.1s; top-view result off-topic = relevance filter mandatory. Metadata research only. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
-- **Last activity:** 2026-12-23 · **Example:** yt-dlp --flat-playlist --dump-json "ytsearch8:<topic>"
+- **Last activity:** 2026-12-22 · **Example:** yt-dlp --flat-playlist --dump-json "ytsearch8:<topic>"
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

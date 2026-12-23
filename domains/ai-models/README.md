@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** [UNDER_REVIEW/unscored] — TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
-2. **[llama.cpp](../../catalog/cards/llama-cpp.md)** [UNDER_REVIEW/unscored] — محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
-3. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** [UNDER_REVIEW/unscored] — LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
+1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — VAD كشف كلام خفيف MIT CPU
+2. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** [TESTED/72] — ASR Whisper int8 CPU MIT، أوزان Whisper MIT
+3. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** [UNDER_REVIEW/unscored] — TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
 
 ## كيف تختار
 

@@ -1,4 +1,4 @@
-# Sculta — rank #32 overall
+# Sculta — rank #37 overall
 
 - **ID:** `sculta` · **Type:** MCP Server · **Status:** SECURITY_REVIEWED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, video, reels, engineering · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

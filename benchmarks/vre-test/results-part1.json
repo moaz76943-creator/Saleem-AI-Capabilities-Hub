@@ -1,0 +1,26 @@
+{
+ "silero": {
+  "sec": 0.52,
+  "max_prob": 0.818,
+  "mean_prob": 0.027,
+  "rss_mb": 62
+ },
+ "librosa": {
+  "sec": 13.0,
+  "rms_max": 0.089,
+  "tempo": [
+   39.9
+  ],
+  "rss_mb": 262
+ },
+ "rapidocr": {
+  "sec": 11.3,
+  "result": [
+   "uj g",
+   "gib.",
+   "IjLu",
+   "0□0 000 000000 123"
+  ],
+  "rss_mb": 628
+ }
+}

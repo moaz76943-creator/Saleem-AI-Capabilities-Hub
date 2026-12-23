@@ -6,7 +6,7 @@
 
 ## أفضل 3
 
-1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — Video/audio editing engine: cut, merge, filters, loudnorm, captions burn-in, frame/scene analysis, rendering. Core of Reels production and reverse-engineering.
+1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.
 2. **[Manim Community](../../catalog/cards/manim.md)** [TESTED/85] — Programmatic mathematical/explainer animation in Python.
 3. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** [TESTED/84] — Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.
 

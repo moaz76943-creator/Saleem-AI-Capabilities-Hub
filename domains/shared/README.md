@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 2. **[Agent Handoff & Resume](../../catalog/cards/agent-handoff-resume.md)** [APPROVED/86] — Compact resume file + validator for handoff between models/accounts/chats.
-3. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — Measured + viewer-perspective Reel critique: hook, static/fake motion, pacing.
+3. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — نقد مقاس للهوك والحركة الوهمية والإيقاع؛ يقارن ريلزنا بالناجح.
 
 ## كيف تختار
 

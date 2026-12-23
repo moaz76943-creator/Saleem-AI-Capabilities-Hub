@@ -1,4 +1,4 @@
-# whisper.cpp (local Whisper ASR, C/C++) — rank #46 overall
+# whisper.cpp (local Whisper ASR, C/C++) — rank #51 overall
 
 - **ID:** `whisper-cpp` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language, quality-gates, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -15,6 +15,6 @@
 - **Alternatives:** primary=whisperx (UNDER_REVIEW, torch-heavy) · secondary=current edge-tts WordBoundary captions · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
 - **Test results:** Not tested this cycle (no unaudited build/binary). Next: pinned build + small/base model on a short Arabic clip, WER + word-timing vs whisperx/current captions, CPU time/RAM. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
-- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
+- **Last activity:** 2026-12-11 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

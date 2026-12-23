@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — Open SKILL.md format with progressive disclosure, adopted across agent platforms.
 2. **[Agent Handoff & Resume](../../catalog/cards/agent-handoff-resume.md)** [APPROVED/86] — Compact resume file + validator for handoff between models/accounts/chats.
-3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** [TESTED/82] — Python/OpenCV scene cut and transition detection; finds shot boundaries and long static segments in rendered videos.
+3. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** [TESTED/82] — تقطيع الريلز الناجح لمشاهد وقياس إيقاع القصات وطول اللقطات.
 
 ## كيف تختار
 

@@ -1,4 +1,4 @@
-# Maestro — rank #101 overall
+# Maestro — rank #104 overall
 
 - **ID:** `maestro` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation, quality-gates · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

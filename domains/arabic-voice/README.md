@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[CAMeL Tools (Arabic NLP suite)](../../catalog/cards/camel-tools.md)** [UNDER_REVIEW/unscored] — NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.
-2. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** [UNDER_REVIEW/unscored] — Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.
-3. **[edge-tts (Microsoft Edge online TTS client)](../../catalog/cards/edge-tts.md)** [UNDER_REVIEW/unscored] — CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment.
+1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
+2. **[CAMeL Tools (Arabic NLP suite)](../../catalog/cards/camel-tools.md)** [UNDER_REVIEW/unscored] — NYU Abu Dhabi Arabic NLP: morphology, disambiguation, dialect ID, normalization/dediacritization utilities. 607 stars 2026-12-23. Heavy: torch+transformers+sklearn; data packages have separate licenses.
+3. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** [UNDER_REVIEW/unscored] — Noise suppression via deep filtering for recorded voice cleanup. 5,277 stars 2026-12-23. PyPI deepfilternet 0.5.6; model weights license to verify separately.
 
 ## كيف تختار
 
