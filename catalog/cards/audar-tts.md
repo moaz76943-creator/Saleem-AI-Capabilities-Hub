@@ -1,4 +1,4 @@
-# Audar-TTS-V1-Flash — rank #75 overall
+# Audar-TTS-V1-Flash — rank #76 overall
 
 - **ID:** `audar-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language-learning, voice-generation, ai-models · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

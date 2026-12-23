@@ -163,3 +163,22 @@ class TopicDedupeTemplate(unittest.TestCase):
         self.assertEqual(td.verdict(0.95),"REVIEW_DUPLICATE")  # flag, not reject
         self.assertEqual(td.verdict(0.50),"DISTINCT")
         self.assertGreater(td.char_sim("لماذا يطفو الزيت فوق الماء؟","لماذا يطفو الزيت فوق الماء؟"),0.99)
+class CritiqueDeadZoneHook(unittest.TestCase):
+    def test_dead_zone_and_static_hook_localized(self):
+        # 2026-12-23: critique counted changes but never said WHERE the
+        # viewer exits; semantic events lag 2s so hook needs own check
+        if subprocess.run(["ffmpeg","-version"],capture_output=True).returncode: self.skipTest("no ffmpeg")
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertEqual(rc.dead_zones([2.0,3.5,10.0],12.0),
+                         [{"from_s":3.5,"to_s":10.0,"gap_s":6.5}])
+        self.assertEqual(rc.dead_zones([2.0,4.0,6.0,8.0,10.0],12.0),[])
+        with tempfile.TemporaryDirectory() as d:
+            still=os.path.join(d,"still.mp4"); move=os.path.join(d,"move.mp4")
+            subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i",
+              "color=0x1a5276:s=160x284:d=3:r=10","-y",still],check=True)
+            subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i",
+              "color=0x1a5276:s=160x284:d=1:r=10","-f","lavfi","-i",
+              "color=0xf39c12:s=160x284:d=2:r=10","-filter_complex",
+              "[0][1]concat=n=2:v=1:a=0","-y",move],check=True)
+            self.assertLess(rc.hook_motion(still),6)
+            self.assertGreaterEqual(rc.hook_motion(move),6)

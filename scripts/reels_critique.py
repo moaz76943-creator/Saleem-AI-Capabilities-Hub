@@ -15,12 +15,7 @@ def probe(path):
         a,b=s["r_frame_rate"].split("/"); fps=round(int(a)/max(int(b),1),2)
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
-def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
-    """Meaning-change detector (2026-12-23): ffmpeg scene>0.35 missed a real
-    dry cut (score 0.175) and every gradual xfade (<0.05). Sample 8x8 aHash
-    every step_s; an event = Hamming distance >=threshold vs window_s ago
-    (catches gradual transitions), deduped to >=1.5s apart. Pure ffmpeg +
-    stdlib, CPU-trivial. Returns (event_times, max_distance)."""
+def _sample_hashes(path, step_s=0.5):
     r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vf",
         f"fps={1/step_s},scale=8:8,format=gray","-f","rawvideo","-"],
         capture_output=True)
@@ -29,10 +24,35 @@ def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
     for f in frames:
         mean=sum(f)/64; means.append(mean)
         hashes.append(sum((1<<i) for i,b in enumerate(f) if b>mean))
+    return hashes,means
+def _dist(h1,m1,h2,m2):
+    # mean-hash is blind to uniform colour change; add capped mean term
+    return bin(h1^h2).count("1")+min(16,int(abs(m1-m2)/8))
+def hook_motion(path, step_s=0.5):
+    """Visual change inside the first 2s (hook window). Semantic events lag
+    by the 2s comparison window, so the hook needs its own 0->1s/0->2s
+    distance. Returns max distance; <6 = effectively static hook."""
+    hashes,means=_sample_hashes(path,step_s)
+    if len(hashes)<3: return 0
+    return max(_dist(hashes[0],means[0],hashes[i],means[i])
+               for i in (int(1/step_s),min(len(hashes)-1,int(2/step_s))))
+def dead_zones(semantic_changes_s, duration_s, max_gap_s=3.5):
+    """Longest stretches with no meaning change = predicted exit zones.
+    Event times lag the real change by up to the 2s window; treat zone
+    bounds as approximate and repair at the midpoint."""
+    points=[0.0]+list(semantic_changes_s)+[float(duration_s)]
+    return [{"from_s":round(a,2),"to_s":round(b,2),"gap_s":round(b-a,2)}
+            for a,b in zip(points,points[1:]) if b-a>max_gap_s]
+def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
+    """Meaning-change detector (2026-12-23): ffmpeg scene>0.35 missed a real
+    dry cut (score 0.175) and every gradual xfade (<0.05). Sample 8x8 aHash
+    every step_s; an event = Hamming distance >=threshold vs window_s ago
+    (catches gradual transitions), deduped to >=1.5s apart. Pure ffmpeg +
+    stdlib, CPU-trivial. Returns (event_times, max_distance)."""
+    hashes,means=_sample_hashes(path,step_s)
     lag=max(1,int(window_s/step_s)); events=[]; maxd=0
     for i in range(lag,len(hashes)):
-        # mean-hash is blind to uniform colour change; add capped mean term
-        d=bin(hashes[i]^hashes[i-lag]).count("1")+min(16,int(abs(means[i]-means[i-lag])/8))
+        d=_dist(hashes[i],means[i],hashes[i-lag],means[i-lag])
         maxd=max(maxd,d)
         if d>=threshold and (not events or i*step_s-events[-1]>=1.5):
             events.append(round(i*step_s,2))
@@ -43,27 +63,42 @@ def critique(path):
         # Found 2026-12-23: a missing file scored 100 with zero defects.
         m.update({"freeze_starts_s":[],"silences_over_0.22s":0,"silence_total_s":0,
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
+                  "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"score_proxy":0,
                   "defects":[{"defect":"unreadable or missing input (no video stream/duration)",
                               "repair":"fix the path/render first; never trust a score for an unprobed file"}]})
         return m
     if m["duration_s"] and m["duration_s"]<25: defects.append(("duration<25s (sample/proxy only)","extend to 30-40s for production"))
     if m["width"] and m["height"] and m["width"]>=m["height"]: defects.append(("not vertical","render 1080x1920"))
-    r=run(["ffmpeg","-i",path,"-vf","freezedetect=n=-60dB:d=1.5","-f","null","-"])
+    # one decode for freeze+scene (2026-12-23: critique took ~20s on a 12s
+    # proxy across 5 separate decodes); split feeds both filters.
+    r=run(["ffmpeg","-i",path,"-filter_complex",
+           "[0:v]split=2[a][b];[a]freezedetect=n=-60dB:d=1.5[fa];"
+           "[b]select='gt(scene,0.35)',showinfo[fb]",
+           "-map","[fa]","-map","[fb]","-f","null","-"])
     freezes=re.findall(r"freeze_start: ([\d.]+)",r.stderr)
     m["freeze_starts_s"]=[float(x) for x in freezes]
     if freezes: defects.append((f"freeze/static from {freezes[0]}s","semantic scene change every ~2s: transform/reveal/zoom, not background particles"))
+    times=[float(x) for x in re.findall(r"pts_time:([\d.]+)",r.stderr)]
+    m["scene_changes_s"]=times
     r=run(["ffmpeg","-i",path,"-af","silencedetect=n=-45dB:d=0.22","-f","null","-"])
     sils=re.findall(r"silence_duration: ([\d.]+)",r.stderr)
     m["silences_over_0.22s"]=len(sils); m["silence_total_s"]=round(sum(map(float,sils)),2)
     if sils: defects.append((f"{len(sils)} silences >0.22s ({m['silence_total_s']}s)","auto-editor/ffmpeg silenceremove with margin, verify sentence joins by ear"))
-    r=run(["ffmpeg","-i",path,"-vf","select='gt(scene,0.35)',showinfo","-f","null","-"])
-    times=[float(x) for x in re.findall(r"pts_time:([\d.]+)",r.stderr)]
-    m["scene_changes_s"]=times
     sem,maxd=ahash_semantic_changes(path)
     m["semantic_changes_s"]=sem; m["ahash_max_distance_2s"]=maxd
     if m["duration_s"]>=6 and len(sem)<max(1,int(m["duration_s"]//4)):
         defects.append(("too few semantic scene changes","new layer/transform every 2-2.5s tied to spoken word"))
+    m["hook_motion_0_2s"]=hook_motion(path)
+    if m["duration_s"]>=2 and m["hook_motion_0_2s"]<6:
+        defects.append((f"static hook: visual distance {m['hook_motion_0_2s']} in first 2s",
+                        "open on the transformation itself: layer grows/flips/reveals within 0-2s, question on screen"))
+    m["dead_zones_s"]=dead_zones(sem,m["duration_s"]) if m["duration_s"]>=6 else []
+    if m["dead_zones_s"]:
+        z=max(m["dead_zones_s"],key=lambda z:z["gap_s"])
+        mid=round((z["from_s"]+z["to_s"])/2,1)
+        defects.append((f"dead zone {z['from_s']}-{z['to_s']}s ({z['gap_s']}s no meaning change, predicted exit)",
+                        f"insert a meaning change near {mid}s: reveal/transform tied to the spoken word, then re-critique"))
     r=run(["ffmpeg","-i",path,"-af","loudnorm=print_format=json","-f","null","-"])
     mm=re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["loudness_lufs"]=float(mm.group(1)) if mm else None

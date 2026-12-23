@@ -10334,13 +10334,14 @@
    "name": "moviepy (Python video editing)",
    "type": "Library",
    "category": "video-editing",
-   "version": "2.2.0 (pyproject verified 2026-12-23)",
+   "version": "2.1.2 (pip isolated venv 2026-12-23; registry documented 2.2.0 pyproject)",
    "domains": [
     "reels",
     "video",
     "animation",
     "editing",
-    "transitions"
+    "transitions",
+    "reels-critique-repair"
    ],
    "description": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
    "official_url": "https://github.com/Zulko/moviepy",
@@ -10357,15 +10358,16 @@
     "opencv-python-headless"
    ],
    "installation_method": "UNKNOWN - pinned version isolated, system ffmpeg preferred over downloaded binary",
-   "usage_examples": "programmatic compositing where ffmpeg filtergraphs get unwieldy",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: isolated render of 5s 1080x1920 synthetic vs ffmpeg baseline, time/RAM.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "python: ColorClip/concatenate_videoclips render (tested 2026-12-23, 12s 540x960 in 5.5s); programmatic compositing where ffmpeg filtergraphs get unwieldy",
+   "test_results": "TESTED 2026-12-23 isolated /tmp venv 269MB (moviepy 2.1.2, numpy 2.5.5, pillow 11.3.0, imageio-ffmpeg bundled binary): 12s 540x960 6-scene concat render 5.5s, RSS 111MB, output passed reels_critique semantic changes [2,3.5,5,6.5,8,9.5] hook 22 no dead zones. Arabic TextClip object created but shaping/RTL NOT visually verified. ffmpeg stays primary (faster, no 269MB venv); moviepy only where filtergraphs get unwieldy. Benchmark benchmarks/RESULTS-2026-12-23-critique-deadzones.md",
+   "quality_score": 72,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "slower than raw ffmpeg for simple cuts",
-    "opencv dependency weight"
+    "slower/heavier than raw ffmpeg for simple cuts (269MB venv measured 2026-12-23)",
+    "Arabic TextClip shaping/RTL unverified - do not use for captions until visually checked",
+    "imageio-ffmpeg downloads its own ffmpeg binary - audit/pin before production use"
    ],
    "primary_alternative": "ffmpeg filtergraphs (registered, current)",
    "secondary_alternative": "remotion/motion-canvas (registered)",
@@ -10392,14 +10394,16 @@
     "transitions": 70,
     "reels": 70,
     "video": 70,
-    "animation": 70
+    "animation": 70,
+    "reels-critique-repair": 72
    },
    "domain_notes": {
     "editing": "تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً.",
     "transitions": "دمج مقاطع بانتقالات برمجية بسيطة",
     "reels": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
     "video": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
-    "animation": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point)."
+    "animation": "Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).",
+    "reels-critique-repair": "إعادة رندر إصلاح برمجياً بعد نقد؛ ffmpeg يبقى الأساسي وأخف."
    },
    "license_layers": {
     "code": "MIT (LICENCE.txt + pyproject verified 2026-12-23)",
@@ -18672,7 +18676,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 80,
+  "under_review_cap": 79,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -18847,6 +18851,15 @@
      "multilingual-e5-small TESTED 74 (isolated qint8 ONNX A/B AUC 0.833 vs 0.292)"
     ],
     "added": "none - ai-models github_stars top are generic agents/transformers already registered; ollama/unsloth not exceptional for 5 reel capabilities, no addition"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 80,
+    "to": 79,
+    "resolved": [
+     "moviepy TESTED 72 (isolated render 5.5s/111MB, critique-passed)"
+    ],
+    "added": "none - reels-critique-repair search returned only registered/documented; critique dead-zone+hook-motion instead"
    }
   ]
  },

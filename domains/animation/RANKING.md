@@ -15,12 +15,12 @@
 11. **[Two.js](../../catalog/cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — وظيفته هنا: 2D drawing to SVG/Canvas/WebGL.
 12. **[gifenc](../../catalog/cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Fast GIF encoding in JS.
 13. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف
-14. **[Ola](../../catalog/cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Tiny value-smoothing/animation helper.
-15. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
-16. **[mo.js](../../catalog/cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — وظيفته هنا: burst/shape motion
-17. **[Orkas VideoStudio](../../catalog/cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — وظيفته هنا: AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
-18. **[Sculta](../../catalog/cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — وظيفته هنا: Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
-19. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
+14. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
+15. **[Ola](../../catalog/cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Tiny value-smoothing/animation helper.
+16. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
+17. **[mo.js](../../catalog/cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — وظيفته هنا: burst/shape motion
+18. **[Orkas VideoStudio](../../catalog/cards/orkas-videostudio.md)** (`orkas-videostudio`) [SECURITY_REVIEWED/unscored] ترخيص: MIT — وظيفته هنا: AI video editor for coding agents: edits footage, motion graphics, narration, captions, checked MP4 render.
+19. **[Sculta](../../catalog/cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — وظيفته هنا: Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
 20. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو من نص أو صورة · text/image to video
 21. **[Blender](../../catalog/cards/blender.md)** (`blender`) [DEPRECATED/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: 3D modeling, animation, simulation, rendering; Python scripting. — السبب: heavy on 4vCPU/8GB without GPU; classify separately for such environments
 22. **[Lume](../../catalog/cards/lume.md)** (`lume`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: GPU 3D scenes as HTML custom elements over Three.js. — السبب: alpha/old state recorded 2026-12-22; not yet tested in our pipeline
