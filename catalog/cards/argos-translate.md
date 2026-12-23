@@ -1,4 +1,4 @@
-# Argos Translate — rank #27 overall
+# Argos Translate — rank #28 overall
 
 - **ID:** `argos-translate` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

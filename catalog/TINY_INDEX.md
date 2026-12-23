@@ -24,12 +24,15 @@
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - agy-fast [Plugin/QUARANTINED/unscored] productivity,shared,engineering -> catalog/cards/agy-fast.md
+- androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - anthropics-skills [Agent Skill/UNDER_REVIEW/unscored] shared,engineering,design -> catalog/cards/anthropics-skills.md
 - argos-translate [Library/UNDER_REVIEW/unscored] language-learning,research,productivity -> catalog/cards/argos-translate.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning -> catalog/cards/audar-tts.md
 - blender [Tool/UNDER_REVIEW/unscored] animation,video,images,design -> catalog/cards/blender.md
+- bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - code2prompt [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/code2prompt.md
 - crawl4ai [Library/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/crawl4ai.md
+- detekt [Tool/UNDER_REVIEW/unscored] applications,android,productivity -> catalog/cards/detekt.md
 - docling [Library/UNDER_REVIEW/unscored] productivity,research,language -> catalog/cards/docling.md
 - fabric-js [Programming Library/UNDER_REVIEW/unscored] images,design,applications -> catalog/cards/fabric-js.md
 - fasih [Tool/UNDER_REVIEW/unscored] audio,language-learning -> catalog/cards/fasih.md
@@ -52,12 +55,14 @@
 - nipponjo-tts-arabic [Model/REJECTED/unscored] audio,reels -> catalog/cards/nipponjo-tts-arabic.md
 - obra-superpowers [Agent Skill/UNDER_REVIEW/unscored] engineering,productivity -> catalog/cards/obra-superpowers.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
+- paparazzi [Library/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/paparazzi.md
 - pixijs [Library/UNDER_REVIEW/unscored] animation,reels,video,design -> catalog/cards/pixijs.md
 - polar [Application/UNDER_REVIEW/unscored] monetization -> catalog/cards/polar.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels -> catalog/cards/postiz.md
 - rembg [Tool/UNDER_REVIEW/unscored] images,design,reels -> catalog/cards/rembg.md
 - remotion [Programming Library/UNDER_REVIEW/unscored] animation,reels,video -> catalog/cards/remotion.md
 - repomix [CLI Tool/UNDER_REVIEW/unscored] productivity,research -> catalog/cards/repomix.md
+- roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation -> catalog/cards/roborazzi.md
 - satori [Library/UNDER_REVIEW/unscored] images,design,marketing -> catalog/cards/satori.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
 - searxng [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/searxng.md

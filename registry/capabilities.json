@@ -4966,6 +4966,343 @@
     "time_saved": "UNKNOWN",
     "confidence": "UNKNOWN"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install / pin previous version; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "usage_examples": "UNKNOWN",
+   "id": "roborazzi",
+   "name": "Roborazzi (JVM Android screenshot testing)",
+   "type": "Library",
+   "category": "android-screenshot-testing",
+   "domains": [
+    "applications",
+    "android",
+    "automation"
+   ],
+   "description": "Screenshot testing for Android on the JVM via Robolectric Native Graphics: capture Compose/View screens in local unit tests, no emulator or device.",
+   "official_url": "https://github.com/takahirom/roborazzi",
+   "source_repository": "https://github.com/takahirom/roborazzi",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 1,114 stars)",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "required_permissions": "Gradle build-time dependency; runs app code on JVM in tests - test code only, no device/account access",
+   "hardware_requirements": "JDK + Android Gradle project; CPU/RAM unmeasured here (no Java in this VM)",
+   "dependencies": [
+    "JDK",
+    "Android Gradle Plugin project",
+    "Robolectric"
+   ],
+   "installation_method": "UNKNOWN - pin version in Gradle version catalog after auditing release; never dynamic versions",
+   "test_results": "Not tested this cycle: no Java/Gradle in this VM. Next: isolated sample Compose screen (Arabic RTL text) screenshot vs Paparazzi, render time/RAM, diff sensitivity.",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "Robolectric rendering is not a real device (fonts/GPU may differ)",
+    "Arabic RTL shaping in screenshots unmeasured",
+    "Gradle plugin supply chain must be pinned/audited"
+   ],
+   "primary_alternative": "paparazzi (UNDER_REVIEW, layoutlib-based, no Robolectric)",
+   "secondary_alternative": "maestro (UNDER_REVIEW, real device/emulator flows)",
+   "offline_alternative": "itself after dependency download",
+   "recommended_uses": [
+    "visual regression of Android UI (incl. Arabic RTL) without emulator, if Arabic rendering proves correct"
+   ],
+   "when_not_to_use": [
+    "as sole proof of on-device appearance",
+    "unpinned Gradle dependencies"
+   ],
+   "maintenance_status": "active (repo updated 2026-12-22)"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install / pin previous version; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "usage_examples": "UNKNOWN",
+   "id": "paparazzi",
+   "name": "Paparazzi (Android screen rendering without device)",
+   "type": "Library",
+   "category": "android-screenshot-testing",
+   "domains": [
+    "applications",
+    "android",
+    "automation"
+   ],
+   "description": "Cash App library rendering Android screens (Views/Compose) on the JVM via layoutlib for screenshot tests, without a physical device or emulator.",
+   "official_url": "https://github.com/cashapp/paparazzi",
+   "source_repository": "https://github.com/cashapp/paparazzi",
+   "license": "Apache-2.0 (LICENSE.txt verified 2026-12-23; 2,657 stars)",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "required_permissions": "Gradle build-time dependency; renders app UI code on JVM in tests only",
+   "hardware_requirements": "JDK + Android Gradle project; layoutlib native libs, CPU/RAM unmeasured here (no Java in this VM)",
+   "dependencies": [
+    "JDK",
+    "Android Gradle Plugin project"
+   ],
+   "installation_method": "UNKNOWN - pin version after auditing release; never dynamic versions",
+   "test_results": "Not tested this cycle: no Java/Gradle in this VM. Next: same Arabic RTL Compose sample as Roborazzi A/B (shaping, diff, time).",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "incompatible with Robolectric (per Roborazzi README comparison)",
+    "layoutlib rendering differs from real devices",
+    "Arabic RTL shaping unmeasured"
+   ],
+   "primary_alternative": "roborazzi (UNDER_REVIEW, Robolectric-based)",
+   "secondary_alternative": "maestro (UNDER_REVIEW, real device/emulator flows)",
+   "offline_alternative": "itself after dependency download",
+   "recommended_uses": [
+    "fast JVM screenshot regression for Android screens if Arabic rendering proves correct"
+   ],
+   "when_not_to_use": [
+    "as sole proof of on-device appearance",
+    "projects needing Robolectric/Hilt in same tests"
+   ],
+   "maintenance_status": "active (repo updated 2026-12-22)"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install / pin previous version; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "usage_examples": "UNKNOWN",
+   "id": "bundletool",
+   "name": "bundletool (Android App Bundle tool, Google)",
+   "type": "Tool",
+   "category": "android-packaging",
+   "domains": [
+    "applications",
+    "android"
+   ],
+   "description": "Google command-line tool to build/inspect Android App Bundles (.aab), generate device-specific APK sets and measure download size before Play upload.",
+   "official_url": "https://github.com/google/bundletool",
+   "source_repository": "https://github.com/google/bundletool",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 4,061 stars)",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "required_permissions": "local process; signing keys only if generating signed APKs - never hand it production keystore without audit; size/inspect modes need no keys",
+   "hardware_requirements": "JDK (Java jar); unmeasured here (no Java in this VM)",
+   "dependencies": [
+    "JDK"
+   ],
+   "installation_method": "UNKNOWN - pinned release jar with checksum verification only; never unpinned downloads",
+   "test_results": "Not tested this cycle: no Java in this VM. Next: pinned jar + checksum, get-size/inspect on a synthetic .aab, compare with manual zip listing.",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "needs JDK",
+    "signing operations touch keystores - isolate",
+    "Play Console remains the authority for final delivery size"
+   ],
+   "primary_alternative": "manual APK/AAB zip inspection (current method)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself after pinned download",
+   "recommended_uses": [
+    "pre-upload AAB size/inspection and split-APK generation for Android releases"
+   ],
+   "when_not_to_use": [
+    "with production signing keys before audit",
+    "unpinned jar downloads"
+   ],
+   "maintenance_status": "active (repo updated 2026-12-21)"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install / pin previous version; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "usage_examples": "UNKNOWN",
+   "id": "detekt",
+   "name": "detekt (Kotlin static analysis)",
+   "type": "Tool",
+   "category": "kotlin-static-analysis",
+   "domains": [
+    "applications",
+    "android",
+    "productivity"
+   ],
+   "description": "Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.",
+   "official_url": "https://github.com/detekt/detekt",
+   "source_repository": "https://github.com/detekt/detekt",
+   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars)",
+   "commercial_rights": "allowed (Apache-2.0)",
+   "required_permissions": "reads Kotlin source you point it at; no network/account needed for CLI analysis",
+   "hardware_requirements": "JDK; unmeasured here (no Java in this VM)",
+   "dependencies": [
+    "JDK"
+   ],
+   "installation_method": "UNKNOWN - pinned release/Gradle plugin version after audit; never dynamic versions",
+   "test_results": "Not tested this cycle: no Java in this VM. Next: pinned CLI on a synthetic Kotlin file with known smells, check findings/false positives and runtime.",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "155 open issues at check",
+    "rule tuning needed to avoid noise",
+    "does not replace Android Lint for Android-specific checks"
+   ],
+   "primary_alternative": "Android Lint (bundled with Android Gradle Plugin)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "itself after pinned download",
+   "recommended_uses": [
+    "Kotlin code-quality gate for Android apps before release"
+   ],
+   "when_not_to_use": [
+    "auto-fixing production code without review",
+    "unpinned plugin versions"
+   ],
+   "maintenance_status": "active (repo updated 2026-12-22)"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-23",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install / pin previous version; keep existing method untouched.",
+   "next_review": "2026-12-30",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "usage_examples": "UNKNOWN",
+   "id": "androguard",
+   "name": "Androguard (Android APK analysis)",
+   "type": "Tool",
+   "category": "android-apk-analysis",
+   "domains": [
+    "applications",
+    "android"
+   ],
+   "description": "Python toolkit to inspect APK/DEX: manifest, permissions, classes, strings, disassembly/decompilation and vulnerability scanning. QUARANTINED: v5 in repo is not the PyPI package (4.1.4) and its dependencies are unpinned git URLs - supply-chain risk until pinned/audited releases exist.",
+   "official_url": "https://github.com/androguard/androguard",
+   "source_repository": "https://github.com/androguard/androguard",
+   "license": "Apache-2.0 (LICENCE file verified 2026-12-23; 6,513 stars)",
+   "commercial_rights": "allowed (Apache-2.0) once a pinned audited release is used",
+   "required_permissions": "local process parsing APK files; never feed it private APKs/accounts before audit; patch/decompile features out of scope",
+   "hardware_requirements": "Python 3.10+; v5 extras need Rust toolchain; unmeasured",
+   "dependencies": [
+    "Python 3.10+",
+    "unpinned git dependencies in v5 (the quarantine reason)"
+   ],
+   "installation_method": "DO NOT INSTALL until dependencies are pinned to audited releases with hashes; bare pip name currently fetches old 4.1.4 per upstream README",
+   "test_results": "Not tested: quarantined before any install/run due to unpinned git dependencies and PyPI/repo version mismatch documented upstream.",
+   "current_status": "QUARANTINED",
+   "security_status": "QUARANTINED",
+   "known_limitations": [
+    "v5 not on PyPI at check; name installs 4.1.4",
+    "unpinned git+ dependencies",
+    "reverse-engineering scope wider than our APK QA need"
+   ],
+   "primary_alternative": "manual APK zip/manifest inspection (current method)",
+   "secondary_alternative": "bundletool (UNDER_REVIEW, AAB side)",
+   "offline_alternative": "manual inspection",
+   "recommended_uses": [
+    "none until quarantine lifts; then read-only permission/manifest audit of our own APKs"
+   ],
+   "when_not_to_use": [
+    "any install while dependencies are unpinned git URLs",
+    "analyzing third-party APKs we have no rights to"
+   ],
+   "maintenance_status": "active (repo updated 2026-12-21)"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)"

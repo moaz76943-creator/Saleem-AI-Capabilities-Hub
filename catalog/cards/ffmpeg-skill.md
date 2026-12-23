@@ -1,4 +1,4 @@
-# ffmpeg-skill — rank #36 overall
+# ffmpeg-skill — rank #39 overall
 
 - **ID:** `ffmpeg-skill` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, reels, automation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

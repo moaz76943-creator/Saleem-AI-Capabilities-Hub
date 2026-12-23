@@ -1,4 +1,4 @@
-# Fasih — rank #34 overall
+# Fasih — rank #37 overall
 
 - **ID:** `fasih` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, language-learning · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

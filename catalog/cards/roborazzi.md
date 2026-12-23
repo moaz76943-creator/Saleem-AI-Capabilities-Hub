@@ -1,0 +1,18 @@
+# Roborazzi (JVM Android screenshot testing) — rank #64 overall
+
+- **ID:** `roborazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** applications, android, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **What it solves:** Screenshot testing for Android on the JVM via Robolectric Native Graphics: capture Compose/View screens in local unit tests, no emulator or device.
+- **Official source:** https://github.com/takahirom/roborazzi
+- **License:** Apache-2.0 (LICENSE verified 2026-12-23; 1,114 stars) · **Commercial rights:** allowed (Apache-2.0) · **Output rights:** yours
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** unlimited local
+- **Platforms:** Linux · **Hardware:** JDK + Android Gradle project; CPU/RAM unmeasured here (no Java in this VM)
+- **Install:** UNKNOWN - pin version in Gradle version catalog after auditing release; never dynamic versions
+- **Recommended for:** visual regression of Android UI (incl. Arabic RTL) without emulator, if Arabic rendering proves correct
+- **Avoid when:** as sole proof of on-device appearance; unpinned Gradle dependencies
+- **Known limitations:** Robolectric rendering is not a real device (fonts/GPU may differ); Arabic RTL shaping in screenshots unmeasured; Gradle plugin supply chain must be pinned/audited
+- **Alternatives:** primary=paparazzi (UNDER_REVIEW, layoutlib-based, no Robolectric) · secondary=maestro (UNDER_REVIEW, real device/emulator flows) · offline=itself after dependency download
+- **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install / pin previous version; keep existing method untouched.
+- **Test results:** Not tested this cycle: no Java/Gradle in this VM. Next: isolated sample Compose screen (Arabic RTL text) screenshot vs Paparazzi, render time/RAM, diff sensitivity. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
+
+Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
