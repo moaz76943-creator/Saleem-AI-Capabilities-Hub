@@ -1,4 +1,4 @@
-# rea-video — rank #78 overall
+# rea-video — rank #80 overall
 
 - **ID:** `rea-video` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels-critique-repair, video-reverse-engineering, top-discovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

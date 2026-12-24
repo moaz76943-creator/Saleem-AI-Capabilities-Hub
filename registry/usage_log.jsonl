@@ -53,3 +53,5 @@
 {"date":"2026-12-24","id":"reel-studio","result":"partial","note":"isolated clone text-check 7/7 no install; Remotion+music gates; TESTED_NARROW 70"}
 {"date":"2026-12-24","id":"scene-pulse-check","result":"success","note":"synthetic rendered: good pass, 8s dead/slideshow/zoom rejected, 300/300 planted; cycle 07:26 motion-graphics"}
 {"date":"2026-12-24","id":"dotlottie-web","result":"partial","note":"isolated npm 0.85.0 import+SIMD ok, canvas render untested; TESTED 66 narrow"}
+{"date":"2026-12-24","id":"cut-guard-check","result":"success","note":"300 good 0 FP; 6 defect types 100/100; wav RMS 0.0 vs 0.259; cycle 08:26 transitions"}
+{"date":"2026-12-24","id":"mcp-python-sdk","result":"success","note":"isolated mcp==2.4.1 stdio add=5 retest, 44MB deleted; TESTED 76"}

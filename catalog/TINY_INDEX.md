@@ -22,6 +22,7 @@
 - pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - rapidfuzz [Programming Library/TESTED/82] monetization,productivity,automation -> catalog/cards/rapidfuzz.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
+- cut-guard-check [Template/TESTED/80] transitions,reels,simulation,quality-gates -> catalog/cards/cut-guard-check.md
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
 - gsap [Library/TESTED/80] animation,reels,video,design,hooks,ready-templates,transitions,viral-reels-makers,motion-graphics,design-styles -> catalog/cards/gsap.md
@@ -44,6 +45,7 @@
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- mcp-python-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-typescript-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - oxipng [Tool/TESTED/76] images,design,applications -> catalog/cards/oxipng.md
 - price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
@@ -137,7 +139,6 @@
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
-- mcp-python-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-reference-servers [Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md

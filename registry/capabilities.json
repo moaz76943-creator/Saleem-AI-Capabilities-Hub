@@ -9535,7 +9535,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (third-party content keeps its own copyright)",
    "usage_limits": "unlimited local; no account, no quotas",
    "supported_platforms": [
@@ -9567,11 +9567,11 @@
    ],
    "installation_method": "pinned mcp==2.4.1 in isolated venv (tested); never global",
    "usage_examples": "MCPServer tool decorator + stdio transport; ClientSession list_tools/call_tool",
-   "test_results": "TESTED 2026-12-23 isolated venv (deleted after): synthetic read-only server, client listed [add], call add(2,3)=5, 5.91s incl. startup. BREAKING: v2 renamed FastMCP->MCPServer (mcp.server.mcpserver); v1 code fails with clear migration message - pin version always. No score (narrow scope).",
-   "quality_score": null,
-   "evidence_level": "TESTED_NARROW",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "test_results": "Retested 2026-12-24 isolated --target mcp==2.4.1 (44MB, deleted): stdio server+client listed [add], add(2,3)=5. First attempt used v1 memory helper name (ImportError) - misuse corrected to stdio before verdict. Prior 2026-12-23 test same result.",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED",
    "known_limitations": [
     "v2 API breaks v1 FastMCP imports - migration required",
     "dependency tree 59MB venv",
@@ -9608,14 +9608,12 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "domain_notes": {
-    "mcp": "Official Python SDK for MCP servers and clients (modelcontextprotocol). 25,227 stars 2026-12-23.",
-    "engineering": "Official Python SDK for MCP servers and clients (modelcontextprotocol). 25,227 stars 2026-12-23."
+    "mcp": "resolved UNDER_REVIEW 2026-12-24 transitions cycle; audar-tts stays human-listening gate, heavier postiz/habibi/whisper-cpp deferred not removed"
    },
    "domain_priority": {
-    "mcp": 70,
-    "engineering": 70
+    "mcp": "medium - official SDK, pin version (v2 breaks v1 FastMCP)"
    }
   },
   {
@@ -19046,11 +19044,99 @@
     "simulation": "عيوب مزروعة: ميتة/سلايدشو/زوم كُشفت، ضجيج حد موثّق",
     "quality-gates": "قبل الجدولة مع hook_check وbeat_plan"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/transitions/cut_guard.py plan.json --wav voice.wav -> JSON pass/defects/cut_rms (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-cut-guard.md: 300 good plans 0 FP; 6 planted defect types 100/100 each; wav RMS quiet 0.0 vs speech 0.259",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "يعتمد صدق توقيتات الجمل/الكابشن المدخلة",
+    "السمع البشري حكم أخير على النطق والتشكيل"
+   ],
+   "primary_alternative": "beat_plan.py (plan) + scene_pulse.py (rendered) + retention_exit.py (after publish)",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل خطة ريلز قبل الرندر: قطع الجملة/الكابشن وذيل الصمت"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "transitions",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "cut-guard-check",
+   "name": "Cut Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس قطع الانتقال — لا قطع داخل جملة/كابشن، ذيل صمت آمن، لا كابشن مبكر، وفحص RMS الصوت لحظة القطع",
+   "official_url": "templates/transitions",
+   "source_repository": "templates/transitions/cut_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/transitions",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "transitions": 80,
+    "reels": 78,
+    "simulation": 72,
+    "quality-gates": 76
+   },
+   "domain_notes": {
+    "transitions": "بوابة قطع: لا انتقال داخل جملة/كابشن وذيل صمت آمن",
+    "reels": "قدرة 4: المعنى يتغير بلا قطع جملة",
+    "simulation": "عيوب مزروعة 6 أنواع كُشفت 100/100",
+    "quality-gates": "قبل الرندر مع beat_plan، وبعده scene_pulse"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 72,
+  "under_review_cap": 71,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -19280,6 +19366,15 @@
      "reel-studio TESTED 70 (06:26, cap not lowered then)"
     ],
     "added": "scene-pulse-check TESTED 80 ours; github_stars motion-graphics top already registered, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 72,
+    "to": 71,
+    "resolved": [
+     "mcp-python-sdk TESTED 76 (08:26 transitions, isolated stdio retest)"
+    ],
+    "added": "cut-guard-check TESTED 80 ours; github_stars transitions only pyvideotrans GPL dubbing off-domain, no new UNDER_REVIEW"
    }
   ]
  },

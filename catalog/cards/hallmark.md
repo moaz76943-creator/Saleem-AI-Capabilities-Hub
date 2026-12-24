@@ -1,4 +1,4 @@
-# Hallmark — rank #91 overall
+# Hallmark — rank #93 overall
 
 - **ID:** `hallmark` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, design, design-styles · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

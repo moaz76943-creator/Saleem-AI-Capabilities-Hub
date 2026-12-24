@@ -5,10 +5,11 @@
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: xfade انتقالات مدمجة بلا مكتبة إضافية
 2. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: انتقالات دخول/خروج ناعمة
 3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: انتقالات خفيفة بلا موسيقى
-4. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: انتقالات حركة مبرمجة بين المشاهد
-5. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: انتقالات Lottie جاهزة
-6. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
-7. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: دمج مقاطع بانتقالات برمجية بسيطة
-8. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: بلوكات انتقالات shader ضمن كتالوج القوالب
-9. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر
-10. **[Shotcut (non-linear video editor)](../../catalog/cards/shotcut.md)** (`shotcut`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر
+4. **[Cut Guard Checker (ours)](../../catalog/cards/cut-guard-check.md)** (`cut-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: بوابة قطع: لا انتقال داخل جملة/كابشن وذيل صمت آمن
+5. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: انتقالات حركة مبرمجة بين المشاهد
+6. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: انتقالات Lottie جاهزة
+7. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
+8. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: دمج مقاطع بانتقالات برمجية بسيطة
+9. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: بلوكات انتقالات shader ضمن كتالوج القوالب
+10. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر
+11. **[Shotcut (non-linear video editor)](../../catalog/cards/shotcut.md)** (`shotcut`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر
