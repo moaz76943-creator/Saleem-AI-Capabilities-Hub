@@ -1,4 +1,4 @@
-# Excel MCP Server — rank #25 overall
+# Excel MCP Server — rank #26 overall
 
 - **ID:** `excel-mcp-server` · **Type:** MCP Server · **Status:** TESTED · **Score:** 80
 - **Domains:** mcp, productivity, monetization, automation · **Evidence:** TESTED · **Last verified:** 2026-12-23

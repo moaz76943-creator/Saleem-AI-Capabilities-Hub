@@ -8,7 +8,7 @@
 
 1. **[Language Data Audit](../../catalog/cards/language-data-audit.md)** [APPROVED/88] — تدقيق بيانات لغوية قراءة-فقط مع إثبات عدم التغيير بالبصمة.
 2. **[Reels Visual Critic](../../catalog/cards/reels-visual-critic.md)** [APPROVED/84] — بوابة ريلز قبل الإرسال: هوك وحركة وهمية وإيقاع، بقياس لا انطباع.
-3. **[Cut Guard Checker (ours)](../../catalog/cards/cut-guard-check.md)** [TESTED/80] — قبل الرندر مع beat_plan، وبعده scene_pulse
+3. **[Caption Guard Checker (ours)](../../catalog/cards/caption-guard-check.md)** [TESTED/80] — بوابة كابشن بجانب voice/sfx/cut guards
 
 ## كيف تختار
 

@@ -22,6 +22,7 @@
 - pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - rapidfuzz [Programming Library/TESTED/82] monetization,productivity,automation -> catalog/cards/rapidfuzz.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
+- caption-guard-check [Template/TESTED/80] captions-rtl,reels,simulation,quality-gates -> catalog/cards/caption-guard-check.md
 - cut-guard-check [Template/TESTED/80] transitions,reels,simulation,quality-gates -> catalog/cards/cut-guard-check.md
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
@@ -68,6 +69,7 @@
 - transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - camel-tools [Library/TESTED/68] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
+- style-dictionary [Tool/TESTED/68] design-styles -> catalog/cards/style-dictionary.md
 - dotlottie-web [Tool/TESTED/66] motion-graphics -> catalog/cards/dotlottie-web.md
 - jsfxr [Tool/TESTED/66] sfx-clean,audio -> catalog/cards/jsfxr.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
@@ -95,6 +97,7 @@
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
 - cogvideox-2b [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
 - hallmark [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,design-styles -> catalog/cards/hallmark.md
+- microsoft-skillopt [Framework/UNDER_REVIEW/unscored] agent-skills,simulation,quality-gates -> catalog/cards/microsoft-skillopt.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - archify [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,engineering,productivity -> catalog/cards/archify.md
 - concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
@@ -105,7 +108,6 @@
 - presenton [Application/UNDER_REVIEW/unscored] productivity,design,mcp,ready-templates -> catalog/cards/presenton.md
 - qwen3-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/qwen3-tts.md
 - reelbench-skills [Agent Skill/UNDER_REVIEW/unscored] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
-- style-dictionary [Tool/UNDER_REVIEW/unscored] design-styles -> catalog/cards/style-dictionary.md
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
 - figwright [MCP Server/UNDER_REVIEW/unscored] mcp,design,engineering -> catalog/cards/figwright.md
 - kokoro-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md

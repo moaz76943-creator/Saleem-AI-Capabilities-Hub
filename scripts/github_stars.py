@@ -14,7 +14,7 @@ TOPICS={"motion-graphics":["motion-graphics","animation"],"design-styles":["desi
 "quality-gates":["testing","linting"],"publishing-scheduling":["social-media-scheduler"],
 "audience-analytics":["web-analytics"],"arabic-assets":["arabic-font","arabic"],
 "quota-tokens":["tokenizer","llm-router"],"backup-recovery":["backup"],
-"localization":["i18n","localization"],"voice-generation":["text-to-speech","tts"],"reels":["short-video"],"audio":["text-to-speech","arabic-tts"],
+"localization":["i18n","localization"],"captions-rtl":["subtitles","captions"],"voice-generation":["text-to-speech","tts"],"reels":["short-video"],"audio":["text-to-speech","arabic-tts"],
 "research":["search-engine"],"engineering":["code-review"],"mcp":["mcp-server"],
 "language-learning":["spaced-repetition"],"monetization":["ecommerce"],"marketing":["marketing-automation"],
 # 2026-12-23 hooks cycle: bare domain names pollute search (hooks -> React/git

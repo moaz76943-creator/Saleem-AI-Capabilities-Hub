@@ -1,4 +1,4 @@
-# Medusa (headless commerce platform) — rank #173 overall
+# Medusa (headless commerce platform) — rank #175 overall
 
 - **ID:** `medusa` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, marketing · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23

@@ -15110,7 +15110,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -15124,13 +15124,14 @@
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
    "installation_method": "npx hyperframes init (isolated, pin version)",
-   "usage_examples": "UNKNOWN - pending tested example",
-   "test_results": "UNKNOWN - pending simulation test",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "usage_examples": "npx style-dictionary build (config: source tokens.json, css/variables platform) -> vars.css",
+   "test_results": "Isolated npm style-dictionary@4.4.0 --ignore-scripts (Apache-2.0, 169 pkgs/56MB deleted): tokens.json (color+dimension) -> css/variables vars.css correct. Transitive glob@10.5.0 deprecation/vuln warning noted; local build only.",
+   "quality_score": 68,
+   "evidence_level": "TESTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
-    "researched 2026-12-23, not yet simulation-tested; no score"
+    "researched 2026-12-23, not yet simulation-tested; no score",
+    "transitive glob@10.5.0 deprecated with known vulns (npm warning 2026-12-24); local token build only, no network service"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -15146,7 +15147,7 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "design-styles"
    ],
@@ -15181,7 +15182,7 @@
     "fonts": "UNKNOWN",
     "service": "UNKNOWN"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -19310,6 +19311,178 @@
     "reels": "يمنع صوتاً مقصوصاً/صامت الرأس/مسرّعاً قبل الجدولة",
     "simulation": "8 عيوب مزروعة 50/50 و300 سليم 3 إيجابي كاذب موثق",
     "quality-gates": "بوابة صوت قبل المزج بجانب sfx_guard وcut_guard"
+   }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT code; model API usage separate and may cost",
+   "output_rights": "yours (skill text)",
+   "usage_limits": "needs LLM rollouts; free quota only for us",
+   "supported_platforms": [
+    "Linux (Python 3.10+)"
+   ],
+   "required_permissions": "MEDIUM: model API keys if used; never give secrets",
+   "hardware_requirements": "light CPU; model calls external",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "not installed; isolated test pending",
+   "usage_examples": "pending isolated test with free quota on one of our skills",
+   "test_results": "none yet; execution-risk check blocked running cloned code 2026-12-24, documented only",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "DOCUMENTED",
+   "known_limitations": [
+    "يستهلك نداءات نموذج",
+    "مكاسب البائع غير مؤكدة عندنا",
+    "لم يُختبر بعد"
+   ],
+   "primary_alternative": "Qubot nightly/weekly loops (ours)",
+   "secondary_alternative": "manual skill editing with validation",
+   "offline_alternative": "manual",
+   "fallback_instructions": "keep Qubot loops.",
+   "rollback_instructions": "remove registry entry; nothing installed.",
+   "recommended_uses": [
+    "تحسين مهارة واحدة ببوابة تحقق قبل الاعتماد"
+   ],
+   "when_not_to_use": [
+    "بمفاتيح مدفوعة أو بلا مجموعة تحقق"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "agent-skills",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "microsoft-skillopt",
+   "name": "Microsoft SkillOpt",
+   "type": "Framework",
+   "category": "agent-skills",
+   "description": "محسن مهارات وكلاء نصي من Microsoft: تعديلات مدفوعة بالمسارات وبوابات تحقق تنتج best_skill.md، بلا تغيير أوزان النموذج",
+   "official_url": "https://github.com/microsoft/SkillOpt",
+   "source_repository": "https://github.com/microsoft/SkillOpt",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "low (documented only)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "model API separate, may cost"
+   },
+   "domain_priority": {
+    "agent-skills": 90,
+    "simulation": 70,
+    "quality-gates": 75
+   },
+   "domain_notes": {
+    "agent-skills": "محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة",
+    "simulation": "محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة",
+    "quality-gates": "محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة"
+   },
+   "last_activity": "2026-12-24"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/captions-rtl/caption_guard.py captions.srt --duration 32 -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-caption-guard.md: 300 good 0 FP; 10 planted defect types 50/50 each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ المزامنة مع الصوت الفعلي والجمال حكم بشري",
+    "SRT فقط، لا ASS كاراوكي بوسوم \\k"
+   ],
+   "primary_alternative": "cut_guard.py timing + human viewing",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل SRT عربي قبل حرقه في الريلز"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "captions-rtl",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "caption-guard-check",
+   "name": "Caption Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس كابشن عربي RTL كاراوكي قبل الحرق — تداخل، 2-3 كلمات، مدة، سرعة قراءة، فجوات، بداية متأخرة، لاتيني/بيدي، كابشن عالق",
+   "official_url": "templates/captions-rtl",
+   "source_repository": "templates/captions-rtl/caption_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/captions-rtl",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "captions-rtl": 92,
+    "reels": 80,
+    "simulation": 75,
+    "quality-gates": 78
+   },
+   "domain_notes": {
+    "captions-rtl": "قدرة 2/4: كابشن 2-3 كلمات مقروء بلا تداخل/فجوة قبل الحرق",
+    "reels": "يمنع كابشن خاطفاً/عالقاً/متأخراً عن الهوك قبل الجدولة",
+    "simulation": "10 عيوب مزروعة 50/50 و300 سليم 0 إيجابي كاذب",
+    "quality-gates": "بوابة كابشن بجانب voice/sfx/cut guards"
    }
   }
  ],

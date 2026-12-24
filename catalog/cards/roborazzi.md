@@ -1,4 +1,4 @@
-# Roborazzi (JVM Android screenshot testing) — rank #148 overall
+# Roborazzi (JVM Android screenshot testing) — rank #150 overall
 
 - **ID:** `roborazzi` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android, automation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

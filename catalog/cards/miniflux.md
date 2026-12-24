@@ -1,4 +1,4 @@
-# Miniflux (RSS feed reader) — rank #145 overall
+# Miniflux (RSS feed reader) — rank #147 overall
 
 - **ID:** `miniflux` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

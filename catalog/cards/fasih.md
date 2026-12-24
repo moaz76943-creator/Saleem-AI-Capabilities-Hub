@@ -1,4 +1,4 @@
-# Fasih — rank #193 overall
+# Fasih — rank #195 overall
 
 - **ID:** `fasih` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, language-learning, voice-generation, ai-models · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23

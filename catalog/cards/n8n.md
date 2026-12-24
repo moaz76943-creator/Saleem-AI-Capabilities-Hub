@@ -1,4 +1,4 @@
-# n8n — rank #214 overall
+# n8n — rank #216 overall
 
 - **ID:** `n8n` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

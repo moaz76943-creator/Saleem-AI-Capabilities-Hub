@@ -1,4 +1,4 @@
-# Cut Guard Checker (ours) — rank #24 overall
+# Cut Guard Checker (ours) — rank #25 overall
 
 - **ID:** `cut-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** transitions, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

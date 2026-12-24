@@ -8,7 +8,7 @@
 
 1. **[Anime.js](../../catalog/cards/anime-js.md)** [TESTED/82] — ستايل حركة خفيف
 2. **[GSAP (animation library)](../../catalog/cards/gsap.md)** [TESTED/80] — ستايل حركة
-3. **[shadcn/ui](../../catalog/cards/shadcn-ui.md)** [UNDER_REVIEW/unscored] — مكونات وقوالب ستايل للوكلاء
+3. **[Style Dictionary](../../catalog/cards/style-dictionary.md)** [TESTED/68] — تحويل design tokens لكل المنصات
 
 ## كيف تختار
 
