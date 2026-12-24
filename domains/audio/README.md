@@ -8,7 +8,7 @@
 
 1. **[pyloudnorm (loudness meter)](../../catalog/cards/pyloudnorm.md)** [TESTED/80] — قياس جهارة الريلز الناجح LUFS لمقارنتها بريلزنا
 2. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
-3. **[ffmpeg-normalize (EBU R128 loudness normalization)](../../catalog/cards/ffmpeg-normalize.md)** [TESTED/74] — Python wrapper around ffmpeg loudnorm for batch EBU R128 normalization. 1,554 stars 2026-12-23. Relevant to -14 LUFS Reels target.
+3. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** [TESTED/76] — 50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح
 
 ## كيف تختار
 

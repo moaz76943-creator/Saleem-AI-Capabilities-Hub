@@ -515,9 +515,9 @@
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "4.2.9 LTS portable local (~/workspace/tools/blender-dl)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-24",
    "commercial_rights": "UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -531,12 +531,13 @@
    "dependencies": [],
    "installation_method": "UNKNOWN",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not installed; heavy on 4vCPU/8GB. GPL-3.0+. Headless render timing test pending before any recommendation.",
+   "test_results": "TESTED 2026-12-24: Cycles CPU 720x1280 2 samples ~29.5s/frame (35s Reel ~8.6h), best film look of tested routes. EEVEE_NEXT via extracted libEGL+Mesa llvmpipe: frame 1 unfinished after 391s, KILLED on CPU-only VM (external: software EEVEE ~40x slower than Cycles). benchmarks/RESULTS-2026-12-24-godot-eevee-3d.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "heavy on 4vCPU/8GB without GPU; classify separately for such environments"
+    "heavy on 4vCPU/8GB without GPU; classify separately for such environments",
+    "EEVEE software/llvmpipe killed 2026-12-24 (>391s/frame unfinished); EEVEE needs real GPU"
    ],
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
@@ -13934,7 +13935,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "CC0 commercial allowed, attribution optional",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -13945,16 +13946,17 @@
     "Android/Termux"
    ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "CPU; scales with resolution/filters",
+   "hardware_requirements": "CPU trivial; 51 short wavs",
    "dependencies": [],
-   "installation_method": "Download zip from kenney.nl (verify License.txt CC0)",
-   "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Not tested locally yet; documented from official source 2026-12-23. No score before test.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
+   "installation_method": "Download from kenney.nl or mirror Calinou/kenney-ui-audio tarball sha256 917c61ff26e8f4f5d5d51d8a65e33f2f83db9b368e781726345220b15edc1697; verify LICENSE.txt CC0; never commit audio here",
+   "usage_examples": "trim head/tail + normalize peak -12dBFS, then python3 templates/sfx-clean/sfx_guard.py click.wav (مجرّب: 51/51 pass 2026-12-24)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-stereo-kenney.md: LICENSE.txt CC0 commercial explicit; 51 stereo 44.1kHz wavs, 1/51 pass sfx_guard raw (hot peaks/head silence), 51/51 after trim+normalize -12dBFS",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "مؤثرات واجهة قصيرة فقط؛ لا whoosh سينمائي",
+    "raw files too hot (peak to 0dBFS) + head silence to 141ms: trim+normalize -12 before placing, measured 2026-12-24",
     "تحقق License.txt داخل الحزمة قبل الشحن"
    ],
    "primary_alternative": "ffmpeg",
@@ -13971,7 +13973,7 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "sfx-clean",
     "audio",
@@ -14008,11 +14010,11 @@
     "code": "CC0-1.0",
     "weights": "n/a",
     "data": "n/a",
-    "audio": "n/a",
+    "audio": "CC0-1.0 (LICENSE.txt in pack, commercial explicit, credit optional)",
     "fonts": "n/a",
     "service": "n/a - local"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -19170,13 +19172,13 @@
    ],
    "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
    "usage_examples": "python3 templates/sfx-clean/sfx_guard.py sfx.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)",
-   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md: 300 good 0 FP; 7 planted defect types 100/100; masking flagged/passed correctly; ZCR version false-flagged whoosh and was replaced by autocorrelation pitch strength",
+   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed)",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
    "known_limitations": [
     "اصطناعي فقط؛ السمع البشري حكم أخير على قراءة الموسيقى",
-    "wav 16/8-bit فقط"
+    "PCM wav only (8/16/24/32-bit); mp3/float wav convert first"
    ],
    "primary_alternative": "make_sfx.py (generation) + human ear",
    "secondary_alternative": "scripts/reels_critique.py",
@@ -23929,11 +23931,103 @@
     "quality-gates": "بوابة ملف نهائي: انتقال أسود وسط الريلز يفشل مغلقاً.",
     "reels": "لا غمسة سوداء تقتل النبضة بين المشاهد."
    }
+  },
+  {
+   "version": "4.3-stable (local binary, pinned in test)",
+   "last_release": "4.3-stable official 77dcf97d8 (local); newer 4.x exists upstream, untested",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT commercial allowed, no paid tier, no per-render fees",
+   "output_rights": "yours",
+   "usage_limits": "local render only; Movie Maker needs display/Xvfb (headless=dummy renderer, records nothing)",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + Xvfb; no account/API key",
+   "hardware_requirements": "155MB binary; OpenGL Compatibility renderer on Mesa llvmpipe CPU software GL works (measured)",
+   "dependencies": [
+    "xvfb",
+    "mesa-llvmpipe"
+   ],
+   "installation_method": "official linux x86_64 zip extracted to ~/workspace/tools/godot (already present)",
+   "usage_examples": "xvfb-run -a Godot --path proj --resolution 720x1280 --write-movie frames/f.png --fixed-fps 30 --quit-after 60",
+   "test_results": "TESTED 2026-12-24 isolated, orange-on-water 2s 720x1280 60f: 71-77s wall (~1.2s/frame, llvmpipe 427-469ms/frame) vs Blender Cycles 29.5s/frame and EEVEE-software >391s unfinished (killed). Motion verified (fill 5.7->7.0%, MAD 3.62). Visual: flat water/background, game look, below film bar. benchmarks/RESULTS-2026-12-24-godot-eevee-3d.md",
+   "quality_score": 72,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT source (godotengine/godot); local binary run only, no account/telemetry observed",
+   "known_limitations": [
+    "flat/stylized look without custom shaders; below animated-film bar as-is",
+    "Movie Maker needs Xvfb/display; --headless records nothing",
+    "llvmpipe ~1.2s/frame wall at 720x1280 under load; 1080x1920 untested",
+    "Arabic captions/voice pipeline not integrated (frames only)"
+   ],
+   "primary_alternative": "Blender Cycles (quality primary)",
+   "secondary_alternative": "Three.js headless Chrome",
+   "offline_alternative": "Blender Cycles",
+   "fallback_instructions": "Keep Cycles primary for hero scenes; Godot candidate fast-motion/preview track only.",
+   "rollback_instructions": "Remove ~/workspace/tools/godot; production pipeline unchanged.",
+   "recommended_uses": [
+    "معاينة حركة 3D سريعة ومشاهد أشكال بسيطة/فيزياء قبل رندر Cycles",
+    "تكرار سريع على التكوين والكاميرا بلا GPU"
+   ],
+   "when_not_to_use": [
+    "بديل جودة فيلم عن Cycles حتى بوابة ماء بشيدر + تكوين ممتلئ وحكم مقارن",
+    "رندر --headless بلا Xvfb (يسجل لا شيء)"
+   ],
+   "maintenance_status": "active upstream (4.x line, verified via docs 2026-12-24)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "video",
+    "reels"
+   ],
+   "id": "godot",
+   "name": "Godot (Movie Maker)",
+   "type": "Tool",
+   "category": "animation",
+   "description": "MIT 3D engine; Movie Maker offline frame recording from GDScript scenes, Compatibility OpenGL renderer runs on CPU llvmpipe.",
+   "official_url": "https://godotengine.org",
+   "source_repository": "https://github.com/godotengine/godot",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "~24x vs Cycles per frame measured",
+    "confidence": "MEDIUM"
+   },
+   "domain_priority": {
+    "motion-graphics": 80,
+    "ready-templates": 80
+   },
+   "domain_notes": {
+    "motion-graphics": "HTML/CSS/three.js templates, Arabic RTL verified in draft",
+    "ready-templates": "HTML page templates, draft render + Arabic RTL verified 2026-12-24"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "n/a - own procedural scenes",
+    "audio": "n/a",
+    "fonts": "verify per font before shipping",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 63,
+  "under_review_cap": 62,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -24240,6 +24334,15 @@
      "whisper-cpp TESTED_NARROW 58 (20:26 transitions, isolated pywhispercpp tiny: 67s/2s tone + hallucination)"
     ],
     "added": "transition-guard-check TESTED 80 ours; github_stars transitions only pyvideotrans GPL dubbing off-domain, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 63,
+    "to": 62,
+    "resolved": [
+     "kenney-ui-audio TESTED_NARROW 76 (21:26 sfx-clean, CC0 pack measured with sfx_guard: 1/51 raw, 51/51 trim+normalize)"
+    ],
+    "added": "none - sfx_guard 24/32-bit + stereo anti-phase upgrade ours; github_stars sfx-clean top registered/off-domain/waitlist"
    }
   ]
  },

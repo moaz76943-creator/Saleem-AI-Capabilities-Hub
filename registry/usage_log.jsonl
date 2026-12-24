@@ -75,3 +75,5 @@
 {"date": "2026-12-24", "id": "qdrant", "result": "success", "note": "v1.21.0 musl isolated: Arabic payload search 1.0/0.994 exact; gnu glibc2.43 absent"}
 {"date": "2026-12-24", "id": "transition-guard-check", "result": "success", "note": "300 clean 0 FP; planted dip/black-gap caught; ffmpeg dip FAIL gradients PASS"}
 {"date": "2026-12-24", "id": "whisper-cpp", "result": "partial", "note": "pywhispercpp 1.5.1 tiny isolated: 67s for 2s tone, hallucinated on non-speech; venv deleted"}
+{"date": "2026-12-24", "id": "sfx-guard-check", "result": "success", "note": "kenney pack audit 51 wavs: 1/51 raw, 51/51 trim+normalize 2026-12-24"}
+{"date": "2026-12-24", "id": "kenney-ui-audio", "result": "success", "note": "51 CC0 wavs measured with sfx_guard 2026-12-24"}

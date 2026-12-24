@@ -1,4 +1,4 @@
-# Reactive Resume — rank #272 overall
+# Reactive Resume — rank #273 overall
 
 - **ID:** `reactive-resume` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

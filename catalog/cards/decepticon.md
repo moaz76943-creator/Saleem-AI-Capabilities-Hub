@@ -1,4 +1,4 @@
-# Decepticon — rank #237 overall
+# Decepticon — rank #238 overall
 
 - **ID:** `decepticon` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

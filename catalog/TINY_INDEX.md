@@ -60,6 +60,7 @@
 - agnix [Tool/TESTED/76] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- kenney-ui-audio [Dataset/TESTED/76] sfx-clean,audio,arabic-assets -> catalog/cards/kenney-ui-audio.md
 - llmfit [Tool/TESTED/76] ai-models,quota-tokens -> catalog/cards/llmfit.md
 - mcp-python-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-typescript-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
@@ -79,6 +80,7 @@
 - vawe [Tool/TESTED/74] motion-graphics,ready-templates -> catalog/cards/vawe.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - gitdiagram [Service/TESTED/72] engineering,research -> catalog/cards/gitdiagram.md
+- godot [Tool/TESTED/72] animation,video,reels -> catalog/cards/godot.md
 - headroom [Library/TESTED/72] quota-tokens,agent-skills -> catalog/cards/headroom.md
 - mobile-mcp [MCP Server/TESTED/72] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - moviepy [Library/TESTED/72] reels,video,animation,editing,transitions,reels-critique-repair -> catalog/cards/moviepy.md
@@ -107,7 +109,6 @@
 - silma-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/silma-tts.md
 - wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation,video-generation,ai-models -> catalog/cards/wan22-ti2v-5b.md
 - comfyui [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models,viral-reels-makers -> catalog/cards/comfyui.md
-- kenney-ui-audio [Dataset/UNDER_REVIEW/unscored] sfx-clean,audio,arabic-assets -> catalog/cards/kenney-ui-audio.md
 - moneyprinterturbo [Tool/UNDER_REVIEW/unscored] viral-reels-makers,top-discovery,simulation -> catalog/cards/moneyprinterturbo.md
 - shadcn-ui [Tool/UNDER_REVIEW/unscored] design-styles -> catalog/cards/shadcn-ui.md
 - habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/habibi-tts.md

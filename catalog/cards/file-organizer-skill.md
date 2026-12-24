@@ -1,4 +1,4 @@
-# File Organizer Skill — rank #261 overall
+# File Organizer Skill — rank #262 overall
 
 - **ID:** `file-organizer-skill` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

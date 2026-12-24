@@ -8,7 +8,7 @@
 
 1. **[libass](../../catalog/cards/libass.md)** [TESTED/80] — عرض كابشن عربي مشكّل وموقّت على الفيديو؛ أصل نصي عربي عملي.
 2. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** [TESTED/78] — أيقونات SVG متسقة مرخصة ISC للتطبيقات والمصغرات والتسويق.
-3. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** [UNDER_REVIEW/unscored] — مؤثرات CC0 تجارية صريحة
+3. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** [TESTED/76] — مؤثرات CC0 تجارية صريحة
 
 ## كيف تختار
 

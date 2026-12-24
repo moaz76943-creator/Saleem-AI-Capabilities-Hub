@@ -1,4 +1,4 @@
-# SILMA TTS v1 — rank #106 overall
+# SILMA TTS v1 — rank #108 overall
 
 - **ID:** `silma-tts` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# Uptime Kuma — rank #116 overall
+# Uptime Kuma — rank #117 overall
 
 - **ID:** `uptime-kuma` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

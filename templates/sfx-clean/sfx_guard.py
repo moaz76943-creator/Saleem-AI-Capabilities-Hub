@@ -4,8 +4,12 @@
 Capability 4+2 (meaning-change beat + hook): an SFX must mark the beat
 without competing with pronunciation and without reading as music.
 Checks (stdlib only): clipping, peak above -6 dBFS, duration > 0.8 s,
-head silence > 60 ms (late hit), tail mostly silence, DC offset, and
-sustained flat tonal energy (music risk). With --voice/--at it also
+head silence > 60 ms (late hit), tail mostly silence, DC offset,
+sustained flat tonal energy (music risk), and stereo anti-phase /
+one-silent-channel (mono phone playback cancels or halves the hit).
+Reads 8/16/24/32-bit PCM wav (Sonniss/Kenney-style packs are often
+24-bit stereo; the old 16-bit-only reader crashed on them).
+With --voice/--at it also
 flags masking: SFX RMS within 8 dB of the voice RMS at the placement.
 
 Usage: python3 sfx_guard.py sfx.wav [--voice voice.wav --at 1.85]
@@ -14,20 +18,32 @@ Human ear stays the final judge of "does this read as music".
 """
 import argparse, json, math, struct, sys, wave
 
-def read_wav(path):
+def read_wav_channels(path):
+    """Return ([channel samples...], sr) for 8/16/24/32-bit PCM wav."""
     with wave.open(path, "rb") as w:
         ch, sw, sr, n = w.getnchannels(), w.getsampwidth(), w.getframerate(), w.getnframes()
         raw = w.readframes(n)
-    if sw == 2:
-        vals = struct.unpack("<%dh" % (len(raw) // 2), raw)
-        samples = [v / 32768.0 for v in vals]
-    elif sw == 1:
-        samples = [(b - 128) / 128.0 for b in raw]
+    if sw == 1:
+        flat = [(b - 128) / 128.0 for b in raw]
+    elif sw == 2:
+        flat = [v / 32768.0 for v in struct.unpack("<%dh" % (len(raw) // 2), raw)]
+    elif sw == 3:  # 24-bit little-endian signed, common in SFX packs
+        flat = []
+        for i in range(0, len(raw) - 2, 3):
+            v = raw[i] | (raw[i + 1] << 8) | (raw[i + 2] << 16)
+            flat.append((v - (1 << 24) if v >= (1 << 23) else v) / 8388608.0)
+    elif sw == 4:
+        flat = [v / 2147483648.0 for v in struct.unpack("<%di" % (len(raw) // 4), raw)]
     else:
-        raise ValueError(f"unsupported sample width {sw} (convert to 16-bit wav)")
-    if ch > 1:  # downmix by averaging channels
-        samples = [sum(samples[i:i + ch]) / ch for i in range(0, len(samples) - ch + 1, ch)]
-    return samples, sr
+        raise ValueError(f"unsupported sample width {sw} (convert to PCM wav)")
+    return [flat[c::ch] for c in range(ch)], sr
+
+def read_wav(path):
+    chans, sr = read_wav_channels(path)
+    if len(chans) == 1:
+        return chans[0], sr
+    n = min(len(c) for c in chans)
+    return [sum(c[i] for c in chans) / len(chans) for i in range(n)], sr
 
 def rms(xs):
     return math.sqrt(sum(x * x for x in xs) / len(xs)) if xs else 0.0
@@ -35,7 +51,7 @@ def rms(xs):
 def db(x):
     return round(20 * math.log10(x), 2) if x > 0 else -120.0
 
-def check(samples, sr, voice=None, at=None):
+def check(samples, sr, voice=None, at=None, channels=None):
     defects = []
     if not samples:
         return ["empty"], {}
@@ -77,6 +93,16 @@ def check(samples, sr, voice=None, at=None):
         defects.append(f"DC offset {dc:.3f}: clicks on mix, high-pass or regenerate")
     if dur > 0.25 and first_rms > 0 and last_rms > 0.5 * first_rms and pitch_strength > 0.85:
         defects.append("sustained flat tonal energy: music risk, human ear gate required")
+    if channels and len(channels) >= 2:
+        a, b = channels[0], channels[1]
+        ra, rb = rms(a), rms(b)
+        if ra > 0 and rb > 0:
+            n = min(len(a), len(b))
+            corr = sum(a[i] * b[i] for i in range(n)) / (n * ra * rb)
+            if corr < -0.5:
+                defects.append(f"stereo anti-phase corr {corr:.2f}: hit cancels on mono phone speaker")
+        elif (ra == 0) != (rb == 0):
+            defects.append("one stereo channel silent: convert to mono before placing")
     metrics = {"duration_s": round(dur, 3), "peak_dbfs": db(peak),
                "rms_dbfs": db(rms(samples)), "head_silence_ms": round(head * 1000),
                "pitch_strength": round(pitch_strength, 3)}
@@ -95,9 +121,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("sfx"); ap.add_argument("--voice"); ap.add_argument("--at", type=float)
     a = ap.parse_args()
-    samples, sr = read_wav(a.sfx)
+    chans, sr = read_wav_channels(a.sfx)
+    samples = chans[0] if len(chans) == 1 else [
+        sum(c[i] for c in chans) / len(chans) for i in range(min(len(c) for c in chans))]
     voice = read_wav(a.voice) if a.voice else None
-    defects, metrics = check(samples, sr, voice, a.at)
+    defects, metrics = check(samples, sr, voice, a.at, channels=chans)
     print(json.dumps({"pass": not defects, "defects": defects, "metrics": metrics},
                      ensure_ascii=False, indent=1))
     sys.exit(1 if defects else 0)

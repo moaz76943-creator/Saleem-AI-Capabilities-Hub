@@ -1,4 +1,4 @@
-# Unslop (theclaymethod) — rank #93 overall
+# Unslop (theclaymethod) — rank #95 overall
 
 - **ID:** `unslop` · **Type:** Agent Skill · **Status:** TESTED · **Score:** 70
 - **Domains:** agent-skills, productivity, language · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

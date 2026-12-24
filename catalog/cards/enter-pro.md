@@ -1,4 +1,4 @@
-# Enter Pro (Converge AI) — rank #260 overall
+# Enter Pro (Converge AI) — rank #261 overall
 
 - **ID:** `enter-pro` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24
