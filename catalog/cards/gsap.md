@@ -1,4 +1,4 @@
-# GSAP (animation library) — rank #29 overall
+# GSAP (animation library) — rank #30 overall
 
 - **ID:** `gsap` · **Type:** Library · **Status:** TESTED · **Score:** 80
 - **Domains:** animation, reels, video, design, hooks, ready-templates, transitions, viral-reels-makers, motion-graphics, design-styles · **Evidence:** TESTED · **Last verified:** 2026-12-22

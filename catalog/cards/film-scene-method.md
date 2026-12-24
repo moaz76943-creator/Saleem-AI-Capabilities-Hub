@@ -1,4 +1,4 @@
-# Film Scene Method (ours) — rank #27 overall
+# Film Scene Method (ours) — rank #28 overall
 
 - **ID:** `film-scene-method` · **Type:** Agent Skill · **Status:** TESTED · **Score:** 80
 - **Domains:** agent-skills, ready-templates, simulation, reels-critique-repair, video-generation · **Evidence:** TESTED · **Last verified:** 2026-12-23

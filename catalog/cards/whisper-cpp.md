@@ -1,4 +1,4 @@
-# whisper.cpp (local Whisper ASR, C/C++) — rank #104 overall
+# whisper.cpp (local Whisper ASR, C/C++) — rank #107 overall
 
 - **ID:** `whisper-cpp` · **Type:** Library · **Status:** TESTED · **Score:** 58
 - **Domains:** audio, reels, language, quality-gates, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# SVGO (SVG optimizer) — rank #56 overall
+# SVGO (SVG optimizer) — rank #57 overall
 
 - **ID:** `svgo` · **Type:** Tool · **Status:** TESTED · **Score:** 78
 - **Domains:** images, design, reels, marketing · **Evidence:** TESTED · **Last verified:** 2026-12-23

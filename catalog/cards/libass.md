@@ -1,4 +1,4 @@
-# libass — rank #32 overall
+# libass — rank #33 overall
 
 - **ID:** `libass` · **Type:** Programming Library · **Status:** TESTED · **Score:** 80
 - **Domains:** reels, video, editing, arabic-assets · **Evidence:** TESTED · **Last verified:** 2026-12-22

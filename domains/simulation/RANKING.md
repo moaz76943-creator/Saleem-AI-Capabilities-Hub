@@ -25,9 +25,9 @@
 21. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** (`retention-exit-analyzer`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.
 22. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات موضوع حقيقية للعينة
 23. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL للتجربة
-24. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
-25. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
-26. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إيقاع لقطات ومنحنى حركة لمعايرة متغيرات المحاكاة
+24. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [TESTED/76] ترخيص: Apache-2.0 — وظيفته هنا: إيقاع لقطات ومنحنى حركة لمعايرة متغيرات المحاكاة
+25. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
+26. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
 27. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
 28. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
 29. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة

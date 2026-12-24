@@ -140,6 +140,35 @@ def beat_cadence(path):
                      for i in range(5, min(len(frames), 11)))
     return beats, longest, second
 
+def hook_motion_detail(path):
+    """Changed-pixel motion in 0-2s at 10fps (135x240 gray).
+
+    aHash (8x8) misses a small moving subject and cannot see WHEN
+    motion starts (a transformation at 1.5s still passes 0-vs-2s).
+    frac = share of pixels changing by >25 gray levels per 0.1s step;
+    the >25 floor makes film grain/noise read as 0.0 (measured:
+    noise-only MAD 0.72 but frac 0.0) while a 60px subject moving
+    80px/s reads frac 0.0030. Returns (onset_s|None, mean_frac,
+    cumulative_frac_0_to_2s). Thresholds from the 2026-12-24
+    head-to-head in benchmarks/RESULTS-2026-12-24-hook-motion-onset.md.
+    """
+    w, h = 135, 240
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", "2.5", "-i", path,
+                        "-vf", f"fps=10,scale={w}:{h},format=gray",
+                        "-f", "rawvideo", "-"], capture_output=True)
+    n = w * h
+    frames = [r.stdout[i:i + n] for i in range(0, len(r.stdout) - n + 1, n)]
+    if len(frames) < 3:
+        return None, 0.0, 0.0
+    fracs = []
+    for a, b in zip(frames, frames[1:]):
+        fracs.append(sum(1 for x, y in zip(a, b) if abs(x - y) > 25) / n)
+    onset = next((i * 0.1 for i, f in enumerate(fracs) if f >= 0.0005), None)
+    mean_frac = sum(fracs[:20]) / max(1, len(fracs[:20]))
+    last = frames[min(20, len(frames) - 1)]
+    cum = sum(1 for x, y in zip(frames[0], last) if abs(x - y) > 25) / n
+    return onset, mean_frac, cum
+
 def check(path, question="", expect_loop=False):
     defects = []
     px, w, h = frame_gray(path)
@@ -160,9 +189,19 @@ def check(path, question="", expect_loop=False):
     if bottom_edges > 0.025:  # seeded UI-zone text measured 0.047; clean=0.0
         defects.append("busy bottom 16% (UI zone): platform caption/buttons will "
                        "cover it -- move subject/text up")
-    if motion < 6:
-        defects.append(f"static hook: visual distance {motion} in first 2s -- "
+    m_onset, m_mean_frac, m_cum_frac = hook_motion_detail(path)
+    if motion < 6 and m_mean_frac < 0.0005 and m_cum_frac < 0.004:
+        defects.append(f"static hook: visual distance {motion}, changed-pixel "
+                       f"frac {m_mean_frac:.4f} in first 2s -- "
                        "open on the transformation, not a still")
+    elif motion < 6 and m_mean_frac < 0.0015:
+        defects.append(f"weak hook motion: changed-pixel frac {m_mean_frac:.4f} "
+                       "(<0.0015) in first 2s -- a slow drift reads as a "
+                       "slideshow; make the subject visibly transform")
+    if m_onset is None or m_onset > 0.6:
+        when = "never" if m_onset is None else f"at {m_onset:.1f}s"
+        defects.append(f"motion onset {when} (>0.6s): the first frame must "
+                       "already be moving inside the swipe-decision window")
     words = question.split()
     if question:
         if len(words) > 9:
@@ -214,6 +253,9 @@ def check(path, question="", expect_loop=False):
                         "top_band_std": round(top_std, 1),
                         "bottom_ui_edge_density": round(bottom_edges, 4),
                         "hook_motion_0_2s": motion,
+                        "motion_onset_s": m_onset,
+                        "hook_changed_frac_mean": round(m_mean_frac, 5),
+                        "hook_changed_frac_cum_2s": round(m_cum_frac, 5),
                         "question_words": len(words),
                         "duration_s": round(dur, 2),
                         "audio_onset_s": None if onset is None else round(onset, 2),

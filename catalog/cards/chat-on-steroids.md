@@ -1,4 +1,4 @@
-# Chat On Steroids — rank #247 overall
+# Chat On Steroids — rank #250 overall
 
 - **ID:** `chat-on-steroids` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, mcp · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

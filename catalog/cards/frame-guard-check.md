@@ -1,4 +1,4 @@
-# Frame Guard Checker (ours) — rank #28 overall
+# Frame Guard Checker (ours) — rank #29 overall
 
 - **ID:** `frame-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** quality-gates, reels, reels-critique-repair, simulation, captions-rtl · **Evidence:** TESTED · **Last verified:** 2026-12-24

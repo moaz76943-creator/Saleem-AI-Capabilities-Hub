@@ -1,4 +1,4 @@
-# Metadata Guard Checker (ours) — rank #35 overall
+# Metadata Guard Checker (ours) — rank #36 overall
 
 - **ID:** `metadata-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** publishing-scheduling, reels, quality-gates, simulation · **Evidence:** TESTED · **Last verified:** 2026-12-24

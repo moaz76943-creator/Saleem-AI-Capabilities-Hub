@@ -1,4 +1,4 @@
-# OmniRoute — rank #268 overall
+# OmniRoute — rank #271 overall
 
 - **ID:** `omniroute` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

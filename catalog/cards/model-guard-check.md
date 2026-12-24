@@ -1,4 +1,4 @@
-# Model Card Guard Checker (ours) — rank #36 overall
+# Model Card Guard Checker (ours) — rank #37 overall
 
 - **ID:** `model-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** ai-models, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

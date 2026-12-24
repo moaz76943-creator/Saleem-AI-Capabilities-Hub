@@ -77,3 +77,5 @@
 {"date": "2026-12-24", "id": "whisper-cpp", "result": "partial", "note": "pywhispercpp 1.5.1 tiny isolated: 67s for 2s tone, hallucinated on non-speech; venv deleted"}
 {"date": "2026-12-24", "id": "sfx-guard-check", "result": "success", "note": "kenney pack audit 51 wavs: 1/51 raw, 51/51 trim+normalize 2026-12-24"}
 {"date": "2026-12-24", "id": "kenney-ui-audio", "result": "success", "note": "51 CC0 wavs measured with sfx_guard 2026-12-24"}
+{"date":"2026-12-24","id":"deliver-guard-check","result":"success","note":"16 clean 0 FP, 8 planted defects caught 2026-12-24"}
+{"date":"2026-12-24","id":"reelbench-skills","result":"success","note":"isolated seed exact cuts 2/4s, motion ranked 2026-12-24"}

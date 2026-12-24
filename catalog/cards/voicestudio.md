@@ -1,4 +1,4 @@
-# VoiceStudio (debpalash) — rank #177 overall
+# VoiceStudio (debpalash) — rank #179 overall
 
 - **ID:** `voicestudio` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** voice-generation, audio, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

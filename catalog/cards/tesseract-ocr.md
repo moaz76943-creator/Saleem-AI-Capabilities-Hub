@@ -1,4 +1,4 @@
-# Tesseract OCR (on-screen text extraction) — rank #146 overall
+# Tesseract OCR (on-screen text extraction) — rank #148 overall
 
 - **ID:** `tesseract-ocr` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-reverse-engineering, reels, quality-gates, ai-models, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -18630,8 +18630,8 @@
     "video-reverse-engineering",
     "quality-gates"
    ],
-   "current_status": "UNDER_REVIEW",
-   "quality_score": null,
+   "current_status": "TESTED",
+   "quality_score": 76,
    "license": "Apache-2.0 (GitHub LICENSE verified 2026-12-23; 1,299 stars signal only)",
    "commercial_rights": "allowed (BSD-2-Clause) incl. shipping in app with notice",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
@@ -18651,10 +18651,10 @@
     "ffprobe"
    ],
    "installation_method": "git clone; read scripts/install.sh before running (symlinks into ~/.claude/skills or ~/.codex/skills); or copy skills/video-shots. Requires node>=18 + ffmpeg/ffprobe, no npm deps, no API keys (README 2026-12-23). NOT installed yet.",
-   "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Discovered 2026-12-23 via fixed github_stars simulation topics (video-analysis/shot-analysis/scene-detection). Source verified: Apache-2.0, no API keys, demo report 53 shots/3.83s avg/15 gates on author sample (their claim, not our test). Simulation A/B vs reels_critique/aHash on unified proxy before any score.",
-   "evidence_level": "DOCUMENTED",
-   "security_status": "Source/license documented 2026-12-23; audit install.sh and skill scripts before running (symlink install).",
+   "usage_examples": "node skills/video-shots/scripts/video-shots.mjs seed reel.mp4 > shots.json  # tried 2026-12-24: exact cuts 2.00/4.00s on synthetic 3-scene clip",
+   "test_results": "TESTED_NARROW 2026-12-24 isolated: tarball audited (no network/env; execFileSync ffmpeg/ffprobe only), video-shots seed on synthetic 3-scene 540x960 clip: cuts exactly 2.00/4.00s, motion 0/0.1/2.0 correctly ranked static<gradients<testsrc2, 2.5s. Seed only; semantic fields LLM-filled, validate/render untested; zh UI; repo 77MB with demo media - copy skill folder only, never run install.sh blind.",
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED (scripts read 2026-12-24: no network, no env, ffmpeg/ffprobe execFileSync, rmSync own temp list only)",
    "known_limitations": [
     "مهارات Claude/Codex: الحكم البصري من جلسة النموذج، القياس ffmpeg فقط",
     "منتج Reelbench Studio المدفوع للراعي مستبعد تماماً",
@@ -18673,8 +18673,8 @@
    "maintenance_status": "active (pushed 2026-11-09, verified 2026-12-23)",
    "version": "5.0.3 (PyPI verified 2026-12-23)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "last_activity": "2026-11-09",
+   "last_verified": "2026-12-24",
+   "last_activity": "2026-12-24",
    "next_review": "2026-12-30",
    "local_path": "",
    "output_rights": "yours",
@@ -24023,11 +24023,251 @@
    },
    "last_activity": "2026-12-24",
    "cpu_only_supported": true
+  },
+  {
+   "version": "model v0.3.0 / pip ichkil 1.1.0 (tested 2026-12-24)",
+   "last_release": "v0.3.0 (HF tag, read 2026-12-24)",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT weights/code commercial allowed; external production tool use; fresh data-rights review before shipping inside an app",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local after first model download",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "first use downloads 22MB model from HF + SHA-256 verify, then offline; local text only",
+   "hardware_requirements": "CPU, onnxruntime; 7.8ms/sentence measured",
+   "dependencies": [
+    "onnxruntime",
+    "numpy"
+   ],
+   "installation_method": "pip install ichkil==1.1.0 (isolated, pin)",
+   "usage_examples": "import ichkil; ichkil.diacritize('يطفو الزيت فوق الماء')  # compare vs script tashkeel, flag disagreements",
+   "test_results": "TESTED 2026-12-24 isolated venv, head-to-head vs text2tashkeel 6.1.0a3 on same 8 hand-vocalized Reel MSA sentences (222 letters): ichkil DER 2.25% (5/222) vs 5.41% (12/222); numbers sentence exact; 7.8ms/call cached. benchmarks/RESULTS-2026-12-24-tashkeel-ichkil.md",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT source (Ichkil org); model download SHA-256 verified by client; no account/telemetry found in test",
+   "known_limitations": [
+    "case endings (i'rab) weakest: flags are questions, not verdicts",
+    "strips existing diacritics before inference: QA is compare-mode only",
+    "training-data per-corpus rights not itemized despite MIT weights",
+    "young single-author project v0.3; first use needs HF download"
+   ],
+   "primary_alternative": "templates/arabic-voice tashkeel_gate (stdlib, primary)",
+   "secondary_alternative": "camel-tools (heavy, dediac tested)",
+   "offline_alternative": "tashkeel_gate stdlib",
+   "fallback_instructions": "Keep tashkeel_gate primary; ichkil is second opinion only, never auto-overwrite script.",
+   "rollback_instructions": "Remove isolated install + HF cache model; pipeline unchanged.",
+   "recommended_uses": [
+    "فحص تشكيل نص الريلز قبل الصوت: اختلاف = كلمة تُراجع، لا تُستبدل تلقائياً"
+   ],
+   "when_not_to_use": [
+    "حكم نهائي على الإعراب أو النطق: السمع البشري أخير",
+    "شحن داخل تطبيق قبل مراجعة حقوق بيانات التدريب"
+   ],
+   "maintenance_status": "active (v0.3.0, verified 2026-12-24)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "arabic-voice",
+    "audio"
+   ],
+   "id": "ichkil",
+   "name": "Ichkil (Arabic tashkeel ONNX)",
+   "type": "AI Model",
+   "category": "arabic-nlp",
+   "description": "مشكّل عربي خفيف ONNX (5.6M، 22MB، MIT): رأي ثانٍ لفحص تشكيل نص الريلز قبل توليد الصوت، CPU بلا PyTorch",
+   "official_url": "https://huggingface.co/ichkil/ichkil",
+   "source_repository": "https://github.com/Ichkil/ichkil",
+   "license": "MIT code+weights (HF card + pip metadata verified 2026-12-24); training corpora itemized on card, per-corpus rights not itemized",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-24, not in production yet",
+   "domain_priority": {
+    "arabic-voice": 74,
+    "reels": 74
+   },
+   "domain_notes": {
+    "arabic-voice": "tashkeel second-opinion QA, DER 2.25% on Reel sample 2026-12-24",
+    "reels": "script tashkeel check before TTS"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "MIT",
+    "data": "corpora itemized, per-corpus rights UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "HF download first use only"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "6.1.0a3 alpha (tested 2026-12-24)",
+   "last_release": "6.1.0a3 (PyPI, tested 2026-12-24)",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "code Apache-2.0; bundled weights rights unclear = not explicit",
+   "output_rights": "yours",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "local text only; bundled models offline",
+   "hardware_requirements": "CPU, onnxruntime; 10.2ms/sentence measured",
+   "dependencies": [
+    "onnxruntime",
+    "numpy"
+   ],
+   "installation_method": "pip install --pre text2tashkeel (alpha; not recommended)",
+   "usage_examples": "from text2tashkeel import Diacritizer; Diacritizer().diacritize(text)",
+   "test_results": "REJECTED by comparison 2026-12-24: same 8-sentence Reel sample DER 5.41% (12/222) vs ichkil 2.25% (5/222); numbers sentence 2 real errors; alpha + per-model license opacity. benchmarks/RESULTS-2026-12-24-tashkeel-ichkil.md",
+   "quality_score": null,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "Apache-2.0 source; alpha pre-release, no provenance on PyPI files",
+   "known_limitations": [
+    "worse DER than ichkil on our sample",
+    "alpha version churn",
+    "bundled model licenses not itemized"
+   ],
+   "primary_alternative": "ichkil (TESTED 74)",
+   "secondary_alternative": "tashkeel_gate stdlib",
+   "offline_alternative": "ichkil",
+   "fallback_instructions": "Use ichkil; revisit only if it beats ichkil on the same sample with licenses itemized.",
+   "rollback_instructions": "Remove isolated install.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "بديل ichkil حالياً: أسوأ بالأرقام وترخيص نماذجه غير مفصّل"
+   ],
+   "maintenance_status": "alpha churn (6.1.0a3, verified 2026-12-24)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "arabic-voice"
+   ],
+   "id": "text2tashkeel",
+   "name": "text2tashkeel (rawi ONNX picker)",
+   "type": "Tool",
+   "category": "arabic-nlp",
+   "description": "مشكّل عربي ONNX بنماذج rawi مضمنة؛ خسر المقارنة المباشرة أمام ichkil على عينة الريلز",
+   "official_url": "https://pypi.org/project/text2tashkeel/",
+   "source_repository": "https://github.com/TigreGotico/text2tashkeel",
+   "license": "Apache-2.0 code (LICENSE in wheel verified 2026-12-24); bundled model licenses not itemized (credits doc 404)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": "tested+rejected 2026-12-24",
+   "domain_priority": {},
+   "domain_notes": {},
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "UNKNOWN per bundled model",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/editing/deliver_guard.py reel.mp4 -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-deliver-guard.md: 16 clean 0 FP; planted yuv444/mpeg4/starved-bitrate/HDR-tags/rotation/low-samplerate/opus/VFR all defect; no-faststart warning only",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "مواصفة تسليم فقط: لا حكم محتوى/جمال/احتفاظ",
+    "عتبة البتريت قاعدة إنتاج لا قياس منصة"
+   ],
+   "primary_alternative": "video_guard.py (generated clip) + transition/motion guards (pixels) — هذا يفحص الحاوية والمواصفة",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز نهائي قبل الجدولة: codec/CFR/rotation/HDR/بتريت"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "editing",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "deliver-guard-check",
+   "name": "Deliver Guard (final-file delivery spec)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Final-file guard: container/codec/pix_fmt/CFR/rotation/HDR-tags/audio-codec/bitrate/faststart delivery spec fails closed before scheduling. Pixel guards never look at the container.",
+   "official_url": "templates/editing",
+   "source_repository": "templates/editing/deliver_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/editing",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic rendered simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "editing": 1,
+    "quality-gates": 2,
+    "reels": 3
+   },
+   "domain_notes": {
+    "editing": "مواصفة تسليم الملف النهائي تفشل مغلقة قبل الجدولة.",
+    "quality-gates": "بوابة ملف نهائي: حاوية/ترميز/VFR/rotation.",
+    "reels": "لا ملف يُسحق أو يُدار أو يُرفض قبل أن يراه أحد."
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 62,
+  "under_review_cap": 61,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -24343,6 +24583,15 @@
      "kenney-ui-audio TESTED_NARROW 76 (21:26 sfx-clean, CC0 pack measured with sfx_guard: 1/51 raw, 51/51 trim+normalize)"
     ],
     "added": "none - sfx_guard 24/32-bit + stereo anti-phase upgrade ours; github_stars sfx-clean top registered/off-domain/waitlist"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 62,
+    "to": 61,
+    "resolved": [
+     "reelbench-skills TESTED_NARROW 76 (22:26 editing, isolated seed exact cuts)"
+    ],
+    "added": "deliver-guard-check TESTED 80 ours; github_stars editing top registered/waitlist (hypit NOASSERTION face-swap, filmcraft GUI waitlist), no new UNDER_REVIEW"
    }
   ]
  },

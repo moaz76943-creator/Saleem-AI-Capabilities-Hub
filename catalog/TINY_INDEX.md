@@ -24,6 +24,7 @@
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
 - caption-guard-check [Template/TESTED/80] captions-rtl,reels,simulation,quality-gates -> catalog/cards/caption-guard-check.md
 - cut-guard-check [Template/TESTED/80] transitions,reels,simulation,quality-gates -> catalog/cards/cut-guard-check.md
+- deliver-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/deliver-guard-check.md
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
 - frame-guard-check [Template/TESTED/80] quality-gates,reels,reels-critique-repair,simulation,captions-rtl -> catalog/cards/frame-guard-check.md
@@ -66,10 +67,12 @@
 - mcp-typescript-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - oxipng [Tool/TESTED/76] images,design,applications -> catalog/cards/oxipng.md
 - price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
+- reelbench-skills [Agent Skill/TESTED/76] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
 - vtracer [Tool/TESTED/76] images,design,reels -> catalog/cards/vtracer.md
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
 - youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
+- ichkil [AI Model/TESTED/74] reels,arabic-voice,audio -> catalog/cards/ichkil.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - mcp-reference-servers [Tool/TESTED/74] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
@@ -136,7 +139,6 @@
 - moss-tts-nano [AI Model/UNDER_REVIEW/unscored] arabic-voice,voice-generation,ai-models,reels -> catalog/cards/moss-tts-nano.md
 - presenton [Application/UNDER_REVIEW/unscored] productivity,design,mcp,ready-templates -> catalog/cards/presenton.md
 - qwen3-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/qwen3-tts.md
-- reelbench-skills [Agent Skill/UNDER_REVIEW/unscored] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
 - figwright [MCP Server/UNDER_REVIEW/unscored] mcp,design,engineering -> catalog/cards/figwright.md
 - kokoro-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md
@@ -242,6 +244,7 @@
 - opensre [Tool/REJECTED/unscored] engineering,automation -> catalog/cards/opensre.md
 - roast-room [Agent Skill/REJECTED/unscored] research,productivity -> catalog/cards/roast-room.md
 - sherlock-osint [Tool/REJECTED/unscored] research -> catalog/cards/sherlock-osint.md
+- text2tashkeel [Tool/REJECTED/unscored] reels,arabic-voice -> catalog/cards/text2tashkeel.md
 - world-monitor [Service/REJECTED/unscored] research -> catalog/cards/world-monitor.md
 - claude-video-watch [Agent Skill/REJECTED/unscored] agent-skills,video-reverse-engineering -> catalog/cards/claude-video-watch.md
 - higgsfield-seedance-shot-prompt [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-seedance-shot-prompt.md

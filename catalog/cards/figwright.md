@@ -1,4 +1,4 @@
-# FigWright — rank #140 overall
+# FigWright — rank #142 overall
 
 - **ID:** `figwright` · **Type:** MCP Server · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, design, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
