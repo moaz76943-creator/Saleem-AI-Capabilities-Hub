@@ -9619,7 +9619,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (third-party content keeps its own copyright)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -9650,11 +9650,11 @@
     "Node.js (verify version)"
    ],
    "installation_method": "UNKNOWN - pin audited npm version in isolated project",
-   "usage_examples": "UNKNOWN",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: synthetic stdio server vs Python SDK on same tool.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "npm i @modelcontextprotocol/sdk@1.32.3; in-memory server+client registerTool add (مجرّب 2026-12-24: listTools=[add], add(2,3)=5)",
+   "test_results": "TESTED 2026-12-24 isolated npm @modelcontextprotocol/sdk 1.32.3 (MIT in package.json, 27MB node_modules, deleted after): in-memory server+client listed [add], add(2,3)=5. Narrow scope, pin version.",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "786 open issues 2026-12-23",
@@ -10739,15 +10739,16 @@
     "camel-kenlm"
    ],
    "installation_method": "UNKNOWN - pinned camel-tools==1.6.0 isolated with TMPDIR on large disk; audit data downloads",
-   "usage_examples": "Arabic normalization, dediacritization, morphological analysis for script QA",
-   "test_results": "NOT TESTED 2026-12-23: isolated install attempt failed on /tmp space (512MB tmpfs) before import; no score, no quality claim. Next: TMPDIR on home disk, dediac/normalize on diacritized sample, measure venv size/time.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "pip install --no-deps camel-tools regex emoji six docopt future; from camel_tools.utils.dediac import dediac_ar (tested exact 2026-12-23). For script tashkeel QA prefer templates/arabic-voice/tashkeel_gate.py (stdlib).",
+   "test_results": "benchmarks/RESULTS-2026-12-23-tashkeel-gate.md: camel-tools 1.6.0 --no-deps isolated venv 29MB (+regex/emoji/six/docopt/future): dediac_ar exact on vocalized hook, normalize alef/teh-marbuta correct, 1000 dediac 0.085s, RSS 52MB, import 3.2s. Full install NOT done: deps include transformers>=4.44 (overflowed 512MB /tmp tmpfs); morphology analyzer untested (needs cachetools+data packages, separate licenses). Stdlib templates/arabic-voice/tashkeel_gate.py covers the tashkeel check with zero deps and stays primary.",
+   "quality_score": 68,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "install failed here: /tmp 512MB tmpfs too small for deps (environment limit, not proven defect)",
-    "data licenses separate"
+    "full install heavy: transformers>=4.44+torch-class deps; use --no-deps for utils only",
+    "morphology/disambiguation untested here; data packages licenses separate",
+    "import 3.2s even for utils; stdlib gate is faster for tashkeel QA"
    ],
    "primary_alternative": "manual diacritization + human review (current)",
    "secondary_alternative": "sherpa-onnx diacritization candidate",
@@ -18771,11 +18772,96 @@
     "service": "MIT code; no weights/data/audio/fonts/service"
    },
    "last_activity": "2026-09-16"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "Apache-2.0, commercial use allowed",
+   "output_rights": "Your databases/data are yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local files only; plugins are code - audit before install",
+   "hardware_requirements": "very light",
+   "dependencies": [
+    "python",
+    "sqlite3"
+   ],
+   "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
+   "usage_examples": "python3 templates/audience-analytics/retention_exit.py curve.csv curveB.csv (مجرّب: 300 منحنى مزروع، benchmarks/RESULTS-2026-12-24-retention-exit.md)",
+   "test_results": "TESTED 2026-12-24: planted exit within 1s 300/300 synthetic curves; A/B fixed-exit winner correct (mean 0.834 vs 0.757). benchmarks/RESULTS-2026-12-24-retention-exit.md",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "synthetic validation only - real per-second platform export still needed",
+    "sparse points interpolate exit window (warns)",
+    "measures exit, does not guarantee retention or virality"
+   ],
+   "primary_alternative": "python sqlite3 stdlib (current)",
+   "secondary_alternative": "Datasette (not registered)",
+   "offline_alternative": "sqlite3 CLI",
+   "fallback_instructions": "Stdlib sqlite3 scripts.",
+   "rollback_instructions": "Remove venv; .db files standard SQLite.",
+   "recommended_uses": [
+    "quick local dataset building/querying",
+    "dedupe/FTS over notes and ledgers"
+   ],
+   "when_not_to_use": [
+    "multi-writer production DB",
+    "un-audited plugins"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "audience-analytics",
+    "reels",
+    "simulation",
+    "reels-critique-repair"
+   ],
+   "id": "retention-exit-analyzer",
+   "name": "Retention Exit Analyzer (ours)",
+   "type": "Template",
+   "category": "audience-growth-packaging",
+   "description": "Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.",
+   "official_url": "templates/audience-analytics/",
+   "source_repository": "templates/audience-analytics/retention_exit.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "audience-analytics": 2
+   },
+   "domain_notes": {
+    "audience-analytics": "قدرة 5: أصلح مشهد نافذة الخروج وأعد A/B؛ يكمل SQL في sqlite-utils"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 77,
+  "under_review_cap": 76,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -18976,6 +19062,15 @@
      "oxipng TESTED 76 (isolated v10.2.1, -42% lossless)"
     ],
     "added": "none - top-discovery cycle: daily_top gate fixed (dedupe/unclear-license/cloning), Graphite/FunASR documented no-add"
+   },
+   {
+    "date": "2026-12-23",
+    "from": 77,
+    "to": 76,
+    "resolved": [
+     "camel-tools TESTED 68 (isolated --no-deps dediac exact; full install transformers-heavy)"
+    ],
+    "added": "none - arabic-voice search top are voice-cloning/registered; VoxCPM documented no-add; tashkeel_gate template instead"
    }
   ]
  },

@@ -36,11 +36,13 @@
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
 - imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
 - lucide-icons [Dataset/TESTED/78] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
+- retention-exit-analyzer [Template/TESTED/78] audience-analytics,reels,simulation,reels-critique-repair -> catalog/cards/retention-exit-analyzer.md
 - svgo [Tool/TESTED/78] images,design,reels,marketing -> catalog/cards/svgo.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- mcp-typescript-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - oxipng [Tool/TESTED/76] images,design,applications -> catalog/cards/oxipng.md
 - price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
 - vtracer [Tool/TESTED/76] images,design,reels -> catalog/cards/vtracer.md
@@ -54,6 +56,7 @@
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
 - transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
+- camel-tools [Library/TESTED/68] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
 - jsfxr [Tool/TESTED/66] sfx-clean,audio -> catalog/cards/jsfxr.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
@@ -126,7 +129,6 @@
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
-- camel-tools [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - edge-tts [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,voice-generation -> catalog/cards/edge-tts.md
 - lighthouse [Tool/UNDER_REVIEW/unscored] marketing,applications,productivity,quality-gates -> catalog/cards/lighthouse.md
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
@@ -135,7 +137,6 @@
 - mcp-python-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-reference-servers [Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
-- mcp-typescript-sdk [Library/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
 - mobile-mcp [MCP Server/UNDER_REVIEW/unscored] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md

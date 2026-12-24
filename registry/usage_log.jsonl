@@ -45,3 +45,6 @@
 {"date": "2026-12-23", "id": "reels-visual-critic", "result": "success", "note": "critique dead-zone+hook-motion added cycle 19:26: dead proxy zone 3.5-10s localized, static hook 0 caught, good proxy clean"}
 {"date": "2026-12-23", "id": "lucide-icons", "result": "success", "note": "isolated npm pack test 2537 icons ISC"}
 {"date": "2026-12-23", "id": "oxipng", "result": "success", "note": "isolated v10.2.1 proxy PNG 5198->3027B -o4 lossless pixels identical; -o6 zero gain 23s; cycle 21:26"}
+{"date": "2026-12-23", "id": "camel-tools", "result": "success", "note": "isolated --no-deps 1.6.0 dediac exact, normalize ok, 29MB venv; full install transformers-heavy; cycle 23:26"}
+{"date": "2026-12-24", "id": "retention-exit-analyzer", "result": "success", "note": "planted exit 300/300 within 1s; A/B winner correct; cycle 04:26 audience-analytics"}
+{"date": "2026-12-24", "id": "mcp-typescript-sdk", "result": "success", "note": "isolated npm 1.32.3 in-memory add=5; resolved pending; cycle 04:26"}

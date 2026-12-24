@@ -8,12 +8,13 @@
 4. **[PySceneDetect (scene cut detection)](../../catalog/cards/pyscenedetect.md)** (`pyscenedetect`) [TESTED/82] ترخيص: BSD-3-Clause — وظيفته هنا: تغير مشهد معنوي
 5. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تشخيص أقل تغيير مقاس
 6. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [TESTED/80] ترخيص: MIT — وظيفته هنا: سكتات/كلام
-7. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** (`youtube-agent-skill`) [TESTED/76] ترخيص: MIT — وظيفته هنا: ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها
-8. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: توقيت كلمات ونطق
-9. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: إعادة رندر إصلاح برمجياً بعد نقد؛ ffmpeg يبقى الأساسي وأخف.
-10. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: هندسة عكسية لقطة بلقطة
-11. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: عيب بتوقيت ← إصلاح السطر المسؤول فقط
-12. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: فحص نطق محلي
-13. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: جدول لقطات وبوابات جودة قبل/بعد الإصلاح
-14. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: نص هوك/كابشن من إطار
-15. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: تحرير/إصلاح بوكلاء
+7. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** (`retention-exit-analyzer`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.
+8. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** (`youtube-agent-skill`) [TESTED/76] ترخيص: MIT — وظيفته هنا: ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها
+9. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: توقيت كلمات ونطق
+10. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: إعادة رندر إصلاح برمجياً بعد نقد؛ ffmpeg يبقى الأساسي وأخف.
+11. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: هندسة عكسية لقطة بلقطة
+12. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: عيب بتوقيت ← إصلاح السطر المسؤول فقط
+13. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: فحص نطق محلي
+14. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: جدول لقطات وبوابات جودة قبل/بعد الإصلاح
+15. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: نص هوك/كابشن من إطار
+16. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: تحرير/إصلاح بوكلاء

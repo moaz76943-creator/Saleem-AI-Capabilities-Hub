@@ -213,3 +213,26 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,{"https://github.com/d/known"},set())
         self.assertEqual([k["name"] for k in kept],["a/openmotion"])
         self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1})
+class TashkeelGate(unittest.TestCase):
+    def test_pass_and_defects(self):
+        # 2026-12-23: undiacritized script = mispronunciation before synthesis
+        sys.path.insert(0,os.path.join(ROOT,"templates","arabic-voice"))
+        import tashkeel_gate as tg
+        self.assertEqual(tg.analyze("هَلْ تَعْلَمُ أَنَّ الْمَاءَ يَغْلِي؟")["verdict"],"PASS")
+        bad=tg.analyze("هل تعلم أن الماء يغلي؟")
+        self.assertEqual(bad["verdict"],"REJECT"); self.assertEqual(bad["coverage"],0.0)
+        self.assertIn("tanween_on_al:1",tg.analyze("هَذَا الْكِتَابٌ جَدِيدٌ")["defects"])
+class RetentionExit(unittest.TestCase):
+    def test_planted_exit_and_ab(self):
+        sys.path.insert(0,os.path.join(ROOT,"templates","audience-analytics"))
+        import retention_exit as rx
+        def curve(drop):
+            pts=[];r=1.0
+            for s in range(33):
+                if s: r-=0.008+(drop if s==12 else 0)
+                pts.append((float(s),r))
+            return rx.analyze(pts)
+        a,b=curve(0.18),curve(0.06)
+        self.assertEqual(a["biggest_step_drop"]["to_s"],12.0)
+        self.assertGreater(b["mean_retention"],a["mean_retention"])
+        self.assertIsNone(a["warning"])
