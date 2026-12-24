@@ -5,7 +5,7 @@ root=pathlib.Path(__file__).resolve().parent.parent
 caps=json.loads((root/'registry/capabilities.json').read_text())['capabilities']
 outdir=root/'documentation/study-packs'; outdir.mkdir(parents=True,exist_ok=True)
 domains=sorted({d for c in caps for d in c['domains']})
-index=['# حزم دراسة الأقسام للنماذج النقدية والوكلاء','روابط عامة فقط، بلا بيانات خاصة/أسرار/حسابات. تُرسل بعد استشارات Neon 18-20، Neon High + بحث، حساب sali97m@gmail.com، بلا تخفيض نموذج.','',
+index=['# حزم دراسة الأقسام للنماذج النقدية والوكلاء','روابط عامة فقط، بلا بيانات خاصة/أسرار/حسابات. تُرسل بعد استشارات Neon 18-20، Neon High + بحث، حساب الاستشارات المخصص، بلا تخفيض نموذج.','',
 'آلية التحقق والتطبيق: (1) النموذج يدرس ويبحث ويقترح بدائل/إصلاحات بأدلة وروابط؛ (2) Muse يتحقق من المصدر الأصلي والترخيص والأمان؛ (3) محاكاة/اختبار مصغر قبل/بعد بالأرقام؛ (4) يُطبق المثبت فقط ويُرفض الباقي بسبب موثق؛ (5) لا إزالة ممتازة لعدم الاستخدام، والسيئة المثبتة تستبدل.','']
 for d in domains:
  items=[c for c in caps if d in c['domains']]
