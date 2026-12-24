@@ -48,3 +48,4 @@
 {"date": "2026-12-23", "id": "camel-tools", "result": "success", "note": "isolated --no-deps 1.6.0 dediac exact, normalize ok, 29MB venv; full install transformers-heavy; cycle 23:26"}
 {"date": "2026-12-24", "id": "retention-exit-analyzer", "result": "success", "note": "planted exit 300/300 within 1s; A/B winner correct; cycle 04:26 audience-analytics"}
 {"date": "2026-12-24", "id": "mcp-typescript-sdk", "result": "success", "note": "isolated npm 1.32.3 in-memory add=5; resolved pending; cycle 04:26"}
+{"date": "2026-12-24", "id": "mobile-mcp", "result": "partial", "note": "isolated stdio handshake 1.0.23, 37 tools listed, no device; emulator-only gate"}

@@ -1,4 +1,4 @@
-# claude-mem (thedotmack) — rank #83 overall
+# claude-mem (thedotmack) — rank #84 overall
 
 - **ID:** `claude-mem` · **Type:** Plugin · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, agent-skills, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

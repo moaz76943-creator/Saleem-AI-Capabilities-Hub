@@ -1,7 +1,7 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
  "version": "0.4.0",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
   {
@@ -3035,9 +3035,9 @@
    "last_activity": "UNKNOWN"
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.0.23",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-24",
    "commercial_rights": "allowed (Apache-2.0) for local server; Mobile Next Cloud devices paid/sign-in - NOT approved, never use; companion Mobile CLI is FSL (separate product) - excluded",
    "output_rights": "yours",
    "usage_limits": "local devices unlimited, no account; cloud devices paid - excluded",
@@ -3053,16 +3053,17 @@
     "Node.js",
     "adb (Android platform-tools)"
    ],
-   "installation_method": "npx @mobilenext/mobile-mcp@<pinned> after package audit (not yet done)",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not tested here: no emulator/adb device in this cycle. Next: audit npm package, pin version, read-only device-list call against an emulator.",
-   "quality_score": null,
-   "evidence_level": "UNVERIFIED",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "npm install --ignore-scripts @mobilenext/mobile-mcp@1.0.23 in isolated dir (tested 2026-12-24); emulator/test device only, never owner phone",
+   "usage_examples": "node node_modules/@mobilenext/mobile-mcp/lib/index.js (stdio MCP: initialize + tools/list = 37 tools, مجرّب معزول 2026-12-24, no device connected)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-hook-check.md (isolated handshake; 105MB node_modules; cloud-login tools present and excluded)",
+   "quality_score": 72,
+   "evidence_level": "TESTED",
+   "security_status": "TESTED_NARROW: package Apache-2.0, no postinstall in own package.json, installed --ignore-scripts; exposes cloud login/remote-device tools - never use, emulator only, least privilege",
    "known_limitations": [
     "agent actions are not repeatable tests by themselves (pair with Maestro YAML flows)",
-    "79 open issues at check",
-    "cloud/FSL companion excluded"
+    "no device/emulator action tested yet - handshake/tools-list only, score capped",
+    "105MB install footprint for 131 packages (measured 2026-12-24)",
+    "cloud/remote-device tools (mobile_login_to_cloud_provider etc.) excluded: local emulator only"
    ],
    "primary_alternative": "maestro (repeatable YAML flows + bundled MCP)",
    "secondary_alternative": "UNKNOWN",
@@ -3079,7 +3080,7 @@
    ],
    "maintenance_status": "active (last push 2026-12-17; official MCP registry io.github.mobile-next/mobile-mcp)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "applications",
     "android",
@@ -18861,7 +18862,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 76,
+  "under_review_cap": 74,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -19071,6 +19072,16 @@
      "camel-tools TESTED 68 (isolated --no-deps dediac exact; full install transformers-heavy)"
     ],
     "added": "none - arabic-voice search top are voice-cloning/registered; VoxCPM documented no-add; tashkeel_gate template instead"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 76,
+    "to": 74,
+    "resolved": [
+     "mcp-typescript-sdk TESTED 76 (04:26 cycle)",
+     "mobile-mcp TESTED 72 (05:26 hooks cycle, isolated stdio handshake, no device)"
+    ],
+    "added": "none - hooks search top already registered (rea-video/pyscenedetect/reelbench); hook_check template instead"
    }
   ]
  },
