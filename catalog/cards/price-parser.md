@@ -1,4 +1,4 @@
-# price-parser — rank #57 overall
+# price-parser — rank #59 overall
 
 - **ID:** `price-parser` · **Type:** Programming Library · **Status:** TESTED · **Score:** 76
 - **Domains:** monetization, productivity, automation · **Evidence:** TESTED · **Last verified:** 2026-12-23

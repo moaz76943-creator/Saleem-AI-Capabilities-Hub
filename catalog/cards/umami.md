@@ -1,4 +1,4 @@
-# Umami (privacy-first web analytics) — rank #163 overall
+# Umami (privacy-first web analytics) — rank #167 overall
 
 - **ID:** `umami` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, research, audience-analytics · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

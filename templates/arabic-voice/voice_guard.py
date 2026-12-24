@@ -84,6 +84,8 @@ def analyze(path, script=None):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(); p.add_argument("wav"); p.add_argument("--script")
     a = p.parse_args()
-    r = analyze(a.wav, a.script)
+    import os
+    script = open(a.script, encoding="utf-8").read() if a.script and os.path.isfile(a.script) else a.script
+    r = analyze(a.wav, script)
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["pass"] else 1)

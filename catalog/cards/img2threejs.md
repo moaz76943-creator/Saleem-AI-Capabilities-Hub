@@ -1,4 +1,4 @@
-# img2threejs — rank #222 overall
+# img2threejs — rank #226 overall
 
 - **ID:** `img2threejs` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, motion-graphics, image-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

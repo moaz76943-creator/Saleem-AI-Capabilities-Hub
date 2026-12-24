@@ -1,7 +1,7 @@
-# Microsoft Skill Recorder — rank #228 overall
+# Microsoft Skill Recorder — rank #232 overall
 
 - **ID:** `skill-recorder` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** agent-skills, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **Domains:** agent-skills, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24
 - **What it solves:** تسجيل مهمة مرة وتحويلها لمهارة
 - **Official source:** https://github.com/microsoft/skill-recorder
 - **License:** MIT · **Commercial rights:** UNKNOWN · **Output rights:** UNKNOWN
@@ -11,7 +11,7 @@
 - **Install:** npx hyperframes init (isolated, pin version)
 - **Recommended for:** UNKNOWN
 - **Avoid when:** الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا
-- **Known limitations:** الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا
+- **Known limitations:** الكود MIT لكن التحليل سحابي عبر Copilot أو BYOK مدفوع؛ أهداف Microsoft Autopilots؛ أعيد تأكيد الرفض بالمقارنة 2026-12-24
 - **Alternatives:** primary=UNKNOWN · secondary=UNKNOWN · offline=ffmpeg
 - **Fallback:** Keep current ffmpeg/GSAP pipeline; candidate is optional. · **Rollback:** Remove isolated install; production pipeline unchanged.
 - **Test results:** الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا · **Security:** Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege. · **Next review:** 2026-12-29

@@ -1,4 +1,4 @@
-# Microsoft SkillOpt — rank #105 overall
+# Microsoft SkillOpt — rank #110 overall
 
 - **ID:** `microsoft-skillopt` · **Type:** Framework · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, simulation, quality-gates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

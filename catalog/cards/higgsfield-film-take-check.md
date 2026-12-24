@@ -1,4 +1,4 @@
-# Higgsfield Film Take Check — rank #109 overall
+# Higgsfield Film Take Check — rank #114 overall
 
 - **ID:** `higgsfield-film-take-check` · **Type:** Agent Skill · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, reels-critique-repair, simulation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

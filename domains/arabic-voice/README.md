@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
-2. **[Voice Guard Checker (ours)](../../catalog/cards/voice-guard-check.md)** [TESTED/80] — قدرة 3: يكمل بوابة التشكيل بحارس صوت بعد التوليد قبل المزج
-3. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** [TESTED/70] — Offline ASR/TTS/VAD/diarization/enhancement via onnxruntime, no internet. 16,822 stars 2026-12-23. Includes OfflineDiacritization API (Arabic suitability unmeasured). Each model weights license is a separate gate.
+2. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — يكمل بوابة التشكيل وحارس الصوت
+3. **[Voice Guard Checker (ours)](../../catalog/cards/voice-guard-check.md)** [TESTED/80] — قدرة 3: يكمل بوابة التشكيل بحارس صوت بعد التوليد قبل المزج
 
 ## كيف تختار
 

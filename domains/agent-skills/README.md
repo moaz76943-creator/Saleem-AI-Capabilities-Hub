@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — معيار صيغة المهارات
 2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — خطة مشهد+previz+أقل تغيير، أصلية مختبرة
-3. **[Headroom (agent context compression)](../../catalog/cards/headroom.md)** [TESTED/72] — مكتبة ضغط سياق للوكلاء؛ وضع البروكسي غير مدقق أمنياً.
+3. **[GitHub Spec Kit](../../catalog/cards/spec-kit.md)** [TESTED/78] — 9 مهارات speckit مولدة لوكلاء متعددين.
 
 ## كيف تختار
 

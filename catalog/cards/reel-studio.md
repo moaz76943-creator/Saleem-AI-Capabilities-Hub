@@ -1,4 +1,4 @@
-# Reel Studio — rank #72 overall
+# Reel Studio — rank #75 overall
 
 - **ID:** `reel-studio` · **Type:** Agent Skill · **Status:** TESTED · **Score:** 70
 - **Domains:** agent-skills, reels, ready-templates, viral-reels-makers · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

@@ -12765,7 +12765,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (transcribed audio keeps its own rights)",
    "usage_limits": "unlimited local (model downloads from Hugging Face)",
    "supported_platforms": [
@@ -12773,14 +12773,14 @@
    ],
    "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
    "rollback_instructions": "Remove isolated install; keep existing method untouched.",
-   "next_review": "2026-12-30",
+   "next_review": "2026-12-31",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "id": "piper-tts",
    "name": "Piper (piper1-gpl)",
    "type": "AI Model",
    "category": "voice-generation",
-   "version": "UNKNOWN",
+   "version": "1.9.2 (piper-tts PyPI, tested 2026-12-24)",
    "domains": [
     "voice-generation",
     "audio",
@@ -12791,54 +12791,55 @@
    "official_url": "https://github.com/OHF-Voice/piper1-gpl",
    "source_repository": "https://github.com/OHF-Voice/piper1-gpl",
    "license": "GPL-3.0 engine",
-   "commercial_rights": "per license_layers",
+   "commercial_rights": "engine GPL-3.0 external only; ar_JO-kareem voice NOT commercial (fine-tuned from non-commercial lessac, dataset license unstated) - never monetized Reels/apps",
    "required_permissions": "local process; network only for pinned model download; reference audio you supply",
-   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "hardware_requirements": "CPU ONNX, voice 63MB, venv 211MB; ~9.2s wall incl. load for 4.75s audio",
    "dependencies": [
     "python3",
-    "torch",
-    "habibi-tts (PyPI)",
-    "vocos vocoder"
+    "onnxruntime (via piper-tts)",
+    "espeak-ng phonemizer (bundled)"
    ],
-   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "isolated venv: pip install piper-tts==1.9.2; python -m piper.download_voices ar_JO-kareem-medium; delete venv to roll back",
+   "usage_examples": "echo \"<diacritized Arabic>\" | python -m piper -m ar_JO-kareem-medium --output_file out.wav",
+   "test_results": "benchmarks/RESULTS-2026-12-24-tts-script-guard.md: isolated venv 211MB, ar_JO-kareem-medium 63MB ONNX, 8-word hook -> 4.75s WAV 1.87 w/s RMS -16.4dBFS, peak 1.000 defect; voice commercial NOT approved (lessac-derived NC + dataset license unstated)",
+   "quality_score": 64,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED",
    "known_limitations": [
     "GPL engine: external only, never embed closed app",
-    "per-voice dataset licenses vary"
+    "Arabic voice commercial rights fail (lessac NC chain)",
+    "peak hits 1.000 full-scale: apply -1dB headroom",
+    "pronunciation quality human-judged, not approved as Reel voice"
    ],
    "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
    "secondary_alternative": "audar-tts (UNDER_REVIEW)",
    "offline_alternative": "itself after model download",
    "recommended_uses": [
-    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+    "offline Arabic TTS experiments/drafts only, non-monetized"
    ],
    "when_not_to_use": [
-    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
+    "monetized Reels or shipped app with kareem voice",
     "cloning any voice without documented consent",
     "replacing approved voice without human listening A/B"
    ],
-   "maintenance_status": "documented 2026-12-23; stars high",
+   "maintenance_status": "active (OHF-Voice/piper1-gpl)",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "none - untested"
+    "confidence": "medium (isolated test 2026-12-24)"
    },
    "license_layers": {
-    "code": "GPL-3.0 engine",
-    "weights": "per-voice MODEL_CARD; commercial UNKNOWN until checked per voice",
-    "data": "UNKNOWN",
-    "audio": "per-voice MODEL_CARD; commercial UNKNOWN until checked per voice",
-    "fonts": "UNKNOWN",
+    "code": "GPL-3.0 engine (external tool only)",
+    "weights": "ar_JO-kareem: lessac-derived, non-commercial chain; dataset license unstated",
+    "data": "arabicttstrain license unstated",
+    "audio": "not approved commercial",
+    "fonts": "none",
     "service": "local only"
    },
    "domain_priority": {
@@ -12853,7 +12854,7 @@
     "audio": "Fast local neural TTS, ONNX CPU, many voices",
     "reels": "Fast local neural TTS, ONNX CPU, many voices"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-24"
   },
   {
    "last_release": "UNKNOWN",
@@ -17116,7 +17117,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -17136,7 +17137,7 @@
    "evidence_level": "DOCUMENTED",
    "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
    "known_limitations": [
-    "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا"
+    "الكود MIT لكن التحليل سحابي عبر Copilot أو BYOK مدفوع؛ أهداف Microsoft Autopilots؛ أعيد تأكيد الرفض بالمقارنة 2026-12-24"
    ],
    "primary_alternative": "UNKNOWN",
    "secondary_alternative": "UNKNOWN",
@@ -20098,11 +20099,443 @@
     "simulation": "محاكاة 40 سليم/10 عيوب مزروعة",
     "quality-gates": "عيب واحد = خروج 1 يوقف التركيب"
    }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "spec-kit",
+   "name": "GitHub Spec Kit",
+   "type": "Tool",
+   "category": "spec-driven-development",
+   "version": "1.5.2.dev0 (source clone 2026-12-24; release 1.5.1)",
+   "domains": [
+    "engineering",
+    "agent-skills",
+    "quality-gates"
+   ],
+   "description": "GitHub toolkit for spec-driven development: specify CLI scaffolds constitution/spec/plan/tasks templates and agent skills (Claude/Codex/Copilot etc).",
+   "official_url": "https://github.com/github/spec-kit",
+   "source_repository": "https://github.com/github/spec-kit",
+   "license": "MIT (LICENSE verified in clone 2026-12-24)",
+   "commercial_rights": "allowed (MIT); coding agent/model costs separate",
+   "required_permissions": "LOW local scaffolding; generated scripts/skills run inside agent - review before use; community extension/preset catalog NOT audited by GitHub - never install unaudited",
+   "hardware_requirements": "Python 3.11+; venv 89MB measured; CPU only",
+   "dependencies": [
+    "Python 3.11+",
+    "supported AI coding agent"
+   ],
+   "installation_method": "pip install from pinned source in isolated venv (tested 2026-12-24) or uv tool install specify-cli pinned",
+   "usage_examples": "specify init demo --integration claude --ignore-agent-tools --non-interactive (tested: 11.5s, 30 files, 9 speckit skills, offline templates)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-october-candidates.md (isolated clone+venv+init measured 2026-12-24)",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: MIT source, local scaffolding, no network in init; community catalog unaudited - excluded",
+   "known_limitations": [
+    "heavy ceremony + higher token cost per feature",
+    "scaffolding measured, output code quality NOT measured",
+    "agent/model itself paid/quota separate",
+    "community extensions/presets unaudited"
+   ],
+   "primary_alternative": "agent-handoff-resume skill (ours, narrower)",
+   "secondary_alternative": "manual spec/plan markdown (current)",
+   "offline_alternative": "itself after install (templates bundled)",
+   "recommended_uses": [
+    "large features needing constitution/spec/plan/tasks gates",
+    "multi-agent consistent process"
+   ],
+   "when_not_to_use": [
+    "small fixes (ceremony exceeds blast radius)",
+    "unaudited community extensions"
+   ],
+   "maintenance_status": "active (GitHub org, release 1.5.1 2026-12-15)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated init only)"
+   },
+   "domain_priority": {
+    "engineering": 78,
+    "agent-skills": 74,
+    "quality-gates": 72
+   },
+   "domain_notes": {
+    "engineering": "مواصفات قبل الكود: دستور/خطة/مهام بقوالب مختبرة التوليد.",
+    "agent-skills": "9 مهارات speckit مولدة لوكلاء متعددين.",
+    "quality-gates": "بوابات clarify/analyze/checklist قبل التنفيذ."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN",
+    "service": "none; agent/model separate"
+   },
+   "last_activity": "2026-12-24"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/voice-generation/tts_script_guard.py script.txt -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-tts-script-guard.md: 300 clean 0 FP; 9 planted defect types 50/50 each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ النطق والجمال سمع بشري أخير",
+    "يكمل tashkeel_gate ولا يغني عنه"
+   ],
+   "primary_alternative": "tashkeel_gate.py (diacritics)",
+   "secondary_alternative": "voice_guard.py (rendered WAV)",
+   "offline_alternative": "manual script read-aloud",
+   "fallback_instructions": "human frame scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل نص عربي قبل توليد الصوت"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "voice-generation",
+    "arabic-voice",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "tts-script-guard-check",
+   "name": "TTS Script Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس نص قبل توليد الصوت — أرقام/٪/لاتيني/روابط/إيموجي/تكرار/جملة بلا نَفَس قبل أي نموذج صوت",
+   "official_url": "templates/voice-generation",
+   "source_repository": "templates/voice-generation/tts_script_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/voice-generation",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "voice-generation": 92,
+    "arabic-voice": 90,
+    "reels": 88,
+    "simulation": 80,
+    "quality-gates": 85
+   },
+   "domain_notes": {
+    "voice-generation": "بوابة نص قبل أي نموذج صوت",
+    "arabic-voice": "يكمل بوابة التشكيل وحارس الصوت",
+    "reels": "نص غير قابل للنطق لا يدخل التوليد",
+    "simulation": "محاكاة 300 سليم/9 عيوب مزروعة",
+    "quality-gates": "عيب واحد = خروج 1 يوقف التوليد"
+   }
+  },
+  {
+   "last_release": "0.3.1 (2025-07-31)",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local CLI; hosted site sends code/token to third party - forbidden for private",
+   "supported_platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "fallback_instructions": "Keep clone+rg discipline; digest only for external-model handoff.",
+   "rollback_instructions": "Remove isolated venv install.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "gitingest",
+   "name": "GitIngest (repo to LLM digest, local CLI)",
+   "type": "Tool",
+   "category": "repo-digest",
+   "version": "source clone 2026-12-24 (last source commit 2025-08-16)",
+   "domains": [
+    "engineering",
+    "research",
+    "quota-tokens"
+   ],
+   "description": "يحول repo أو مجلداً محلياً إلى ملف نص واحد (شجرة+محتوى+تقدير توكن) جاهز لنموذج بلا وصول للمستودع. CLI محلي فقط عندنا.",
+   "official_url": "https://github.com/coderamp-labs/gitingest",
+   "source_repository": "https://github.com/coderamp-labs/gitingest",
+   "license": "MIT (LICENSE verified in clone 2026-12-24)",
+   "commercial_rights": "allowed (MIT); digested code keeps own license",
+   "required_permissions": "LOW local CLI reads folder writes digest; NEVER hosted site/PAT for private code",
+   "hardware_requirements": "CPU only; digest size is the limit (100k tokens for click/src measured)",
+   "dependencies": [
+    "Python 3.8+"
+   ],
+   "installation_method": "pip install gitingest pinned in isolated venv (tested from source clone 2026-12-24)",
+   "usage_examples": "gitingest path/to/repo -o digest.txt (tested click/src: 8.4s, 18 files, 444830 chars, est 100.1k tokens)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-github-tricks.md (isolated venv; rg 0.018s vs digest 100.1k tokens same question; synthetic .env/gitignored leak 0/0)",
+   "quality_score": 74,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: MIT, local CLI, gitignore/.env exclusion measured 0/0 synthetic; hosted route excluded; human review digest before sending",
+   "known_limitations": [
+    "digest huge: 100.1k tokens for click/src - rg wins daily search",
+    "source quiet since 2025-08-16",
+    "token count estimate",
+    "hosted site = code to third party, never private"
+   ],
+   "primary_alternative": "rg/ast-grep/tokei local (faster, targeted)",
+   "secondary_alternative": "repomix (DEPRECATED, wider secretlint/compression, untested)",
+   "offline_alternative": "itself local CLI",
+   "recommended_uses": [
+    "hand small public repo to external LLM in one file",
+    "token-size estimate before sending code"
+   ],
+   "when_not_to_use": [
+    "private code via hosted site",
+    "daily code search (rg)",
+    "sending digest without human secret review"
+   ],
+   "maintenance_status": "quiet (last source commit 2025-08-16)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "quota-tokens": 74,
+    "engineering": 74,
+    "research": 74
+   },
+   "domain_notes": {
+    "engineering": "ملف واحد من repo لنموذج خارجي، CLI محلي مختبر 74.",
+    "research": "digest مع عدّ توكن لدراسة repo عام.",
+    "quota-tokens": "يقدّر توكن قبل الإرسال؛ لكنه ضخم، rg أوفر."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "digested repo keeps own license",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "hosted gitingest.com third-party - excluded for private"
+   },
+   "last_activity": "2025-08-16"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "hosted free shared daily limit; public repos only for us; private token route forbidden",
+   "supported_platforms": [
+    "Web"
+   ],
+   "fallback_instructions": "Verify every diagram claim against code with rg.",
+   "rollback_instructions": "Stop using hosted page; nothing installed.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_HOSTED",
+   "id": "gitdiagram",
+   "name": "GitDiagram (repo architecture diagram)",
+   "type": "Service",
+   "category": "codebase-diagram",
+   "version": "hosted + MIT source clone 2026-12-22",
+   "domains": [
+    "engineering",
+    "research"
+   ],
+   "description": "يرسم مخطط بنية تفاعلي Mermaid لأي repo عام من الشجرة وREADME وعينة ملفات، مع Markdown وMCP للوكلاء.",
+   "official_url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+   "source_repository": "https://github.com/ahmedkhaleel2004/gitdiagram",
+   "license": "MIT (LICENSE verified in clone 2026-12-24)",
+   "commercial_rights": "allowed (MIT code); hosted generation free within shared daily limit then own API key",
+   "required_permissions": "MEDIUM hosted: sends tree+README+sampled source to external AI model; public repos only, never private/token",
+   "hardware_requirements": "browser only",
+   "dependencies": [],
+   "installation_method": "none hosted (gitdiagram.com/owner/repo, .md, MCP); self-host needs Bun+AI/R2/Redis keys",
+   "usage_examples": "gitdiagram.com/pallets/click (tested 2026-12-24: 20 components, 25 connections, file-linked)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-github-tricks.md (click diagram drawn 2026-11-22; stale parser.py reference measured vs 2026-12-09 clone)",
+   "quality_score": 72,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: MIT source; hosted sends public-repo sample to external model; private/token route excluded",
+   "known_limitations": [
+    "AI overview from sampled files: misses/simplifies",
+    "stale diagrams measured (parser.py gone)",
+    "daily free limit then own key",
+    "private route needs token - forbidden"
+   ],
+   "primary_alternative": "tokei+rg+fd local structure (accurate, no diagram)",
+   "secondary_alternative": "DeepWiki (closed, wider docs, wait queue)",
+   "offline_alternative": "manual Mermaid from tokei/rg",
+   "recommended_uses": [
+    "first architecture map of unfamiliar public repo",
+    "Mermaid source for docs after verification"
+   ],
+   "when_not_to_use": [
+    "private repos/token",
+    "as documentation evidence without code check"
+   ],
+   "maintenance_status": "active (source commit 2026-12-22)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "engineering": 72,
+    "research": 72
+   },
+   "domain_notes": {
+    "engineering": "مخطط بنية فوري لrepo عام، مختبر 72 مع عيب حداثة.",
+    "research": "خريطة بداية قبل قراءة الكود."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a (external model)",
+    "data": "public repo sample to external AI",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "hosted free daily limit"
+   },
+   "last_activity": "2026-12-22"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "hosted free; self-host needs LLM key",
+   "supported_platforms": [
+    "Web"
+   ],
+   "fallback_instructions": "Keep clone+rg method.",
+   "rollback_instructions": "Nothing installed.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_LIMITED",
+   "id": "gitreverse",
+   "name": "GitReverse (repo to prompt)",
+   "type": "Service",
+   "category": "repo-to-prompt",
+   "version": "source clone 2026-12-23",
+   "domains": [
+    "engineering",
+    "research"
+   ],
+   "description": "يحول repo عام إلى prompt قصير من metadata وشجرة جذر عمق1 وREADME فقط، بلا قراءة كود.",
+   "official_url": "https://github.com/filiksyos/gitreverse",
+   "source_repository": "https://github.com/filiksyos/gitreverse",
+   "license": "MIT+NO CLAUDE (MITNC-1.0) non-standard flow-down (LICENSE verified in clone 2026-12-24)",
+   "commercial_rights": "restricted non-standard license; excluded-party/flow-down terms - not adopted",
+   "required_permissions": "sends metadata+root tree+README to external LLM",
+   "hardware_requirements": "browser only",
+   "dependencies": [],
+   "installation_method": "do not install; documented rejection 2026-12-24",
+   "usage_examples": "none - rejected before use",
+   "test_results": "benchmarks/RESULTS-2026-12-24-github-tricks.md (license read in clone; README-only shallowness vs clone+rg)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "REJECTED",
+   "security_status": "REJECTED: non-standard restrictive license + shallow README-only output + external LLM",
+   "known_limitations": [
+    "never reads code: recreates pitch not product",
+    "MITNC-1.0 flow-down restrictions",
+    "self-host needs paid/quota LLM key"
+   ],
+   "primary_alternative": "clone+rg/tokei then write prompt ourselves (deeper, free)",
+   "secondary_alternative": "GitIngest local digest TESTED 74",
+   "offline_alternative": "clone+rg",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "any adoption under MITNC terms",
+    "recreating product from prompt without license check"
+   ],
+   "maintenance_status": "active but rejected (2026-12-23)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "domain_priority": {
+    "engineering": 0,
+    "research": 0
+   },
+   "domain_notes": {
+    "engineering": "مرفوض: ترخيص مقيد وقراءة README فقط.",
+    "research": "مرفوض بالمقارنة مع clone+rg."
+   },
+   "license_layers": {
+    "code": "MITNC-1.0 restricted",
+    "weights": "n/a",
+    "data": "README/metadata to external LLM",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "hosted free"
+   },
+   "last_activity": "2026-12-23"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 69,
+  "under_review_cap": 68,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -20359,6 +20792,15 @@
      "agnix TESTED 76 (13:26 video-generation, checksum-verified isolated lint)"
     ],
     "added": "video-guard-check TESTED 80 ours; github_stars video-generation top registered/paid-model funnels (Open-Generative-AI/hypit/Pixelle waitlist), no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 69,
+    "to": 68,
+    "resolved": [
+     "piper-tts TESTED 64 narrow (14:26 voice-generation, isolated Arabic synthesis; kareem voice commercial NOT approved lessac-NC chain)"
+    ],
+    "added": "tts-script-guard-check TESTED 80 ours; github_stars voice-generation top registered/cloning, no new UNDER_REVIEW"
    }
   ]
  },

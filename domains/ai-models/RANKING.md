@@ -8,29 +8,29 @@
 4. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: ASR Whisper int8 CPU MIT، أوزان Whisper MIT
 5. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** (`sherpa-onnx`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: محرك ASR/TTS/VAD ONNX CPU Apache، أوزان كل نموذج منفصلة
 6. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: إطار نماذج نص/رؤية/صوت
-7. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
-8. **[llama.cpp](../../catalog/cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
-9. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
-10. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط
-11. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: واجهة توليد صورة GPL GPU-class، أوزان منفصلة
-12. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM
-13. **[FLUX.1 schnell](../../catalog/cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
-14. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 5B Apache، مثال رسمي 24GB VRAM
-15. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — وظيفته هنا: TTS عربي GGUF CPU، ترخيص مخصص يقرأ قبل تجاري
-16. **[Qwen-Image](../../catalog/cards/qwen-image.md)** (`qwen-image`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
-17. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache أوزان، GPU-class
-18. **[Qwen3-TTS](../../catalog/cards/qwen3-tts.md)** (`qwen3-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS متعدد لغات Apache، حجم/عربي غير مقاس عندنا
-19. **[Z-Image-Turbo](../../catalog/cards/z-image-turbo.md)** (`z-image-turbo`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
-20. **[CogVideoX-2B](../../catalog/cards/cogvideox-2b.md)** (`cogvideox-2b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 2B Apache فقط، GPU-class
-21. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** (`kokoro-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS إنجليزي 82M Apache، لا عربي/ألماني
-22. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: OCR عربي/ألماني Apache CPU خفيف
-23. **[Mochi 1](../../catalog/cards/mochi1.md)** (`mochi1`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache، GPU-class
-24. **[Open-Sora](../../catalog/cards/open-sora.md)** (`open-sora`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache ثقيل، GPU-class
-25. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** (`deepfilternet`) [UNDER_REVIEW/unscored] ترخيص: MIT OR Apache-2.0 dual — وظيفته هنا: إزالة ضجيج صوت MIT/Apache CPU غير مقاس
-26. **[rembg (background removal)](../../catalog/cards/rembg.md)** (`rembg`) [EXPERIMENTAL/unscored] ترخيص: MIT code — وظيفته هنا: إزالة خلفية ONNX MIT كود، أوزان كل نموذج منفصلة وبعضها NC
-27. **[Stable Diffusion XL 1.0](../../catalog/cards/sdxl.md)** (`sdxl`) [UNDER_REVIEW/unscored] ترخيص: CreativeML OpenRAIL++-M — وظيفته هنا: توليد صورة OpenRAIL بقيود، GPU-class
-28. **[LTX-Video](../../catalog/cards/ltx-video.md)** (`ltx-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code — وظيفته هنا: توليد فيديو مشروط بسقف إيراد، GPU-class
-29. **[Piper (piper1-gpl)](../../catalog/cards/piper-tts.md)** (`piper-tts`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 engine — وظيفته هنا: TTS محرك GPL وأصوات بتراخيص منفصلة، commercial=UNKNOWN لكل صوت
+7. **[Piper (piper1-gpl)](../../catalog/cards/piper-tts.md)** (`piper-tts`) [TESTED/64] ترخيص: GPL-3.0 engine — وظيفته هنا: TTS محرك GPL وأصوات بتراخيص منفصلة، commercial=UNKNOWN لكل صوت
+8. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
+9. **[llama.cpp](../../catalog/cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
+10. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
+11. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط
+12. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: واجهة توليد صورة GPL GPU-class، أوزان منفصلة
+13. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: ASR Whisper CPU MIT ~56k نجمة، حجم النموذج يحدد RAM
+14. **[FLUX.1 schnell](../../catalog/cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
+15. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 5B Apache، مثال رسمي 24GB VRAM
+16. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — وظيفته هنا: TTS عربي GGUF CPU، ترخيص مخصص يقرأ قبل تجاري
+17. **[Qwen-Image](../../catalog/cards/qwen-image.md)** (`qwen-image`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
+18. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache أوزان، GPU-class
+19. **[Qwen3-TTS](../../catalog/cards/qwen3-tts.md)** (`qwen3-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS متعدد لغات Apache، حجم/عربي غير مقاس عندنا
+20. **[Z-Image-Turbo](../../catalog/cards/z-image-turbo.md)** (`z-image-turbo`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
+21. **[CogVideoX-2B](../../catalog/cards/cogvideox-2b.md)** (`cogvideox-2b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 2B Apache فقط، GPU-class
+22. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** (`kokoro-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS إنجليزي 82M Apache، لا عربي/ألماني
+23. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: OCR عربي/ألماني Apache CPU خفيف
+24. **[Mochi 1](../../catalog/cards/mochi1.md)** (`mochi1`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache، GPU-class
+25. **[Open-Sora](../../catalog/cards/open-sora.md)** (`open-sora`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache ثقيل، GPU-class
+26. **[DeepFilterNet (speech enhancement)](../../catalog/cards/deepfilternet.md)** (`deepfilternet`) [UNDER_REVIEW/unscored] ترخيص: MIT OR Apache-2.0 dual — وظيفته هنا: إزالة ضجيج صوت MIT/Apache CPU غير مقاس
+27. **[rembg (background removal)](../../catalog/cards/rembg.md)** (`rembg`) [EXPERIMENTAL/unscored] ترخيص: MIT code — وظيفته هنا: إزالة خلفية ONNX MIT كود، أوزان كل نموذج منفصلة وبعضها NC
+28. **[Stable Diffusion XL 1.0](../../catalog/cards/sdxl.md)** (`sdxl`) [UNDER_REVIEW/unscored] ترخيص: CreativeML OpenRAIL++-M — وظيفته هنا: توليد صورة OpenRAIL بقيود، GPU-class
+29. **[LTX-Video](../../catalog/cards/ltx-video.md)** (`ltx-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code — وظيفته هنا: توليد فيديو مشروط بسقف إيراد، GPU-class
 30. **[WhisperX (word-level ASR timestamps)](../../catalog/cards/whisperx.md)** (`whisperx`) [DEPRECATED/unscored] ترخيص: BSD-2-Clause code — وظيفته هنا: محاذاة كلمات BSD، torch ثقيل CPU غير مقاس — السبب: torch dependency weight; Arabic forced-alignment quality unknown; model weight licenses separate; Resolved 2026-12-23: heavy torch duplicate of tested faster-whisper 72 + whisper-cpp; reversible if Arabic alignment A/B proves superiority
 31. **[Fasih](../../catalog/cards/fasih.md)** (`fasih`) [REJECTED/unscored] ترخيص: GPL-3.0 code; some voice packs personal/non-commercial only — وظيفته هنا: TTS غير تجاري — مرفوض — السبب: per-voice terms differ - commercial use blocked for some voices; Linux path unknown
 32. **[FLUX.1 dev](../../catalog/cards/flux1-dev.md)** (`flux1-dev`) [REJECTED/unscored] ترخيص: FLUX.1 dev Non-Commercial License — وظيفته هنا: توليد صورة غير تجاري صريح — مرفوض — السبب: أوزان غير تجارية

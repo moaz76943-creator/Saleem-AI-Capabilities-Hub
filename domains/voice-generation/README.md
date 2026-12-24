@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** [TESTED/70] — مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.
-2. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** [UNDER_REVIEW/unscored] — عربي فصحى+إنجليزي، تشكيل كامل واستنساخ <8ث؛ كود MIT وأوزان Apache تجارية صريحة. مرشح صوت Saleem الأول محلياً.
-3. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** [UNDER_REVIEW/unscored] — عربي: فصحى+لهجات متخصصة Apache؛ Unified/SAU/UAE غير تجارية مستبعدة. استنساخ بمرجع مأذون فقط.
+1. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — بوابة نص قبل أي نموذج صوت
+2. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** [TESTED/70] — مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.
+3. **[Piper (piper1-gpl)](../../catalog/cards/piper-tts.md)** [TESTED/64] — عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD.
 
 ## كيف تختار
 

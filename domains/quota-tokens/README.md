@@ -8,7 +8,7 @@
 
 1. **[llmfit (local LLM hardware fit)](../../catalog/cards/llmfit.md)** [TESTED/76] — يمنع تنزيل نماذج لا تعمل على CPU فيوفر وقتاً وحصة.
 2. **[Headroom (agent context compression)](../../catalog/cards/headroom.md)** [TESTED/72] — ضغط JSON متكرر 12290→6591 حرف (-46%) مختبر محلياً.
-3. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** [UNDER_REVIEW/unscored] — خفض توكنز الإخراج المقاس
+3. **[GitIngest (repo to LLM digest, local CLI)](../../catalog/cards/gitingest.md)** [TESTED/74] — يقدّر توكن قبل الإرسال؛ لكنه ضخم، rg أوفر.
 
 ## كيف تختار
 
