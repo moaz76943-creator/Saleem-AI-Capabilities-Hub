@@ -1,4 +1,4 @@
-# Anthropic Skills (reference) — rank #216 overall
+# Anthropic Skills (reference) — rank #221 overall
 
 - **ID:** `anthropics-skills` · **Type:** Agent Skill · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** shared, engineering, design, agent-skills · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

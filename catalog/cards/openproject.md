@@ -1,4 +1,4 @@
-# OpenProject (opf) — rank #254 overall
+# OpenProject (opf) — rank #269 overall
 
 - **ID:** `openproject` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

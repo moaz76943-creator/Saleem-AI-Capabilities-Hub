@@ -1,4 +1,4 @@
-# Remotion (Skills) — rank #203 overall
+# Remotion (Skills) — rank #207 overall
 
 - **ID:** `remotion` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video, ready-templates, viral-reels-makers, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

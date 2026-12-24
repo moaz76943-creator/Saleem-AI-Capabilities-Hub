@@ -73,3 +73,5 @@
 {"date": "2026-12-24", "id": "mcp-reference-servers", "result": "success", "note": "memory server 2.2.4 isolated: Arabic entity create+search exact, 9 tools, local JSON"}
 {"date": "2026-12-24", "id": "motion-guard-check", "result": "success", "note": "simulation 300 clean 1 FP; planted strobe/stutter caught; ffmpeg strobe FAIL gradients PASS"}
 {"date": "2026-12-24", "id": "qdrant", "result": "success", "note": "v1.21.0 musl isolated: Arabic payload search 1.0/0.994 exact; gnu glibc2.43 absent"}
+{"date": "2026-12-24", "id": "transition-guard-check", "result": "success", "note": "300 clean 0 FP; planted dip/black-gap caught; ffmpeg dip FAIL gradients PASS"}
+{"date": "2026-12-24", "id": "whisper-cpp", "result": "partial", "note": "pywhispercpp 1.5.1 tiny isolated: 67s for 2s tone, hallucinated on non-speech; venv deleted"}

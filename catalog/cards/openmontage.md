@@ -1,4 +1,4 @@
-# OpenMontage — rank #117 overall
+# OpenMontage — rank #120 overall
 
 - **ID:** `openmontage` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** viral-reels-makers, top-discovery, reels-critique-repair · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

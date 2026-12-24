@@ -11,3 +11,6 @@ python3 cut_guard.py plan.json --wav voice.wav # + فحص صوت لحظة الق
 
 ## حارس انحراف الصوت/الصورة av_drift_guard.py (2026-12-24)
 صوت المقاطع المولدة/AAC أقصر من صورتها (~90ms/30s) فيتراكم انحراف مزامنة عند كل xfade/acrossfade ولو كانت خطة cut_guard سليمة. افحص المقاطع قبل التجميع والملف النهائي قبل الجدولة: `python3 av_drift_guard.py clip*.mp4` — فشل مغلق عند |صوت-صورة|>0.04s مع علاج `apad=whole_dur=<مدة الصورة>` لكل مقطع + `settb=AVTB`. الدليل: `benchmarks/RESULTS-2026-12-24-av-drift.md` (ساذج -0.270s مقابل مُصلح 0.000s على نفس المقاطع).
+
+## حارس الانتقال الأسود transition_guard.py (2026-12-24)
+الخطة سليمة لا تعني البكسلات سليمة: غمسة سوداء أو فجوة إطارات سوداء وسط الريلز تمر كل الحراس. `python3 transition_guard.py reel.mp4` — سطوع 10fps، عيب عند قرب-أسود ≥0.3ث بعيداً عن الرأس/الذيل، ويصنف القصير بين مشهدين مضيئين dip-to-black. الدليل: `benchmarks/RESULTS-2026-12-24-transition-guard.md` (300 سليم 0 إيجابي كاذب؛ غمسة/فجوة مزروعتان كُشفتا؛ gradients PASS وdip حقيقي FAIL).

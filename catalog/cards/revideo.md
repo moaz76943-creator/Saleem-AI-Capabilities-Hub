@@ -1,20 +1,20 @@
-# Revideo — rank #119 overall
+# Revideo — rank #215 overall
 
-- **ID:** `revideo` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **ID:** `revideo` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** motion-graphics · **Evidence:** TESTED · **Last verified:** 2026-12-24
 - **What it solves:** محرك موشن TS بديل Motion Canvas
 - **Official source:** https://github.com/midrender/revideo
-- **License:** MIT · **Commercial rights:** Apache-2.0 commercial allowed, no per-render fees · **Output rights:** UNKNOWN
+- **License:** MIT · **Commercial rights:** MIT commercial allowed, no per-render fees · **Output rights:** yours
 - **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
-- **Recommended for:** إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
-- **Avoid when:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط
-- **Known limitations:** researched 2026-12-23, not yet simulation-tested; no score
-- **Alternatives:** primary=ffmpeg · secondary=UNKNOWN · offline=ffmpeg
+- **Install:** npm install @revideo/core@0.11.0 @revideo/2d@0.11.0 @revideo/renderer@0.11.0 (isolated, pin)
+- **Recommended for:** UNKNOWN
+- **Avoid when:** any production use until render crash fixed upstream and retested head-to-head
+- **Known limitations:** render crash measured 2026-12-24, no output; 3 undeclared package deps; repo stale since 2026-07-15, team moved to Midrender; 387MB + 413MB Chrome; telemetry opt-out required
+- **Alternatives:** primary=vawe (@vawe/cli) · secondary=ffmpeg/Manim · offline=ffmpeg
 - **Fallback:** Keep current ffmpeg/GSAP pipeline; candidate is optional. · **Rollback:** Remove isolated install; production pipeline unchanged.
-- **Test results:** UNKNOWN - pending simulation test · **Security:** Source/license documented 2026-12-23; audit scripts/deps before running. · **Next review:** 2026-12-29
-- **Last activity:** 2026-12-23 · **Example:** UNKNOWN - pending tested example
+- **Test results:** TESTED 2026-12-24 isolated, same 2s 1080x1920 Arabic hook sample as vawe: install 387MB node_modules + 413MB puppeteer Chrome; renderer package missing 3 undeclared deps (@revideo/vite-plugin, @revideo/telemetry, @revideo/ui) added manually; render crashed after 33s 'The thread is not available in the current context', no output. Head-to-head vs vawe 2.0.1 (62MB, rendered 2s draft, Arabic RTL correct): Revideo REJECTED. Benchmarks/RESULTS-2026-12-24-vawe-revideo.md · **Security:** MIT source; PostHog telemetry counts renders unless DISABLE_TELEMETRY=1 (set in test) · **Next review:** 2027-01-24
+- **Last activity:** 2026-12-24 · **Example:** renderVideo() headless (FAILED in our test, see test_results)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

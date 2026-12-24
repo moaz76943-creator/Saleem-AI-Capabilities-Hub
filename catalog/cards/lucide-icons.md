@@ -1,4 +1,4 @@
-# Lucide Icons (SVG icon set) — rank #52 overall
+# Lucide Icons (SVG icon set) — rank #53 overall
 
 - **ID:** `lucide-icons` · **Type:** Dataset · **Status:** TESTED · **Score:** 78
 - **Domains:** images, design, applications, marketing, arabic-assets · **Evidence:** TESTED · **Last verified:** 2026-12-23

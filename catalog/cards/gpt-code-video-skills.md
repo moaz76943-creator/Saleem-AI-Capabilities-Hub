@@ -1,4 +1,4 @@
-# GPT-code-video-skills (catalog + reverse probe) — rank #92 overall
+# GPT-code-video-skills (catalog + reverse probe) — rank #95 overall
 
 - **ID:** `gpt-code-video-skills` · **Type:** Skill · **Status:** TESTED · **Score:** 68
 - **Domains:** video-reverse-engineering, top-discovery, agent-skills · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

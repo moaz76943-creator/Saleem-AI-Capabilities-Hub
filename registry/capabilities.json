@@ -6519,7 +6519,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (transcribed audio keeps its own rights)",
    "usage_limits": "unlimited local (model downloads from Hugging Face)",
    "supported_platforms": [
@@ -6556,17 +6556,18 @@
     "ggml model file"
    ],
    "installation_method": "UNKNOWN - build pinned release from audited source or verify release checksums; never curl|bash or unpinned binaries",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not tested this cycle (no unaudited build/binary). Next: pinned build + small/base model on a short Arabic clip, WER + word-timing vs whisperx/current captions, CPU time/RAM.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "tried 2026-12-24 isolated: pywhispercpp Model(tiny).transcribe(tone.wav, language=ar) -> 67s + hallucination; do not use as gate without VAD/Arabic A/B",
+   "test_results": "benchmarks/RESULTS-2026-12-24-transition-guard.md: isolated pywhispercpp 1.5.1 + ggml-tiny (74.1MB MIT): load 2.0s, 2s tone 67s on shared 1.5 CPU, hallucinated [مجال] on non-speech; slower/less safe than faster-whisper 72 here",
+   "quality_score": 58,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "Arabic WER/timestamp quality per model size unknown locally",
     "word-level alignment less precise than forced aligners",
     "build toolchain or binary provenance must be audited",
-    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
+    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed",
+    "بطيء جداً على CPU المشترك هنا ويهلوس على غير الكلام بلا VAD؛ لا بوابة نطق قبل A/B كلام عربي حقيقي"
    ],
    "primary_alternative": "whisperx (UNDER_REVIEW, torch-heavy)",
    "secondary_alternative": "current edge-tts WordBoundary captions",
@@ -6614,7 +6615,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-11"
+   "last_activity": "2026-12-24"
   },
   {
    "last_release": "UNKNOWN",
@@ -14883,11 +14884,11 @@
    "cpu_only_supported": true
   },
   {
-   "version": "UNKNOWN",
-   "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
-   "output_rights": "UNKNOWN",
+   "version": "0.11.0 (npm, pinned in test)",
+   "last_release": "0.11.0 (2026-07, repo last commit 2026-07-15)",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT commercial allowed, no per-render fees",
+   "output_rights": "yours",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
     "Linux",
@@ -14898,30 +14899,31 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
-   "usage_examples": "UNKNOWN - pending tested example",
-   "test_results": "UNKNOWN - pending simulation test",
+   "installation_method": "npm install @revideo/core@0.11.0 @revideo/2d@0.11.0 @revideo/renderer@0.11.0 (isolated, pin)",
+   "usage_examples": "renderVideo() headless (FAILED in our test, see test_results)",
+   "test_results": "TESTED 2026-12-24 isolated, same 2s 1080x1920 Arabic hook sample as vawe: install 387MB node_modules + 413MB puppeteer Chrome; renderer package missing 3 undeclared deps (@revideo/vite-plugin, @revideo/telemetry, @revideo/ui) added manually; render crashed after 33s 'The thread is not available in the current context', no output. Head-to-head vs vawe 2.0.1 (62MB, rendered 2s draft, Arabic RTL correct): Revideo REJECTED. Benchmarks/RESULTS-2026-12-24-vawe-revideo.md",
    "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "evidence_level": "TESTED",
+   "security_status": "MIT source; PostHog telemetry counts renders unless DISABLE_TELEMETRY=1 (set in test)",
    "known_limitations": [
-    "researched 2026-12-23, not yet simulation-tested; no score"
+    "render crash measured 2026-12-24, no output",
+    "3 undeclared package deps",
+    "repo stale since 2026-07-15, team moved to Midrender",
+    "387MB + 413MB Chrome",
+    "telemetry opt-out required"
    ],
-   "primary_alternative": "ffmpeg",
-   "secondary_alternative": "UNKNOWN",
+   "primary_alternative": "vawe (@vawe/cli)",
+   "secondary_alternative": "ffmpeg/Manim",
    "offline_alternative": "ffmpeg",
    "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
    "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
-   "recommended_uses": [
-    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
-   ],
+   "recommended_uses": [],
    "when_not_to_use": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "any production use until render crash fixed upstream and retested head-to-head"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
-   "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "maintenance_status": "stale (last commit 2026-07-15, verified 2026-12-24)",
+   "next_review": "2027-01-24",
+   "current_status": "REJECTED",
    "domains": [
     "motion-graphics"
    ],
@@ -14956,7 +14958,7 @@
     "fonts": "UNKNOWN",
     "service": "UNKNOWN"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -22788,11 +22790,1150 @@
     "simulation": "حارس وميض/تقطيع حركة مُرندرة",
     "quality-gates": "حارس وميض/تقطيع حركة مُرندرة"
    }
+  },
+  {
+   "version": "2.0.1 (npm @vawe/cli, pinned in test)",
+   "last_release": "2.0.1 (npm modified 2026-11-19)",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "Apache-2.0 commercial allowed, no paid tier, no per-render fees",
+   "output_rights": "yours",
+   "usage_limits": "local render only, no distributed rendering",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + headless Chrome; no account/API key",
+   "hardware_requirements": "Node 22+, ffmpeg on PATH, headless Chrome (~413MB puppeteer cache measured)",
+   "dependencies": [
+    "node>=22",
+    "ffmpeg",
+    "chrome"
+   ],
+   "installation_method": "npm install @vawe/cli@2.0.1 (isolated, pin)",
+   "usage_examples": "npx vawe new hook --request \"...\" --defaults; npx vawe dev films/hook/page.html (draft 540x960 30fps)",
+   "test_results": "TESTED 2026-12-24 isolated, same 2s Arabic hook sample as Revideo: install 62MB/38s; dev draft rendered 75s -> 540x960 30fps 2.0s h264; Arabic RTL shaping correct visually (frame checked); built-in measured advice (readable-text-size, named-eases, type-setting). Ship (full-size) NOT tested: gated by fresh critique + owner approval. Benchmarks/RESULTS-2026-12-24-vawe-revideo.md",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "Apache-2.0 source (vawe-hq/vawe); deps puppeteer-core/@puppeteer/browsers/zod/MCP SDK; no account, no telemetry found in test",
+   "known_limitations": [
+    "draft render slow: 75s for 2s half-size incl. checks",
+    "ship gated by critique+owner approval (friction vs our pipeline)",
+    "young project, public since 2026-09-16, single maintainer org",
+    "full-size 1080x1920 + audio + karaoke captions untested",
+    "opinionated scaffold/brief workflow"
+   ],
+   "primary_alternative": "ffmpeg/Manim (current)",
+   "secondary_alternative": "HyperFrames",
+   "offline_alternative": "ffmpeg/Manim",
+   "fallback_instructions": "Keep Manim/ffmpeg primary; vawe optional HTML/CSS/three.js template track only.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "قوالب HTML/CSS/Web Animations/three.js لقطات هوك وموشن، عربية RTL سليمة في Chrome",
+    "فحوص قياس مدمجة (حجم نص/إيزنق) قبل الرندر الكامل"
+   ],
+   "when_not_to_use": [
+    "بديل عن Manim للرسوم التوضيحية حتى اختبار ship كامل الحجم + صوت + كابشن",
+    "رندر سريع متكرر: 75ث لمسودة ثانيتين"
+   ],
+   "maintenance_status": "active (npm 2.0.1 2026-11-19, verified 2026-12-24)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "ready-templates"
+   ],
+   "id": "vawe",
+   "name": "vawe (@vawe/cli)",
+   "type": "Tool",
+   "category": "video",
+   "description": "إطار HTML صفحة واحدة إلى MP4 حتمي للوكلاء، Apache-2.0، مهارات وفحوص قياس مدمجة",
+   "official_url": "https://github.com/vawe-hq/vawe",
+   "source_repository": "https://github.com/vawe-hq/vawe",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-24, not in production yet",
+   "domain_priority": {
+    "motion-graphics": 80,
+    "ready-templates": 80
+   },
+   "domain_notes": {
+    "motion-graphics": "HTML/CSS/three.js templates, Arabic RTL verified in draft",
+    "ready-templates": "HTML page templates, draft render + Arabic RTL verified 2026-12-24"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN - scaffold Manrope, verify before shipping",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "commit 0f4a07f (2026-11-14)",
+   "last_release": "2026-11-14 commit",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT commercial allowed",
+   "output_rights": "yours",
+   "usage_limits": "English only measured; Arabic blind",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files only for scanners; contribute.py opens public PR - never run",
+   "hardware_requirements": "Python 3.8+ stdlib only, CPU",
+   "dependencies": [
+    "python>=3.8"
+   ],
+   "installation_method": "git clone isolated; run scripts/*.py directly, no install",
+   "usage_examples": "python3 scripts/banned_phrase_scan.py draft.txt",
+   "test_results": "TESTED 2026-12-24 isolated clone: banned_phrase_scan on unified sample - English AI-slop paragraph 5 violations (4 hard/1 soft, exit 1), clean English 0 (exit 0), Arabic slop 0 (blind). Scanner file has no network calls (only a comment mentions subprocess). benchmarks/RESULTS-2026-12-24-yanal-candidates.md",
+   "quality_score": 70,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT skill+scripts; scanners local stdlib; contribute.py/teach flows can publish text snippets - banned for us, never run",
+   "known_limitations": [
+    "English only: Arabic sample scored 0 violations",
+    "own benchmark records no-ship on precision/damage bar (vendor-reported)",
+    "detector-evasion framing in some modes - use as polish gate only"
+   ],
+   "primary_alternative": "Humanizer skill (wait queue, English prompt-only)",
+   "secondary_alternative": "plain prompt rewrite",
+   "offline_alternative": "plain prompt rewrite",
+   "fallback_instructions": "Keep Humanizer/plain prompt; unslop scanner optional English CI gate.",
+   "rollback_instructions": "Delete isolated clone; nothing installed.",
+   "recommended_uses": [
+    "بوابة CI حتمية لنصوص إنجليزية قبل النشر",
+    "كشف عبارات AI قبل إعادة الصياغة"
+   ],
+   "when_not_to_use": [
+    "نصوص عربية: أعمى مقاساً",
+    "تجاوز كاشفات أو قواعد نشر"
+   ],
+   "maintenance_status": "active (commit 2026-11-14, verified 2026-12-24)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "agent-skills",
+    "productivity",
+    "language"
+   ],
+   "id": "unslop",
+   "name": "Unslop (theclaymethod)",
+   "type": "Agent Skill",
+   "category": "writing",
+   "description": "مهارة + ماسحات Python حتمية لكشف عبارات AI الإنجليزية وإصلاحها مع حفظ الحقائق",
+   "official_url": "https://github.com/theclaymethod/unslop",
+   "source_repository": "https://github.com/theclaymethod/unslop",
+   "license": "MIT (SKILL.md frontmatter verified in clone 2026-12-24; no LICENSE file in root)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "MIT (SKILL.md frontmatter verified in clone 2026-12-24; no LICENSE file in root)",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "0.7.x beta (npm cli 0.7.34 seen 2026-12-24)",
+   "last_release": "beta 0.7.x Dec 2026",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT commercial allowed if verified in repo",
+   "output_rights": "yours",
+   "usage_limits": "Beta API may change; pin exact versions",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "local npm project; no account documented",
+   "hardware_requirements": "Node 22.13+ CLI, React 19+",
+   "dependencies": [
+    "react>=19",
+    "@stylexjs/stylex"
+   ],
+   "installation_method": "npm install @astryxdesign/core (isolated test pending)",
+   "usage_examples": "astryx manifest --json (documented, untested by us)",
+   "test_results": "NOT TESTED: npm tarball of @astryxdesign/cli (7.1MB, 3548 files) failed execution-risk check 2026-12-24 and was deleted unopened; no score. Wider than shadcn-ui (UNDER_REVIEW) on agent CLI/manifest, but beta+React19 lock-in. benchmarks/RESULTS-2026-12-24-yanal-candidates.md",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "UNDER_REVIEW: package execution-risk flag; test only with owner approval in sandbox",
+   "known_limitations": [
+    "Beta, API churn",
+    "React 19 + StyleX lock-in",
+    "917 open issues reported",
+    "untested by us"
+   ],
+   "primary_alternative": "shadcn-ui (UNDER_REVIEW)",
+   "secondary_alternative": "impeccable/frontend-design skills ours",
+   "offline_alternative": "our frontend-design skill",
+   "fallback_instructions": "Keep current design skills; astryx candidate only.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [
+    "مرشح نظام تصميم لتطبيقات React مستقبلية بعد اختبار معزول"
+   ],
+   "when_not_to_use": [
+    "إنتاج الآن: بيتا وغير مختبر عندنا"
+   ],
+   "maintenance_status": "active Meta, beta Dec 2026",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "design",
+    "design-styles",
+    "agent-skills"
+   ],
+   "id": "astryx",
+   "name": "Astryx (Meta design system)",
+   "type": "Library",
+   "category": "design",
+   "description": "نظام تصميم Meta مفتوح: 150+ مكوّن React 19 وStyleX وCLI جاهز للوكلاء، بيتا",
+   "official_url": "https://github.com/meta/astryx",
+   "source_repository": "https://github.com/meta/astryx",
+   "license": "MIT (GitHub-reported, verified via search 2026-12-24)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "MIT (GitHub-reported, verified via search 2026-12-24)",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "pointer-reactive HTML, not video",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "UNKNOWN",
+   "hardware_requirements": "Node documented",
+   "dependencies": [
+    "node"
+   ],
+   "installation_method": "not installed - rejected",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24 without fetching source (search result safety-flagged): flat 1px line figures + pointer interaction conflicts with Reels format ban (flat/programmatic drawings, no pointer in video) and is narrower than Manim/three.js/vawe for motion. benchmarks/RESULTS-2026-12-24-yanal-candidates.md",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "source unverified; do not install from flagged result",
+   "known_limitations": [
+    "flat line style banned for full Reels",
+    "pointer interaction useless in video",
+    "source/license unverified by us"
+   ],
+   "primary_alternative": "Manim/three.js/vawe",
+   "secondary_alternative": "GSAP TESTED 80",
+   "offline_alternative": "Manim",
+   "fallback_instructions": "Use Manim/vawe.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "ريلزات: رسم خطي مسطح وتفاعل مؤشر"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "design",
+    "motion-graphics"
+   ],
+   "id": "hairline",
+   "name": "Hairline (isometric line figures)",
+   "type": "Agent Skill",
+   "category": "design",
+   "description": "رسوم خطية أيزومترية 1px تتفاعل مع المؤشر في ملف HTML واحد، MIT مدّعى",
+   "official_url": "UNKNOWN - source not verified (safety-flagged result 2026-12-24, not fetched)",
+   "source_repository": "UNKNOWN",
+   "license": "MIT claimed, unverified by us",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "MIT claimed, unverified by us",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "yours",
+   "usage_limits": "English only in listings",
+   "supported_platforms": [
+    "Agent skills"
+   ],
+   "required_permissions": "prompt only",
+   "hardware_requirements": "none",
+   "dependencies": [],
+   "installation_method": "not installed - rejected",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: at least 4 distinct same-name skills found (different authors/voices, some detector-evasion framed, one tied to a named person's voice), no confirmed original source; narrower than unslop TESTED 70 (deterministic scanners) and Humanizer wait queue. benchmarks/RESULTS-2026-12-24-yanal-candidates.md",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "ambiguous source; prompt-content audit impossible without original",
+   "known_limitations": [
+    "ambiguous identity",
+    "English only",
+    "detector-evasion framing in variants"
+   ],
+   "primary_alternative": "unslop TESTED 70",
+   "secondary_alternative": "Humanizer wait queue",
+   "offline_alternative": "plain prompt",
+   "fallback_instructions": "Use unslop scanner + plain rewrite.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل مصدر أصلي مؤكد"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "language"
+   ],
+   "id": "human-writing-skill",
+   "name": "human-writing skill (ambiguous)",
+   "type": "Agent Skill",
+   "category": "writing",
+   "description": "مهارات متعددة بنفس الاسم لإعادة صياغة نص AI بصوت بشري، إنجليزية",
+   "official_url": "UNKNOWN - multiple same-name repos, no confirmed original",
+   "source_repository": "UNKNOWN",
+   "license": "MIT claimed by listings, unverified",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "MIT claimed by listings, unverified",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "beta launched 2026-12-21",
+   "last_release": "2026-12-21",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "plan terms, paid",
+   "output_rights": "export STL/3MF/STEP documented",
+   "usage_limits": "Pro/Max/Ultra plans only, counts toward usage, heavier than chat",
+   "supported_platforms": [
+    "Web",
+    "Desktop",
+    "iOS",
+    "Android"
+   ],
+   "required_permissions": "Claude paid account",
+   "hardware_requirements": "cloud",
+   "dependencies": [
+    "claude subscription"
+   ],
+   "installation_method": "none - paid service, rejected",
+   "usage_examples": "none",
+   "test_results": "REJECTED 2026-12-24: official launch page states beta on Pro, Max, Ultra plans only - not free, fails truly-free gate. Free route remains Blender/OpenSCAD-style code. benchmarks/RESULTS-2026-12-24-yanal-candidates.md",
+   "quality_score": null,
+   "evidence_level": "UNVERIFIED",
+   "security_status": "proprietary cloud service",
+   "known_limitations": [
+    "paid plans only",
+    "beta",
+    "physical-object CAD, not Reels animation"
+   ],
+   "primary_alternative": "Blender (registered)",
+   "secondary_alternative": "OpenSCAD code route",
+   "offline_alternative": "Blender",
+   "fallback_instructions": "Use Blender/code 3D.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "خطنا المجاني 100%"
+   ],
+   "maintenance_status": "Anthropic beta Dec 2026",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "design",
+    "animation"
+   ],
+   "id": "claude-3d-builds",
+   "name": "Claude 3D Builds",
+   "type": "Service",
+   "category": "3d",
+   "description": "أداة Anthropic لتصميم مجسمات 3D قابلة للطباعة داخل Claude، بيتا مدفوعة",
+   "official_url": "https://claude.com/resources/articles/claude-3d-builds",
+   "source_repository": "",
+   "license": "proprietary service",
+   "cost_classification": "PAID",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "proprietary service",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "proprietary paid"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "repo commit dc75ef9 (2026-11-28, read-only check 2026-12-24)",
+   "last_release": "2026-04-10 (ONNX 2026-04-17)",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "allowed (Apache-2.0 code+weights); reference-voice rights separate: own/consented/synthetic only",
+   "output_rights": "yours under Apache-2.0; cloned voice personality rights separate",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux",
+    "CPU ONNX"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU only claimed (4-core streaming; ONNX single-core M4 claimed); checkpoint 0.24GB; unmeasured here",
+   "dependencies": [
+    "onnxruntime (ONNX path)",
+    "sentencepiece"
+   ],
+   "installation_method": "NOT installed: isolated clone failed execution-risk check 2026-12-24 and was deleted unrun; test only in sandbox/approved route",
+   "usage_examples": "UNKNOWN until isolated test; upstream infer_onnx.py / moss-tts-nano CLI --backend onnx (documented)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-arabic-voice-moss.md (model_guard PASS on declared card 2026-12-24; synthesis NOT run - execution-risk block; no score, listening gate remains)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "UNDER_REVIEW: clone flagged by execution-risk check, deleted unrun; no code executed",
+   "known_limitations": [
+    "voice-cloning-centric workflow: built-in/default male voice unproven; only own/consented/synthetic reference",
+    "Arabic MSA pronunciation/tashkeel quality unmeasured; upstream publishes no listening/WER benchmark",
+    "pyproject pulls torch==2.7.0 for non-ONNX path - use ONNX path only",
+    "human listening verdict pending, no production use before it"
+   ],
+   "primary_alternative": "audar-tts UNDER_REVIEW (Arabic-first, custom license)",
+   "secondary_alternative": "habibi-tts UNDER_REVIEW (MSA checkpoint Apache-2.0)",
+   "offline_alternative": "itself after download (ONNX)",
+   "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
+   "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
+   "recommended_uses": [
+    "isolated Arabic sample test vs Audar/Habibi on same diacritized hook after sandbox approval"
+   ],
+   "when_not_to_use": [
+    "production Reel before isolated test + human listening",
+    "cloning any real person without consent"
+   ],
+   "maintenance_status": "active (last commit 2026-11-28)",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "arabic-voice",
+    "voice-generation",
+    "ai-models",
+    "reels"
+   ],
+   "id": "moss-tts-nano",
+   "name": "MOSS-TTS-Nano (OpenMOSS)",
+   "type": "AI Model",
+   "category": "tts",
+   "description": "صوت متعدد اللغات صغير 0.1B (عربي/إنجليزي/ألماني ضمن 20 لغة) Apache-2.0 كوداً وأوزاناً، نسخة ONNX تعمل CPU بلا PyTorch؛ مرشح صوت عربي تجاري محلي بعد اختبار معزول وسماع بشري.",
+   "official_url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+   "source_repository": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+   "license": "Apache-2.0 code (LICENSE file read 2026-12-24) + Apache-2.0 weights (HF model card OpenMOSS-Team/MOSS-TTS-Nano-100M)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (LICENSE read 2026-12-24)",
+    "weights": "Apache-2.0 (HF card)",
+    "data": "UNKNOWN - training data rights undocumented; verify before in-app shipping",
+    "audio": "reference voice rights separate",
+    "fonts": "n/a",
+    "service": "none local"
+   },
+   "domain_priority": {
+    "voice-generation": 88,
+    "ai-models": 82
+   },
+   "domain_notes": {
+    "voice-generation": "أصغر مرشح عربي تجاري CPU/ONNX Apache كامل؛ ينتظر اختباراً معزولاً وسماعاً",
+    "ai-models": "0.1B ONNX بلا PyTorch؛ بوابة model_guard مرت على البطاقة المعلنة"
+   },
+   "last_activity": "UNKNOWN"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "server + many provider keys",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: wider than miniflux/changedetection (500+ feeds, MCP, maps) but geopolitics/conflict monitoring serves none of our lines (Reels/income/language), repo ~450MB, AGPL network copyleft, hosted value behind paid plans and 65+ external data providers. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "AGPL self-host only; external providers terms separate",
+   "known_limitations": [
+    "AGPL-3.0 network copyleft",
+    "paid hosted plans",
+    "off-mission geopolitics",
+    "heavy repo/data providers"
+   ],
+   "primary_alternative": "miniflux UNDER_REVIEW + browser search",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "miniflux UNDER_REVIEW + browser search",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "research"
+   ],
+   "id": "world-monitor",
+   "name": "World Monitor",
+   "type": "Service",
+   "category": "research",
+   "description": "لوحة استخبارات عالمية لحظية: صراعات وشحن وأسواق ومخاطر دول، AGPL",
+   "official_url": "https://github.com/koala73/worldmonitor",
+   "source_repository": "koala73/worldmonitor",
+   "license": "AGPL-3.0-only (clients MIT); hosted plans paid",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "AGPL-3.0-only (clients MIT); hosted plans paid",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "NVIDIA GPU for training",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: full training pipeline wider than llama-cpp inference, but needs NVIDIA GPU (our env CPU), 64M toy hallucinates per own README, Chinese-centric data, no Arabic. Conditional revisit only if GPU arrives. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "checkpoint loading risk documented",
+   "known_limitations": [
+    "GPU training",
+    "64M toy quality",
+    "no Arabic",
+    "torch.load checkpoints: own/trusted weights only"
+   ],
+   "primary_alternative": "qwen3-4b UNDER_REVIEW + llama-cpp UNDER_REVIEW",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "qwen3-4b UNDER_REVIEW + llama-cpp UNDER_REVIEW",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "minimind",
+   "name": "MiniMind",
+   "type": "Model",
+   "category": "ai-models",
+   "description": "تدريب نموذج لغة 64M من الصفر بـPyTorch، تعليمي",
+   "official_url": "https://raw.githubusercontent.com/jingyaogong/minimind/master/README_en.md",
+   "source_repository": "jingyaogong/minimind",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": {
+    "ai-models": 10
+   },
+   "domain_notes": {
+    "ai-models": "تدريب نموذج صغير من الصفر، مرفوض: GPU فقط وبلا عربية"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "Python 3.12, many deps",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: wider incident automation than our log/cron, but public alpha v0.1 unstable APIs, needs LLM provider key or Ollama + repo/observability access, telemetry/Sentry opt-out, and we have no failing CI/production to diagnose. Name collides with swapnildahiphale/OpenSRE. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "repo + infra credentials scope; telemetry opt-out",
+   "known_limitations": [
+    "public alpha",
+    "LLM key/Ollama required",
+    "telemetry opt-out",
+    "no use case here"
+   ],
+   "primary_alternative": "problem-solutions log + cron reports (ours)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "problem-solutions log + cron reports (ours)",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "engineering",
+    "automation"
+   ],
+   "id": "opensre",
+   "name": "OpenSRE (Tracer-Cloud)",
+   "type": "Tool",
+   "category": "engineering",
+   "description": "وكيل SRE مفتوح لتشخيص فشل CI/CD والحوادث، ألفا",
+   "official_url": "https://github.com/Tracer-Cloud/opensre",
+   "source_repository": "Tracer-Cloud/opensre",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "Python, network",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: wider than manual check (400+ sites) but probes hundreds of sites per name (abuse/rate-limit risk), hit != same person, false positives as sites change; profiling others conflicts with our privacy lines. Own-brand availability is a handful of known platforms, manual is safer. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "OSINT profiling tool; not adopted",
+   "known_limitations": [
+    "mass probing",
+    "false positives",
+    "privacy/abuse risk"
+   ],
+   "primary_alternative": "manual brand-username check on our own platforms",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "manual brand-username check on our own platforms",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "research"
+   ],
+   "id": "sherlock-osint",
+   "name": "Sherlock (username OSINT)",
+   "type": "Tool",
+   "category": "research",
+   "description": "بحث اسم مستخدم عبر 400+ شبكة اجتماعية",
+   "official_url": "https://github.com/sherlock-project/sherlock",
+   "source_repository": "sherlock-project/sherlock",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "GPU 4GB+ VRAM, fast NVMe",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: wider model sizes than llama-cpp (70B on 4GB VRAM) but GPU-required (our env CPU), disk-bound speed (Kimi K3 cited ~292s/token), ~2x checkpoint disk. Quantized CPU route wins on our sample. Conditional revisit only with GPU. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "weights license per model separate",
+   "known_limitations": [
+    "GPU required",
+    "extremely slow per token",
+    "double disk"
+   ],
+   "primary_alternative": "llama-cpp UNDER_REVIEW (CPU quantized)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "llama-cpp UNDER_REVIEW (CPU quantized)",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "airllm",
+   "name": "AirLLM",
+   "type": "Library",
+   "category": "ai-models",
+   "description": "تشغيل نماذج ضخمة على GPU صغير ببث الطبقات من القرص",
+   "official_url": "https://github.com/lyogavin/airllm",
+   "source_repository": "lyogavin/airllm",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": {
+    "ai-models": 10
+   },
+   "domain_notes": {
+    "ai-models": "تشغيل نماذج ضخمة على GPU صغير، مرفوض: GPU وبطء شديد"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "Docker/Kali sandbox + LLM",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED 2026-12-24: autonomous offensive attack chains (exploitation, privilege escalation, lateral movement, C2); legal only with written authorization we do not have, LLM cost, zero fit with our lines. Safety gate, no test. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED on safety/legal gate",
+   "known_limitations": [
+    "offensive hacking agent",
+    "written authorization required",
+    "LLM cost"
+   ],
+   "primary_alternative": "none - defensive review only",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "none - defensive review only",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "engineering"
+   ],
+   "id": "decepticon",
+   "name": "Decepticon",
+   "type": "Tool",
+   "category": "engineering",
+   "description": "وكيل اختراق/فريق أحمر ذاتي: استطلاع واستغلال وC2",
+   "official_url": "https://github.com/BitterSecurity/Decepticon",
+   "source_repository": "BitterSecurity/Decepticon",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "none",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: wider count than any list we use, but no license (cannot copy/redistribute), 200 sponsored listings + paid-community funnel in README, each listed API own terms/pricing unverified. Reference-only at most, not a capability. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "unlicensed aggregation",
+   "known_limitations": [
+    "no license",
+    "sponsored listings",
+    "paid funnel",
+    "per-API terms unverified"
+   ],
+   "primary_alternative": "official API docs per need",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "official API docs per need",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "research"
+   ],
+   "id": "api-mega-list",
+   "name": "API Mega List",
+   "type": "Dataset",
+   "category": "research",
+   "description": "قائمة 11k+ API مجمعة مع إعلانات ممولة",
+   "official_url": "UNKNOWN - cporter202/API-mega-list (no license)",
+   "source_repository": "cporter202/API-mega-list",
+   "license": "NONE (no license file; default copyright)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": null,
+   "domain_notes": "",
+   "license_layers": {
+    "code": "NONE (no license file; default copyright)",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license",
+   "output_rights": "yours",
+   "usage_limits": "see limitations",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "not installed - rejected",
+   "hardware_requirements": "python3",
+   "dependencies": [],
+   "installation_method": "not installed - rejected by comparison",
+   "usage_examples": "none",
+   "test_results": "REJECTED by comparison 2026-12-24: at least 3 distinct release-audit.py (app-store compliance, research-code, mod release), no confirmed original from page; narrower than our measured guards for Reels/app lines. benchmarks/RESULTS-2026-12-24-ibrahim-khalil-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "ambiguous source; no audit possible",
+   "known_limitations": [
+    "ambiguous identity",
+    "license unknown"
+   ],
+   "primary_alternative": "our guards (metadata/frame/caption/schedule gate)",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "our guards (metadata/frame/caption/schedule gate)",
+   "fallback_instructions": "Use documented alternative.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "أي استخدام قبل إعادة تقييم موثقة"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "quality-gates",
+    "engineering"
+   ],
+   "id": "release-audit-py",
+   "name": "release-audit.py (ambiguous)",
+   "type": "Tool",
+   "category": "quality",
+   "description": "سكريبتات تدقيق إصدار متعددة بنفس الاسم، مصدر غير مؤكد",
+   "official_url": "UNKNOWN - multiple same-name scripts, no confirmed original",
+   "source_repository": "UNKNOWN",
+   "license": "UNKNOWN",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": {
+    "quality-gates": 10,
+    "engineering": 10
+   },
+   "domain_notes": {
+    "quality-gates": "تدقيق إصدار غامض المصدر، مرفوض",
+    "engineering": "تدقيق إصدار غامض المصدر، مرفوض"
+   },
+   "license_layers": {
+    "code": "UNKNOWN",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": false
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/transitions/transition_guard.py reel.mp4 -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-transition-guard.md: 300 clean 0 FP; planted dip/black-gap 100/100; dark-readable scene passes; ffmpeg gradients PASS, dip clip FAIL",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "سطوع عام فقط: عنصر أسود صغير لا يُرى",
+    "العتبات قواعد إنتاج لا قياس احتفاظ مشاهد"
+   ],
+   "primary_alternative": "cut_guard.py (plan) + av_drift_guard.py (sync) — هذا يفحص البكسلات النهائية",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز مُرندر قبل الجدولة: انتقال أسود/فجوة سوداء"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "transitions",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "transition-guard-check",
+   "name": "Transition Guard (black/dip frames)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Final-file guard: near-black runs and dip-to-black transitions mid-Reel fail closed (mean luma 10fps). Complements cut_guard (plan) and av_drift_guard (sync).",
+   "official_url": "templates/motion-graphics",
+   "source_repository": "templates/motion-graphics/motion_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/transitions",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic rendered simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "transitions": 1,
+    "quality-gates": 2,
+    "reels": 3
+   },
+   "domain_notes": {
+    "transitions": "يفحص بكسلات الملف النهائي: غمسة/إطارات سوداء وسط الريلز عيب مغلق.",
+    "quality-gates": "بوابة ملف نهائي: انتقال أسود وسط الريلز يفشل مغلقاً.",
+    "reels": "لا غمسة سوداء تقتل النبضة بين المشاهد."
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 64,
+  "under_review_cap": 63,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -23090,6 +24231,15 @@
      "qdrant TESTED_NARROW 72 (19:26 motion-graphics, isolated musl binary Arabic-payload search)"
     ],
     "added": "motion-guard-check TESTED 80 ours; github_stars motion-graphics top registered, motiondivision/motion waitlist no-add; edge-tts TLS-blocked stays UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 64,
+    "to": 63,
+    "resolved": [
+     "whisper-cpp TESTED_NARROW 58 (20:26 transitions, isolated pywhispercpp tiny: 67s/2s tone + hallucination)"
+    ],
+    "added": "transition-guard-check TESTED 80 ours; github_stars transitions only pyvideotrans GPL dubbing off-domain, no new UNDER_REVIEW"
    }
   ]
  },

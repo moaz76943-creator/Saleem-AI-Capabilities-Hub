@@ -7,4 +7,5 @@
 3. **[Style Dictionary](../../catalog/cards/style-dictionary.md)** (`style-dictionary`) [TESTED/68] ترخيص: Apache-2.0 — وظيفته هنا: تحويل design tokens لكل المنصات
 4. **[shadcn/ui](../../catalog/cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مكونات وقوالب ستايل للوكلاء
 5. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: ستايل ضد القوالب الرخيصة
-6. **[Satori (HTML/CSS to SVG)](../../catalog/cards/satori.md)** (`satori`) [DEPRECATED/unscored] ترخيص: MPL-2.0 — وظيفته هنا: بطاقات JSX، عربي ضعيف — السبب: subset of CSS (flexbox-centric); no full browser layout; Arabic/complex-script shaping unverified - do not use for Arabic covers until tested
+6. **[Astryx (Meta design system)](../../catalog/cards/astryx.md)** (`astryx`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: نظام تصميم Meta مفتوح: 150+ مكوّن React 19 وStyleX وCLI جاهز للوكلاء، بيتا
+7. **[Satori (HTML/CSS to SVG)](../../catalog/cards/satori.md)** (`satori`) [DEPRECATED/unscored] ترخيص: MPL-2.0 — وظيفته هنا: بطاقات JSX، عربي ضعيف — السبب: subset of CSS (flexbox-centric); no full browser layout; Arabic/complex-script shaping unverified - do not use for Arabic covers until tested

@@ -1,4 +1,4 @@
-# article2media — rank #211 overall
+# article2media — rank #216 overall
 
 - **ID:** `article2media` · **Type:** Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

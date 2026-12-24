@@ -1,4 +1,4 @@
-# Higgsfield Film Scene Plan — rank #143 overall
+# Higgsfield Film Scene Plan — rank #146 overall
 
 - **ID:** `higgsfield-film-scene-plan` · **Type:** Agent Skill · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, ready-templates, simulation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# llmfit (local LLM hardware fit) — rank #61 overall
+# llmfit (local LLM hardware fit) — rank #62 overall
 
 - **ID:** `llmfit` · **Type:** Tool · **Status:** TESTED · **Score:** 76
 - **Domains:** ai-models, quota-tokens · **Evidence:** TESTED · **Last verified:** 2026-12-24

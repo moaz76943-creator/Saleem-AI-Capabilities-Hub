@@ -13,8 +13,8 @@
 9. **[librosa (audio analysis)](../../catalog/cards/librosa.md)** (`librosa`) [TESTED/74] ترخيص: ISC — وظيفته هنا: تحليل إيقاع الصوت والسكتات والطاقة بالريلز الناجح
 10. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص.
 11. **[GPT-code-video-skills (catalog + reverse probe)](../../catalog/cards/gpt-code-video-skills.md)** (`gpt-code-video-skills`) [TESTED/68] ترخيص: MIT — وظيفته هنا: مختبر ضيق 68: مسبار أولي، منهج V2 يبقى الأساس.
-12. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك فيديو ناجح بنيوياً
-13. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.
+12. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.
+13. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك فيديو ناجح بنيوياً
 14. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك بنيوي للقطات للتعلم فقط بلا نسخ محتوى
 15. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط.
 16. **[RapidOCR (light OCR, ONNX)](../../catalog/cards/rapidocr.md)** (`rapidocr`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 code and derived PaddleOCR weights — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات بخفة CPU

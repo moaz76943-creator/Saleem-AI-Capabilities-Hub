@@ -1,4 +1,4 @@
-# OpenCut — rank #175 overall
+# OpenCut — rank #179 overall
 
 - **ID:** `opencut` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ready-templates, editing, reels, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
