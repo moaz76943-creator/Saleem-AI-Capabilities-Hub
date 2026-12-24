@@ -1,4 +1,4 @@
-# Hugging Face Transformers — rank #68 overall
+# Hugging Face Transformers — rank #72 overall
 
 - **ID:** `transformers` · **Type:** Tool · **Status:** TESTED · **Score:** 70
 - **Domains:** ai-models, simulation, top-discovery · **Evidence:** TESTED · **Last verified:** 2026-12-23

@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — معيار صيغة المهارات
 2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — خطة مشهد+previz+أقل تغيير، أصلية مختبرة
-3. **[Reel Studio](../../catalog/cards/reel-studio.md)** [TESTED/70] — مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
+3. **[Headroom (agent context compression)](../../catalog/cards/headroom.md)** [TESTED/72] — مكتبة ضغط سياق للوكلاء؛ وضع البروكسي غير مدقق أمنياً.
 
 ## كيف تختار
 

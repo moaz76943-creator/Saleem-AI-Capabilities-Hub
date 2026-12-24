@@ -7412,7 +7412,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "CC BY allows commercial use with attribution; CC0 subset unrestricted",
    "output_rights": "Attribution required for CC BY sentences",
    "usage_limits": "weekly export files, large; filter by language pair locally",
@@ -7423,11 +7423,11 @@
    "hardware_requirements": "disk for exports; stream-filter",
    "dependencies": [],
    "installation_method": "download sentences/links exports from official page, filter deu/ara locally",
-   "usage_examples": "join sentences + links on IDs for de-ar pairs",
-   "test_results": "Not tested. Next: download deu+ara subsets, count de-ar pairs, quality sample (dialect/MSA mix, errors).",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
+   "usage_examples": "Download per_language deu/ara sentences + deu-ara_links TSV.bz2 from downloads.tatoeba.org, join on IDs, keep <=8-word German pairs with attribution.",
+   "test_results": "2026-12-24 official per-language exports (ara 69,020 sentences 757KB, deu 789,831 12MB, deu-ara links 19KB, deleted after test): 3,063 de-ara pairs joined, 2,830 unique German / 2,857 unique Arabic, median German 5 words, 2,735 pairs <=8 words, Arabic-script 99.97%, 0 exact duplicate pairs. Sample pairs natural MSA. Attribution bookkeeping per CC BY sentence still required; quality varies, native review not done.",
+   "quality_score": 74,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
    "known_limitations": [
     "community quality varies, some unnatural translations",
     "Arabic may mix MSA/dialects",
@@ -7448,7 +7448,7 @@
    ],
    "maintenance_status": "active weekly exports",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "language-learning",
     "localization"
@@ -7467,11 +7467,11 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "medium (official export join 2026-12-24)"
    },
    "domain_priority": {
     "localization": 82,
@@ -7489,7 +7489,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "UNKNOWN"
+   "last_activity": "2026-12-24"
   },
   {
    "version": "1.0.0 (PyPI wheel, isolated venv 19MB)",
@@ -19483,6 +19483,261 @@
     "reels": "يمنع كابشن خاطفاً/عالقاً/متأخراً عن الهوك قبل الجدولة",
     "simulation": "10 عيوب مزروعة 50/50 و300 سليم 0 إيجابي كاذب",
     "quality-gates": "بوابة كابشن بجانب voice/sfx/cut guards"
+   }
+  },
+  {
+   "version": "pip llmfit (tested isolated 2026-12-24)",
+   "last_release": "2026-12-21",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT allows commercial use with notice",
+   "output_rights": "recommendations only; model weights keep own licenses",
+   "usage_limits": "local, no account, no quotas",
+   "supported_platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "required_permissions": "reads hardware info only",
+   "hardware_requirements": "CPU only for fit scan",
+   "dependencies": [],
+   "installation_method": "pip install llmfit (isolated venv, pin version) or release binary",
+   "usage_examples": "llmfit fit --json (tested 2026-12-24: 16400 models ranked in 2.4s on this VM)",
+   "test_results": "Isolated venv 2026-12-24: llmfit fit --json returned 16400 models in 2.4s; estimate_basis cpu_constant, confidence estimated (CPU tok/s estimates documented <1/4 of real in external check, treat as ranking not speed proof). Comparison vs manual model-card reading: wider (16400 vs hand-checked few) and measured faster; no incumbent tool registered for this gap.",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "CPU speed estimates rough; verify by running model",
+    "catalog freshness depends on releases",
+    "does not check model license for you"
+   ],
+   "primary_alternative": "manual model-card + RAM math",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "manual model-card + RAM math",
+   "fallback_instructions": "Manual RAM/quant math remains fallback.",
+   "rollback_instructions": "Remove isolated venv install.",
+   "recommended_uses": [
+    "choose local model/quant before download",
+    "CPU feasibility gate for voice/image models"
+   ],
+   "when_not_to_use": [
+    "as proof of real tok/s or model quality"
+   ],
+   "maintenance_status": "active (release 2026-12-21)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "ai-models",
+    "quota-tokens"
+   ],
+   "id": "llmfit",
+   "name": "llmfit (local LLM hardware fit)",
+   "type": "Tool",
+   "category": "local-ai-selection",
+   "description": "Rust CLI/TUI يفحص CPU/RAM/GPU ويرتب آلاف النماذج المحلية حسب الملاءمة والسرعة والجودة والسياق قبل التنزيل.",
+   "official_url": "https://github.com/AlexsJones/llmfit",
+   "source_repository": "https://github.com/AlexsJones/llmfit",
+   "license": "MIT (LICENSE verified 2026-12-24)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a (catalog only; each model own license)",
+    "data": "model catalog metadata",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a (local)"
+   },
+   "last_activity": "2026-12-21",
+   "domain_notes": {
+    "ai-models": "يرتب 16400 نموذج محلي حسب عتادك قبل التنزيل (مختبر 2.4ث).",
+    "quota-tokens": "يمنع تنزيل نماذج لا تعمل على CPU فيوفر وقتاً وحصة."
+   },
+   "domain_priority": {
+    "ai-models": 50,
+    "quota-tokens": 50
+   }
+  },
+  {
+   "version": "headroom-ai 0.46.0 wheel (tested isolated 2026-12-24)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "Apache-2.0 allows commercial use",
+   "output_rights": "compressed text keeps input rights",
+   "usage_limits": "local compression, no API key",
+   "supported_platforms": [
+    "Linux",
+    "macOS",
+    "Windows"
+   ],
+   "required_permissions": "in-process library; proxy mode intercepts agent traffic - audit before wrapping",
+   "hardware_requirements": "CPU only",
+   "dependencies": [],
+   "installation_method": "pip install headroom-ai (isolated, pin version)",
+   "usage_examples": "from headroom import compress; compress(messages) (tested 2026-12-24)",
+   "test_results": "Isolated install 2026-12-24 (wheel 16MB + heavy deps botocore etc): repetitive JSON 200 rows 12290 chars -> 6591 chars (-46%) with rows preserved as compact table. Comparison vs our rg/delta-only discipline: wider (compresses any tool output/JSON/logs, not just search) but adds heavy dependency tree and proxy interception risk; adopt library mode only, not proxy wrap, until audited. Vendor claim 21-57% agent scenarios, 90%+ repeated JSON - our sample -46% chars, direction confirmed, magnitude lower.",
+   "quality_score": 72,
+   "evidence_level": "TESTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "heavy dependency tree (botocore)",
+    "proxy/wrap mode intercepts agent traffic - not audited",
+    "prose compression little",
+    "char count not token count in our test"
+   ],
+   "primary_alternative": "rg capped output + delta-only discipline",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "rg capped output",
+   "fallback_instructions": "Keep capped rg/delta discipline; compression is additive.",
+   "rollback_instructions": "Remove isolated install; never wrap production agent without audit.",
+   "recommended_uses": [
+    "compress repetitive JSON/log tool outputs in scripts"
+   ],
+   "when_not_to_use": [
+    "proxy-wrapping Saleem agents before security audit",
+    "prose where meaning loss matters"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "quota-tokens",
+    "agent-skills"
+   ],
+   "id": "headroom",
+   "name": "Headroom (agent context compression)",
+   "type": "Library",
+   "category": "token-compression",
+   "description": "مكتبة/بروكسي/MCP يضغط مخرجات الأدوات والسجلات وJSON قبل وصولها للنموذج محلياً بلا مفتاح API.",
+   "official_url": "https://github.com/headroomlabs-ai/headroom",
+   "source_repository": "https://github.com/headroomlabs-ai/headroom",
+   "license": "Apache-2.0 (verified 2026-12-24)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "UNKNOWN"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a (local library; proxy self-hosted)"
+   },
+   "last_activity": "2026-12-10",
+   "domain_notes": {
+    "quota-tokens": "ضغط JSON متكرر 12290→6591 حرف (-46%) مختبر محلياً.",
+    "agent-skills": "مكتبة ضغط سياق للوكلاء؛ وضع البروكسي غير مدقق أمنياً."
+   },
+   "domain_priority": {
+    "quota-tokens": 50,
+    "agent-skills": 50
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3",
+    "ffmpeg/ffprobe"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/image-generation/image_guard.py img1.png ... img6.png -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-image-guard.md: 60 good sets 0 FP; 10 planted defect types caught each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ الجمال والمعنى والتشريح والسلامة حكم بشري/زميل",
+    "aHash خشن: مشهدان مختلفان بتوزيع إضاءة واحد قد يُتهمان تكراراً"
+   ],
+   "primary_alternative": "hook_check.py first frame + human viewing",
+   "secondary_alternative": "scene_pulse.py after render",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "human frame scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل مجموعة صور مولّدة قبل تركيب الريلز"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "image-generation",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "image-guard-check",
+   "name": "Image Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس مجموعة صور مولّدة قبل الريلز — 9:16، دقة، فراغ/سواد/احتراق/ضبابية، منطقة واجهة سفلية، ≥6 صور مختلفة بلا تكرار",
+   "official_url": "templates/image-generation",
+   "source_repository": "templates/image-generation/image_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/image-generation",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "image-generation": 92,
+    "reels": 80,
+    "simulation": 75,
+    "quality-gates": 78
+   },
+   "domain_notes": {
+    "image-generation": "قدرة 2/4: صورة هوك ومشاهد مختلفة 9:16 حادة قبل الإنتاج",
+    "reels": "يمنع صورة فارغة/مكررة/أفقية قبل صرف الرندر",
+    "simulation": "60 مجموعة سليمة 0 إيجابي كاذب و10 عيوب مزروعة كُشفت",
+    "quality-gates": "بوابة صور بجانب hook/caption/voice guards"
    }
   }
  ],

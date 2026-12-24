@@ -1,4 +1,4 @@
-# OpenSEO (every-app/open-seo) — rank #210 overall
+# OpenSEO (every-app/open-seo) — rank #213 overall
 
 - **ID:** `openseo` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

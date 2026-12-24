@@ -1,4 +1,4 @@
-# Claude Video (Watch) — rank #204 overall
+# Claude Video (Watch) — rank #207 overall
 
 - **ID:** `claude-video-watch` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

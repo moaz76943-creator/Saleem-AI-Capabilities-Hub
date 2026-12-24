@@ -1,4 +1,4 @@
-# Higgsfield Creature Sculpt — rank #207 overall
+# Higgsfield Creature Sculpt — rank #210 overall
 
 - **ID:** `higgsfield-creature-sculpt` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

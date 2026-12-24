@@ -27,6 +27,7 @@
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
 - gsap [Library/TESTED/80] animation,reels,video,design,hooks,ready-templates,transitions,viral-reels-makers,motion-graphics,design-styles -> catalog/cards/gsap.md
+- image-guard-check [Template/TESTED/80] image-generation,reels,simulation,quality-gates -> catalog/cards/image-guard-check.md
 - konva [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/konva.md
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
 - lottie-web [Programming Library/TESTED/80] animation,reels,video,ready-templates,transitions,motion-graphics -> catalog/cards/lottie-web.md
@@ -48,6 +49,7 @@
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- llmfit [Tool/TESTED/76] ai-models,quota-tokens -> catalog/cards/llmfit.md
 - mcp-python-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-python-sdk.md
 - mcp-typescript-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-typescript-sdk.md
 - oxipng [Tool/TESTED/76] images,design,applications -> catalog/cards/oxipng.md
@@ -58,7 +60,9 @@
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
+- tatoeba-corpus [Dataset/TESTED/74] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
+- headroom [Library/TESTED/72] quota-tokens,agent-skills -> catalog/cards/headroom.md
 - mobile-mcp [MCP Server/TESTED/72] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - moviepy [Library/TESTED/72] reels,video,animation,editing,transitions,reels-critique-repair -> catalog/cards/moviepy.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
@@ -118,7 +122,6 @@
 - tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
-- tatoeba-corpus [Dataset/UNDER_REVIEW/unscored] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md
 - espeak-ng [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,quality-gates,voice-generation -> catalog/cards/espeak-ng.md
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md

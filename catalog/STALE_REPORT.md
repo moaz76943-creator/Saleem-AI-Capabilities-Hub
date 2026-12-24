@@ -6,7 +6,7 @@
 
 - transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 
-## نشاط غير موثق UNKNOWN (60)
+## نشاط غير موثق UNKNOWN (59)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
@@ -63,7 +63,6 @@
 - genanki [TESTED]
 - wordfreq [TESTED]
 - languagetool [UNDER_REVIEW]
-- tatoeba-corpus [UNDER_REVIEW]
 - miniflux [UNDER_REVIEW]
 - sqlite-utils [TESTED]
 - taskwarrior [UNDER_REVIEW]

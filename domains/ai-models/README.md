@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — VAD كشف كلام خفيف MIT CPU
-2. **[multilingual-e5-small](../../catalog/cards/multilingual-e5-small.md)** [TESTED/74] — تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض
-3. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** [TESTED/72] — ASR Whisper int8 CPU MIT، أوزان Whisper MIT
+2. **[llmfit (local LLM hardware fit)](../../catalog/cards/llmfit.md)** [TESTED/76] — يرتب 16400 نموذج محلي حسب عتادك قبل التنزيل (مختبر 2.4ث).
+3. **[multilingual-e5-small](../../catalog/cards/multilingual-e5-small.md)** [TESTED/74] — تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض
 
 ## كيف تختار
 

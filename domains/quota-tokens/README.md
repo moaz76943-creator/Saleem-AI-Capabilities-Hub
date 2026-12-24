@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** [UNDER_REVIEW/unscored] — خفض توكنز الإخراج المقاس
-2. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** [UNDER_REVIEW/unscored] — فهرس 50-100 توكن بدل إعادة قراءة
-3. **[LLMLingua (prompt/context compression)](../../catalog/cards/llmlingua.md)** [UNDER_REVIEW/unscored] — ضغط برومبت/سياق بادعاءات كبيرة؛ يحتاج قياس فقد معنى عربي قبل اعتماد.
+1. **[llmfit (local LLM hardware fit)](../../catalog/cards/llmfit.md)** [TESTED/76] — يمنع تنزيل نماذج لا تعمل على CPU فيوفر وقتاً وحصة.
+2. **[Headroom (agent context compression)](../../catalog/cards/headroom.md)** [TESTED/72] — ضغط JSON متكرر 12290→6591 حرف (-46%) مختبر محلياً.
+3. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** [UNDER_REVIEW/unscored] — خفض توكنز الإخراج المقاس
 
 ## كيف تختار
 
