@@ -11,12 +11,13 @@
 7. **[Cut Guard Checker (ours)](../../catalog/cards/cut-guard-check.md)** (`cut-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: عيوب مزروعة 6 أنواع كُشفت 100/100
 8. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: فحص خطة ومعاينة رمادية قبل الرندر
 9. **[Scene Pulse Checker (ours)](../../catalog/cards/scene-pulse-check.md)** (`scene-pulse-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: عيوب مزروعة: ميتة/سلايدشو/زوم كُشفت، ضجيج حد موثّق
-10. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** (`retention-exit-analyzer`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.
-11. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات موضوع حقيقية للعينة
-12. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL للتجربة
-13. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
-14. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
-15. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إيقاع لقطات ومنحنى حركة لمعايرة متغيرات المحاكاة
-16. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
-17. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
-18. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة
+10. **[SFX Guard Checker (ours)](../../catalog/cards/sfx-guard-check.md)** (`sfx-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: عيوب مزروعة 100/100 و300 سليم بلا إيجابي كاذب
+11. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** (`retention-exit-analyzer`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.
+12. **[yt-dlp (video/audio metadata + captions downloader)](../../catalog/cards/yt-dlp.md)** (`yt-dlp`) [TESTED/78] ترخيص: Unlicense / public domain — وظيفته هنا: بيانات موضوع حقيقية للعينة
+13. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL للتجربة
+14. **[Hugging Face Transformers](../../catalog/cards/transformers.md)** (`transformers`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: تشغيل مرشحين على عينات
+15. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: previz رمادي رخيص قبل الرندر
+16. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إيقاع لقطات ومنحنى حركة لمعايرة متغيرات المحاكاة
+17. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
+18. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
+19. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة

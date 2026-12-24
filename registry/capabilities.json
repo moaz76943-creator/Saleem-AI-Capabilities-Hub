@@ -15184,52 +15184,57 @@
    "cpu_only_supported": true
   },
   {
-   "version": "UNKNOWN",
+   "version": "3.22.0 (pip, isolated venv)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
-   "output_rights": "UNKNOWN",
-   "usage_limits": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT commercial allowed",
+   "output_rights": "yours (your bot code)",
+   "usage_limits": "local CPU; Telegram Bot API free; token is a secret, least privilege",
    "supported_platforms": [
     "Linux",
     "Windows",
     "macOS",
     "Android/Termux"
    ],
-   "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "CPU; scales with resolution/filters",
-   "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
-   "usage_examples": "UNKNOWN - pending tested example",
-   "test_results": "UNKNOWN - pending simulation test",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
-   "known_limitations": [
-    "researched 2026-12-23, not yet simulation-tested; no score"
+   "required_permissions": "bot token only when running live; offline import needs none",
+   "hardware_requirements": "CPU light; venv 45MB measured",
+   "dependencies": [
+    "python>=3.9",
+    "aiohttp",
+    "pydantic"
    ],
-   "primary_alternative": "ffmpeg",
+   "installation_method": "pip install aiogram==3.22.0 (isolated venv; measured 45MB/19 packages, deleted after test)",
+   "usage_examples": "from aiogram import Dispatcher, Router; dp=Dispatcher(); dp.include_router(Router()) (مجرّب 2026-12-24 offline)",
+   "test_results": "Isolated 2026-12-24: aiogram==3.22.0 MIT (License-Expression), 45MB venv/19 pkgs deleted; Dispatcher+Router+CommandStart handler registered offline. No live bot/token tested. Card copy-paste fields (Apache/hyperframes/ffmpeg) corrected same cycle.",
+   "quality_score": 70,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (isolated venv, no token, no network in test)",
+   "known_limitations": [
+    "live polling/webhook untested - needs owner bot token",
+    "bots domain only; not a Reels capability"
+   ],
+   "primary_alternative": "python-telegram-bot (untested here)",
    "secondary_alternative": "UNKNOWN",
-   "offline_alternative": "ffmpeg",
-   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
-   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "offline_alternative": "none - Telegram needs network when live",
+   "fallback_instructions": "Remove isolated venv; no production bot depends on it yet.",
+   "rollback_instructions": "Delete venv / pin previous version.",
    "recommended_uses": [
-    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+    "بوت Telegram رسمي Python عند الحاجة، توكن سر وأقل صلاحيات"
    ],
    "when_not_to_use": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "بلا توكن من المالك",
+    "نشر تلقائي بلا بوابة المالك"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
-   "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
    "domains": [
     "bots"
    ],
    "id": "aiogram",
    "name": "aiogram",
    "type": "Tool",
-   "category": "video",
+   "category": "bots",
    "description": "بوت Telegram رسمي Python، توكن سر وأقل صلاحيات",
    "official_url": "https://github.com/aiogram/aiogram",
    "source_repository": "https://github.com/aiogram/aiogram",
@@ -15237,10 +15242,7 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED",
-    "Windows": "DOCUMENTED",
-    "macOS": "DOCUMENTED",
-    "Android/Termux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": "not used yet",
    "domain_priority": {
@@ -15251,13 +15253,13 @@
    },
    "license_layers": {
     "code": "MIT",
-    "weights": "UNKNOWN",
-    "data": "UNKNOWN",
-    "audio": "UNKNOWN",
-    "fonts": "UNKNOWN",
-    "service": "UNKNOWN"
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "Telegram Bot API free"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -19132,11 +19134,99 @@
     "simulation": "عيوب مزروعة 6 أنواع كُشفت 100/100",
     "quality-gates": "قبل الرندر مع beat_plan، وبعده scene_pulse"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/sfx-clean/sfx_guard.py sfx.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md: 300 good 0 FP; 7 planted defect types 100/100; masking flagged/passed correctly; ZCR version false-flagged whoosh and was replaced by autocorrelation pitch strength",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ السمع البشري حكم أخير على قراءة الموسيقى",
+    "wav 16/8-bit فقط"
+   ],
+   "primary_alternative": "make_sfx.py (generation) + human ear",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل مؤثر قبل مزجه تحت الصوت العربي وموضعه"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "sfx-clean",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "sfx-guard-check",
+   "name": "SFX Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس مؤثر نظيف قبل المزج — قصّ، ذروة تنافس الصوت، نغمة ممتدة تُقرأ موسيقى، صمت بداية/ذيل، وحجب الصوت عند الموضع",
+   "official_url": "templates/sfx-clean",
+   "source_repository": "templates/sfx-clean/sfx_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/transitions",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "sfx-clean": 92,
+    "reels": 80,
+    "simulation": 75,
+    "quality-gates": 78
+   },
+   "domain_notes": {
+    "sfx-clean": "حارس مؤثر قبل المزج: قص/ذروة/نغمة ممتدة/حجب صوت",
+    "reels": "يمنع مؤثراً ينافس النطق أو يُقرأ موسيقى قبل الجدولة",
+    "simulation": "عيوب مزروعة 100/100 و300 سليم بلا إيجابي كاذب",
+    "quality-gates": "بوابة صوت قبل المزج بجانب cut_guard وscene_pulse"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 71,
+  "under_review_cap": 70,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -19375,6 +19465,15 @@
      "mcp-python-sdk TESTED 76 (08:26 transitions, isolated stdio retest)"
     ],
     "added": "cut-guard-check TESTED 80 ours; github_stars transitions only pyvideotrans GPL dubbing off-domain, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 71,
+    "to": 70,
+    "resolved": [
+     "aiogram TESTED 70 narrow (09:26 sfx-clean, isolated venv offline router; card copy-paste fields fixed)"
+    ],
+    "added": "sfx-guard-check TESTED 80 ours; kenney-ui-audio clone refused by execution-risk check, deleted untested, stays UNDER_REVIEW; sfx-kit/uisfx waitlist no-add"
    }
   ]
  },

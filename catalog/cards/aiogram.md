@@ -1,20 +1,20 @@
-# aiogram — rank #70 overall
+# aiogram — rank #62 overall
 
-- **ID:** `aiogram` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **ID:** `aiogram` · **Type:** Tool · **Status:** TESTED · **Score:** 70
+- **Domains:** bots · **Evidence:** TESTED · **Last verified:** 2026-12-24
 - **What it solves:** بوت Telegram رسمي Python، توكن سر وأقل صلاحيات
 - **Official source:** https://github.com/aiogram/aiogram
-- **License:** MIT · **Commercial rights:** Apache-2.0 commercial allowed, no per-render fees · **Output rights:** UNKNOWN
-- **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
-- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
-- **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
-- **Recommended for:** إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
-- **Avoid when:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط
-- **Known limitations:** researched 2026-12-23, not yet simulation-tested; no score
-- **Alternatives:** primary=ffmpeg · secondary=UNKNOWN · offline=ffmpeg
-- **Fallback:** Keep current ffmpeg/GSAP pipeline; candidate is optional. · **Rollback:** Remove isolated install; production pipeline unchanged.
-- **Test results:** UNKNOWN - pending simulation test · **Security:** Source/license documented 2026-12-23; audit scripts/deps before running. · **Next review:** 2026-12-29
-- **Last activity:** 2026-12-23 · **Example:** UNKNOWN - pending tested example
+- **License:** MIT · **Commercial rights:** MIT commercial allowed · **Output rights:** yours (your bot code)
+- **License layers:** code=MIT · weights=none · data=none · audio=none · fonts=none · service=Telegram Bot API free
+- **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** local CPU; Telegram Bot API free; token is a secret, least privilege
+- **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU light; venv 45MB measured
+- **Install:** pip install aiogram==3.22.0 (isolated venv; measured 45MB/19 packages, deleted after test)
+- **Recommended for:** بوت Telegram رسمي Python عند الحاجة، توكن سر وأقل صلاحيات
+- **Avoid when:** بلا توكن من المالك; نشر تلقائي بلا بوابة المالك
+- **Known limitations:** live polling/webhook untested - needs owner bot token; bots domain only; not a Reels capability
+- **Alternatives:** primary=python-telegram-bot (untested here) · secondary=UNKNOWN · offline=none - Telegram needs network when live
+- **Fallback:** Remove isolated venv; no production bot depends on it yet. · **Rollback:** Delete venv / pin previous version.
+- **Test results:** Isolated 2026-12-24: aiogram==3.22.0 MIT (License-Expression), 45MB venv/19 pkgs deleted; Dispatcher+Router+CommandStart handler registered offline. No live bot/token tested. Card copy-paste fields (Apache/hyperframes/ffmpeg) corrected same cycle. · **Security:** SECURITY_REVIEWED (isolated venv, no token, no network in test) · **Next review:** 2026-12-31
+- **Last activity:** 2026-12-24 · **Example:** from aiogram import Dispatcher, Router; dp=Dispatcher(); dp.include_router(Router()) (مجرّب 2026-12-24 offline)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.
