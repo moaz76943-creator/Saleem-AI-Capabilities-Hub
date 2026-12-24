@@ -1,4 +1,4 @@
-# TTS Script Guard Checker (ours) — rank #43 overall
+# TTS Script Guard Checker (ours) — rank #44 overall
 
 - **ID:** `tts-script-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** voice-generation, arabic-voice, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# MCP TypeScript SDK (official) — rank #62 overall
+# MCP TypeScript SDK (official) — rank #63 overall
 
 - **ID:** `mcp-typescript-sdk` · **Type:** Library · **Status:** TESTED · **Score:** 76
 - **Domains:** mcp, engineering · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

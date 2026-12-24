@@ -1,4 +1,4 @@
-# Scene Pulse Checker (ours) — rank #39 overall
+# Scene Pulse Checker (ours) — rank #40 overall
 
 - **ID:** `scene-pulse-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** motion-graphics, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

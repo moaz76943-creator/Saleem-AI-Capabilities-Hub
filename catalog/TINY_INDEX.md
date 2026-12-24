@@ -35,6 +35,7 @@
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
 - metadata-guard-check [Template/TESTED/80] publishing-scheduling,reels,quality-gates,simulation -> catalog/cards/metadata-guard-check.md
 - model-guard-check [Template/TESTED/80] ai-models,reels,simulation,quality-gates -> catalog/cards/model-guard-check.md
+- motion-guard-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/motion-guard-check.md
 - pyloudnorm [Tool/TESTED/80] video-reverse-engineering,audio,quality-gates -> catalog/cards/pyloudnorm.md
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
@@ -80,6 +81,7 @@
 - mobile-mcp [MCP Server/TESTED/72] applications,android,mcp,automation -> catalog/cards/mobile-mcp.md
 - moviepy [Library/TESTED/72] reels,video,animation,editing,transitions,reels-critique-repair -> catalog/cards/moviepy.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
+- qdrant [Service/TESTED/72] research,productivity -> catalog/cards/qdrant.md
 - wasmer [Tool/TESTED/72] engineering,automation,quality-gates -> catalog/cards/wasmer.md
 - aiogram [Tool/TESTED/70] bots -> catalog/cards/aiogram.md
 - chotu-tts [Model/TESTED/70] voice-generation,reels -> catalog/cards/chotu-tts.md
@@ -165,7 +167,6 @@
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
-- qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
 - roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md

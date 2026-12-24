@@ -8973,9 +8973,9 @@
    "last_activity": "2026-12-22"
   },
   {
-   "version": "UNKNOWN",
+   "version": "1.21.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "Apache-2.0 code; cloud offering exists - local self-host only, never paid cloud",
    "output_rights": "Your vectors/data are yours",
    "usage_limits": "self-hosted, no quotas; RAM scales with vectors (in-memory HNSW)",
@@ -8988,16 +8988,18 @@
     "(binary)",
     "embedding model separate - license checked separately"
    ],
-   "installation_method": "pinned binary/Docker; not installed - test with small synthetic collection first",
-   "usage_examples": "semantic search over research notes; dedupe candidate tools by embedding",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "pinned official musl binary v1.21.0 isolated (gnu build needs glibc 2.43 absent here); sha256 3d31e85e54cf6e461680dafdbe7d45ac6e16635ba6e7fa721e1b65c707d03e69; telemetry disabled, localhost only",
+   "usage_examples": "semantic search/dedupe over research corpus once embedding model passes its own license gate (مجرّب: collection+Arabic payload search 2026-12-24)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-motion-guard.md: isolated v1.21.0 musl, dim4 cosine, 3 Arabic-payload points, search 1.0/0.994 exact ranking, delete OK; startup ~31s CPU-throttled",
+   "quality_score": 72,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED",
    "known_limitations": [
     "needs an embedding model (separate license/cost gate)",
     "overkill until corpus is large",
-    "RAM at scale"
+    "RAM at scale",
+    "gnu build needs glibc 2.43 (absent here) - use musl build",
+    "startup ~31s under CPU throttle measured"
    ],
    "primary_alternative": "ripgrep + registry search script (current)",
    "secondary_alternative": "meilisearch (registered, keyword)",
@@ -9013,7 +9015,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "research",
     "productivity"
@@ -9029,7 +9031,7 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": "",
    "license_layers": {
@@ -9040,7 +9042,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "domain_notes": {
     "research": "Rust vector database/search engine: embeddings similarity, hybrid search, filtering - local semantic search over notes/research/datasets.",
     "productivity": "Rust vector database/search engine: embeddings similarity, hybrid search, filtering - local semantic search over notes/research/datasets."
@@ -22698,11 +22700,99 @@
     "captions-rtl": "تباين الكابشن المحروق ضد بكسلات المشهد الفعلية",
     "publishing-scheduling": "Queue assignment: highest-first 12:00/20:00 Amman per identity vs ledger; rejects <85/cross-language/self-judge; plan only, native scheduling + proof still required."
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/motion-graphics/motion_guard.py reel.mp4 -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-motion-guard.md: 300 clean series 1 FP (flash-like clustered cuts); planted strobe/stutter caught; ffmpeg gradients PASS, 10Hz strobe FAIL",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "سطوع عام فقط: عنصر وامض صغير قد يختبئ",
+    "العتبات قواعد إنتاج لا حكم سلامة طبية؛ المشاهدة البشرية أخيرة"
+   ],
+   "primary_alternative": "scene_pulse.py + beat_cadence (وجود التغيّر) — هذا يفحص نظافة الحركة",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز مُرندر قبل الجدولة: وميض/تقطيع حركة"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "motion-guard-check",
+   "name": "Motion Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: فحص جودة الحركة في الريلز المُرندر — وميض ستروب >3/ث وتقطيع رندر freeze-burst",
+   "official_url": "templates/motion-graphics",
+   "source_repository": "templates/motion-graphics/motion_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/motion-graphics",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic rendered simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "motion-graphics": 80,
+    "reels": 76,
+    "simulation": 70,
+    "quality-gates": 75
+   },
+   "domain_notes": {
+    "motion-graphics": "حارس وميض/تقطيع حركة مُرندرة",
+    "reels": "حارس وميض/تقطيع حركة مُرندرة",
+    "simulation": "حارس وميض/تقطيع حركة مُرندرة",
+    "quality-gates": "حارس وميض/تقطيع حركة مُرندرة"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 65,
+  "under_review_cap": 64,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -22991,6 +23081,15 @@
     "date": "2026-12-24",
     "cap": 65,
     "reason": "mcp-reference-servers resolved TESTED_NARROW 74 (memory server); pending 65->64"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 65,
+    "to": 64,
+    "resolved": [
+     "qdrant TESTED_NARROW 72 (19:26 motion-graphics, isolated musl binary Arabic-payload search)"
+    ],
+    "added": "motion-guard-check TESTED 80 ours; github_stars motion-graphics top registered, motiondivision/motion waitlist no-add; edge-tts TLS-blocked stays UNDER_REVIEW"
    }
   ]
  },

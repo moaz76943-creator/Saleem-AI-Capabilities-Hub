@@ -1,4 +1,4 @@
-# Roast Room — rank #229 overall
+# Roast Room — rank #230 overall
 
 - **ID:** `roast-room` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# Kimi K3.1 Pro (Moonshot AI) — rank #248 overall
+# Kimi K3.1 Pro (Moonshot AI) — rank #249 overall
 
 - **ID:** `kimi-k3-1-pro` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -71,3 +71,5 @@
 {"date": "2026-12-24", "id": "ab-decision-guard", "result": "success", "note": "simulation 2000/scenario: null false-winner ~5%, power 81.6% n=1000"}
 {"date": "2026-12-24", "id": "caption-guard-check", "result": "success", "note": "ASS style+karaoke-count simulation 60 good sets 0 FP, 4 planted defects detected"}
 {"date": "2026-12-24", "id": "mcp-reference-servers", "result": "success", "note": "memory server 2.2.4 isolated: Arabic entity create+search exact, 9 tools, local JSON"}
+{"date": "2026-12-24", "id": "motion-guard-check", "result": "success", "note": "simulation 300 clean 1 FP; planted strobe/stutter caught; ffmpeg strobe FAIL gradients PASS"}
+{"date": "2026-12-24", "id": "qdrant", "result": "success", "note": "v1.21.0 musl isolated: Arabic payload search 1.0/0.994 exact; gnu glibc2.43 absent"}

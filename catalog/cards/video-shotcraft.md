@@ -1,4 +1,4 @@
-# Video Shotcraft — rank #143 overall
+# Video Shotcraft — rank #145 overall
 
 - **ID:** `video-shotcraft` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, ready-templates, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

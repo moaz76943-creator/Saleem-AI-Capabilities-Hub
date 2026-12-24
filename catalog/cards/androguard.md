@@ -1,4 +1,4 @@
-# Androguard (Android APK analysis) — rank #217 overall
+# Androguard (Android APK analysis) — rank #218 overall
 
 - **ID:** `androguard` · **Type:** Tool · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, android · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

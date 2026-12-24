@@ -1,4 +1,4 @@
-# ImageHash (perceptual image hashing) — rank #50 overall
+# ImageHash (perceptual image hashing) — rank #51 overall
 
 - **ID:** `imagehash` · **Type:** Library · **Status:** TESTED · **Score:** 78
 - **Domains:** hooks, quality-gates, video-reverse-engineering · **Evidence:** TESTED_LOCAL · **Last verified:** 2026-12-23

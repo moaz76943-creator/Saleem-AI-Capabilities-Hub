@@ -7,12 +7,13 @@
 3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: حركة DOM/SVG MIT
 4. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: حركة ويب، ترخيص مشروط غير OSI
 5. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تشغيل Lottie، خليفته dotLottie
-6. **[Scene Pulse Checker (ours)](../../catalog/cards/scene-pulse-check.md)** (`scene-pulse-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: بوابة ملف مُرندر: أطول فجوة سكون ونافذتها للإصلاح
-7. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
-8. **[mo.js](../../catalog/cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — وظيفته هنا: حركة أشكال ويب خفيفة
-9. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [TESTED/66] ترخيص: MIT — وظيفته هنا: مشغل dotLottie WASM؛ استيراد مختبر فقط، lottie-web يبقى الأساسي حتى رندر مقاس
-10. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas
-11. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة
-12. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
-13. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline
-14. **[img2threejs](../../catalog/cards/img2threejs.md)** (`img2threejs`) [REJECTED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية — السبب: ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية
+6. **[Motion Guard Checker (ours)](../../catalog/cards/motion-guard-check.md)** (`motion-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: حارس وميض/تقطيع حركة مُرندرة
+7. **[Scene Pulse Checker (ours)](../../catalog/cards/scene-pulse-check.md)** (`scene-pulse-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: بوابة ملف مُرندر: أطول فجوة سكون ونافذتها للإصلاح
+8. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
+9. **[mo.js](../../catalog/cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — وظيفته هنا: حركة أشكال ويب خفيفة
+10. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [TESTED/66] ترخيص: MIT — وظيفته هنا: مشغل dotLottie WASM؛ استيراد مختبر فقط، lottie-web يبقى الأساسي حتى رندر مقاس
+11. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas
+12. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة
+13. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
+14. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline
+15. **[img2threejs](../../catalog/cards/img2threejs.md)** (`img2threejs`) [REJECTED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية — السبب: ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية
