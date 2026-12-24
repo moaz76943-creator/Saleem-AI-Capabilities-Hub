@@ -1,4 +1,4 @@
-# Two.js — rank #52 overall
+# Two.js — rank #54 overall
 
 - **ID:** `two-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 78
 - **Domains:** animation, reels, video · **Evidence:** TESTED · **Last verified:** 2026-12-22

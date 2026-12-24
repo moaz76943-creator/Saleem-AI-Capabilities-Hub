@@ -1,4 +1,4 @@
-# Fabric.js (canvas editor library) — rank #184 overall
+# Fabric.js (canvas editor library) — rank #186 overall
 
 - **ID:** `fabric-js` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, applications · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23

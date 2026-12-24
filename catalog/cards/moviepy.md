@@ -1,4 +1,4 @@
-# moviepy (Python video editing) — rank #75 overall
+# moviepy (Python video editing) — rank #78 overall
 
 - **ID:** `moviepy` · **Type:** Library · **Status:** TESTED · **Score:** 72
 - **Domains:** reels, video, animation, editing, transitions, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-23

@@ -62,16 +62,31 @@ def write_wav(path, samples, peak_db=-12.0):
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(frames)
     rms = math.sqrt(sum((s * gain) ** 2 for s in samples) / len(samples))
+    # Sync metadata (lesson from wyzowl/sfx-kit CC0 catalogue, 2026-12-24):
+    # place a sound at (moment - sync_at_s), never start-at-moment. Our
+    # whoosh peaks 0.194s after its start, so start-at-cut lands the hit
+    # ~6 frames late. onset/body_end use a -40dB-of-peak threshold.
+    pk = max(range(len(samples)), key=lambda i: abs(samples[i]))
+    thr = peak * 0.01
+    onset = next(i for i, v in enumerate(samples) if abs(v) > thr)
+    body_end = len(samples) - next(i for i, v in enumerate(reversed(samples))
+                                   if abs(v) > thr)
     return {"file": os.path.basename(path), "duration_s": round(len(samples) / SR, 3),
             "peak_dbfs": round(20 * math.log10(peak * gain), 2),
-            "rms_dbfs": round(20 * math.log10(rms), 2)}
+            "rms_dbfs": round(20 * math.log10(rms), 2),
+            "sync_at_s": round(pk / SR, 3), "onset_s": round(onset / SR, 3),
+            "body_end_s": round(body_end / SR, 3)}
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("outdir")
     ap.add_argument("--peak-db", type=float, default=-12.0)
     a = ap.parse_args(); os.makedirs(a.outdir, exist_ok=True)
-    print(json.dumps([write_wav(os.path.join(a.outdir, k + ".wav"), fn(), a.peak_db)
-                      for k, fn in SOUNDS.items()], indent=1))
+    manifest = [write_wav(os.path.join(a.outdir, k + ".wav"), fn(), a.peak_db)
+                for k, fn in SOUNDS.items()]
+    with open(os.path.join(a.outdir, "sfx.json"), "w") as f:
+        json.dump({"place_rule": "start = moment - sync_at_s", "sounds": manifest},
+                  f, indent=1)
+    print(json.dumps(manifest, indent=1))
 
 if __name__ == "__main__":
     main()

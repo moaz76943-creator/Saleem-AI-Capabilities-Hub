@@ -1,4 +1,4 @@
-# Mixpost Lite (self-hosted social scheduler) — rank #194 overall
+# Mixpost Lite (self-hosted social scheduler) — rank #196 overall
 
 - **ID:** `mixpost` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, reels, publishing-scheduling · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

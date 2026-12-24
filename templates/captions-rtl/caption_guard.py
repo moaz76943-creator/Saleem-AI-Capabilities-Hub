@@ -23,7 +23,14 @@ ASS only:
   finishing > 0.25 s early (stuck highlight) or > 0.25 s late (last
   words never highlight) is a defect; no \\k tags at all = warning
   (static caption, not karaoke);
-- PlayRes not 1080x1920 = warning (style sizes/margins scale wrong).
+- PlayRes not 1080x1920 = warning (style sizes/margins scale wrong);
+- karaoke segment count < word count (highlight skips words) = defect,
+  more segments than words (syllable karaoke, not our word rule) = warning,
+  a \\k0 segment = defect;
+- [V4+ Styles]: Fontsize scaled to 1920 height < 44 = defect (unreadable
+  on a phone), bottom alignment with MarginV scaled < 180 = defect
+  (caption under platform UI: title/buttons/progress), non bottom-center
+  alignment = warning.
 
 It cannot judge sync against the actual voice or visual beauty:
 cut_guard.py timing + human viewing stay final.
@@ -72,7 +79,7 @@ def _ass_seconds(raw):
 
 def parse_ass(text):
     cues, errors, meta = [], [], {}
-    section, fmt = None, None
+    section, fmt, sfmt = None, None, None
     for line in text.splitlines():
         line = line.strip()
         if line.startswith("[") and line.endswith("]"):
@@ -82,6 +89,13 @@ def parse_ass(text):
             m = re.match(r"(PlayRes[XY])\s*:\s*(\d+)", line)
             if m:
                 meta[m.group(1)] = int(m.group(2))
+        elif section in ("[v4+ styles]", "[v4 styles]"):
+            if line.lower().startswith("format:"):
+                sfmt = [f.strip().lower() for f in line.split(":", 1)[1].split(",")]
+            elif line.lower().startswith("style:") and sfmt:
+                parts = line.split(":", 1)[1].split(",", len(sfmt) - 1)
+                if len(parts) == len(sfmt):
+                    meta.setdefault("styles", []).append(dict(zip(sfmt, [x.strip() for x in parts])))
         elif section == "[events]":
             if line.lower().startswith("format:"):
                 fmt = [f.strip().lower() for f in line.split(":", 1)[1].split(",")]
@@ -116,6 +130,28 @@ def analyze(text, duration=None):
     if is_ass:
         if meta.get("PlayResX") != 1080 or meta.get("PlayResY") != 1920:
             warnings.append(f"PlayRes {meta.get('PlayResX')}x{meta.get('PlayResY')} != 1080x1920")
+        scale = 1920 / meta["PlayResY"] if meta.get("PlayResY") else 1.0
+        for st in meta.get("styles", []):
+            name = st.get("name", "?")
+            try:
+                fs = float(st.get("fontsize", 0)) * scale
+                if fs and fs < 44:
+                    defects.append(f"style {name}: Fontsize {fs:.0f} scaled < 44 (unreadable on phone)")
+            except ValueError:
+                warnings.append(f"style {name}: unparseable Fontsize {st.get('fontsize')!r}")
+            try:
+                align = int(st.get("alignment", 2))
+            except ValueError:
+                align = 2
+            if align != 2:
+                warnings.append(f"style {name}: Alignment {align} != 2 (bottom-center)")
+            if align in (1, 2, 3):
+                try:
+                    mv = float(st.get("marginv", 0)) * scale
+                    if mv < 180:
+                        defects.append(f"style {name}: MarginV {mv:.0f} scaled < 180 (under platform UI)")
+                except ValueError:
+                    warnings.append(f"style {name}: unparseable MarginV {st.get('marginv')!r}")
     if not cues:
         defects.append("no cues parsed")
         return {"pass": False, "defects": defects, "warnings": warnings, "cues": 0}
@@ -160,6 +196,12 @@ def analyze(text, duration=None):
             if not ks:
                 warnings.append(f"cue {i+1}: no karaoke tags (static caption)")
             else:
+                if 0 in ks:
+                    defects.append(f"cue {i+1}: karaoke segment of 0cs (word never highlights)")
+                if len(ks) < len(words):
+                    defects.append(f"cue {i+1}: {len(ks)} karaoke segments < {len(words)} words (highlight skips words)")
+                elif len(ks) > len(words):
+                    warnings.append(f"cue {i+1}: {len(ks)} karaoke segments > {len(words)} words (syllable karaoke)")
                 ksum = sum(ks) / 100
                 if dur - ksum > 0.25:
                     defects.append(f"cue {i+1}: karaoke ends {dur-ksum:.2f}s before cue end (stuck highlight)")

@@ -26,12 +26,14 @@
 - cut-guard-check [Template/TESTED/80] transitions,reels,simulation,quality-gates -> catalog/cards/cut-guard-check.md
 - excel-mcp-server [MCP Server/TESTED/80] mcp,productivity,monetization,automation -> catalog/cards/excel-mcp-server.md
 - film-scene-method [Agent Skill/TESTED/80] agent-skills,ready-templates,simulation,reels-critique-repair,video-generation -> catalog/cards/film-scene-method.md
+- frame-guard-check [Template/TESTED/80] quality-gates,reels,reels-critique-repair,simulation,captions-rtl -> catalog/cards/frame-guard-check.md
 - gsap [Library/TESTED/80] animation,reels,video,design,hooks,ready-templates,transitions,viral-reels-makers,motion-graphics,design-styles -> catalog/cards/gsap.md
 - image-guard-check [Template/TESTED/80] image-generation,reels,simulation,quality-gates -> catalog/cards/image-guard-check.md
 - konva [Programming Library/TESTED/80] animation,reels,video -> catalog/cards/konva.md
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
 - lottie-web [Programming Library/TESTED/80] animation,reels,video,ready-templates,transitions,motion-graphics -> catalog/cards/lottie-web.md
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
+- metadata-guard-check [Template/TESTED/80] publishing-scheduling,reels,quality-gates,simulation -> catalog/cards/metadata-guard-check.md
 - model-guard-check [Template/TESTED/80] ai-models,reels,simulation,quality-gates -> catalog/cards/model-guard-check.md
 - pyloudnorm [Tool/TESTED/80] video-reverse-engineering,audio,quality-gates -> catalog/cards/pyloudnorm.md
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
@@ -67,6 +69,7 @@
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
 - pandoc [Tool/TESTED/74] productivity,research,localization -> catalog/cards/pandoc.md
+- scrapling [Application/TESTED/74] research,productivity -> catalog/cards/scrapling.md
 - sonniss-gdc-sfx [Asset Library/TESTED/74] sfx-clean,reels -> catalog/cards/sonniss-gdc-sfx.md
 - tatoeba-corpus [Dataset/TESTED/74] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
@@ -141,7 +144,6 @@
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md
 - openreel-video [Application/UNDER_REVIEW/unscored] editing,reels,viral-reels-makers -> catalog/cards/openreel-video.md
-- scrapling [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/scrapling.md
 - sdxl [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/sdxl.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
 - wiktextract [Tool/EXPERIMENTAL/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md

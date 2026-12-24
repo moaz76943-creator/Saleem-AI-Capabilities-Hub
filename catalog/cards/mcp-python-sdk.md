@@ -1,4 +1,4 @@
-# MCP Python SDK (official) — rank #58 overall
+# MCP Python SDK (official) — rank #60 overall
 
 - **ID:** `mcp-python-sdk` · **Type:** Library · **Status:** TESTED · **Score:** 76
 - **Domains:** mcp, engineering · **Evidence:** TESTED · **Last verified:** 2026-12-24

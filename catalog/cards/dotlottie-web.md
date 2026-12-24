@@ -1,4 +1,4 @@
-# dotLottie-web — rank #88 overall
+# dotLottie-web — rank #91 overall
 
 - **ID:** `dotlottie-web` · **Type:** Tool · **Status:** TESTED · **Score:** 66
 - **Domains:** motion-graphics · **Evidence:** TESTED · **Last verified:** 2026-12-24

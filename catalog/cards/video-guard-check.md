@@ -1,4 +1,4 @@
-# Video Guard Checker (ours) — rank #41 overall
+# Video Guard Checker (ours) — rank #43 overall
 
 - **ID:** `video-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** video-generation, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

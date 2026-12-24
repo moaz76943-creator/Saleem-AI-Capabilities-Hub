@@ -14,12 +14,12 @@
 10. **[MarkItDown (documents to Markdown)](../../catalog/cards/markitdown.md)** (`markitdown`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Microsoft Python tool converting PDF/Office/HTML/images/audio and more to Markdown for LLM pipelines; optional LLM image descriptions excluded (paid/API).
 11. **[price-parser](../../catalog/cards/price-parser.md)** (`price-parser`) [TESTED/76] ترخيص: BSD-3-Clause — وظيفته هنا: استخراج مبلغ وعملة من نصوص أسعار فوضوية
 12. **[Pandoc (document converter)](../../catalog/cards/pandoc.md)** (`pandoc`) [TESTED/74] ترخيص: GPL-2.0-or-later — وظيفته هنا: Universal document converter: Markdown<->HTML/DOCX/PDF(via LaTeX)/EPUB/ODT etc. 47,353 stars 2026-12-23.
-13. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: ذاكرة جلسات وكلاء دائمة
-14. **[Presenton](../../catalog/cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: عروض من نص/مستند
-15. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صفحة إجابة واحدة
-16. **[GenOffice](../../catalog/cards/genoffice.md)** (`genoffice`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: أوسع من Excel MCP80 منفرداً (حزمة كاملة+CLI)؛ لا استبدال إلا بفوز مقاس عربي RTL، analytics يُطفأ، بلا حساب Genspark.
-17. **[Langflow](../../catalog/cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: نماذج RAG سريعة
-18. **[Scrapling](../../catalog/cards/scrapling.md)** (`scrapling`) [UNDER_REVIEW/unscored] ترخيص: BSD-3-Clause — وظيفته هنا: أوسع من trafilatura84 (JS/adaptive/spiders) ومساوٍ له على عينة عربية؛ stealth/CAPTCHA-bypass ممنوع عندنا، robots/ToS بوابة.
+13. **[Scrapling](../../catalog/cards/scrapling.md)** (`scrapling`) [TESTED/74] ترخيص: BSD-3-Clause — وظيفته هنا: أوسع من trafilatura84 (JS/adaptive/spiders) ومساوٍ له على عينة عربية؛ stealth/CAPTCHA-bypass ممنوع عندنا، robots/ToS بوابة.
+14. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: ذاكرة جلسات وكلاء دائمة
+15. **[Presenton](../../catalog/cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: عروض من نص/مستند
+16. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صفحة إجابة واحدة
+17. **[GenOffice](../../catalog/cards/genoffice.md)** (`genoffice`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: أوسع من Excel MCP80 منفرداً (حزمة كاملة+CLI)؛ لا استبدال إلا بفوز مقاس عربي RTL، analytics يُطفأ، بلا حساب Genspark.
+18. **[Langflow](../../catalog/cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: نماذج RAG سريعة
 19. **[OpenWhispr](../../catalog/cards/openwhispr.md)** (`openwhispr`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: إملاء صوتي محلي MIT؛ جودة العربية غير مقاسة بعد.
 20. **[ArchiveBox (self-hosted web archiving)](../../catalog/cards/archivebox.md)** (`archivebox`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: Self-hosted web archiving: save URLs as HTML/PDF/screenshot/WARC/media snapshots for evidence and offline reference.
 21. **[changedetection.io (website change monitoring)](../../catalog/cards/changedetection-io.md)** (`changedetection-io`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: Self-hosted website change detection: watch pages (price, restock, policy, competitor, license/pricing pages) with diffs and notifications; optional headless browser fetch.

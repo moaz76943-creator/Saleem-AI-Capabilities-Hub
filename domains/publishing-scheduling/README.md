@@ -6,7 +6,8 @@
 
 ## أفضل 3
 
-1. **[Postiz (social media scheduling)](../../catalog/cards/postiz.md)** [UNDER_REVIEW/unscored] — جدولة نشر اجتماعي ذاتية الاستضافة لمنصات كثيرة مع CLI/MCP؛ النسخة المدفوعة مستبعدة.
+1. **[Metadata Guard Checker (ours)](../../catalog/cards/metadata-guard-check.md)** [TESTED/80] — حارس نص المنشور قبل الجدولة: لغة الهوية وحدود المنصة والهاشتاغ والتسرب
+2. **[Postiz (social media scheduling)](../../catalog/cards/postiz.md)** [UNDER_REVIEW/unscored] — جدولة نشر اجتماعي ذاتية الاستضافة لمنصات كثيرة مع CLI/MCP؛ النسخة المدفوعة مستبعدة.
 
 ## كيف تختار
 

@@ -11,6 +11,14 @@ that stays a human/peer gate.
 
 Usage: python3 hook_check.py reel.mp4 --question "لماذا يطفو الزيت؟"
 Exit 1 when any defect is found.
+
+Extension 2026-12-24 (hook/retention research cycle): the hook is
+three channels -- visual, on-screen text, AND audio (most Reels views
+are sound-on; a silent lead-in wastes the swipe-decision window).
+Added gates: audio onset delay, dead tail (static + silent ending
+signals "over" early and kills completion/loop), and loop-seam
+distance first<->last frame (metric always; defect only with
+--expect-loop, since a payoff ending is also legitimate).
 """
 import argparse, json, math, subprocess, sys
 
@@ -59,7 +67,46 @@ def hook_motion(path):
         return bin(ha ^ hb).count("1") + min(16, int(abs(ma - mb) / 8))
     return max(dist(frames[0], frames[i]) for i in (2, min(len(frames) - 1, 4)))
 
-def check(path, question=""):
+def duration(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries",
+                        "format=duration", "-of", "csv=p=0", path],
+                       capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return 0.0
+
+def silence_spans(path):
+    """[(start,end)] of silence below -40dB for >=0.25s; None if no audio."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-af",
+                        "silencedetect=noise=-40dB:d=0.25", "-f", "null", "-"],
+                       capture_output=True, text=True)
+    if "does not contain any stream" in r.stderr or "Output file does not" in r.stderr:
+        return None
+    spans, start = [], None
+    for line in r.stderr.splitlines():
+        if "silence_start:" in line:
+            start = float(line.rsplit(":", 1)[1])
+        elif "silence_end:" in line and start is not None:
+            spans.append((start, float(line.split("silence_end:")[1].split("|")[0])))
+            start = None
+    if start is not None:
+        spans.append((start, duration(path)))
+    return spans
+
+def ahash_frame(path, t):
+    px, w, h = frame_gray(path, t=t, w=8, h=8)
+    if len(px) < 64:
+        return None
+    m = sum(px[:64]) / 64
+    return sum(1 << i for i, p in enumerate(px[:64]) if p > m), m
+
+def hash_dist(a, b):
+    if not a or not b:
+        return None
+    return bin(a[0] ^ b[0]).count("1") + min(16, int(abs(a[1] - b[1]) / 8))
+
+def check(path, question="", expect_loop=False):
     defects = []
     px, w, h = frame_gray(path)
     if len(px) < w * h:
@@ -89,19 +136,51 @@ def check(path, question=""):
         low = question.strip().lower()
         if not (low.endswith(("?", "؟")) or low.startswith(QWORDS)):
             defects.append("hook is not an open question (no ؟ and no question word)")
+    # --- audio channel + ending (2026-12-24 extension) ---
+    dur = duration(path)
+    spans = silence_spans(path)
+    onset = None
+    tail_silence = 0.0
+    if spans is None:
+        defects.append("no audio stream: hook has no audio channel")
+    else:
+        onset = spans[0][1] if spans and spans[0][0] < 0.05 else 0.0
+        if onset > 0.35:
+            defects.append(f"audio onset at {onset:.2f}s (>0.35s silent lead): "
+                           "voice/SFX must land inside the swipe-decision window")
+        if spans and dur and spans[-1][1] >= dur - 0.05:
+            tail_silence = dur - spans[-1][0]
+    seam = tail_motion = None
+    if dur > 2:
+        first = ahash_frame(path, 0.05)
+        last = ahash_frame(path, max(0.0, dur - 0.1))
+        seam = hash_dist(first, last)
+        tail_motion = hash_dist(ahash_frame(path, dur - 1.5), last)
+        if expect_loop and seam is not None and seam > 14:
+            defects.append(f"loop seam distance {seam} (>14): last frame does not "
+                           "flow back into the first -- match frames or drop the loop design")
+        if tail_motion is not None and tail_motion < 3 and tail_silence > 0.8:
+            defects.append(f"dead tail: static last 1.5s + {tail_silence:.1f}s silence "
+                           "signals the end early -- cut to the payoff")
     return {"ok": not defects, "defects": defects,
             "metrics": {"first_frame_mean": round(mean, 1),
                         "first_frame_std": round(std, 1),
                         "top_band_std": round(top_std, 1),
                         "bottom_ui_edge_density": round(bottom_edges, 4),
                         "hook_motion_0_2s": motion,
-                        "question_words": len(words)}}
+                        "question_words": len(words),
+                        "duration_s": round(dur, 2),
+                        "audio_onset_s": None if onset is None else round(onset, 2),
+                        "tail_silence_s": round(tail_silence, 2),
+                        "loop_seam_distance": seam,
+                        "tail_motion_1_5s": tail_motion}}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("--question", default="")
+    ap.add_argument("--expect-loop", action="store_true")
     a = ap.parse_args()
-    r = check(a.video, a.question)
+    r = check(a.video, a.question, expect_loop=a.expect_loop)
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["ok"] else 1)

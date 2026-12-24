@@ -1,4 +1,4 @@
-# Image Guard Checker (ours) — rank #29 overall
+# Image Guard Checker (ours) — rank #30 overall
 
 - **ID:** `image-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** image-generation, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

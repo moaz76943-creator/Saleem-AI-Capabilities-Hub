@@ -1,4 +1,4 @@
-# Taskwarrior (CLI task manager) — rank #167 overall
+# Taskwarrior (CLI task manager) — rank #169 overall
 
 - **ID:** `taskwarrior` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

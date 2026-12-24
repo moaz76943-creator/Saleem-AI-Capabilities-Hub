@@ -69,3 +69,4 @@
 {"date": "2026-12-24", "id": "pandoc", "result": "success", "note": "isolated pypandoc-binary 3.9 Arabic MD->HTML/plain/LaTeX preserved"}
 {"date": "2026-12-24", "id": "espeak-ng", "result": "success", "note": "isolated espeakng-loader 0.2.4 Arabic IPA; shadda dropped after sun-letter al; QA flag only"}
 {"date": "2026-12-24", "id": "ab-decision-guard", "result": "success", "note": "simulation 2000/scenario: null false-winner ~5%, power 81.6% n=1000"}
+{"date": "2026-12-24", "id": "caption-guard-check", "result": "success", "note": "ASS style+karaoke-count simulation 60 good sets 0 FP, 4 planted defects detected"}

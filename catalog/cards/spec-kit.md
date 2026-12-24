@@ -1,4 +1,4 @@
-# GitHub Spec Kit — rank #50 overall
+# GitHub Spec Kit — rank #52 overall
 
 - **ID:** `spec-kit` · **Type:** Tool · **Status:** TESTED · **Score:** 78
 - **Domains:** engineering, agent-skills, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24
