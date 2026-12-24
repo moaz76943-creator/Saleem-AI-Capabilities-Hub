@@ -1,4 +1,4 @@
-# FreeLLM API — rank #216 overall
+# FreeLLM API — rank #217 overall
 
 - **ID:** `freellmapi` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** quota-tokens, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

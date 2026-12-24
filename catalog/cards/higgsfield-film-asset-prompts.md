@@ -1,4 +1,4 @@
-# Higgsfield Film Asset Prompts — rank #200 overall
+# Higgsfield Film Asset Prompts — rank #201 overall
 
 - **ID:** `higgsfield-film-asset-prompts` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -31,6 +31,7 @@
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
 - pyloudnorm [Tool/TESTED/80] video-reverse-engineering,audio,quality-gates -> catalog/cards/pyloudnorm.md
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
+- scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
@@ -61,6 +62,7 @@
 - transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - camel-tools [Library/TESTED/68] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
+- dotlottie-web [Tool/TESTED/66] motion-graphics -> catalog/cards/dotlottie-web.md
 - jsfxr [Tool/TESTED/66] sfx-clean,audio -> catalog/cards/jsfxr.md
 - orkas-videostudio [Tool/SECURITY_REVIEWED/unscored] video,reels,animation -> catalog/cards/orkas-videostudio.md
 - sculta [MCP Server/SECURITY_REVIEWED/unscored] animation,video,reels,engineering -> catalog/cards/sculta.md
@@ -100,7 +102,6 @@
 - reelbench-skills [Agent Skill/UNDER_REVIEW/unscored] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
 - style-dictionary [Tool/UNDER_REVIEW/unscored] design-styles -> catalog/cards/style-dictionary.md
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
-- dotlottie-web [Tool/UNDER_REVIEW/unscored] motion-graphics -> catalog/cards/dotlottie-web.md
 - figwright [MCP Server/UNDER_REVIEW/unscored] mcp,design,engineering -> catalog/cards/figwright.md
 - kokoro-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md
 - sherpa-onnx [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels,voice-generation,ai-models -> catalog/cards/sherpa-onnx.md

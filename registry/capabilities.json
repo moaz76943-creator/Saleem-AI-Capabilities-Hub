@@ -14949,8 +14949,8 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT, commercial use allowed (code); animation assets keep own licenses",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
@@ -14962,14 +14962,16 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
-   "usage_examples": "UNKNOWN - pending tested example",
-   "test_results": "UNKNOWN - pending simulation test",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "installation_method": "npm install --ignore-scripts @lottiefiles/dotlottie-web@0.85.0 (isolated, pin version)",
+   "usage_examples": "node -e \"import('@lottiefiles/dotlottie-web').then(m=>console.log(Object.keys(m), m.isWasmSimdSupported()))\" -> [DotLottie, DotLottieWorker, isWasmSimdSupported] true (2026-12-24)",
+   "test_results": "isolated npm 0.85.0 --ignore-scripts, 0 dependencies, 6.7MB (removed after test): ESM import OK in Node, exports DotLottie/DotLottieWorker/isWasmSimdSupported, SIMD supported=true; canvas rendering NOT tested (browser-only) - narrow verdict",
+   "quality_score": 66,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
    "known_limitations": [
-    "researched 2026-12-23, not yet simulation-tested; no score"
+    "مشغل متصفح/WASM: الاستيراد مختبر، الرندر على canvas غير مختبر بعد",
+    "6.7MB حزمة — أثقل من lottie-web المختبر 80؛ لا اعتماد قبل رندر حقيقي مقاس",
+    "أصول Lottie نفسها بتراخيصها الخاصة، لا يغطيها MIT المشغل"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14983,9 +14985,9 @@
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
     "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
-   "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
    "domains": [
     "motion-graphics"
    ],
@@ -14996,7 +14998,7 @@
    "description": "مشغل Lottie حديث WASM",
    "official_url": "https://github.com/LottieFiles/dotlottie-web",
    "source_repository": "https://github.com/LottieFiles/dotlottie-web",
-   "license": "MIT",
+   "license": "MIT (npm @lottiefiles/dotlottie-web 0.85.0 verified 2026-12-24)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -15005,22 +15007,28 @@
     "macOS": "DOCUMENTED",
     "Android/Termux": "DOCUMENTED"
    },
-   "usage_stats": "not used yet",
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "low-medium (import-only narrow test 2026-12-24)"
+   },
    "domain_priority": {
     "motion-graphics": 86
    },
    "domain_notes": {
-    "motion-graphics": "مشغل Lottie حديث WASM"
+    "motion-graphics": "مشغل dotLottie WASM؛ استيراد مختبر فقط، lottie-web يبقى الأساسي حتى رندر مقاس"
    },
    "license_layers": {
     "code": "MIT",
-    "weights": "UNKNOWN",
-    "data": "UNKNOWN",
-    "audio": "UNKNOWN",
-    "fonts": "UNKNOWN",
-    "service": "UNKNOWN"
+    "weights": "none",
+    "data": "animation assets separate per file",
+    "audio": "none",
+    "fonts": "embedded in assets, separate",
+    "service": "none (local WASM)"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -18950,11 +18958,99 @@
     "hooks": "هوك سؤال ≤9 كلمات شرط خطة قبل الإنتاج",
     "simulation": "عيوب مزروعة 11 نوعاً 100/100 و300 سليمة بلا إيجابي كاذب"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/motion-graphics/scene_pulse.py reel.mp4 -> JSON pass/defects/longest_gap_s (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-scene-pulse.md: good PASS gap 2.5s; planted 8s dead zone exact window; slideshow + slow zoom rejected; 300 good series 0 FP, 300 planted detected; noise passes (documented limit)",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "تغيّر البكسل ليس معنى: خلفية مشغولة/ضجيج تنبض بلا فهم — حكم بشري + محلل احتفاظ",
+    "عتبة 6 افتراضية قد تحتاج ضبطاً على ريلز حقيقي"
+   ],
+   "primary_alternative": "beat_plan.py (plan gate before production) + retention_exit.py (after publish)",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز مُرندر قبل الجدولة: منطقة ميتة/سلايدشو/زوم"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "scene-pulse-check",
+   "name": "Scene Pulse Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: فحص نبض المشهد في الفيديو المُرندر — أطول فجوة بلا تغيّر مشهد، رفض منطقة ميتة >4ث وسلايدشو وزوم بطيء",
+   "official_url": "templates/motion-graphics",
+   "source_repository": "templates/motion-graphics/scene_pulse.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/motion-graphics",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic rendered simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "motion-graphics": 80,
+    "reels": 78,
+    "simulation": 70,
+    "quality-gates": 75
+   },
+   "domain_notes": {
+    "motion-graphics": "بوابة ملف مُرندر: أطول فجوة سكون ونافذتها للإصلاح",
+    "reels": "قدرة 4 مقاسة على الناتج لا الخطة فقط",
+    "simulation": "عيوب مزروعة: ميتة/سلايدشو/زوم كُشفت، ضجيج حد موثّق",
+    "quality-gates": "قبل الجدولة مع hook_check وbeat_plan"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 74,
+  "under_review_cap": 72,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -19174,6 +19270,16 @@
      "mobile-mcp TESTED 72 (05:26 hooks cycle, isolated stdio handshake, no device)"
     ],
     "added": "none - hooks search top already registered (rea-video/pyscenedetect/reelbench); hook_check template instead"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 74,
+    "to": 72,
+    "resolved": [
+     "dotlottie-web TESTED 66 narrow (07:26 motion-graphics, isolated npm import)",
+     "reel-studio TESTED 70 (06:26, cap not lowered then)"
+    ],
+    "added": "scene-pulse-check TESTED 80 ours; github_stars motion-graphics top already registered, no new UNDER_REVIEW"
    }
   ]
  },

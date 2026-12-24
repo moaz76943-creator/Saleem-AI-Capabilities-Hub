@@ -1,4 +1,4 @@
-# Kdenlive (non-linear video editor) — rank #116 overall
+# Kdenlive (non-linear video editor) — rank #117 overall
 
 - **ID:** `kdenlive` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video, transitions · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

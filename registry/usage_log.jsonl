@@ -51,3 +51,5 @@
 {"date": "2026-12-24", "id": "mobile-mcp", "result": "partial", "note": "isolated stdio handshake 1.0.23, 37 tools listed, no device; emulator-only gate"}
 {"date":"2026-12-24","id":"beat-plan-template","result":"success","note":"300 good plans 0 FP; 11 defect types 100/100; cycle 06:26 ready-templates"}
 {"date":"2026-12-24","id":"reel-studio","result":"partial","note":"isolated clone text-check 7/7 no install; Remotion+music gates; TESTED_NARROW 70"}
+{"date":"2026-12-24","id":"scene-pulse-check","result":"success","note":"synthetic rendered: good pass, 8s dead/slideshow/zoom rejected, 300/300 planted; cycle 07:26 motion-graphics"}
+{"date":"2026-12-24","id":"dotlottie-web","result":"partial","note":"isolated npm 0.85.0 import+SIMD ok, canvas render untested; TESTED 66 narrow"}

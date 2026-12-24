@@ -1,4 +1,4 @@
-# multilingual-e5-small — rank #53 overall
+# multilingual-e5-small — rank #54 overall
 
 - **ID:** `multilingual-e5-small` · **Type:** AI Model · **Status:** TESTED · **Score:** 74
 - **Domains:** ai-models · **Evidence:** TESTED · **Last verified:** 2026-12-23

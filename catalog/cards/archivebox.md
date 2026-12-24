@@ -1,4 +1,4 @@
-# ArchiveBox (self-hosted web archiving) — rank #131 overall
+# ArchiveBox (self-hosted web archiving) — rank #132 overall
 
 - **ID:** `archivebox` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity, backup-recovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
