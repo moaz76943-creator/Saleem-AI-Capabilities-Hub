@@ -106,6 +106,40 @@ def hash_dist(a, b):
         return None
     return bin(a[0] ^ b[0]).count("1") + min(16, int(abs(a[1] - b[1]) / 8))
 
+def beat_cadence(path):
+    """Visual-change beats from aHash sampled every 0.5s.
+
+    A beat = frame whose distance from the current stretch-start frame
+    reaches >=6 (cumulative, so slow continuous motion still beats).
+    Returns (beat_times, longest_static_stretch_s, second_beat_dist):
+    second_beat_dist is the max distance from the 2s frame reached in
+    the 2-5s window -- the payoff/reveal beat after the hook.
+    """
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf",
+                        "fps=2,scale=8:8,format=gray", "-f", "rawvideo", "-"],
+                       capture_output=True)
+    frames = [r.stdout[i:i + 64] for i in range(0, len(r.stdout) - 63, 64)]
+    if len(frames) < 4:
+        return [], 0.0, None
+    def dist(a, b):
+        ma, mb = sum(a) / 64, sum(b) / 64
+        ha = sum(1 << i for i, p in enumerate(a) if p > ma)
+        hb = sum(1 << i for i, p in enumerate(b) if p > mb)
+        return bin(ha ^ hb).count("1") + min(16, int(abs(ma - mb) / 8))
+    beats, start, longest = [0.0], 0, 0.0
+    for i in range(1, len(frames)):
+        if dist(frames[start], frames[i]) >= 6:
+            beats.append(i * 0.5)
+            longest = max(longest, (i - start) * 0.5)
+            start = i
+    longest = max(longest, (len(frames) - 1 - start) * 0.5)
+    second = None
+    if len(frames) > 6:  # need a 2s frame (index 4) and window to 5s
+        base = frames[4]
+        second = max(dist(base, frames[i])
+                     for i in range(5, min(len(frames), 11)))
+    return beats, longest, second
+
 def check(path, question="", expect_loop=False):
     defects = []
     px, w, h = frame_gray(path)
@@ -150,6 +184,18 @@ def check(path, question="", expect_loop=False):
                            "voice/SFX must land inside the swipe-decision window")
         if spans and dur and spans[-1][1] >= dur - 0.05:
             tail_silence = dur - spans[-1][0]
+    # --- beat cadence (2026-12-24 extension): meaning must change
+    # every ~2.5s, not only inside the hook; a static stretch or a
+    # missing second beat (2-5s) is where viewers leave. ---
+    beats, longest_static, second_beat = beat_cadence(path)
+    if dur > 6 and second_beat is not None and second_beat < 6:
+        defects.append(f"no second beat: visual distance {second_beat} in "
+                       "2-5s window -- hook promises, then nothing changes; "
+                       "put the reveal/transformation there")
+    if longest_static > 3.0:
+        defects.append(f"static stretch {longest_static:.1f}s (>3.0s): a "
+                       "slideshow segment inside the Reel -- cut it or "
+                       "make the meaning change")
     seam = tail_motion = None
     if dur > 2:
         first = ahash_frame(path, 0.05)
@@ -173,7 +219,10 @@ def check(path, question="", expect_loop=False):
                         "audio_onset_s": None if onset is None else round(onset, 2),
                         "tail_silence_s": round(tail_silence, 2),
                         "loop_seam_distance": seam,
-                        "tail_motion_1_5s": tail_motion}}
+                        "tail_motion_1_5s": tail_motion,
+                        "beat_times_s": beats,
+                        "longest_static_stretch_s": round(longest_static, 1),
+                        "second_beat_distance_2_5s": second_beat}}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

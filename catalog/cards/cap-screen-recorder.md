@@ -1,4 +1,4 @@
-# Cap (CapSoftware) — rank #241 overall
+# Cap (CapSoftware) — rank #242 overall
 
 - **ID:** `cap-screen-recorder` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

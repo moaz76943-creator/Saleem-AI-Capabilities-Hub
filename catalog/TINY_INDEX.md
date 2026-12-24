@@ -40,6 +40,7 @@
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
+- slot-planner-check [Tool/TESTED/80] reels,publishing-scheduling -> catalog/cards/slot-planner-check.md
 - tts-script-guard-check [Template/TESTED/80] voice-generation,arabic-voice,reels,simulation,quality-gates -> catalog/cards/tts-script-guard-check.md
 - video-guard-check [Template/TESTED/80] video-generation,reels,simulation,quality-gates -> catalog/cards/video-guard-check.md
 - voice-guard-check [Template/TESTED/80] arabic-voice,reels,simulation,quality-gates -> catalog/cards/voice-guard-check.md
@@ -67,6 +68,7 @@
 - youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
+- mcp-reference-servers [Tool/TESTED/74] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
 - pandoc [Tool/TESTED/74] productivity,research,localization -> catalog/cards/pandoc.md
 - scrapling [Application/TESTED/74] research,productivity -> catalog/cards/scrapling.md
@@ -161,7 +163,6 @@
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
-- mcp-reference-servers [Tool/UNDER_REVIEW/unscored] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
 - qdrant [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/qdrant.md

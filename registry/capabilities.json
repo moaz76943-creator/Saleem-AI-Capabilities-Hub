@@ -3960,7 +3960,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
+   "last_verified": "2026-12-24",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -3970,7 +3970,7 @@
    ],
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
-   "next_review": "2026-12-29",
+   "next_review": "2026-12-31",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "id": "postiz",
@@ -3997,7 +3997,7 @@
    ],
    "installation_method": "UNKNOWN - audit compose/images and pin versions first; isolated test with throwaway accounts only, never identity accounts before security review",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not tested: requires DB stack + social OAuth accounts. Next: isolated compose audit, resource measurement, dry-run scheduling to a throwaway account.",
+   "test_results": "Not installed: DB stack + social OAuth accounts. 2026-12-24 platform audit (benchmarks/RESULTS-2026-12-24-slot-planner.md): TikTok route closed for internal tools; YouTube/Facebook own-account API routes viable without Postiz; Mixpost Lite free tier lacks IG/TikTok/YT/Pinterest (Pro $299). Verdict narrowed: native scheduling + slot_planner + schedule_gate stays primary; Postiz only if channel count explodes. No account test without owner order.",
    "quality_score": null,
    "evidence_level": "UNVERIFIED",
    "current_status": "UNDER_REVIEW",
@@ -4006,7 +4006,9 @@
     "holds social account tokens = breach impact is account takeover",
     "AGPL copyleft",
     "platform API quotas/approvals per network still apply",
-    "cloud version paid - excluded by owner rule"
+    "cloud version paid - excluded by owner rule",
+    "TikTok: self-hosted = own developer app; unaudited Direct Post is SELF_ONLY/private-account/5-users-per-24h and TikTok Content Sharing Guidelines mark internal utility tools for own accounts NOT acceptable for audit - public TikTok scheduling via Postiz/Mixpost/own app is closed (verified 2026-12-24)",
+    "YouTube: unaudited-project private lock lifted 2026-11-02, 100 uploads/day own bucket - API scheduling viable; Facebook own Page works in app Development Mode/Standard Access without App Review - heavy Postiz stack not needed for either"
    ],
    "primary_alternative": "native platform schedulers (current method)",
    "secondary_alternative": "manual posting",
@@ -9784,7 +9786,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (third-party content keeps its own copyright)",
    "usage_limits": "unlimited local; fetch server network egress = audit",
    "supported_platforms": [
@@ -9792,14 +9794,14 @@
    ],
    "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
    "rollback_instructions": "Remove isolated install; keep existing method untouched.",
-   "next_review": "2026-12-30",
+   "next_review": "2026-12-31",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "id": "mcp-reference-servers",
    "name": "MCP Reference Servers (official)",
    "type": "Tool",
    "category": "mcp-servers",
-   "version": "UNKNOWN",
+   "version": "memory server 2.2.4 (npm @modelcontextprotocol/server-memory, tested 2026-12-24); other servers unpinned/untested",
    "domains": [
     "mcp",
     "engineering"
@@ -9810,20 +9812,22 @@
    "license": "Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23); each server verify separately",
    "commercial_rights": "allowed (Apache-2.0/MIT) per server",
    "required_permissions": "HIGH RISK per server: filesystem/git servers expose local files/repos - scope to one sandbox dir, read-only first, never home/private",
-   "hardware_requirements": "Node/Python per server; CPU-only; unmeasured",
+   "hardware_requirements": "Node; CPU-only; ~40MB npm cache measured for memory server",
    "dependencies": [
     "Node.js or Python per server (verify)"
    ],
-   "installation_method": "UNKNOWN - pin audited version per server, isolated; never npx @latest unreviewed",
-   "usage_examples": "UNKNOWN",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Archived servers repo exists - never use archived ones.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "isolated: npx -y @modelcontextprotocol/server-memory with MEMORY_FILE_PATH in sandbox dir (pin exact version before any production use; never @latest unreviewed)",
+   "usage_examples": "MCP stdio JSON-RPC: initialize -> tools/list (9 tools) -> create_entities/search_nodes Arabic entity roundtrip verified 2026-12-24",
+   "test_results": "benchmarks/RESULTS-2026-12-24-beat-cadence.md: memory server only, Arabic entity create+search exact, local JSON file, no network after install; filesystem/git/fetch servers NOT tested (scope risk)",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "SECURITY_REVIEWED narrow: memory server local JSON only in sandbox; filesystem/git/fetch remain HIGH RISK untested, scope to one sandbox dir read-only first",
    "known_limitations": [
     "reference quality, not hardened production",
-    "filesystem server mis-scoping exposes private files"
+    "filesystem server mis-scoping exposes private files",
+    "only memory server tested; score does not cover filesystem/git/fetch servers",
+    "memory graph overlaps our own memory system - conditional, not primary"
    ],
    "primary_alternative": "existing connectors (current)",
    "secondary_alternative": "custom server via mcp-python-sdk",
@@ -9837,16 +9841,16 @@
     "unpinned npx installs",
     "archived servers"
    ],
-   "maintenance_status": "active (updated 2026-12-23)",
+   "maintenance_status": "active",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "low"
    },
    "license_layers": {
     "code": "Apache-2.0 new code / MIT legacy contributions / docs CC-BY-4.0 (LICENSE transition notice verified 2026-12-23); each server verify separately",
@@ -22604,11 +22608,101 @@
     "quality-gates": "حارس نص المنشور قبل الجدولة: لغة الهوية وحدود المنصة والهاشتاغ والتسرب",
     "simulation": "حارس نص المنشور قبل الجدولة: لغة الهوية وحدود المنصة والهاشتاغ والتسرب"
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT, commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "CPU trivial",
+   "dependencies": [
+    "python3 stdlib"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/publishing-scheduling/slot_planner.py queue.json -> assignments/rejected JSON (exit 1 if any rejected)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-slot-planner.md: planted sample 4/4 defects rejected (70/defects, cross-language, self-judge 95, same reel two identities); 94 before 86 (FIFO inverted); 20:00 same-day skipped inside 60m lead; instagram reel pushed off cancellation-pending slot; separate identity queues share clock slot; clean queue exit 0",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "planner only: does not schedule or publish; native platform scheduling + schedule_gate proof still required",
+    "identity map fixed to haltaalam_ar/curious_en; new identity needs code change",
+    "ledger quality bounds it: unrecorded platform scheduling is invisible"
+   ],
+   "primary_alternative": "manual FIFO slot picking (rejected: inverted priority, no defect filter)",
+   "secondary_alternative": "postiz (UNDER_REVIEW; TikTok internal-tool audit rejection documented 2026-12-24)",
+   "offline_alternative": "manual FIFO slot picking",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "before every scheduling run: plan queue, then schedule_gate per card, then native scheduling + proof"
+   ],
+   "when_not_to_use": [
+    "as proof of scheduling - assignment is a plan, never a scheduled state"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "publishing-scheduling"
+   ],
+   "id": "slot-planner-check",
+   "name": "Slot planner (highest-first 12:00/20:00 queue assignment)",
+   "type": "Tool",
+   "category": "publishing-scheduling",
+   "description": "Assigns «الصور» >=85 zero-defect Reels to 12:00/20:00 Asia/Amman slots, highest score first, separate Arabic/English identity queues, skipping ledger-occupied and cancellation-pending slots, lead-time aware. Rejects <85, non-«الصور» judge, defects, cross-language identity, same reel under two identities, already-scheduled. schedule_gate validates one card, metadata_guard its text; this assigns the queue.",
+   "official_url": "https://github.com/moaz76943-creator/Saleem-AI-Capabilities-Hub",
+   "source_repository": "templates/publishing-scheduling/slot_planner.py (ours)",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/publishing-scheduling",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic unified sample + 2 real files 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "quality-gates": 90,
+    "reels": 82,
+    "reels-critique-repair": 85,
+    "simulation": 72,
+    "captions-rtl": 78,
+    "publishing-scheduling": 1
+   },
+   "domain_notes": {
+    "quality-gates": "بوابة إطار قبل الحكم: blur/block/تباين كابشن مقاسة",
+    "reels": "يمنع ريلز ناعماً أو كابشن غير مقروء من الوصول للحكم",
+    "reels-critique-repair": "قياس عيب محدد بمكانه: نعومة/ضغط/تباين",
+    "simulation": "عيوب مزروعة: ضبابية/تكبير/CRF45/شريط ساطع كُشفت كلها",
+    "captions-rtl": "تباين الكابشن المحروق ضد بكسلات المشهد الفعلية",
+    "publishing-scheduling": "Queue assignment: highest-first 12:00/20:00 Amman per identity vs ledger; rejects <85/cross-language/self-judge; plan only, native scheduling + proof still required."
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 66,
+  "under_review_cap": 65,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -22892,6 +22986,11 @@
      "scrapling TESTED 74 narrow (17:26 captions-rtl, isolated 0.5.4 Arabic parse)"
     ],
     "added": "none - caption_guard style/karaoke-count upgrade ours; github_stars captions-rtl top registered/paid-funnel waitlist"
+   },
+   {
+    "date": "2026-12-24",
+    "cap": 65,
+    "reason": "mcp-reference-servers resolved TESTED_NARROW 74 (memory server); pending 65->64"
    }
   ]
  },

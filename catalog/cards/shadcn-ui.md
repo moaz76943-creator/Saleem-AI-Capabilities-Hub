@@ -1,4 +1,4 @@
-# shadcn/ui — rank #103 overall
+# shadcn/ui — rank #105 overall
 
 - **ID:** `shadcn-ui` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** design-styles · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
