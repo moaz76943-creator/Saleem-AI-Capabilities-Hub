@@ -166,8 +166,9 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, help="max results to print")
     a = ap.parse_args(argv)
     caps = load_caps()
-    hits = search(caps, a.query, a.domain, a.type, a.status, a.min_score,
-                  engine=a.engine, prefix=a.prefix, limit=a.limit)
+    all_hits = search(caps, a.query, a.domain, a.type, a.status, a.min_score,
+                      engine=a.engine, prefix=a.prefix)
+    hits = all_hits[:a.limit] if a.limit else all_hits
     for c in hits:
         score = c["quality_score"] if c["quality_score"] is not None else "unscored"
         print(f"- {c['id']} [{c['type']}/{c['current_status']}/{score}] {c['description']}")
@@ -175,7 +176,8 @@ def main(argv=None):
               f"evidence={c['evidence_level']} url={c['official_url']}")
         if c["known_limitations"]:
             print(f"  limits: {'; '.join(c['known_limitations'])}")
-    print(f"{len(hits)} result(s) of {len(caps)} registered")
+    shown = f", showing {len(hits)}" if len(hits) < len(all_hits) else ""
+    print(f"{len(all_hits)} result(s) of {len(caps)} registered{shown}")
 
 
 if __name__ == "__main__":
