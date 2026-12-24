@@ -1,4 +1,4 @@
-# jsfxr (procedural 8-bit SFX) — rank #85 overall
+# jsfxr (procedural 8-bit SFX) — rank #89 overall
 
 - **ID:** `jsfxr` · **Type:** Tool · **Status:** TESTED · **Score:** 66
 - **Domains:** sfx-clean, audio · **Evidence:** TESTED · **Last verified:** 2026-12-23

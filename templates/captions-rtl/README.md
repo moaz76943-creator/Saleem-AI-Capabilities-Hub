@@ -1,3 +1,3 @@
 # captions-rtl
-`caption_guard.py` — حارس SRT عربي كاراوكي (2-3 كلمات) قبل الحرق: تداخل/مدة/سرعة قراءة/فجوات/بداية متأخرة/لاتيني/بيدي/عالق. stdlib، MIT.
-`python3 caption_guard.py captions.srt --duration 32`
+`caption_guard.py` — حارس كابشن عربي كاراوكي SRT/ASS (2-3 كلمات) قبل الحرق: تداخل/مدة/سرعة قراءة (التشكيل لا يُحسب حروفاً)/فجوات/بداية متأخرة/لاتيني/بيدي/عالق + في ASS: مجموع وسوم `\k` مقابل مدة السطر (تمييز عالق/كلمات لا تُمَيَّز أبداً) وتحذير PlayRes غير 1080x1920. stdlib، MIT.
+`python3 caption_guard.py captions.ass --duration 32`

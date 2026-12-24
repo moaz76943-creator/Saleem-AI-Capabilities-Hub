@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[sqlite-utils (SQLite CLI/Python)](../../catalog/cards/sqlite-utils.md)** [TESTED/84] — تحليل احتفاظ: استيراد تصدير المنصة وحساب نقطة الخروج بـSQL
-2. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** [TESTED/78] — قدرة 5: أصلح مشهد نافذة الخروج وأعد A/B؛ يكمل SQL في sqlite-utils
-3. **[YouTube Agent Skill (11 skills + 6 local Python tools)](../../catalog/cards/youtube-agent-skill.md)** [TESTED/76] — ترتيب outlier مقابل وسيط القناة نفسها وقراءة تسرب الاحتفاظ؛ الهوك العربي لا يعمل فيها
+2. **[A/B Decision Guard (ours)](../../catalog/cards/ab-decision-guard.md)** [TESTED/78] — قدرة 5: كرر الفائز فقط بدليل؛ INCONCLUSIVE يعني أكمل الاختبار لا تتوج ضجيجاً
+3. **[Retention Exit Analyzer (ours)](../../catalog/cards/retention-exit-analyzer.md)** [TESTED/78] — قدرة 5: أصلح مشهد نافذة الخروج وأعد A/B؛ يكمل SQL في sqlite-utils
 
 ## كيف تختار
 

@@ -1,31 +1,50 @@
 #!/usr/bin/env python3
-"""Caption guard for Arabic RTL karaoke SRT before render (stdlib, MIT, ours).
+"""Caption guard for Arabic RTL karaoke SRT/ASS before render (stdlib, MIT, ours).
 
 Production rule: 2-3 words per caption, synced to voice, readable at a
-glance on a phone. This guard checks the SRT itself before burning it in:
+glance on a phone. This guard checks the caption file itself before
+burning it in (libass/ffmpeg). SRT and ASS (the format actually burned)
+are both parsed; format is auto-detected from content.
 
 - parse errors, empty cues, out-of-order / overlapping cues;
 - chunk size outside 1-3 words (karaoke rule; 1-word chunk = warning);
 - cue duration < 0.35 s (flash) or > 2.0 s (stale chunk);
-- reading speed > 21 chars/s (defect) / > 17 (warning);
+- reading speed > 21 chars/s (defect) / > 17 (warning), counted on
+  base letters only: Arabic diacritics (tashkeel) are combining marks,
+  not extra reading load, and must not inflate CPS/line length;
 - gap between cues > 1.0 s (dead screen) / > 0.5 s (warning);
 - first cue starting after 0.5 s (hook without caption);
 - with --duration: last cue ending > 0.6 s before video end;
 - Latin-letter share > 40% of letters (wrong-language cue suspicion);
 - bidi control characters, tatweel runs, line > 30 chars or > 2 lines;
 - identical consecutive cues (stuck caption).
+ASS only:
+- karaoke \\k/\\kf/\\ko/\\K segment sum vs cue duration: highlight
+  finishing > 0.25 s early (stuck highlight) or > 0.25 s late (last
+  words never highlight) is a defect; no \\k tags at all = warning
+  (static caption, not karaoke);
+- PlayRes not 1080x1920 = warning (style sizes/margins scale wrong).
 
 It cannot judge sync against the actual voice or visual beauty:
 cut_guard.py timing + human viewing stay final.
 """
-import argparse, json, re, sys
+import argparse, json, re, sys, unicodedata
 
 TS = re.compile(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)")
 BIDI = set("‪‫‬‭‮⁦⁧⁨⁩‎‏")
 ARABIC = re.compile(r"[؀-ۿ]")
 LATIN = re.compile(r"[A-Za-z]")
+ASS_TAG = re.compile(r"\{[^}]*\}")
+KARAOKE = re.compile(r"\\[kK](?:f|o)?(\d+)")
+ASS_TIME = re.compile(r"(\d+):(\d+):(\d+)[.](\d+)")
 
-def parse(text):
+
+def visible_len(s):
+    """Length in base characters: combining marks (tashkeel) excluded."""
+    return sum(1 for ch in s if not unicodedata.combining(ch))
+
+
+def parse_srt(text):
     cues, errors = [], []
     for block in re.split(r"\n\s*\n", text.strip()):
         lines = [l for l in block.splitlines() if l.strip()]
@@ -42,9 +61,61 @@ def parse(text):
         cues.append({"start": start, "end": end, "text": "\n".join(body).strip()})
     return cues, errors
 
+
+def _ass_seconds(raw):
+    m = ASS_TIME.match(raw.strip())
+    if not m:
+        return None
+    h, mi, s, cs = (int(x) for x in m.groups())
+    return h*3600 + mi*60 + s + cs/100
+
+
+def parse_ass(text):
+    cues, errors, meta = [], [], {}
+    section, fmt = None, None
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("[") and line.endswith("]"):
+            section = line.lower()
+            continue
+        if section == "[script info]":
+            m = re.match(r"(PlayRes[XY])\s*:\s*(\d+)", line)
+            if m:
+                meta[m.group(1)] = int(m.group(2))
+        elif section == "[events]":
+            if line.lower().startswith("format:"):
+                fmt = [f.strip().lower() for f in line.split(":", 1)[1].split(",")]
+            elif line.lower().startswith("dialogue:"):
+                if not fmt or "text" not in fmt:
+                    errors.append("Dialogue before Format line")
+                    continue
+                parts = line.split(":", 1)[1].split(",", len(fmt) - 1)
+                if len(parts) < len(fmt):
+                    errors.append(f"short Dialogue line: {line[:40]!r}")
+                    continue
+                row = dict(zip(fmt, parts))
+                start, end = _ass_seconds(row.get("start", "")), _ass_seconds(row.get("end", ""))
+                if start is None or end is None:
+                    errors.append(f"bad Dialogue time: {line[:40]!r}")
+                    continue
+                raw = row["text"].strip()
+                karaoke_cs = [int(x) for x in KARAOKE.findall(raw)]
+                plain = ASS_TAG.sub("", raw).replace("\\N", "\n").replace("\\n", "\n").strip()
+                cues.append({"start": start, "end": end, "text": plain,
+                             "karaoke_cs": karaoke_cs})
+    return cues, errors, meta
+
+
 def analyze(text, duration=None):
-    cues, defects = parse(text)
+    is_ass = "[events]" in text.lower() and "dialogue:" in text.lower()
+    if is_ass:
+        cues, defects, meta = parse_ass(text)
+    else:
+        cues, defects, meta = (*parse_srt(text), {})
     warnings = []
+    if is_ass:
+        if meta.get("PlayResX") != 1080 or meta.get("PlayResY") != 1920:
+            warnings.append(f"PlayRes {meta.get('PlayResX')}x{meta.get('PlayResY')} != 1080x1920")
     if not cues:
         defects.append("no cues parsed")
         return {"pass": False, "defects": defects, "warnings": warnings, "cues": 0}
@@ -67,7 +138,7 @@ def analyze(text, duration=None):
         elif len(words) == 1:
             warnings.append(f"cue {i+1}: single-word chunk")
         if dur > 0:
-            cps = len(plain) / dur
+            cps = visible_len(plain) / dur
             if cps > 21:
                 defects.append(f"cue {i+1}: reading speed {cps:.0f} chars/s > 21")
             elif cps > 17:
@@ -75,7 +146,7 @@ def analyze(text, duration=None):
         lines = c["text"].splitlines()
         if len(lines) > 2:
             defects.append(f"cue {i+1}: {len(lines)} lines > 2")
-        if any(len(l) > 30 for l in lines):
+        if any(visible_len(l) > 30 for l in lines):
             defects.append(f"cue {i+1}: line > 30 chars")
         if any(ch in BIDI for ch in plain):
             defects.append(f"cue {i+1}: bidi control character")
@@ -84,6 +155,16 @@ def analyze(text, duration=None):
         ar, la = len(ARABIC.findall(plain)), len(LATIN.findall(plain))
         if ar + la and la / (ar + la) > 0.4:
             defects.append(f"cue {i+1}: Latin share {la/(ar+la):.0%} > 40%")
+        if is_ass and dur > 0:
+            ks = c.get("karaoke_cs") or []
+            if not ks:
+                warnings.append(f"cue {i+1}: no karaoke tags (static caption)")
+            else:
+                ksum = sum(ks) / 100
+                if dur - ksum > 0.25:
+                    defects.append(f"cue {i+1}: karaoke ends {dur-ksum:.2f}s before cue end (stuck highlight)")
+                elif ksum - dur > 0.25:
+                    defects.append(f"cue {i+1}: karaoke overruns cue by {ksum-dur:.2f}s (last words never highlight)")
         if i:
             prev = cues[i-1]
             if c["start"] < prev["end"]:
@@ -100,15 +181,17 @@ def analyze(text, duration=None):
     return {"pass": not defects, "defects": defects, "warnings": warnings,
             "cues": len(cues), "span": [cues[0]["start"], cues[-1]["end"]]}
 
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("srt")
+    ap.add_argument("captions")
     ap.add_argument("--duration", type=float)
     a = ap.parse_args()
-    with open(a.srt, encoding="utf-8") as f:
+    with open(a.captions, encoding="utf-8") as f:
         r = analyze(f.read(), a.duration)
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["pass"] else 1)
+
 
 if __name__ == "__main__":
     main()

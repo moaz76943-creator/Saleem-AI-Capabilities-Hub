@@ -10613,7 +10613,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -10648,14 +10648,16 @@
    ],
    "installation_method": "UNKNOWN - distro package or pinned release binary with checksum, isolated",
    "usage_examples": "Arabic phoneme output (--ipa) to sanity-check diacritized script before TTS",
-   "test_results": "NOT TESTED 2026-12-23: not installed in this environment, no score. Next: pinned binary, Arabic diacritized sentence IPA output vs expected phonemes.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "test_results": "TESTED_NARROW 2026-12-24: isolated espeakng-loader 0.2.4 wheel (libespeak-ng, data bundled), Arabic voice IPA via ctypes: diacritized hook mostly honored (hal taʕlamu ʔanna almaːʔa) but shadda+vowel dropped after sun-letter ال (الشَّمْسُ -> ʔaʃʃmsu, الشَّرْقِ -> ʔaʃʃrqi) and undiacritized يتجمد -> jtdʒmd. Instant (<0.01s). Pronunciation-QA flag only, never Reel voice. benchmarks/RESULTS-2026-12-24-ab-decision.md",
+   "quality_score": 62,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "robotic voice, never final Reel audio",
-    "Arabic phoneme accuracy unmeasured"
+    "shadda+vowel dropped after sun-letter ال in IPA (measured)",
+    "undiacritized text loses vowels",
+    "GPL-3.0 external tool only, do not embed in shipped app"
    ],
    "primary_alternative": "human listening + ASR WER gate",
    "secondary_alternative": "camel-tools morphology",
@@ -10674,8 +10676,8 @@
    "usage_stats": {
     "confidence": "UNKNOWN",
     "failures": 0,
-    "successes": 0,
-    "tests_run": 0,
+    "successes": 1,
+    "tests_run": 1,
     "time_saved": "UNKNOWN"
    },
    "domain_priority": {
@@ -18798,19 +18800,18 @@
    "version": "1.0.0",
    "last_release": "UNKNOWN",
    "last_verified": "2026-12-24",
-   "commercial_rights": "Apache-2.0, commercial use allowed",
-   "output_rights": "Your databases/data are yours",
+   "commercial_rights": "allowed (MIT, ours)",
+   "output_rights": "yours",
    "usage_limits": "local, no quotas",
    "supported_platforms": [
     "Linux (Python)"
    ],
-   "required_permissions": "LOW: local files only; plugins are code - audit before install",
+   "required_permissions": "LOW: local CSV files only",
    "hardware_requirements": "very light",
    "dependencies": [
-    "python",
-    "sqlite3"
+    "python3"
    ],
-   "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
+   "installation_method": "in-repo template, stdlib only, nothing to install",
    "usage_examples": "python3 templates/audience-analytics/retention_exit.py curve.csv curveB.csv (مجرّب: 300 منحنى مزروع، benchmarks/RESULTS-2026-12-24-retention-exit.md)",
    "test_results": "TESTED 2026-12-24: planted exit within 1s 300/300 synthetic curves; A/B fixed-exit winner correct (mean 0.834 vs 0.757). benchmarks/RESULTS-2026-12-24-retention-exit.md",
    "quality_score": 78,
@@ -18821,18 +18822,18 @@
     "sparse points interpolate exit window (warns)",
     "measures exit, does not guarantee retention or virality"
    ],
-   "primary_alternative": "python sqlite3 stdlib (current)",
-   "secondary_alternative": "Datasette (not registered)",
-   "offline_alternative": "sqlite3 CLI",
-   "fallback_instructions": "Stdlib sqlite3 scripts.",
-   "rollback_instructions": "Remove venv; .db files standard SQLite.",
+   "primary_alternative": "platform analytics UI (no exit-window math)",
+   "secondary_alternative": "ab-decision-guard for winner significance",
+   "offline_alternative": "same script offline",
+   "fallback_instructions": "Read curve manually per second.",
+   "rollback_instructions": "Delete template file; no state.",
    "recommended_uses": [
-    "quick local dataset building/querying",
-    "dedupe/FTS over notes and ledgers"
+    "find viewer exit window before re-render",
+    "A/B mean-retention compare (significance via ab-decision-guard)"
    ],
    "when_not_to_use": [
-    "multi-writer production DB",
-    "un-audited plugins"
+    "declaring a winner on tiny view counts",
+    "scraping platforms"
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-30",
@@ -19420,14 +19421,14 @@
     "python3"
    ],
    "installation_method": "none - stdlib script in repo",
-   "usage_examples": "python3 templates/captions-rtl/caption_guard.py captions.srt --duration 32 -> JSON pass/defects/warnings (exit 1 on defect)",
-   "test_results": "benchmarks/RESULTS-2026-12-24-caption-guard.md: 300 good 0 FP; 10 planted defect types 50/50 each",
+   "usage_examples": "python3 templates/captions-rtl/caption_guard.py captions.ass --duration 32 -> JSON pass/defects/warnings (exit 1 on defect); SRT also accepted, format auto-detected",
+   "test_results": "benchmarks/RESULTS-2026-12-24-caption-guard.md: 300 good 0 FP; 10 planted defect types 50/50 each. ASS extension 2026-12-24 (reels-tools-research): 60 good ASS sets 0 FP; 8 planted ASS defect types all caught incl. \\k-sum early/overrun; head-to-head caption-forge-mcp (MIT) missed both \\k defects and false-flagged vocalized Arabic line/CPS",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
    "known_limitations": [
     "اصطناعي فقط؛ المزامنة مع الصوت الفعلي والجمال حكم بشري",
-    "SRT فقط، لا ASS كاراوكي بوسوم \\k"
+    "ASS: مجموع \\k فقط، لا توقيت كل كلمة مقابل الصوت"
    ],
    "primary_alternative": "cut_guard.py timing + human viewing",
    "secondary_alternative": "scripts/reels_critique.py",
@@ -19435,7 +19436,7 @@
    "fallback_instructions": "beat plan + human scrub.",
    "rollback_instructions": "Delete template folder; no state.",
    "recommended_uses": [
-    "فحص كل SRT عربي قبل حرقه في الريلز"
+    "فحص كل كابشن عربي SRT/ASS قبل حرقه في الريلز"
    ],
    "when_not_to_use": [
     "بديلاً عن حكم بشري على المعنى والجمال"
@@ -19453,7 +19454,7 @@
    "name": "Caption Guard Checker (ours)",
    "type": "Template",
    "category": "reels",
-   "description": "قالبنا: حارس كابشن عربي RTL كاراوكي قبل الحرق — تداخل، 2-3 كلمات، مدة، سرعة قراءة، فجوات، بداية متأخرة، لاتيني/بيدي، كابشن عالق",
+   "description": "قالبنا: حارس كابشن عربي RTL كاراوكي SRT/ASS قبل الحرق — تداخل، 2-3 كلمات، مدة، سرعة قراءة بلا تشكيل، فجوات، بداية متأخرة، لاتيني/بيدي، عالق، مجموع وسوم \\k مقابل مدة السطر، PlayRes",
    "official_url": "templates/captions-rtl",
    "source_repository": "templates/captions-rtl/caption_guard.py",
    "license": "MIT (ours)",
@@ -19463,8 +19464,8 @@
     "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": 1,
-    "successes": 1,
+    "tests_run": 2,
+    "successes": 2,
     "failures": 0,
     "time_saved": "UNKNOWN",
     "confidence": "medium (simulation 2026-12-24)"
@@ -19485,7 +19486,7 @@
     "quality-gates": 78
    },
    "domain_notes": {
-    "captions-rtl": "قدرة 2/4: كابشن 2-3 كلمات مقروء بلا تداخل/فجوة قبل الحرق",
+    "captions-rtl": "قدرة 2/4: كابشن 2-3 كلمات مقروء بلا تداخل/فجوة ومجموع كاراوكي \\k سليم قبل الحرق",
     "reels": "يمنع كابشن خاطفاً/عالقاً/متأخراً عن الهوك قبل الجدولة",
     "simulation": "10 عيوب مزروعة 50/50 و300 سليم 0 إيجابي كاذب",
     "quality-gates": "بوابة كابشن بجانب voice/sfx/cut guards"
@@ -21027,6 +21028,1403 @@
     "reels": "نموذج غير مرخص لا يدخل الريلز",
     "simulation": "محاكاة 300 سليم/9 عيوب",
     "quality-gates": "عيب واحد يوقف الاعتماد"
+   }
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "wasmer",
+   "name": "Wasmer (WebAssembly runtime)",
+   "type": "Tool",
+   "category": "sandbox-runtime",
+   "version": "7.6.0 (official linux-amd64 tarball, isolated test 2026-12-24)",
+   "domains": [
+    "engineering",
+    "automation",
+    "quality-gates"
+   ],
+   "description": "مشغّل WebAssembly محلي MIT: يشغّل وحدات وحزم Wasm/WASIX معزولة بلا صلاحيات نظام إلا ما يُمنح صراحة؛ بديل عزل للأدوات بصيغة Wasm فقط.",
+   "official_url": "https://wasmer.io/",
+   "source_repository": "https://github.com/wasmerio/wasmer",
+   "license": "MIT (LICENSE verified inside official 7.6.0 tarball 2026-12-24)",
+   "commercial_rights": "allowed (MIT) for local runtime; Wasmer Edge hosted Hobby is non-commercial only - excluded, never used",
+   "required_permissions": "LOW for pure modules (no imports = no host access, measured); WASIX packages need explicit dir/env grants - review each package, registry packages unaudited",
+   "hardware_requirements": "CPU only; binary 218MB measured, tarball 316MB - heavy; python wasmer package NOT available on this platform (measured ImportError)",
+   "dependencies": [
+    "none for binary"
+   ],
+   "installation_method": "Official pinned tarball in isolated dir only (tested 2026-12-24, removed after test); never curl|sh",
+   "usage_examples": "wasmer run add.wat --invoke add 40 2 -> 42 in 0.196s (measured); module importing env.system blocked: unknown import, exit 1 (measured)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-ahmedyahia6-candidates.md (isolated binary run + isolation probe 2026-12-24)",
+   "quality_score": 72,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: MIT, official release, pure-module isolation measured; WASIX/registry surface unaudited - excluded until per-package audit",
+   "known_limitations": [
+    "218MB binary heavy vs purpose",
+    "only Wasm workloads - does not sandbox general Python/Node tools (our run-sandboxed stays primary)",
+    "python package unavailable on this platform",
+    "Edge hosted free tier non-commercial - banned for us"
+   ],
+   "primary_alternative": "run-sandboxed local isolation (current, general files, narrower)",
+   "secondary_alternative": "subprocess + timeout + isolated venv (current)",
+   "offline_alternative": "itself after download",
+   "recommended_uses": [
+    "running untrusted Wasm-packaged tools with zero host imports",
+    "portable wasm utilities where native install is risky"
+   ],
+   "when_not_to_use": [
+    "general tool sandboxing",
+    "Wasmer Edge hosting for commercial work",
+    "unaudited registry packages"
+   ],
+   "maintenance_status": "active (7.6.0, 2026-12-04)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (add module + isolation probe only)"
+   },
+   "domain_priority": {
+    "engineering": 72,
+    "automation": 68,
+    "quality-gates": 70
+   },
+   "domain_notes": {
+    "engineering": "عزل Wasm مقاس: وحدة نقية بلا وصول نظام، واستيراد مجهول محجوب.",
+    "automation": "تشغيل حزم Wasm محمولة محلياً عند الحاجة فقط لثقله.",
+    "quality-gates": "بوابة عزل للأدوات بصيغة Wasm قبل أي تشغيل."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "Edge excluded (Hobby non-commercial, Pro paid)"
+   },
+   "last_activity": "2026-12-04"
+  },
+  {
+   "version": "2.1.x beta (documented 2026-12-24)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "code MIT; requires ChatGPT plan with custom MCP apps - paid/quota separate",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: local files+shell+desktop control exposed through tunnel to cloud chat; extension observes/automates ChatGPT UI and records conversation locally; unsigned beta binaries",
+   "hardware_requirements": "Electron desktop + Chrome 125+",
+   "dependencies": [
+    "ChatGPT account/plan",
+    "Chrome"
+   ],
+   "installation_method": "DO NOT INSTALL: documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison vs Muse native tools in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-ahmedyahia6-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: tunnel exposing shell/desktop + UI automation of provider + unsigned beta = account/security risk",
+   "known_limitations": [
+    "not a public ChatGPT automation API (own README)",
+    "plan-dependent custom MCP availability",
+    "narrower and riskier than Muse native file/shell/browser tools already ours"
+   ],
+   "primary_alternative": "Muse native tools + MCP SDKs TESTED (current)",
+   "secondary_alternative": "ChatGPT Astra consultation in fixed browser (current)",
+   "offline_alternative": "local Muse work (current)",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "exposing local shell/desktop to cloud chat",
+    "automating provider UI"
+   ],
+   "maintenance_status": "active beta (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "agent-skills",
+    "mcp"
+   ],
+   "id": "chat-on-steroids",
+   "name": "Chat On Steroids",
+   "type": "Tool",
+   "category": "agent-bridge",
+   "description": "جسر MCP محلي MIT يربط ChatGPT بملفات/طرفية/سطح مكتب/متصفح عبر نفق وإضافة تراقب واجهة المحادثة.",
+   "official_url": "https://github.com/totec448-spec/chat-on-steroids",
+   "source_repository": "https://github.com/totec448-spec/chat-on-steroids",
+   "license": "MIT (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "agent-skills": 40,
+    "mcp": 40
+   },
+   "domain_notes": {
+    "agent-skills": "مرفوض: نفق يعرض الطرفية وسطح المكتب لمحادثة سحابية، وأدوات Muse الأصلية أوسع وأأمن.",
+    "mcp": "مرفوض: نفق MCP يعرض الطرفية لسحابة."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "ChatGPT plan required"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "code MIT; provider free-tier terms govern routed calls",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL for quota aggregation; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison vs freellmapi/omniroute REJECTED in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-ahmedyahia6-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: key-vault surface + quota-aggregation pattern banned twice before",
+   "known_limitations": [
+    "same banned pattern as freellmapi (87 providers) and omniroute (290+ claimed)",
+    "10 providers = narrower than both rejected predecessors, no new advantage",
+    "multi-key rotation risks provider ToS/account closure"
+   ],
+   "primary_alternative": "single approved provider quota + fallback map (current)",
+   "secondary_alternative": "OpenRouter last-resort capped (current)",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "aggregating free tiers",
+    "rotating keys to bypass rate limits"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "quota-tokens",
+    "ai-models"
+   ],
+   "id": "freellm-sh",
+   "name": "freellm.sh / FreeLLM gateway",
+   "type": "Service",
+   "category": "quota-aggregation",
+   "description": "بوابة OpenAI-compatible تجمع الطبقات المجانية لعشرة مزودين (Groq/Gemini/NVIDIA/OpenRouter وغيرها) بمفاتيح المستخدم وتدوير عند حد المعدل.",
+   "official_url": "https://github.com/Devansh-365/freellm",
+   "source_repository": "https://github.com/Devansh-365/freellm",
+   "license": "MIT (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "quota-tokens": 35,
+    "ai-models": 35
+   },
+   "domain_notes": {
+    "quota-tokens": "مرفوض: تجميع حصص كسابقيه المرفوضين وأضيق منهما.",
+    "ai-models": "مرفوض: تجميع طبقات مجانية بمفاتيح متعددة."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "provider free tiers"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "UNKNOWN - trial grant terms, then paid",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "MEDIUM: prompts sent to decentralized third-party GPU nodes, privacy unproven",
+   "hardware_requirements": "none (cloud)",
+   "dependencies": [
+    "account/key"
+   ],
+   "installation_method": "DO NOT REGISTER for trial grant; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not registered; documented grant/expiry comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-ahmedyahia6-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: one-time expiring grant + prompts to unknown decentralized nodes + bulk-account abuse ecosystem around it",
+   "known_limitations": [
+    "100M tokens one-time, expires 7 idle days, then paid = TRIAL_ONLY banned class",
+    "only 3 rotating models documented",
+    "data handling on decentralized nodes unproven"
+   ],
+   "primary_alternative": "approved provider quotas + local models (current)",
+   "secondary_alternative": "OpenRouter last-resort capped (current)",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "sending private prompts to unknown nodes",
+    "building on expiring trial grants"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "ai-models",
+    "quota-tokens"
+   ],
+   "id": "dahl-inference",
+   "name": "Dahl Inference",
+   "type": "Service",
+   "category": "llm-api",
+   "description": "بوابة OpenAI-compatible لنماذج مفتوحة على شبكة GPU لامركزية (Gonka): منحة تسجيل 100M توكن مرة واحدة، تنتهي بعد 7 أيام خمول، ثم مدفوع.",
+   "official_url": "https://inference.dahl.global/",
+   "source_repository": "",
+   "license": "closed service",
+   "cost_classification": "TRIAL_ONLY",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "ai-models": 35,
+    "quota-tokens": 35
+   },
+   "domain_notes": {
+    "ai-models": "مرفوض: منحة تجريبية تنتهي بالخمول وبيانات لعقد مجهولة.",
+    "quota-tokens": "مرفوض: منحة 100M تنتهي بالخمول ثم مدفوع."
+   },
+   "license_layers": {
+    "code": "closed",
+    "weights": "model licenses separate",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "trial grant then paid"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "UNKNOWN",
+   "hardware_requirements": "browser WASM (slow, memory-limited)",
+   "dependencies": [
+    "ffmpeg.wasm"
+   ],
+   "installation_method": "DO NOT INSTALL: unidentified source; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison vs ffmpeg TESTED 90 in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-ahmedyahia6-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: no confirmed original source/license to audit",
+   "known_limitations": [
+    "narrower than ffmpeg TESTED 90 (native CRF/codec control already ours)",
+    "WASM encoding slower + browser memory limits vs native",
+    "presets only in documented variants"
+   ],
+   "primary_alternative": "ffmpeg TESTED 90 (native, current)",
+   "secondary_alternative": "auto-editor TESTED 84 (current)",
+   "offline_alternative": "ffmpeg local (current)",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "uploading video to unidentified compressor sites"
+   ],
+   "maintenance_status": "UNKNOWN",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "video",
+    "editing"
+   ],
+   "id": "pro-video-compressor",
+   "name": "Pro Video Compressor",
+   "type": "Tool",
+   "category": "video-compression",
+   "description": "اسم عام لضاغط فيديو H.264/CRF بالمتصفح (ffmpeg.wasm) بلا مصدر أصلي واحد مؤكد؛ نتائج البحث منتجات متفرقة غير مرتبطة.",
+   "official_url": "",
+   "source_repository": "",
+   "license": "UNKNOWN - no confirmed original source",
+   "cost_classification": "UNKNOWN",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "video": 30,
+    "editing": 30
+   },
+   "domain_notes": {
+    "video": "مرفوض: بلا مصدر مؤكد وأضيق من ffmpeg المختبر 90.",
+    "editing": "مرفوض: ضغط أضيق من ffmpeg الأصلي."
+   },
+   "license_layers": {
+    "code": "UNKNOWN",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "free tier: trial and personal use only per official terms; commercial needs paid plan",
+   "output_rights": "code ownership claimed, but project download/private/badge-removal are paid-only",
+   "usage_limits": "free 15 credits/day capped 25/month, 2GB, 1 workspace, 2 backend projects; Basic $20/mo 100 credits; published app needs separate paid Cloud balance",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "MEDIUM: code/prompts on Atoms cloud, public projects on free",
+   "hardware_requirements": "cloud service, account required",
+   "dependencies": [
+    "account",
+    "credits"
+   ],
+   "installation_method": "DO NOT USE for production; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - no account created; official help/terms comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-mahmoud-jabaly-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: closed credits funnel, public free projects, no code exit on free",
+   "known_limitations": [
+    "free capped 25 credits/month and personal-use only by official terms",
+    "private projects/downloads/badge removal paid-only",
+    "app runtime billed from separate Cloud wallet",
+    "our Muse + spec-kit 78 stack: owned private code, no credit cap"
+   ],
+   "primary_alternative": "Muse + own repos + spec-kit TESTED 78 (current)",
+   "secondary_alternative": "local stack (current)",
+   "offline_alternative": "local stack",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "commercial apps",
+    "private code"
+   ],
+   "maintenance_status": "active (rebranded from MGX 2026-01)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "applications",
+    "engineering"
+   ],
+   "id": "atoms-dev",
+   "name": "Atoms (atoms.dev, ex-MGX)",
+   "type": "Service",
+   "category": "ai-app-builder",
+   "description": "بانٍ متعدد الوكلاء مغلق من فريق MetaGPT: مجاني 15 ائتماناً/يوم بسقف 25/شهر للتجربة والاستخدام الشخصي فقط بشروطه الرسمية، مشاريع عامة بلا تنزيل/خصوصية إلا مدفوعاً؛ مرفوض بالمقارنة مع خطنا المملوك.",
+   "official_url": "https://help.atoms.dev/en/articles/12129587-plans-and-credits",
+   "source_repository": "",
+   "license": "proprietary closed service (MetaGPT LLC terms); free credits trial/personal only",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented official pricing/terms)"
+   },
+   "domain_priority": {
+    "applications": 10
+   },
+   "domain_notes": {
+    "applications": "مرفوض: مجاني شخصي فقط بسقف 25 ائتماناً، خطنا مملوك بلا سقف"
+   },
+   "license_layers": {
+    "code": "proprietary",
+    "weights": "closed models",
+    "data": "Atoms terms",
+    "audio": "n/a",
+    "fonts": "service terms UNKNOWN",
+    "service": "credits; free personal-only, paid from $20/mo"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "free apps expire offline after 14 days; staying live needs Starter $10/mo; code export Pro $40/mo",
+   "output_rights": "no code download below Pro; publishing grants host licence, subdomains reclaimable",
+   "usage_limits": "free 8 credits/day capped 24/month, Fast model only, 10K records/500MB; Weekly $3, Starter $10/mo, Pro $40/mo",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "MEDIUM: prompts sent to external model providers, kept for account life per documented policy",
+   "hardware_requirements": "cloud service, account required",
+   "dependencies": [
+    "account",
+    "credits"
+   ],
+   "installation_method": "DO NOT USE for production; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - no account created; documented pricing comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-mahmoud-jabaly-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: expiring free apps, code locked behind Pro, prompts retained externally",
+   "known_limitations": [
+    "free/Weekly apps go offline 14 days after first publish",
+    "code download and native apps only on Pro $40/mo",
+    "prompts/outputs retained for account life",
+    "our local stack: permanent owned code, no expiry"
+   ],
+   "primary_alternative": "Muse + own repos + spec-kit TESTED 78 (current)",
+   "secondary_alternative": "local stack (current)",
+   "offline_alternative": "local stack",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "any app that must stay live",
+    "private data"
+   ],
+   "maintenance_status": "active (2026)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "applications",
+    "engineering"
+   ],
+   "id": "whacka",
+   "name": "Whacka",
+   "type": "Service",
+   "category": "ai-app-builder",
+   "description": "بانٍ prompt-to-app مغلق: مجاني 24 ائتماناً/شهر لكن التطبيق يتوقف بعد 14 يوماً وتنزيل الكود على Pro المدفوع؛ مرفوض بالمقارنة مع خطنا المحلي الدائم.",
+   "official_url": "",
+   "source_repository": "",
+   "license": "proprietary closed service (Promnes Lane Technology Inc terms)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented official pricing/terms)"
+   },
+   "domain_priority": {
+    "applications": 10
+   },
+   "domain_notes": {
+    "applications": "مرفوض: تطبيق مجاني يموت بعد 14 يوماً والكود مدفوع"
+   },
+   "license_layers": {
+    "code": "proprietary",
+    "weights": "closed models",
+    "data": "Whacka terms; prompts to external providers",
+    "audio": "n/a",
+    "fonts": "service terms UNKNOWN",
+    "service": "credits; free expiring, paid from $3/week"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "free credits limited (100/day official blog vs one-time 7-day elsewhere); paid Basic $16-20/mo 1500 credits",
+   "output_rights": "exportable React/Tailwind code claimed; unverified by us",
+   "usage_limits": "free limited credits; Basic $20/mo, Pro $40/mo 4000 credits, Ultimate $190/mo",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "MEDIUM: code/prompts on Converge cloud",
+   "hardware_requirements": "cloud service, account required",
+   "dependencies": [
+    "account",
+    "credits"
+   ],
+   "installation_method": "DO NOT USE for production; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - no account created; official blog/pricing comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-mahmoud-jabaly-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: closed credits funnel, contradictory free limits, no local verification",
+   "known_limitations": [
+    "free allowance contradictory across sources",
+    "credits cleared on subscription expiry",
+    "no measured advantage over our Muse + spec-kit 78 stack"
+   ],
+   "primary_alternative": "Muse + own repos + spec-kit TESTED 78 (current)",
+   "secondary_alternative": "local stack (current)",
+   "offline_alternative": "local stack",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "commercial apps",
+    "private code"
+   ],
+   "maintenance_status": "active (launched 2026)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "applications",
+    "engineering"
+   ],
+   "id": "enter-pro",
+   "name": "Enter Pro (Converge AI)",
+   "type": "Service",
+   "category": "ai-app-builder",
+   "description": "بانٍ مغلق لتطبيقات React/Tailwind كاملة بادعاء تصدير كود: مجاني ائتمانات محدودة متناقضة المصادر ومدفوع من $16-20/شهر؛ مرفوض بالمقارنة مع خطنا المملوك المقاس.",
+   "official_url": "https://enter.converge.ai/agent-builder",
+   "source_repository": "",
+   "license": "proprietary closed service (Converge AI terms)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented official pricing/terms)"
+   },
+   "domain_priority": {
+    "applications": 10
+   },
+   "domain_notes": {
+    "applications": "مرفوض: قمع ائتمان مغلق بلا ميزة مثبتة على خطنا"
+   },
+   "license_layers": {
+    "code": "proprietary",
+    "weights": "closed models",
+    "data": "Converge terms",
+    "audio": "n/a",
+    "fonts": "service terms UNKNOWN",
+    "service": "credits; free limited, paid from $16-20/mo"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "allowed explicit for us (modified MIT, verified official LICENSE 2026-12-24)",
+   "output_rights": "yours per license (AS IS, no warranty)",
+   "usage_limits": "weights ~1.56TB, 2.8T total/104B active params, 1M context; hosted free plan limited; API $2 in/$10 out per 1M tokens",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "LOW for weights; datacenter GPU required",
+   "hardware_requirements": "multi-GPU datacenter (about 8 accelerators); CPU-only impossible in practice",
+   "dependencies": [
+    "vLLM/SGLang/TokenSpeed",
+    "datacenter GPU"
+   ],
+   "installation_method": "DO NOT DOWNLOAD on CPU environment; revisit only with real GPU access or official small distilled release",
+   "usage_examples": "UNKNOWN - not run; official license/size verification in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-mahmoud-jabaly-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED for current hardware only: license clean, runtime infeasible here",
+   "known_limitations": [
+    "1.56TB weights, datacenter GPU only",
+    "hosted free plan limited, API paid",
+    "benchmarks vendor-reported",
+    "qwen3-4b UNDER_REVIEW narrower but locally runnable"
+   ],
+   "primary_alternative": "qwen3-4b UNDER_REVIEW (locally runnable)",
+   "secondary_alternative": "approved provider quotas (current)",
+   "offline_alternative": "smaller local models",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "CPU-only environment",
+    "downloading weights without GPU"
+   ],
+   "maintenance_status": "active (weights released 2026-11-04)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "ai-models"
+   ],
+   "id": "kimi-k3-1-pro",
+   "name": "Kimi K3.1 Pro (Moonshot AI)",
+   "type": "Model",
+   "category": "open-weight-llm",
+   "description": "نموذج مفتوح الأوزان 2.8T بترخيص معدل عن MIT تجاري صريح لنا، لكن أوزانه 1.56TB وتحتاج GPU مركز بيانات؛ مرفوض لبيئتنا CPU الحالية ويعاد النظر عند توفر GPU.",
+   "official_url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro/raw/main/LICENSE",
+   "source_repository": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "license": "Kimi K3.1-Pro License (modified MIT): free use/copy/modify/sell; separate agreement only for model-as-service >$20M/12mo; name display >100M MAU or >$20M/mo",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented official pricing/terms)"
+   },
+   "domain_priority": {
+    "ai-models": 10
+   },
+   "domain_notes": {
+    "ai-models": "مرفوض لعتادنا: ترخيص تجاري صريح لكن 1.56TB وGPU مركز بيانات"
+   },
+   "license_layers": {
+    "code": "modified MIT (Kimi K3.1-Pro License)",
+    "weights": "modified MIT, commercial allowed below huge-scale thresholds",
+    "data": "training data not public",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "hosted free limited; API $2/$10 per 1M tokens"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "chotu-tts",
+   "name": "Chotu-TTS (tiny English TTS)",
+   "type": "Model",
+   "category": "tts",
+   "version": "v0.3.1 (isolated source install 2026-12-24)",
+   "domains": [
+    "voice-generation",
+    "reels"
+   ],
+   "description": "صوت إنجليزي عصبي صغير جداً (ONNX 0.99MB) Apache-2.0 كوداً وأوزاناً، 8 أصوات US/UK، يعمل CPU محلياً؛ مرشح صوت إنجليزي تجاري بعد سماع بشري، لا عربي.",
+   "official_url": "https://github.com/KingNish24/chotu-tts",
+   "source_repository": "https://github.com/KingNish24/chotu-tts",
+   "license": "Apache-2.0 (LICENSE verified in repo 2026-12-24; weights Apache-2.0 claimed by author, distilled from Kokoro)",
+   "commercial_rights": "allowed (Apache-2.0 code+weights); uccharan pronunciation frontend license to confirm before in-app shipping; browser bundle espeak-ng GPL excluded",
+   "required_permissions": "LOW for pure modules (no imports = no host access, measured); WASIX packages need explicit dir/env grants - review each package, registry packages unaudited",
+   "hardware_requirements": "CPU only; 0.99MB model, first run downloads weights from Hugging Face; venv 203MB measured",
+   "dependencies": [
+    "onnxruntime",
+    "uccharan",
+    "huggingface_hub"
+   ],
+   "installation_method": "Isolated venv from pinned source only (tested 2026-12-24, removed after test)",
+   "usage_examples": "chotu-tts synth --voice am_michael \"Why does a magnet pull iron filings...\" -> 7.88s audio in 1.88s synth (4.2x RT measured), -21.9 LUFS pre-normalization",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (isolated English male synthesis 2026-12-24; human listening pending)",
+   "quality_score": 70,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: Apache-2.0, local ONNX, HF download on first run only; no cloning in v0.3",
+   "known_limitations": [
+    "English only - does not serve Arabic voice gap",
+    "human listening verdict pending, no production use before it",
+    "4.2x RT measured here vs 96x claimed on author hardware",
+    "fixed voices, limited expressiveness"
+   ],
+   "primary_alternative": "kokoro-tts UNDER_REVIEW (its distillation source, larger)",
+   "secondary_alternative": "Charon free quota (current English/Arabic, not commercial-approved)",
+   "offline_alternative": "itself after first download",
+   "recommended_uses": [
+    "local commercial English narration candidate for Curious Every Day after human listening"
+   ],
+   "when_not_to_use": [
+    "Arabic narration",
+    "production before human listening",
+    "browser bundle with GPL espeak-ng"
+   ],
+   "maintenance_status": "active (7.6.0, 2026-12-04)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (add module + isolation probe only)"
+   },
+   "domain_priority": {
+    "voice-generation": 30,
+    "reels": 40
+   },
+   "domain_notes": {
+    "voice-generation": "مختبر ضيق 70: إنجليزي تجاري خفيف، بانتظار سماع بشري.",
+    "reels": "صوت إنجليزي مرشح فقط، لا عربي."
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 (author claim)",
+    "data": "distilled from Kokoro outputs",
+    "audio": "output yours",
+    "fonts": "n/a",
+    "service": "Hugging Face download first run"
+   },
+   "last_activity": "2026-12-24"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "output_rights": "yours (third-party content keeps its own copyright)",
+   "usage_limits": "unlimited local",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2026-12-31",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "gpt-code-video-skills",
+   "name": "GPT-code-video-skills (catalog + reverse probe)",
+   "type": "Skill",
+   "category": "video-reverse-engineering",
+   "version": "snapshot 2026-12-11 catalog (isolated clone 2026-12-24)",
+   "domains": [
+    "video-reverse-engineering",
+    "top-discovery",
+    "agent-skills"
+   ],
+   "description": "حزمة مهارة MIT: كتالوج 662 مهارة فيديو بالكود قابل للاستعلام دون اتصال + مسبار هندسة عكسية صفر تبعيات ينتج storyboard وتقرير VIDEO.md.",
+   "official_url": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "source_repository": "https://github.com/zhenbai123/GPT-code-video-skills",
+   "license": "MIT (LICENSE verified in repo 2026-12-24; catalog from awesome-claude-video-skills, method derived from rea-video Apache-2.0)",
+   "commercial_rights": "allowed (MIT) for scripts/catalog; catalogued third-party skills keep own licenses",
+   "required_permissions": "LOW for pure modules (no imports = no host access, measured); WASIX packages need explicit dir/env grants - review each package, registry packages unaudited",
+   "hardware_requirements": "CPU; python3 + ffmpeg/ffprobe; 1.5MB clone measured",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "Isolated clone, read scripts before run (tested 2026-12-24, removed after test); never auto-run caution-rated catalog skills",
+   "usage_examples": "query_skills.py --stats -> 662 skills (640 safe/22 caution) in 0.37s; reverse_video_probe decompose magnet-v2 -> 1 shot, static 100%, -13.7dB, BPM 113 in 143s (measured)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (isolated catalog query + probe on magnet-v2 2026-12-24)",
+   "quality_score": 68,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: local scripts, subprocess ffmpeg only, no network in scripts; catalog caution items excluded",
+   "known_limitations": [
+    "catalog snapshot 2026-12-11 goes stale",
+    "Chinese docs/output headings",
+    "probe slower than ai-director-kit (~143s vs ~100s) same 1-shot verdict",
+    "semantic layer needs multimodal model - not a quality judge"
+   ],
+   "primary_alternative": "rea-video UNDER_REVIEW (method source)",
+   "secondary_alternative": "our reverse-teacher V2 method (deeper, primary)",
+   "offline_alternative": "itself",
+   "recommended_uses": [
+    "offline discovery of code-video skills",
+    "quick first-pass storyboard/report before V2 analysis"
+   ],
+   "when_not_to_use": [
+    "quality judgment or scheduling decisions",
+    "auto-running caution-rated skills"
+   ],
+   "maintenance_status": "active (7.6.0, 2026-12-04)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (add module + isolation probe only)"
+   },
+   "domain_priority": {
+    "video-reverse-engineering": 35,
+    "top-discovery": 35,
+    "agent-skills": 40
+   },
+   "domain_notes": {
+    "video-reverse-engineering": "مختبر ضيق 68: مسبار أولي، منهج V2 يبقى الأساس.",
+    "top-discovery": "كتالوج 662 للاكتشاف، لقطة تتقادم.",
+    "agent-skills": "مهارة صينية التوثيق."
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "catalog snapshot third-party",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24"
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license; not adopted",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: copyright re-upload risk + facecam/gaming layouts vs our lines + YouTube cookie bypass path",
+   "known_limitations": [
+    "copyright re-upload risk + facecam/gaming layouts vs our lines + YouTube cookie bypass path"
+   ],
+   "primary_alternative": "yt-dlp TESTED 78 + faster-whisper TESTED 72 (ours, own content only)",
+   "secondary_alternative": "current pipeline",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "production use"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "video"
+   ],
+   "id": "neonclipping",
+   "name": "NeonClipping",
+   "type": "Service",
+   "category": "clipping",
+   "description": "قص بثوث الآخرين لمقاطع عمودية محلياً AGPL-3.0 بتخطيطات وجه/قيمنق.",
+   "official_url": "https://github.com/iamajmeena/neonclipping",
+   "source_repository": "https://github.com/iamajmeena/neonclipping",
+   "license": "AGPL-3.0 (documented; pre-2026-11-24 MIT)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "reels": 90,
+    "video": 90
+   },
+   "domain_notes": {
+    "reels": "مرفوض بالمقارنة، انظر التوثيق.",
+    "video": "مرفوض بالمقارنة."
+   },
+   "license_layers": {
+    "code": "AGPL-3.0 (documented; pre-2026-11-24 MIT)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license; not adopted",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: demo fixtures not live semantics, cloud upsell is the product, replication framing",
+   "known_limitations": [
+    "demo fixtures not live semantics, cloud upsell is the product, replication framing"
+   ],
+   "primary_alternative": "our reverse-teacher V2 + gpt-code-video-skills TESTED 68",
+   "secondary_alternative": "current pipeline",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "production use"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "video"
+   ],
+   "id": "viralforge",
+   "name": "ViralForge",
+   "type": "Tool",
+   "category": "video-replication",
+   "description": "نسخ بنية فيديوهات فيروسية بتقرير Viral DNA و10 متغيرات؛ العروض fixtures والدلالة منسقة يدوياً.",
+   "official_url": "https://github.com/fendouai/ViralForge",
+   "source_repository": "https://github.com/fendouai/ViralForge",
+   "license": "Apache-2.0 (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "reels": 90,
+    "video": 90
+   },
+   "domain_notes": {
+    "reels": "مرفوض بالمقارنة، انظر التوثيق.",
+    "video": "مرفوض بالمقارنة."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (documented)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license; not adopted",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: Chinese-platform scope, voice not commercial-approved for us, talking-head format",
+   "known_limitations": [
+    "Chinese-platform scope, voice not commercial-approved for us, talking-head format"
+   ],
+   "primary_alternative": "our Arabic/English Reel pipeline",
+   "secondary_alternative": "current pipeline",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "production use"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "video"
+   ],
+   "id": "article2media",
+   "name": "article2media",
+   "type": "Skill",
+   "category": "content-repurposing",
+   "description": "مهارات تحويل مقال/فيديو لمحتوى منصات صينية وفيديو متحدث بصوت VoxCPM2/edge-tts.",
+   "official_url": "https://github.com/threerocks/article2media",
+   "source_repository": "https://github.com/threerocks/article2media",
+   "license": "MIT (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "reels": 90,
+    "video": 90
+   },
+   "domain_notes": {
+    "reels": "مرفوض بالمقارنة، انظر التوثيق.",
+    "video": "مرفوض بالمقارنة."
+   },
+   "license_layers": {
+    "code": "MIT (documented)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license; not adopted",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: Mac/Windows GPU only, silent previz for paid generation",
+   "known_limitations": [
+    "Mac/Windows GPU only, silent previz for paid generation"
+   ],
+   "primary_alternative": "three-js TESTED 84 (cross-platform, ours)",
+   "secondary_alternative": "current pipeline",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "production use"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "video"
+   ],
+   "id": "cpp-motion-guide",
+   "name": "cpp-motion-guide",
+   "type": "Tool",
+   "category": "motion-previz",
+   "description": "معاينة حركة كاميرا صامتة C++ على Mac Metal/Windows D3D11 تحضيراً لتوليد فيديو مدفوع.",
+   "official_url": "https://github.com/cth9191/cpp-motion-guide",
+   "source_repository": "https://github.com/cth9191/cpp-motion-guide",
+   "license": "MIT (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "reels": 90,
+    "video": 90
+   },
+   "domain_notes": {
+    "reels": "مرفوض بالمقارنة، انظر التوثيق.",
+    "video": "مرفوض بالمقارنة."
+   },
+   "license_layers": {
+    "code": "MIT (documented)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "see license; not adopted",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider API keys in one gateway",
+   "hardware_requirements": "Node/Docker local gateway",
+   "dependencies": [
+    "provider API keys"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-medhachimofficial-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: humanoid characters vs our lines, heavy GPU/Windows only",
+   "known_limitations": [
+    "humanoid characters vs our lines, heavy GPU/Windows only"
+   ],
+   "primary_alternative": "GeoMeshy wait-queue (CPU, phenomenon objects)",
+   "secondary_alternative": "current pipeline",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "production use"
+   ],
+   "maintenance_status": "active (2026-12)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "reels",
+    "video"
+   ],
+   "id": "just-add-z",
+   "name": "just-add-z",
+   "type": "Tool",
+   "category": "3d-character",
+   "description": "استوديو 3D لشخصيات بهياكل عظمية وحركات، Windows وGPU 16GB+ ومحركات ~20GB.",
+   "official_url": "https://github.com/lurkar/just-add-z",
+   "source_repository": "https://github.com/lurkar/just-add-z",
+   "license": "MIT plugin, engines own licenses (documented)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "documented comparison"
+   },
+   "domain_priority": {
+    "reels": 90,
+    "video": 90
+   },
+   "domain_notes": {
+    "reels": "مرفوض بالمقارنة، انظر التوثيق.",
+    "video": "مرفوض بالمقارنة."
+   },
+   "license_layers": {
+    "code": "MIT plugin, engines own licenses (documented)",
+    "weights": "UNKNOWN",
+    "data": "UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "UNKNOWN"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "allowed (MIT, ours)",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local CSV files only",
+   "hardware_requirements": "very light",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "in-repo template, stdlib only, nothing to install",
+   "usage_examples": "python3 templates/audience-analytics/ab_decision.py --a-views 1200 --a-done 300 --b-views 1150 --b-done 360 (مجرّب: محاكاة 2000 تجربة/سيناريو، benchmarks/RESULTS-2026-12-24-ab-decision.md)",
+   "test_results": "TESTED 2026-12-24 simulation 2000 trials/scenario: null false-winner 5.0-5.6% (=alpha, stated), real 30->36% power 81.6% at n=1000/variant, 24.3% at n=200; 3-vs-4 views correctly INCONCLUSIVE. benchmarks/RESULTS-2026-12-24-ab-decision.md",
+   "quality_score": 78,
+   "evidence_level": "TESTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "binary outcome only (completion/hook-hold), not watch-time distribution",
+    "5% false-winner by design at alpha .05",
+    "assumes independent comparable audiences; platform distribution bias not modeled"
+   ],
+   "primary_alternative": "retention-exit-analyzer mean compare (no significance)",
+   "secondary_alternative": "platform A/B UI when available",
+   "offline_alternative": "same script offline",
+   "fallback_instructions": "Read curve manually per second.",
+   "rollback_instructions": "Delete template file; no state.",
+   "recommended_uses": [
+    "decide repeat-the-winner only on real evidence",
+    "size next test before rendering variants"
+   ],
+   "when_not_to_use": [
+    "tiny samples as proof",
+    "non-comparable audiences/times"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "audience-analytics",
+    "reels",
+    "simulation"
+   ],
+   "id": "ab-decision-guard",
+   "name": "A/B Decision Guard (ours)",
+   "type": "Template",
+   "category": "audience-growth-packaging",
+   "description": "Views+completions per variant -> Wilson CI, two-proportion z-test, WINNER only at p<0.05 and >=5% lift, else INCONCLUSIVE + views needed. Stops crowning noise at tiny view counts.",
+   "official_url": "templates/audience-analytics/",
+   "source_repository": "templates/audience-analytics/ab_decision.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "UNKNOWN",
+   "domain_priority": {
+    "audience-analytics": 1
+   },
+   "domain_notes": {
+    "audience-analytics": "قدرة 5: كرر الفائز فقط بدليل؛ INCONCLUSIVE يعني أكمل الاختبار لا تتوج ضجيجاً"
    }
   }
  ],

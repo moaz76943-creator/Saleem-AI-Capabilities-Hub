@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — بوابة نص قبل أي نموذج صوت
-2. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** [TESTED/70] — مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.
-3. **[Piper (piper1-gpl)](../../catalog/cards/piper-tts.md)** [TESTED/64] — عربي أردني+ألماني+44 لغة CPU؛ محرك GPL وكل صوت ترخيصه منفصل commercial=UNKNOWN حتى فحص MODEL_CARD.
+2. **[Chotu-TTS (tiny English TTS)](../../catalog/cards/chotu-tts.md)** [TESTED/70] — مختبر ضيق 70: إنجليزي تجاري خفيف، بانتظار سماع بشري.
+3. **[sherpa-onnx (offline speech runtime)](../../catalog/cards/sherpa-onnx.md)** [TESTED/70] — مشغّل TTS/ASR محلي؛ اللغات والترخيص حسب كل نموذج صوت منفصل.
 
 ## كيف تختار
 

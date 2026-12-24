@@ -6,7 +6,7 @@
 
 ## أفضل 3
 
-1. **[Caption Guard Checker (ours)](../../catalog/cards/caption-guard-check.md)** [TESTED/80] — قدرة 2/4: كابشن 2-3 كلمات مقروء بلا تداخل/فجوة قبل الحرق
+1. **[Caption Guard Checker (ours)](../../catalog/cards/caption-guard-check.md)** [TESTED/80] — قدرة 2/4: كابشن 2-3 كلمات مقروء بلا تداخل/فجوة ومجموع كاراوكي \k سليم قبل الحرق
 
 ## كيف تختار
 

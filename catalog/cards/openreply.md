@@ -1,4 +1,4 @@
-# OpenReply — rank #235 overall
+# OpenReply — rank #251 overall
 
 - **ID:** `openreply` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, marketing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

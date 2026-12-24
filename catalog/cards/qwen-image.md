@@ -1,4 +1,4 @@
-# Qwen-Image — rank #114 overall
+# Qwen-Image — rank #119 overall
 
 - **ID:** `qwen-image` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

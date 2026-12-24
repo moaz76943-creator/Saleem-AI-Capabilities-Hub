@@ -7,3 +7,8 @@ Reports hook retention at 2s, completion, mean retention, biggest step drop,
 Measured 2026-12-24: planted exit detected within 1s in 300/300 synthetic curves;
 fixed-exit B beat A (mean 0.834 vs 0.757). Real platform curve still needed —
 synthetic detection is not viewer proof. See `benchmarks/RESULTS-2026-12-24-retention-exit.md`.
+
+`ab_decision.py --a-views N --a-done K --b-views N --b-done K` — winner
+guard: WINNER only p<0.05 and >=5% lift, else INCONCLUSIVE + views needed.
+Repeat only a WINNER. Measured 2026-12-24: see
+`benchmarks/RESULTS-2026-12-24-ab-decision.md`.
