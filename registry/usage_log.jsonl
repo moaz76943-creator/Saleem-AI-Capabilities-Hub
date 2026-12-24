@@ -79,3 +79,5 @@
 {"date": "2026-12-24", "id": "kenney-ui-audio", "result": "success", "note": "51 CC0 wavs measured with sfx_guard 2026-12-24"}
 {"date":"2026-12-24","id":"deliver-guard-check","result":"success","note":"16 clean 0 FP, 8 planted defects caught 2026-12-24"}
 {"date":"2026-12-24","id":"reelbench-skills","result":"success","note":"isolated seed exact cuts 2/4s, motion ranked 2026-12-24"}
+{"date": "2026-12-24", "id": "step-guard-check", "result": "success", "note": "synthetic 60/60 + real stepped 5/6fps defect, smooth/on-twos pass 2026-12-24"}
+{"date": "2026-12-24", "id": "mcp-registry", "result": "partial", "note": "API search=video: 5/5 paid x402 incl deprecated; discovery only with filters 2026-12-24"}

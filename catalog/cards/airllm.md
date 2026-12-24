@@ -1,4 +1,4 @@
-# AirLLM — rank #262 overall
+# AirLLM — rank #264 overall
 
 - **ID:** `airllm` · **Type:** Library · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# freellm.sh / FreeLLM gateway — rank #253 overall
+# freellm.sh / FreeLLM gateway — rank #255 overall
 
 - **ID:** `freellm-sh` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** quota-tokens, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -9707,7 +9707,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (third-party content keeps its own copyright)",
    "usage_limits": "hosted service terms/rate limits UNKNOWN - verify before automation",
    "supported_platforms": [
@@ -9738,16 +9738,15 @@
     "none for read queries"
    ],
    "installation_method": "read-only API/web queries; NOT self-hosted",
-   "usage_examples": "discover candidate MCP servers, then verify original repo/license/security before any install",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "usage_examples": "GET https://registry.modelcontextprotocol.io/v0/servers?limit=5&search=video (filter _meta status=active, isLatest, reject paid remotes)",
+   "test_results": "TESTED_NARROW 2026-12-24: official registry API GET /v0/servers?limit=5&search=video returned 5 with cursor; all 5 paid x402 remote MCPs, incl deprecated/non-latest duplicates. Works as discovery source only with active+isLatest+free/local filter; github_stars remains primary. benchmarks/RESULTS-2026-12-24-step-guard.md cycle note",
+   "quality_score": 64,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "listing is not security/license approval",
-    "hosted dependency for discovery",
-    "172 open issues"
+    "نتائج بحث مدفوعة x402 ونسخ deprecated تظهر بلا فلتر",
+    "مصدر اكتشاف فقط، لا اعتماد ولا درجة لخوادم منه"
    ],
    "primary_alternative": "GitHub search (current)",
    "secondary_alternative": "awesome lists as leads only",
@@ -9778,7 +9777,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "domain_notes": {
     "mcp": "Community-driven registry service for MCP servers (modelcontextprotocol). 7,596 stars 2026-12-23. Discovery source, not approval.",
     "research": "Community-driven registry service for MCP servers (modelcontextprotocol). 7,596 stars 2026-12-23. Discovery source, not approval."
@@ -19171,8 +19170,8 @@
     "ffmpeg"
    ],
    "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
-   "usage_examples": "python3 templates/sfx-clean/sfx_guard.py sfx.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)",
-   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed)",
+   "usage_examples": "python3 templates/sfx-clean/make_sfx.py out/ --seed 1 && python3 templates/sfx-clean/sfx_guard.py out/whoosh.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed) + RESULTS-2026-12-24-sfx-seeded-takes.md (make_sfx v2: --seed variant takes, swipe/thud added, sha256 manifest; seed0 originals byte-identical, guard 18/18 across seeds 0/1/2)",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
@@ -24263,11 +24262,182 @@
     "quality-gates": "بوابة ملف نهائي: حاوية/ترميز/VFR/rotation.",
     "reels": "لا ملف يُسحق أو يُدار أو يُرفض قبل أن يراه أحد."
    }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light (CPU, mono 48kHz decode)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/editing/splice_guard.py reel.mp4 -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-splice-guard.md: 11 planted cases 5/5 defects caught, 6/6 clean pass (pop SFX, speech-like); adeclick blanket repair rejected (splice/bend still fail, 8.85% speech samples changed) vs targeted 8ms crossfade PASS",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "عتبات اصطناعية تُعاير على صوت عربي حقيقي",
+    "لا يحكم جمال الانتقال أو معناه"
+   ],
+   "primary_alternative": "targeted 8ms crossfade at cut (repair); ffmpeg adeclick only isolated single-sample clicks",
+   "secondary_alternative": "cut_guard.py (plan) + av_drift_guard.py (sync)",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "manual waveform scrub at cut points.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز نهائي قبل الجدولة: طقطقة وصلات القص"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "editing",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "splice-guard-check",
+   "name": "Splice Guard (audio click at cuts)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Final-file guard: hard-cut audio clicks (sample jump / slope bend vs local movement) fail closed; level step warns. Pixel/sync/container guards never hear the splice.",
+   "official_url": "templates/editing",
+   "source_repository": "templates/editing/splice_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/editing",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic planted cases 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "editing": 1,
+    "quality-gates": 2,
+    "reels": 3
+   },
+   "domain_notes": {
+    "editing": "طقطقة وصلة القص في الملف النهائي تفشل مغلقة.",
+    "quality-gates": "بوابة صوت ملف نهائي: قفزة/انحناءة عينة عند القص.",
+    "reels": "لا طقطقة مسموعة بين المشاهد."
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light (CPU, 54x96 gray samples)",
+   "dependencies": [
+    "python3",
+    "ffmpeg"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/animation/step_guard.py reel.mp4 -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-step-guard.md: synthetic 60 clean 0 FP, 60 planted all detected; real ffmpeg smooth/on-twos/static pass, stepped 6fps and 5fps defect at correct effective rate",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "فروق إطار عامة: عنصر صغير سلس فوق خلفية ساكنة قد يخفي التقطع",
+    "stop-motion المقصود يُدان بالتصميم",
+    "دليل اصطناعي+lavfi، يُعاير على ريلز حقيقي"
+   ],
+   "primary_alternative": "motion_guard.py (strobe/stutter >=0.3s holds) — هذا يقيس معدل الأنيميشن الفعلي داخل الحاوية",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز أنيميشن قبل الجدولة: معدل فعلي لا احتجاز إطارات"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "animation",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "step-guard-check",
+   "name": "Step Guard (effective animation frame rate)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Stepped-animation guard: repeated hold-jump cycles in a 30fps container (effective <=7.5fps) fail closed before scheduling; relative thresholds, on-twos and static pass.",
+   "official_url": "templates/animation",
+   "source_repository": "templates/animation/step_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/animation",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic rendered simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "animation": 1,
+    "quality-gates": 2,
+    "reels": 3
+   },
+   "domain_notes": {
+    "animation": "معدل الأنيميشن الفعلي لا احتجاز إطارات داخل 30fps.",
+    "quality-gates": "بوابة سلاسة حركة قبل الجدولة.",
+    "reels": "حركة فيلم لا تقطع رخيص."
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 61,
+  "under_review_cap": 60,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -24592,6 +24762,15 @@
      "reelbench-skills TESTED_NARROW 76 (22:26 editing, isolated seed exact cuts)"
     ],
     "added": "deliver-guard-check TESTED 80 ours; github_stars editing top registered/waitlist (hypit NOASSERTION face-swap, filmcraft GUI waitlist), no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 61,
+    "to": 60,
+    "resolved": [
+     "mcp-registry TESTED_NARROW 64 (23:26 animation, official API search=video paid-x402 noise)"
+    ],
+    "added": "step-guard-check TESTED 80 ours; github_stars animation top registered/duplicate/GUI, no new UNDER_REVIEW"
    }
   ]
  },

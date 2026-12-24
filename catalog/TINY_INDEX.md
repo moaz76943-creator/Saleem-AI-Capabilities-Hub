@@ -43,6 +43,8 @@
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
 - slot-planner-check [Tool/TESTED/80] reels,publishing-scheduling -> catalog/cards/slot-planner-check.md
+- splice-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/splice-guard-check.md
+- step-guard-check [Template/TESTED/80] animation,quality-gates,reels -> catalog/cards/step-guard-check.md
 - transition-guard-check [Template/TESTED/80] transitions,quality-gates,reels -> catalog/cards/transition-guard-check.md
 - tts-script-guard-check [Template/TESTED/80] voice-generation,arabic-voice,reels,simulation,quality-gates -> catalog/cards/tts-script-guard-check.md
 - video-guard-check [Template/TESTED/80] video-generation,reels,simulation,quality-gates -> catalog/cards/video-guard-check.md
@@ -103,6 +105,7 @@
 - style-dictionary [Tool/TESTED/68] design-styles -> catalog/cards/style-dictionary.md
 - dotlottie-web [Tool/TESTED/66] motion-graphics -> catalog/cards/dotlottie-web.md
 - jsfxr [Tool/TESTED/66] sfx-clean,audio -> catalog/cards/jsfxr.md
+- mcp-registry [Service/TESTED/64] mcp,research -> catalog/cards/mcp-registry.md
 - piper-tts [AI Model/TESTED/64] voice-generation,audio,reels,ai-models -> catalog/cards/piper-tts.md
 - espeak-ng [Tool/TESTED/62] audio,arabic-voice,reels,quality-gates,voice-generation -> catalog/cards/espeak-ng.md
 - whisper-cpp [Library/TESTED/58] audio,reels,language,quality-gates,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/whisper-cpp.md
@@ -171,7 +174,6 @@
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
-- mcp-registry [Service/UNDER_REVIEW/unscored] mcp,research -> catalog/cards/mcp-registry.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
 - roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md

@@ -1,4 +1,4 @@
-# World Monitor — rank #247 overall
+# World Monitor — rank #249 overall
 
 - **ID:** `world-monitor` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

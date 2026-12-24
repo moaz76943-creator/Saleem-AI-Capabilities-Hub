@@ -1,4 +1,4 @@
-# Archify — rank #133 overall
+# Archify — rank #136 overall
 
 - **ID:** `archify` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, design, engineering, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

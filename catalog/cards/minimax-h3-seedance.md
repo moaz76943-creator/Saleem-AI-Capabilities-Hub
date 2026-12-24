@@ -1,4 +1,4 @@
-# MiniMax H3 / Seedance (paid video APIs) — rank #268 overall
+# MiniMax H3 / Seedance (paid video APIs) — rank #270 overall
 
 - **ID:** `minimax-h3-seedance` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -14,7 +14,7 @@
 - **Known limitations:** اصطناعي فقط؛ السمع البشري حكم أخير على قراءة الموسيقى; PCM wav only (8/16/24/32-bit); mp3/float wav convert first
 - **Alternatives:** primary=make_sfx.py (generation) + human ear · secondary=scripts/reels_critique.py · offline=manual frame scrub
 - **Fallback:** beat plan + human scrub. · **Rollback:** Delete template folder; no state.
-- **Test results:** benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed) · **Security:** REVIEWED · **Next review:** 2026-12-31
-- **Last activity:** 2026-12-24 · **Example:** python3 templates/sfx-clean/sfx_guard.py sfx.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)
+- **Test results:** benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed) + RESULTS-2026-12-24-sfx-seeded-takes.md (make_sfx v2: --seed variant takes, swipe/thud added, sha256 manifest; seed0 originals byte-identical, guard 18/18 across seeds 0/1/2) · **Security:** REVIEWED · **Next review:** 2026-12-31
+- **Last activity:** 2026-12-24 · **Example:** python3 templates/sfx-clean/make_sfx.py out/ --seed 1 && python3 templates/sfx-clean/sfx_guard.py out/whoosh.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

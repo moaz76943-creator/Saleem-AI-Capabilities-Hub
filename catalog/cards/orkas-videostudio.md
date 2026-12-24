@@ -1,4 +1,4 @@
-# Orkas VideoStudio — rank #109 overall
+# Orkas VideoStudio — rank #112 overall
 
 - **ID:** `orkas-videostudio` · **Type:** Tool · **Status:** SECURITY_REVIEWED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, reels, animation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
