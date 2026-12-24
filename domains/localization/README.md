@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[wordfreq](../../catalog/cards/wordfreq.md)** [TESTED/76] — تكرار كلمات ألماني/عربي لترتيب مفردات بالأهمية؛ تحقق ترخيص البيانات منفصلاً.
-2. **[Tatoeba Corpus (sentence pairs)](../../catalog/cards/tatoeba-corpus.md)** [TESTED/74] — جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر.
-3. **[LanguageTool (open-source core)](../../catalog/cards/languagetool.md)** [UNDER_REVIEW/unscored] — فحص قواعد وأسلوب ألماني/عربي ذاتي الاستضافة؛ بوابة نصوص لغوية.
+2. **[Pandoc (document converter)](../../catalog/cards/pandoc.md)** [TESTED/74] — تحويل مستندات Markdown/HTML/DOCX/PDF؛ نشر نسخ عربية/إنجليزية. خارجي (GPL).
+3. **[Tatoeba Corpus (sentence pairs)](../../catalog/cards/tatoeba-corpus.md)** [TESTED/74] — جمل أمثلة مترجمة ألماني/عربي CC BY؛ بذور بيانات مع نسبة المصدر.
 
 ## كيف تختار
 

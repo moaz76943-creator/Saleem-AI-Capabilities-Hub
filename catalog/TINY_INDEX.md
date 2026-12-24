@@ -32,6 +32,7 @@
 - libass [Programming Library/TESTED/80] reels,video,editing,arabic-assets -> catalog/cards/libass.md
 - lottie-web [Programming Library/TESTED/80] animation,reels,video,ready-templates,transitions,motion-graphics -> catalog/cards/lottie-web.md
 - markitdown [Library/TESTED/80] productivity,research,language -> catalog/cards/markitdown.md
+- model-guard-check [Template/TESTED/80] ai-models,reels,simulation,quality-gates -> catalog/cards/model-guard-check.md
 - pyloudnorm [Tool/TESTED/80] video-reverse-engineering,audio,quality-gates -> catalog/cards/pyloudnorm.md
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
@@ -64,6 +65,8 @@
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
+- pandoc [Tool/TESTED/74] productivity,research,localization -> catalog/cards/pandoc.md
+- sonniss-gdc-sfx [Asset Library/TESTED/74] sfx-clean,reels -> catalog/cards/sonniss-gdc-sfx.md
 - tatoeba-corpus [Dataset/TESTED/74] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - gitdiagram [Service/TESTED/72] engineering,research -> catalog/cards/gitdiagram.md
@@ -143,7 +146,6 @@
 - openwhispr [Application/UNDER_REVIEW/unscored] productivity,audio -> catalog/cards/openwhispr.md
 - deepfilternet [Model/UNDER_REVIEW/unscored] audio,arabic-voice,reels,ai-models -> catalog/cards/deepfilternet.md
 - detekt [Tool/UNDER_REVIEW/unscored] applications,android,productivity,quality-gates -> catalog/cards/detekt.md
-- pandoc [Tool/UNDER_REVIEW/unscored] productivity,research,localization -> catalog/cards/pandoc.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
@@ -213,6 +215,7 @@
 - sd35 [AI Model/REJECTED/unscored] image-generation,reels,ai-models -> catalog/cards/sd35.md
 - tiny-voca [AI Model/REJECTED/unscored] audio,voice-generation,ai-models -> catalog/cards/tiny-voca.md
 - voicetut-tts [AI Model/REJECTED/unscored] audio,reels,voice-generation,ai-models -> catalog/cards/voicetut-tts.md
+- roast-room [Agent Skill/REJECTED/unscored] research,productivity -> catalog/cards/roast-room.md
 - claude-video-watch [Agent Skill/REJECTED/unscored] agent-skills,video-reverse-engineering -> catalog/cards/claude-video-watch.md
 - higgsfield-seedance-shot-prompt [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-seedance-shot-prompt.md
 - higgsfield-film-asset-prompts [Agent Skill/REJECTED/unscored] agent-skills,video-generation -> catalog/cards/higgsfield-film-asset-prompts.md
@@ -225,10 +228,13 @@
 - chatwoot [Application/REJECTED/unscored] automation,marketing -> catalog/cards/chatwoot.md
 - file-organizer-skill [Application/REJECTED/unscored] agent-skills,productivity -> catalog/cards/file-organizer-skill.md
 - img2threejs [Tool/REJECTED/unscored] agent-skills,motion-graphics,image-generation -> catalog/cards/img2threejs.md
+- minimax-h3-seedance [AI Model/REJECTED/unscored] video-generation,ai-models -> catalog/cards/minimax-h3-seedance.md
 - n8n [Tool/REJECTED/unscored] automation,bots -> catalog/cards/n8n.md
+- omniroute [Tool/REJECTED/unscored] quota-tokens -> catalog/cards/omniroute.md
 - open-higgsfield [Application/REJECTED/unscored] video-generation,image-generation -> catalog/cards/open-higgsfield.md
 - openproject [Application/REJECTED/unscored] productivity -> catalog/cards/openproject.md
 - openreply [Tool/REJECTED/unscored] automation,marketing -> catalog/cards/openreply.md
+- pippit-ai [Service/REJECTED/unscored] video-generation,reels -> catalog/cards/pippit-ai.md
 - reactive-resume [Application/REJECTED/unscored] productivity -> catalog/cards/reactive-resume.md
 - skill-recorder [Tool/REJECTED/unscored] agent-skills,automation -> catalog/cards/skill-recorder.md
 - freellmapi [Tool/REJECTED/unscored] quota-tokens,ai-models -> catalog/cards/freellmapi.md

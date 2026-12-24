@@ -8,7 +8,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — مزج/تطبيع المؤثرات مع الصوت -14 LUFS
 2. **[SFX Guard Checker (ours)](../../catalog/cards/sfx-guard-check.md)** [TESTED/80] — حارس مؤثر قبل المزج: قص/ذروة/نغمة ممتدة/حجب صوت
-3. **[jsfxr (procedural 8-bit SFX)](../../catalog/cards/jsfxr.md)** [TESTED/66] — click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop
+3. **[Sonniss #GameAudioGDC SFX Bundle](../../catalog/cards/sonniss-gdc-sfx.md)** [TESTED/74] — مؤثرات احترافية نظيفة مرخصة تجارياً صراحة للريلز، أوسع من jsfxr الإجرائي؛ تنزيل انتقائي وفلترة خطوط حمراء
 
 ## كيف تختار
 

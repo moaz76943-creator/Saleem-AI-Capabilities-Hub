@@ -1,4 +1,4 @@
-# Scrapling — rank #136 overall
+# Scrapling — rank #139 overall
 
 - **ID:** `scrapling` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

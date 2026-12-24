@@ -65,3 +65,5 @@
 {"date": "2026-12-24", "id": "tatoeba-corpus", "result": "success", "note": "official exports joined 3063 de-ara pairs"}
 {"date": "2026-12-24", "id": "video-guard-check", "result": "success", "note": "simulation 40 good clips 0 FP, 10 planted defects caught"}
 {"date": "2026-12-24", "id": "agnix", "result": "success", "note": "isolated v0.66.2 checksum-verified; broken 2 errors, clean 0, ours true positive"}
+{"date": "2026-12-24", "id": "model-guard-check", "result": "success", "note": "simulation 300 clean 0 FP, 9 planted defect types 50/50"}
+{"date": "2026-12-24", "id": "pandoc", "result": "success", "note": "isolated pypandoc-binary 3.9 Arabic MD->HTML/plain/LaTeX preserved"}

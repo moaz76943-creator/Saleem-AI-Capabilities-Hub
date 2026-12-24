@@ -22,7 +22,7 @@ TOPICS={"motion-graphics":["motion-graphics","animation"],"design-styles":["desi
 # topics so hourly discovery searches the intended field.
 "hooks":["video-analysis","scene-detection","thumbnail"],"ready-templates":["video-template","remotion"],
 "transitions":["video-transition","glsl-transition"],"sfx-clean":["sound-effects","sfx"],
-"ai-models":["llm","text-to-speech"],"arabic-voice":["arabic-tts","text-to-speech"],
+"ai-models":["local-llm","gguf","text-to-speech"],"arabic-voice":["arabic-tts","text-to-speech"],
 "applications":["android"],"android":["android"],"animation":["animation","motion-graphics"],
 "automation":["workflow-automation"],"design":["design-tools"],"images":["image-processing"],
 "language":["arabic","nlp"],"productivity":["note-taking"],"shared":["agent-skills"],

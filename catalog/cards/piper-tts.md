@@ -1,4 +1,4 @@
-# Piper (piper1-gpl) — rank #83 overall
+# Piper (piper1-gpl) — rank #86 overall
 
 - **ID:** `piper-tts` · **Type:** AI Model · **Status:** TESTED · **Score:** 64
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** TESTED · **Last verified:** 2026-12-24

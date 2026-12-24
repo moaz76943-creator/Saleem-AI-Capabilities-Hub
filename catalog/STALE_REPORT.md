@@ -7,7 +7,7 @@
 - transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 - gitingest [TESTED] آخر نشاط 2025-08-16
 
-## نشاط غير موثق UNKNOWN (59)
+## نشاط غير موثق UNKNOWN (63)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
@@ -68,3 +68,7 @@
 - sqlite-utils [TESTED]
 - taskwarrior [UNDER_REVIEW]
 - retention-exit-analyzer [TESTED]
+- sonniss-gdc-sfx [TESTED]
+- roast-room [REJECTED]
+- pippit-ai [REJECTED]
+- minimax-h3-seedance [REJECTED]

@@ -9287,9 +9287,9 @@
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "3.9 (pypandoc-binary 1.17 isolated test)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "GPL tool: running it to convert your documents is fine; do not bundle modified pandoc into a sold app without GPL compliance",
    "output_rights": "Converted documents are yours",
    "usage_limits": "local, no quotas",
@@ -9301,14 +9301,15 @@
    "dependencies": [
     "(single binary); LaTeX only for PDF"
    ],
-   "installation_method": "pinned official binary + checksum; NOT installed in this env (which pandoc: absent)",
+   "installation_method": "isolated venv pypandoc-binary (170MB, deleted after test); pin version, audit Lua filters",
    "usage_examples": "Markdown reports to DOCX/EPUB/HTML for clients; docx intake to Markdown for agents",
-   "test_results": "NOT TESTED 2026-12-23 in this env: documented only, no score. Arabic RTL output quality unmeasured.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
+   "test_results": "benchmarks/RESULTS-2026-12-24-model-guard.md: Arabic MD->HTML/plain/LaTeX preserved, 0.018-0.041s each",
+   "quality_score": 74,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
    "known_limitations": [
-    "Arabic RTL shaping in DOCX/PDF needs sample test",
+    "GPL-2.0-or-later: external tool only, never bundle in sold app",
+    "Arabic RTL DOCX/PDF shaping unmeasured",
     "PDF needs LaTeX stack"
    ],
    "primary_alternative": "markitdown/docling (registered) for intake",
@@ -9326,7 +9327,7 @@
    ],
    "maintenance_status": "very active (updated 2026-12-23)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "productivity",
     "research",
@@ -9343,7 +9344,7 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": "",
    "domain_priority": {
@@ -9364,7 +9365,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-24"
   },
   {
    "version": "UNKNOWN",
@@ -14333,7 +14334,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "commercial_rights": "MIT code; output rights depend on script/materials/voice used - paid providers and BGM excluded from our path",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -14348,14 +14349,17 @@
    "dependencies": [],
    "installation_method": "git clone + pip install -r requirements.txt in isolated env (NOT run yet); free path = custom script/Ollama + local materials + no BGM; paid providers excluded",
    "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Source verified 2026-12-23 (MIT, 150,487 stars signal only, active): custom script + local materials + Ollama supported per README; default/sponsored providers are paid APIs and are excluded. Not installed/run yet; simulation A/B on unified sample before any score.",
+   "test_results": "Source-audited 2026-12-24 (config.example.toml/README-en/requirements at main, v1.3.13): defaults paid LLM + Pexels key + random copyright-unknown BGM + proprietary fonts + 0.0.0.0 listen. Isolated CPU run NOT executed: downloaded wheel stopped by execution-risk security check, so no score. Comparison vs our pipeline in benchmarks/RESULTS-2026-12-24-moneyprinterturbo.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
-    "الافتراضي مزودو LLM/فيديو مدفوعون برعايات كثيرة؛ المسار المجاني فقط: سكربت مخصص أو Ollama محلي + مواد محلية + بلا BGM",
+    "الافتراضي ليس مجانياً ولا آمناً لخطوطنا: llm_provider=moonshot (مفتاح مدفوع)، video_source=pexels (مفتاح مجاني لكن تسجيل)، bgm_type=random من 29 أغنية مضمنة مصدرها فيديوهات YouTube باعتراف README مع تحذير حقوق — موسيقى محظورة عندنا أصلاً",
+    "خطوط مضمنة MicrosoftYaHei/STHeiti ملكية غير حرة؛ لا تُشحن ولا تُستخدم تجارياً",
+    "listen_host=0.0.0.0 افتراضياً (API بلا مفتاح افتراضياً) — يُضبط 127.0.0.1 + api_key قبل أي تشغيل",
     "صوت edge-tts حقوقه التجارية UNKNOWN عندنا؛ لا اعتماد صوتي منه",
-    "جودة العربية والكابشن RTL غير مقاسة؛ لا ضمان فيروسية"
+    "عربي: تشكيل كابشن أُضيف v1.3.10 عبر khatt (HarfBuzz) لكن جودة RTL/النطق غير مقاسة عندنا؛ لقطات stock قد تحمل وجوهاً/نساء/علامات ضد خطوطنا وتحتاج فرزاً بشرياً لكل لقطة",
+    "حجم ثقيل: repo ‏545MB وحزمة PyPI ‏97.5MB وتبعيات streamlit/fastapi/faster-whisper/litellm؛ اختبار CPU معزول لم يُنفذ (حزمة منزلة أوقفها فحص أمان التنفيذ) فلا درجة"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14411,12 +14415,12 @@
     "simulation": "يُختبر على عينة موحدة"
    },
    "license_layers": {
-    "code": "MIT (GitHub API 2026-12-23, ~150k stars signal)",
-    "weights": "UNKNOWN - verify per model",
-    "data": "UNKNOWN",
-    "audio": "UNKNOWN",
-    "fonts": "UNKNOWN",
-    "service": "local; paid APIs excluded"
+    "code": "MIT (GitHub API 2026-12-24, 150,635 stars signal, pushed 2026-12-23)",
+    "weights": "per provider; local Ollama model own license",
+    "data": "stock Pexels/Pixabay/Coverr own licenses, commercial with restrictions (no standalone redistribution/endorsement/people/brands)",
+    "audio": "bundled 29 songs from YouTube videos, copyright UNKNOWN - excluded; edge-tts voice commercial UNKNOWN",
+    "fonts": "bundled MicrosoftYaHei/STHeiti proprietary - excluded; use Cairo/Tajawal ours",
+    "service": "local; default Moonshot LLM + sponsored paid APIs excluded; free path = custom script/Ollama + local materials + bgm off"
    },
    "last_activity": "2026-12-23",
    "cpu_only_supported": true
@@ -20531,11 +20535,504 @@
     "service": "hosted free"
    },
    "last_activity": "2026-12-23"
+  },
+  {
+   "version": "1.4.1 (npm, isolated)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "allowed explicit: personal+commercial, unlimited projects lifetime, no attribution; synchronized in finished project only",
+   "output_rights": "yours (synthesized, no samples)",
+   "usage_limits": "local library; Pro web extras are paid and not used",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "LOW download from official Sonniss only; never redistribute sounds as sounds; no AI training",
+   "hardware_requirements": "storage 7.47GB for 2026 bundle (5 zip parts); CPU playback/mix only",
+   "dependencies": [
+    "ffmpeg (mix/normalize)"
+   ],
+   "installation_method": "Download 2026 bundle parts from official Sonniss page only; keep license version/date record; filter weapons/music-like files out before Reels use",
+   "usage_examples": "License gate verified 2026-12-24 on official v2.0 page: commercial+unlimited+no-attribution clauses present, redistribution/AI-training bans present; audio files NOT downloaded/listened yet (7.47GB) - narrow score",
+   "test_results": "benchmarks/RESULTS-2026-12-24-moujtaba-for3on-candidates.md (official license verification + comparison vs jsfxr66/earshot)",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED narrow: official source/license; zip contents unaudited until download - scan before use",
+   "known_limitations": [
+    "audio quality unlistened at our side; score is license/catalog narrow only",
+    "7.47GB heavy; select subset, never commit sounds to public Hub/app asset pack (redistribution banned)",
+    "bundle includes weapons/violence categories - red-line filter mandatory",
+    "no AI training use"
+   ],
+   "primary_alternative": "jsfxr TESTED 66 (72KB procedural 8-bit, no whoosh/pop)",
+   "secondary_alternative": "earshot UNDER_REVIEW (922 coded designs, provenance audit open)",
+   "offline_alternative": "itself after download",
+   "fallback_instructions": "Use templates/sfx-clean deterministic SFX; jsfxr is optional retro flavour only.",
+   "rollback_instructions": "Remove isolated npm package; production pipeline unchanged.",
+   "recommended_uses": [
+    "clean non-musical whoosh/pop/tick/ding in monetized Reels after ear+red-line filter"
+   ],
+   "when_not_to_use": [
+    "shipping sounds inside app/Hub/template as asset pack",
+    "AI training",
+    "weapons/violence sounds"
+   ],
+   "maintenance_status": "active (annual GDC bundle; 2026 edition current)",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "sfx-clean",
+    "reels"
+   ],
+   "id": "sonniss-gdc-sfx",
+   "name": "Sonniss #GameAudioGDC SFX Bundle",
+   "type": "Asset Library",
+   "category": "audio",
+   "description": "حزمة مؤثرات صوتية احترافية مجانية سنوية (2026: 7.47GB، 347+ ملفاً): whoosh/pop/impact/UI وطبيعة؛ ترخيص v2.0 تجاري صريح بلا نسبة، مزامنة داخل مشروع فقط.",
+   "official_url": "https://sonniss.com/gdc-bundle-license/",
+   "source_repository": "",
+   "license": "Sonniss GDC Bundle License v2.0 (effective 2026-08-27, official page verified 2026-12-24)",
+   "cost_classification": "FREE_PROPRIETARY",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (license verified, audio unlistened)"
+   },
+   "domain_priority": {
+    "sfx-clean": 74
+   },
+   "domain_notes": {
+    "sfx-clean": "مؤثرات احترافية نظيفة مرخصة تجارياً صراحة للريلز، أوسع من jsfxr الإجرائي؛ تنزيل انتقائي وفلترة خطوط حمراء"
+   },
+   "license_layers": {
+    "code": "n/a (asset bundle)",
+    "weights": "n/a",
+    "data": "Sonniss GDC v2.0 EULA",
+    "audio": "Sonniss GDC v2.0: commercial sync allowed, no redistribution as sounds, no AI training",
+    "fonts": "n/a",
+    "service": "free download, no account quota documented"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "code MIT; provider free-tier terms govern routed calls",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "HIGH: stores many provider keys/subscription accounts; defaults reported listening on all interfaces without API key unless hardened",
+   "hardware_requirements": "Node.js local gateway port 20128",
+   "dependencies": [
+    "Node.js"
+   ],
+   "installation_method": "DO NOT INSTALL for quota aggregation; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison vs freellmapi REJECTED in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-moujtaba-for3on-candidates.md (documented comparison, no install)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: key-vault surface + insecure defaults + provider-ToS/quota-bypass risk",
+   "known_limitations": [
+    "free-tier aggregation = same banned pattern as freellmapi (87 providers)",
+    "subscription-account routing risks account closure",
+    "wider than freellmapi (290+ providers claimed) but wider in the banned direction"
+   ],
+   "primary_alternative": "single approved provider quota + fallback map (current)",
+   "secondary_alternative": "OpenRouter last-resort capped (current)",
+   "offline_alternative": "local models where proven",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "aggregating free tiers",
+    "routing subscription accounts"
+   ],
+   "maintenance_status": "active (v3.8.55 2026-12-06)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "quota-tokens"
+   ],
+   "id": "omniroute",
+   "name": "OmniRoute",
+   "type": "Tool",
+   "category": "quota-aggregator",
+   "description": "بوابة LLM محلية MIT تجمع طبقات مجانية لمئات المزودين خلف endpoint واحد؛ مرفوضة: تجميع حصص كFreeLLMAPI المرفوض + افتراضيات غير آمنة.",
+   "official_url": "https://github.com/cheaper-inference/OmniRoute",
+   "source_repository": "https://github.com/cheaper-inference/OmniRoute",
+   "license": "MIT (code only; upstream provider ToS separate)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented)"
+   },
+   "domain_priority": {
+    "quota-tokens": 10
+   },
+   "domain_notes": {
+    "quota-tokens": "مرفوض: تجميع حصص مجانية ومخزن مفاتيح، لا بديل عن حصة مزود معتمد واحد"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "provider terms per routed model",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "self-hosted; upstream quotas/ToS separate"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "code MIT; persona content rights UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "required_permissions": "MEDIUM: runs inside Claude Code, writes session files; decision data leaves to model provider",
+   "hardware_requirements": "Node 20+ local room port 4730 + Claude Code plan",
+   "dependencies": [
+    "Claude Code (paid plan)",
+    "Node.js 20+"
+   ],
+   "installation_method": "DO NOT INSTALL; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - not installed; comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-moujtaba-for3on-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED narrow: paid-plan dependency + simulated named persons, no evidence advantage",
+   "known_limitations": [
+    "not truly free: Claude plan required, API mode bills",
+    "persuasion machine not evidence machine",
+    "business decisions only; our Neon/Astra/peer consultation wider and evidence-gated"
+   ],
+   "primary_alternative": "Neon/Astra consultation + peer models (current)",
+   "secondary_alternative": "manual red-team checklist",
+   "offline_alternative": "manual checklist",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "simulating named people for decisions"
+   ],
+   "maintenance_status": "slowing (created 2026-10-10)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "roast-room",
+   "name": "Roast Room",
+   "type": "Agent Skill",
+   "category": "quota-aggregator",
+   "description": "مجلس مستشارين محاكاة (شخصيات أعمال حقيقية) داخل Claude Code؛ مرفوض: اشتراك Claude مدفوع شرط، ومحاكاة أشخاص، وأضيق من استشاراتنا المثبتة.",
+   "official_url": "https://github.com/nateherkai/roast-room",
+   "source_repository": "https://github.com/nateherkai/roast-room",
+   "license": "MIT code claimed; persona brains compiled from public work of named people (likeness/endorsement risk)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented)"
+   },
+   "domain_priority": {},
+   "domain_notes": {},
+   "license_layers": {
+    "code": "MIT claimed",
+    "weights": "n/a",
+    "data": "persona brains from public work, rights UNKNOWN",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "Claude Code paid plan required"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "per CapCut terms; free exports watermarked",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "MEDIUM: uploads product/media to ByteDance cloud",
+   "hardware_requirements": "cloud service, account required",
+   "dependencies": [
+    "account",
+    "credits"
+   ],
+   "installation_method": "DO NOT USE for production; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - no account created; pricing comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-moujtaba-for3on-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: closed credits funnel, watermark, avatar/people content vs red lines",
+   "known_limitations": [
+    "free = daily credits + watermark + advanced models locked",
+    "Starter ~$101/yr promo for watermark removal",
+    "avatar/talking-photo focus conflicts with no-people Reels lines",
+    "our ffmpeg/Manim pipeline free, local, no watermark"
+   ],
+   "primary_alternative": "ffmpeg90/Manim85 local pipeline (current)",
+   "secondary_alternative": "hyperframes TESTED 70",
+   "offline_alternative": "local pipeline",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "monetized Reels production",
+    "avatar content"
+   ],
+   "maintenance_status": "active (rebranded CapCut Commerce Pro 2026-10)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "video-generation",
+    "reels"
+   ],
+   "id": "pippit-ai",
+   "name": "Pippit AI (CapCut)",
+   "type": "Service",
+   "category": "quota-aggregator",
+   "description": "منصة CapCut/ByteDance المغلقة لفيديو تسويقي وأفاتار: مجاني بعلامة مائية وحصص يومية، إزالتها مدفوعة؛ مرفوضة لقواعدنا.",
+   "official_url": "https://www.pippit.ai/",
+   "source_repository": "",
+   "license": "proprietary closed service (CapCut terms)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented pricing)"
+   },
+   "domain_priority": {
+    "video-generation": 10
+   },
+   "domain_notes": {
+    "video-generation": "مرفوض: مغلق بعلامة مائية وحصص، خطنا المحلي مجاني بلا علامة"
+   },
+   "license_layers": {
+    "code": "proprietary",
+    "weights": "closed models",
+    "data": "CapCut terms",
+    "audio": "service terms UNKNOWN",
+    "fonts": "service terms UNKNOWN",
+    "service": "credits; free watermarked, paid removal"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "paid API terms; open-weight commercial UNKNOWN",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Web"
+   ],
+   "required_permissions": "MEDIUM: prompts/media to provider cloud, API key + billing",
+   "hardware_requirements": "cloud API; self-host H3-Base GPU-class, CPU untested/infeasible",
+   "dependencies": [
+    "paid API key"
+   ],
+   "installation_method": "DO NOT USE paid; documented rejection 2026-12-24",
+   "usage_examples": "UNKNOWN - no paid calls; official pricing comparison in benchmark",
+   "test_results": "benchmarks/RESULTS-2026-12-24-moujtaba-for3on-candidates.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "REJECTED: paid per-second, native audio/music risk, no free tier",
+   "known_limitations": [
+    "5s clip: H3 $0.40 vs Seedance $1.156 vs our local $0",
+    "no free API tier listed either provider",
+    "native audio may include music - red line",
+    "H3-Base revisit only if weights license commercial explicit + GPU path proven"
+   ],
+   "primary_alternative": "Wan 2.2 TI2V 5B DISCOVERED + programmatic scenes (current)",
+   "secondary_alternative": "ffmpeg/Manim motion (current)",
+   "offline_alternative": "programmatic scenes",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "paid generation",
+    "native-audio clips without music check"
+   ],
+   "maintenance_status": "active (2026 models)",
+   "next_review": "2026-12-31",
+   "current_status": "REJECTED",
+   "domains": [
+    "video-generation",
+    "ai-models"
+   ],
+   "id": "minimax-h3-seedance",
+   "name": "MiniMax H3 / Seedance (paid video APIs)",
+   "type": "AI Model",
+   "category": "quota-aggregator",
+   "description": "نماذج فيديو مدفوعة بالثانية (H3 ‏$0.08/ث 768P، Seedance 2.5 ‏$0.231/ث 720P) بلا طبقة مجانية API؛ مرفوضة، وأوزان H3-Base GPU وترخيصها غير مثبت عندنا.",
+   "official_url": "https://platform.minimax.io/",
+   "source_repository": "",
+   "license": "API proprietary; H3-Base open weights license UNKNOWN at our side",
+   "cost_classification": "PAID",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Web": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (documented pricing)"
+   },
+   "domain_priority": {
+    "video-generation": 10,
+    "ai-models": 10
+   },
+   "domain_notes": {
+    "video-generation": "مرفوض مدفوع بالثانية بلا مجاني",
+    "ai-models": "أوزان H3-Base ترخيصها غير مثبت وGPU فقط"
+   },
+   "license_layers": {
+    "code": "proprietary API",
+    "weights": "H3-Base UNKNOWN, Seedance closed",
+    "data": "provider terms",
+    "audio": "native audio, music risk",
+    "fonts": "n/a",
+    "service": "paid per second, no free API tier"
+   },
+   "last_activity": "UNKNOWN",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/ai-models/model_guard.py manifest.json -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-model-guard.md: 300 clean 0 FP; 9 planted defect types 50/50 each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ جودة النموذج الفعلية اختبار منفصل",
+    "يفحص البطاقة المعلنة لا يتحقق من صدقها"
+   ],
+   "primary_alternative": "llmfit (hardware fit ranking)",
+   "secondary_alternative": "manual license read",
+   "offline_alternative": "manual script read-aloud",
+   "fallback_instructions": "human frame scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص أي نموذج قبل تنزيله أو اعتماده تجارياً/داخل تطبيق"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "ai-models",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "model-guard-check",
+   "name": "Model Card Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس بطاقة نموذج قبل التنزيل — ترخيص أوزان منفصل/غير تجاري/UNKNOWN، حجم مقابل RAM، GPU مقابل CPU، عربي صريح",
+   "official_url": "templates/ai-models",
+   "source_repository": "templates/ai-models/model_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/ai-models",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "ai-models": 92,
+    "reels": 85,
+    "simulation": 80,
+    "quality-gates": 88
+   },
+   "domain_notes": {
+    "ai-models": "بوابة ترخيص أوزان وحجم قبل التنزيل",
+    "reels": "نموذج غير مرخص لا يدخل الريلز",
+    "simulation": "محاكاة 300 سليم/9 عيوب",
+    "quality-gates": "عيب واحد يوقف الاعتماد"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 68,
+  "under_review_cap": 67,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -20801,6 +21298,15 @@
      "piper-tts TESTED 64 narrow (14:26 voice-generation, isolated Arabic synthesis; kareem voice commercial NOT approved lessac-NC chain)"
     ],
     "added": "tts-script-guard-check TESTED 80 ours; github_stars voice-generation top registered/cloning, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 68,
+    "to": 67,
+    "resolved": [
+     "pandoc TESTED 74 narrow (15:26 ai-models, isolated pypandoc-binary 3.9 Arabic conversion)"
+    ],
+    "added": "model-guard-check TESTED 80 ours; github_stars ai-models topics fixed (llm->local-llm/gguf), top registered/cloning waitlist, no new UNDER_REVIEW"
    }
   ]
  },

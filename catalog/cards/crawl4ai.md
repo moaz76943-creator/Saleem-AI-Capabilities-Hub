@@ -1,4 +1,4 @@
-# Crawl4AI (LLM-friendly crawler) — rank #176 overall
+# Crawl4AI (LLM-friendly crawler) — rank #178 overall
 
 - **ID:** `crawl4ai` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
