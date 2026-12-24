@@ -1,4 +1,4 @@
-# Langflow — rank #86 overall
+# Langflow — rank #88 overall
 
 - **ID:** `langflow` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, mcp, productivity, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# Docling (document understanding) — rank #163 overall
+# Docling (document understanding) — rank #164 overall
 
 - **ID:** `docling` · **Type:** Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, language · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

@@ -1,4 +1,4 @@
-# VTracer (raster to SVG) — rank #52 overall
+# VTracer (raster to SVG) — rank #53 overall
 
 - **ID:** `vtracer` · **Type:** Tool · **Status:** TESTED · **Score:** 76
 - **Domains:** images, design, reels · **Evidence:** TESTED · **Last verified:** 2026-12-23

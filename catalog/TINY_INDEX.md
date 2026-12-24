@@ -35,6 +35,7 @@
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
+- voice-guard-check [Template/TESTED/80] arabic-voice,reels,simulation,quality-gates -> catalog/cards/voice-guard-check.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
@@ -63,6 +64,7 @@
 - aiogram [Tool/TESTED/70] bots -> catalog/cards/aiogram.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
 - reel-studio [Agent Skill/TESTED/70] agent-skills,reels,ready-templates,viral-reels-makers -> catalog/cards/reel-studio.md
+- sherpa-onnx [Library/TESTED/70] audio,arabic-voice,reels,voice-generation,ai-models -> catalog/cards/sherpa-onnx.md
 - transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - camel-tools [Library/TESTED/68] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
@@ -107,7 +109,6 @@
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
 - figwright [MCP Server/UNDER_REVIEW/unscored] mcp,design,engineering -> catalog/cards/figwright.md
 - kokoro-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md
-- sherpa-onnx [Library/UNDER_REVIEW/unscored] audio,arabic-voice,reels,voice-generation,ai-models -> catalog/cards/sherpa-onnx.md
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md

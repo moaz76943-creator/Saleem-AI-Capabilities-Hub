@@ -1,4 +1,4 @@
-# changedetection.io (website change monitoring) — rank #110 overall
+# changedetection.io (website change monitoring) — rank #111 overall
 
 - **ID:** `changedetection-io` · **Type:** Service · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, productivity, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

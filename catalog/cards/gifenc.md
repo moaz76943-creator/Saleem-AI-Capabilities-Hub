@@ -1,4 +1,4 @@
-# gifenc — rank #46 overall
+# gifenc — rank #47 overall
 
 - **ID:** `gifenc` · **Type:** Programming Library · **Status:** TESTED · **Score:** 76
 - **Domains:** animation, reels, video · **Evidence:** TESTED · **Last verified:** 2026-12-22

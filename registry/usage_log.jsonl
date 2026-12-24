@@ -57,3 +57,5 @@
 {"date":"2026-12-24","id":"mcp-python-sdk","result":"success","note":"isolated mcp==2.4.1 stdio add=5 retest, 44MB deleted; TESTED 76"}
 {"date": "2026-12-24", "id": "sfx-guard-check", "result": "success", "note": "300 good 0 FP; 7 defect types 100/100; masking ok; cycle 09:26 sfx-clean"}
 {"date": "2026-12-24", "id": "aiogram", "result": "partial", "note": "isolated aiogram==3.22.0 MIT 45MB offline router ok, no live bot; TESTED 70; card fields fixed"}
+{"date": "2026-12-24", "id": "voice-guard-check", "result": "success", "note": "simulation 300 good/8x50 planted 2026-12-24"}
+{"date": "2026-12-24", "id": "sherpa-onnx", "result": "partial", "note": "isolated import 2.0.4, no model 2026-12-24"}

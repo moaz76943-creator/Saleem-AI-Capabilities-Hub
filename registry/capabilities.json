@@ -10418,7 +10418,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (model license may restrict)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -10433,7 +10433,7 @@
    "name": "sherpa-onnx (offline speech runtime)",
    "type": "Library",
    "category": "speech-runtime",
-   "version": "2.0.4 (PyPI verified 2026-12-23)",
+   "version": "2.0.4 (pip, isolated venv 64MB, removed)",
    "domains": [
     "audio",
     "arabic-voice",
@@ -10454,15 +10454,16 @@
    ],
    "installation_method": "pip pinned sherpa-onnx==2.0.4 isolated; download only license-verified models with checksums",
    "usage_examples": "offline Arabic ASR/VAD/diacritization candidates on CPU; Android embedding possible",
-   "test_results": "LIGHT TEST 2026-12-23: sherpa-onnx==2.0.4 isolated venv (64MB) imported OK, OfflineDiacritization/VAD/ASR configs present; venv deleted. No model run, no score. Next: license-verified Arabic model vs whisper-cpp on same clip (WER/time/RAM).",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "test_results": "2026-12-24 isolated venv: pip install sherpa-onnx==2.0.4, import OK, OfflineTts/VoiceActivityDetector classes present; NO model downloaded/run - weights license+Arabic quality separate gate, not adopted as voice",
+   "quality_score": 70,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "Arabic model quality unmeasured",
     "model zoo licenses vary",
-    "720 open issues 2026-12-23"
+    "720 open issues 2026-12-23",
+    "weights not tested: Arabic model license/quality unproven; engine import only"
    ],
    "primary_alternative": "whisper-cpp/faster-whisper (registered)",
    "secondary_alternative": "whisperx (registered)",
@@ -19221,6 +19222,94 @@
     "reels": "يمنع مؤثراً ينافس النطق أو يُقرأ موسيقى قبل الجدولة",
     "simulation": "عيوب مزروعة 100/100 و300 سليم بلا إيجابي كاذب",
     "quality-gates": "بوابة صوت قبل المزج بجانب cut_guard وscene_pulse"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/arabic-voice/voice_guard.py voice.wav --script \"النص\" -> JSON pass/defects/metrics (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-voice-guard.md: 300 good 3 FP (generator tail overshoot, documented); 8 planted defect types 50/50 each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ النطق والتشكيل حكم سمع بشري أخير",
+    "wav 16/8-bit فقط",
+    "RMS وكيل لا LUFS حقيقي"
+   ],
+   "primary_alternative": "tashkeel_gate.py (script) + human ear",
+   "secondary_alternative": "scripts/reels_critique.py",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "beat plan + human scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل صوت مُرندر قبل مزجه وجدولته"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "arabic-voice",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "voice-guard-check",
+   "name": "Voice Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس صوت عربي مُرندر قبل المزج — قصّ/ذروة، مستوى، صمت رأس/ذيل، وقفة داخلية، DC، وسرعة كلمات مقابل النص",
+   "official_url": "templates/arabic-voice",
+   "source_repository": "templates/arabic-voice/voice_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/arabic-voice",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "arabic-voice": 92,
+    "reels": 80,
+    "simulation": 75,
+    "quality-gates": 78
+   },
+   "domain_notes": {
+    "arabic-voice": "قدرة 3: يكمل بوابة التشكيل بحارس صوت بعد التوليد قبل المزج",
+    "reels": "يمنع صوتاً مقصوصاً/صامت الرأس/مسرّعاً قبل الجدولة",
+    "simulation": "8 عيوب مزروعة 50/50 و300 سليم 3 إيجابي كاذب موثق",
+    "quality-gates": "بوابة صوت قبل المزج بجانب sfx_guard وcut_guard"
    }
   }
  ],

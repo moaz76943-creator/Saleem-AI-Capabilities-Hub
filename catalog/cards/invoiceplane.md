@@ -1,4 +1,4 @@
-# InvoicePlane (self-hosted invoicing) — rank #165 overall
+# InvoicePlane (self-hosted invoicing) — rank #166 overall
 
 - **ID:** `invoiceplane` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-23
