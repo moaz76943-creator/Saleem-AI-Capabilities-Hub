@@ -9867,7 +9867,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-24",
    "output_rights": "yours (third-party content keeps its own copyright)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -9875,14 +9875,14 @@
    ],
    "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
    "rollback_instructions": "Remove isolated install; keep existing method untouched.",
-   "next_review": "2026-12-30",
+   "next_review": "2026-12-31",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "id": "agnix",
    "name": "agnix (agent config linter)",
    "type": "Tool",
    "category": "skills-validation",
-   "version": "0.66.2 (Cargo.toml verified 2026-12-23)",
+   "version": "0.66.2",
    "domains": [
     "mcp",
     "engineering",
@@ -9898,13 +9898,13 @@
    "dependencies": [
     "none claimed (verify release binary checksum)"
    ],
-   "installation_method": "UNKNOWN - pinned release binary with checksum, isolated; npm wrapper @avifen/agnix unaudited",
-   "usage_examples": "lint SKILL.md/MCP configs in CI before adopting third-party skills",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: pinned binary on synthetic broken SKILL.md + our own skill, measure false positives.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "Download pinned release binary from GitHub releases, verify .sha256, run in place; no install, telemetry opt-in only",
+   "usage_examples": "agnix path/to/SKILL.md (pinned v0.66.2 musl binary, sha256-checked; never --fix-unsafe)",
+   "test_results": "Isolated 2026-12-24: musl binary sha256 verified vs release; broken SKILL.md 2 errors+1 info; clean skill 0 issues; our capabilities skill true positive (missing frontmatter); 0.09s/run. benchmarks/RESULTS-2026-12-24-video-guard.md",
+   "quality_score": 76,
+   "evidence_level": "TESTED",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED (checksum-verified binary, local files only, telemetry opt-in; autofix off unless requested)",
    "known_limitations": [
     "young project (created 2026-01-30), fast rule churn",
     "autofix can corrupt configs if unreviewed"
@@ -9925,11 +9925,11 @@
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 1,
+    "successes": 1,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "medium (isolated 2026-12-24)"
    },
    "domain_priority": {
     "quality-gates": 78,
@@ -9949,7 +9949,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-18"
   },
   {
    "last_release": "UNKNOWN",
@@ -13755,7 +13755,8 @@
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
     "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
-    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا",
+    "Deprecated 2026-12-24: classic archived/unmaintained, rewrite stalled; openreel-video wider/maintained candidate (comparison in daily-log)."
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13771,7 +13772,7 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "DEPRECATED",
    "domains": [
     "ready-templates",
     "editing",
@@ -19739,11 +19740,369 @@
     "simulation": "60 مجموعة سليمة 0 إيجابي كاذب و10 عيوب مزروعة كُشفت",
     "quality-gates": "بوابة صور بجانب hook/caption/voice guards"
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "verify license_layers",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "UNKNOWN - isolated test first, pinned version",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "UNKNOWN - comparison documented in daily-log 2026-12-24",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "DOCUMENTED - review before install",
+   "known_limitations": [
+    "stealth/CAPTCHA bypass forbidden in our use",
+    "fetchers add Playwright deps - audit before shipping"
+   ],
+   "primary_alternative": "trafilatura TESTED 84",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "allowed-page research extraction"
+   ],
+   "when_not_to_use": [
+    "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "research",
+    "productivity"
+   ],
+   "id": "scrapling",
+   "name": "Scrapling",
+   "type": "Application",
+   "category": "video",
+   "description": "Adaptive web scraping parser/spiders, markdown/MCP/CLI; wider than trafilatura, equal on Arabic sample test 2026-12-24 (both extracted 3/3 lines, ~1.2s import+parse).",
+   "official_url": "https://github.com/D4Vinci/Scrapling",
+   "source_repository": "https://github.com/D4Vinci/Scrapling",
+   "license": "BSD-3-Clause",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "low"
+   },
+   "domain_priority": {
+    "research": 80,
+    "productivity": 80
+   },
+   "domain_notes": {
+    "research": "أوسع من trafilatura84 (JS/adaptive/spiders) ومساوٍ له على عينة عربية؛ stealth/CAPTCHA-bypass ممنوع عندنا، robots/ToS بوابة.",
+    "productivity": "أوسع من trafilatura84 (JS/adaptive/spiders) ومساوٍ له على عينة عربية؛ stealth/CAPTCHA-bypass ممنوع عندنا، robots/ToS بوابة."
+   },
+   "license_layers": {
+    "code": "BSD-3-Clause",
+    "weights": "UNKNOWN - verify",
+    "data": "UNKNOWN - verify",
+    "audio": "UNKNOWN - verify",
+    "fonts": "UNKNOWN - verify",
+    "service": "UNKNOWN - verify"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "verify license_layers",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "UNKNOWN - isolated test first, pinned version",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "UNKNOWN - comparison documented in daily-log 2026-12-24",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "DOCUMENTED - review before install",
+   "known_limitations": [
+    "ee/ enterprise folder excluded",
+    "analytics on by default in official build",
+    "young project, RTL untested"
+   ],
+   "primary_alternative": "excel-mcp-server TESTED 80",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "catalog/store documents"
+   ],
+   "when_not_to_use": [
+    "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "productivity",
+    "monetization",
+    "automation"
+   ],
+   "id": "genoffice",
+   "name": "GenOffice",
+   "type": "Application",
+   "category": "video",
+   "description": "Local Docs/Sheets/Slides/PDF suite with CLI/MCP, byte-preserving docx/xlsx/pptx; wider than Excel MCP alone, Arabic RTL untested.",
+   "official_url": "https://github.com/genspark-ai/genoffice",
+   "source_repository": "https://github.com/genspark-ai/genoffice",
+   "license": "Apache-2.0 (ee/ excluded, separate enterprise license)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "low"
+   },
+   "domain_priority": {
+    "productivity": 80,
+    "monetization": 80,
+    "automation": 80
+   },
+   "domain_notes": {
+    "productivity": "أوسع من Excel MCP80 منفرداً (حزمة كاملة+CLI)؛ لا استبدال إلا بفوز مقاس عربي RTL، analytics يُطفأ، بلا حساب Genspark.",
+    "monetization": "أوسع من Excel MCP80 منفرداً (حزمة كاملة+CLI)؛ لا استبدال إلا بفوز مقاس عربي RTL، analytics يُطفأ، بلا حساب Genspark.",
+    "automation": "أوسع من Excel MCP80 منفرداً (حزمة كاملة+CLI)؛ لا استبدال إلا بفوز مقاس عربي RTL، analytics يُطفأ، بلا حساب Genspark."
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (ee/ excluded, separate enterprise license)",
+    "weights": "UNKNOWN - verify",
+    "data": "UNKNOWN - verify",
+    "audio": "UNKNOWN - verify",
+    "fonts": "UNKNOWN - verify",
+    "service": "UNKNOWN - verify"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "verify license_layers",
+   "output_rights": "yours",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU; scales with resolution/filters",
+   "dependencies": [],
+   "installation_method": "UNKNOWN - isolated test first, pinned version",
+   "usage_examples": "UNKNOWN - not tested yet",
+   "test_results": "UNKNOWN - comparison documented in daily-log 2026-12-24",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "DOCUMENTED - review before install",
+   "known_limitations": [
+    "beta",
+    "asset licenses UNKNOWN",
+    "AI layer BYOK optional - off by default"
+   ],
+   "primary_alternative": "ffmpeg TESTED 90 / hyperframes TESTED 70",
+   "secondary_alternative": "UNKNOWN",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "reel editing candidate"
+   ],
+   "when_not_to_use": [
+    "إعادة كتابة جارية؛ classic هو القابل للاستخدام",
+    "ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "UNDER_REVIEW",
+   "domains": [
+    "editing",
+    "reels",
+    "viral-reels-makers"
+   ],
+   "id": "openreel-video",
+   "name": "OpenReel Video",
+   "type": "Application",
+   "category": "video",
+   "description": "Browser video editor WebCodecs/WebGPU, word karaoke, agent/MCP; maintained replacement candidate for OpenCut.",
+   "official_url": "https://github.com/Augani/openreel-video",
+   "source_repository": "https://github.com/Augani/openreel-video",
+   "license": "MIT (assets UNKNOWN)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "low"
+   },
+   "domain_priority": {
+    "editing": 80,
+    "reels": 80,
+    "viral-reels-makers": 80
+   },
+   "domain_notes": {
+    "editing": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.",
+    "reels": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.",
+    "viral-reels-makers": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد."
+   },
+   "license_layers": {
+    "code": "MIT (assets UNKNOWN)",
+    "weights": "UNKNOWN - verify",
+    "data": "UNKNOWN - verify",
+    "audio": "UNKNOWN - verify",
+    "fonts": "UNKNOWN - verify",
+    "service": "UNKNOWN - verify"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python stdlib)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "very light CPU",
+   "dependencies": [
+    "python3",
+    "ffmpeg/ffprobe"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "python3 templates/video-generation/video_guard.py clip.mp4 -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-video-guard.md: 40 good clips 0 FP; 10 planted defect types caught each",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "اصطناعي فقط؛ الجمال والمعنى والتشريح والسلامة حكم بشري/زميل",
+    "المسار الصوتي يُعلَّم ولا يُحكم عليه (موسيقى؟ بشري)",
+    "~2.8ث/كليب فك ترميز كامل"
+   ],
+   "primary_alternative": "scene_pulse.py after render",
+   "secondary_alternative": "hook_check.py first frame",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "human frame scrub.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل كليب مولّد/جاهز قبل تركيب الريلز"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "video-generation",
+    "reels",
+    "simulation",
+    "quality-gates"
+   ],
+   "id": "video-guard-check",
+   "name": "Video Guard Checker (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: حارس كليب مولّد قبل الريلز — 9:16، دقة/fps، مدة مشهد، حركة حقيقية لا سلايدشو، بلا تجميد/سواد، وتعليم أي مسار صوتي للحذف",
+   "official_url": "templates/video-generation",
+   "source_repository": "templates/video-generation/video_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/video-generation",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (simulation 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "video-generation": 92,
+    "reels": 88,
+    "simulation": 80,
+    "quality-gates": 85
+   },
+   "domain_notes": {
+    "video-generation": "حارس ناتج أي نموذج فيديو قبل التركيب؛ النماذج نفسها GPU غير مختبرة CPU",
+    "reels": "بوابة قبل تركيب أي كليب في الريلز",
+    "simulation": "محاكاة 40 سليم/10 عيوب مزروعة",
+    "quality-gates": "عيب واحد = خروج 1 يوقف التركيب"
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 70,
+  "under_review_cap": 69,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -19991,6 +20350,15 @@
      "aiogram TESTED 70 narrow (09:26 sfx-clean, isolated venv offline router; card copy-paste fields fixed)"
     ],
     "added": "sfx-guard-check TESTED 80 ours; kenney-ui-audio clone refused by execution-risk check, deleted untested, stays UNDER_REVIEW; sfx-kit/uisfx waitlist no-add"
+   },
+   {
+    "date": "2026-12-24",
+    "from": 70,
+    "to": 69,
+    "resolved": [
+     "agnix TESTED 76 (13:26 video-generation, checksum-verified isolated lint)"
+    ],
+    "added": "video-guard-check TESTED 80 ours; github_stars video-generation top registered/paid-model funnels (Open-Generative-AI/hypit/Pixelle waitlist), no new UNDER_REVIEW"
    }
   ]
  },

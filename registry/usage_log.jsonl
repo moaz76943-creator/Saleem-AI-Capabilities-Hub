@@ -63,3 +63,5 @@
 {"date": "2026-12-24", "id": "style-dictionary", "result": "partial", "note": "isolated npm 4.4.0 Apache-2.0 tokens->css vars ok, 56MB deleted, glob deprecation noted; TESTED 68"}
 {"date": "2026-12-24", "id": "image-guard-check", "result": "success", "note": "simulation 60 good sets 0 FP, 10 planted defects caught"}
 {"date": "2026-12-24", "id": "tatoeba-corpus", "result": "success", "note": "official exports joined 3063 de-ara pairs"}
+{"date": "2026-12-24", "id": "video-guard-check", "result": "success", "note": "simulation 40 good clips 0 FP, 10 planted defects caught"}
+{"date": "2026-12-24", "id": "agnix", "result": "success", "note": "isolated v0.66.2 checksum-verified; broken 2 errors, clean 0, ours true positive"}

@@ -1,4 +1,4 @@
-# Headroom (agent context compression) — rank #64 overall
+# Headroom (agent context compression) — rank #66 overall
 
 - **ID:** `headroom` · **Type:** Library · **Status:** TESTED · **Score:** 72
 - **Domains:** quota-tokens, agent-skills · **Evidence:** TESTED · **Last verified:** 2026-12-24

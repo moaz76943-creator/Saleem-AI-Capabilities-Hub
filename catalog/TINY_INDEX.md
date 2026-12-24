@@ -37,6 +37,7 @@
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
+- video-guard-check [Template/TESTED/80] video-generation,reels,simulation,quality-gates -> catalog/cards/video-guard-check.md
 - voice-guard-check [Template/TESTED/80] arabic-voice,reels,simulation,quality-gates -> catalog/cards/voice-guard-check.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
@@ -47,6 +48,7 @@
 - svgo [Tool/TESTED/78] images,design,reels,marketing -> catalog/cards/svgo.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
+- agnix [Tool/TESTED/76] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
 - llmfit [Tool/TESTED/76] ai-models,quota-tokens -> catalog/cards/llmfit.md
@@ -108,7 +110,6 @@
 - higgsfield-film-take-check [Agent Skill/EXPERIMENTAL/unscored] agent-skills,reels-critique-repair,simulation -> catalog/cards/higgsfield-film-take-check.md
 - higgsfield-previz-to-film [Agent Skill/EXPERIMENTAL/unscored] agent-skills,simulation,ready-templates -> catalog/cards/higgsfield-previz-to-film.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
-- opencut [Application/UNDER_REVIEW/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - presenton [Application/UNDER_REVIEW/unscored] productivity,design,mcp,ready-templates -> catalog/cards/presenton.md
 - qwen3-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/qwen3-tts.md
 - reelbench-skills [Agent Skill/UNDER_REVIEW/unscored] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
@@ -124,11 +125,13 @@
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
 - video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md
 - espeak-ng [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,quality-gates,voice-generation -> catalog/cards/espeak-ng.md
+- genoffice [Application/UNDER_REVIEW/unscored] productivity,monetization,automation -> catalog/cards/genoffice.md
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md
+- openreel-video [Application/UNDER_REVIEW/unscored] editing,reels,viral-reels-makers -> catalog/cards/openreel-video.md
+- scrapling [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/scrapling.md
 - sdxl [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/sdxl.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
-- agnix [Tool/UNDER_REVIEW/unscored] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - wiktextract [Tool/EXPERIMENTAL/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md
 - ltx-video [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/ltx-video.md
 - shotcut [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/shotcut.md
@@ -156,6 +159,7 @@
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
 - voicestudio [Application/UNDER_REVIEW/unscored] voice-generation,audio,reels -> catalog/cards/voicestudio.md
 - transnetv2 [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,video,editing -> catalog/cards/transnetv2.md
+- opencut [Application/DEPRECATED/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - repomix [CLI Tool/DEPRECATED/unscored] productivity,research,quota-tokens -> catalog/cards/repomix.md
 - umami [Application/DEPRECATED/unscored] marketing,research,audience-analytics -> catalog/cards/umami.md
 - code2prompt [CLI Tool/DEPRECATED/unscored] productivity,research,quota-tokens -> catalog/cards/code2prompt.md

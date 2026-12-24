@@ -1,4 +1,4 @@
-# Voice Guard Checker (ours) — rank #39 overall
+# Voice Guard Checker (ours) — rank #40 overall
 
 - **ID:** `voice-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** arabic-voice, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

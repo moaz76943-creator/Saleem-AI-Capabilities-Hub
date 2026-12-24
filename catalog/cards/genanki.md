@@ -1,4 +1,4 @@
-# genanki — rank #42 overall
+# genanki — rank #43 overall
 
 - **ID:** `genanki` · **Type:** Library · **Status:** TESTED · **Score:** 78
 - **Domains:** language-learning, applications · **Evidence:** TESTED · **Last verified:** 2026-12-23

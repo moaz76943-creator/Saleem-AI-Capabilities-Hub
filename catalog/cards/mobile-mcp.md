@@ -1,4 +1,4 @@
-# Mobile MCP (mobile-next) — rank #65 overall
+# Mobile MCP (mobile-next) — rank #67 overall
 
 - **ID:** `mobile-mcp` · **Type:** MCP Server · **Status:** TESTED · **Score:** 72
 - **Domains:** applications, android, mcp, automation · **Evidence:** TESTED · **Last verified:** 2026-12-24

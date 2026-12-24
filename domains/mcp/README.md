@@ -8,7 +8,7 @@
 
 1. **[Excel MCP Server](../../catalog/cards/excel-mcp-server.md)** [TESTED/80] — 46 أداة Excel للوكيل
 2. **[FastMCP (Python MCP framework)](../../catalog/cards/fastmcp.md)** [TESTED/78] — Pythonic framework to build MCP servers and clients (Prefect).
-3. **[MCP Python SDK (official)](../../catalog/cards/mcp-python-sdk.md)** [TESTED/76] — resolved UNDER_REVIEW 2026-12-24 transitions cycle; audar-tts stays human-listening gate, heavier postiz/habibi/whisper-cpp deferred not removed
+3. **[agnix (agent config linter)](../../catalog/cards/agnix.md)** [TESTED/76] — Rust linter/LSP validating CLAUDE.md, AGENTS.md, SKILL.md, hooks and MCP configs (788 rules claimed). 529 stars 2026-12-23. Audit helper candidate.
 
 ## كيف تختار
 

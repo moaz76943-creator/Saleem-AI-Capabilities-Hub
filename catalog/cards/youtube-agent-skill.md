@@ -1,4 +1,4 @@
-# YouTube Agent Skill (11 skills + 6 local Python tools) — rank #58 overall
+# YouTube Agent Skill (11 skills + 6 local Python tools) — rank #60 overall
 
 - **ID:** `youtube-agent-skill` · **Type:** Skill pack · **Status:** TESTED · **Score:** 76
 - **Domains:** audience-analytics, hooks, reels-critique-repair, top-discovery, marketing · **Evidence:** TESTED · **Last verified:** 2026-12-23

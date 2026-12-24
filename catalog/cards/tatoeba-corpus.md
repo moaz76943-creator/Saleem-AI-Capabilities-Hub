@@ -1,4 +1,4 @@
-# Tatoeba Corpus (sentence pairs) — rank #62 overall
+# Tatoeba Corpus (sentence pairs) — rank #64 overall
 
 - **ID:** `tatoeba-corpus` · **Type:** Dataset · **Status:** TESTED · **Score:** 74
 - **Domains:** language-learning, localization · **Evidence:** TESTED · **Last verified:** 2026-12-24

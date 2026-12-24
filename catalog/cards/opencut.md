@@ -1,6 +1,6 @@
-# OpenCut — rank #110 overall
+# OpenCut — rank #161 overall
 
-- **ID:** `opencut` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
+- **ID:** `opencut` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ready-templates, editing, reels, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
 - **What it solves:** بديل CapCut مفتوح MIT ~100k نجمة؛ classic للاستخدام اليوم وإعادة كتابة جارية
 - **Official source:** https://github.com/OpenCut-app/OpenCut
@@ -11,7 +11,7 @@
 - **Install:** Use opencut-classic / opencut.app; isolated test only
 - **Recommended for:** بديل CapCut مفتوح MIT ~100k نجمة؛ classic للاستخدام اليوم وإعادة كتابة جارية
 - **Avoid when:** إعادة كتابة جارية؛ classic هو القابل للاستخدام; ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا
-- **Known limitations:** إعادة كتابة جارية؛ classic هو القابل للاستخدام; ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا
+- **Known limitations:** إعادة كتابة جارية؛ classic هو القابل للاستخدام; ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا; Deprecated 2026-12-24: classic archived/unmaintained, rewrite stalled; openreel-video wider/maintained candidate (comparison in daily-log).
 - **Alternatives:** primary=ffmpeg · secondary=UNKNOWN · offline=ffmpeg
 - **Fallback:** Keep current ffmpeg/GSAP pipeline; candidate is optional. · **Rollback:** Remove isolated install; production pipeline unchanged.
 - **Test results:** Not tested locally yet; documented from official source 2026-12-23. No score before test. · **Security:** Source/license documented 2026-12-23; audit scripts/deps before running. · **Next review:** 2026-12-29

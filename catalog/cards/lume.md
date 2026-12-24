@@ -1,4 +1,4 @@
-# Lume — rank #175 overall
+# Lume — rank #179 overall
 
 - **ID:** `lume` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
