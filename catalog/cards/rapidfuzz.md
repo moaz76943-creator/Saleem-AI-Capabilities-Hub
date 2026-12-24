@@ -1,4 +1,4 @@
-# RapidFuzz — rank #21 overall
+# RapidFuzz — rank #22 overall
 
 - **ID:** `rapidfuzz` · **Type:** Programming Library · **Status:** TESTED · **Score:** 82
 - **Domains:** monetization, productivity, automation · **Evidence:** TESTED · **Last verified:** 2026-12-23

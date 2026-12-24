@@ -8,7 +8,7 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** [TESTED/88] — معيار صيغة المهارات
 2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — خطة مشهد+previz+أقل تغيير، أصلية مختبرة
-3. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** [UNDER_REVIEW/unscored] — أقل كود ممكن بلا قطع أمان
+3. **[Reel Studio](../../catalog/cards/reel-studio.md)** [TESTED/70] — مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
 
 ## كيف تختار
 

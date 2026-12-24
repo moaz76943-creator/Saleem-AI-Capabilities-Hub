@@ -4,15 +4,15 @@
 
 1. **[Agent Skills specification](../../catalog/cards/agent-skills-spec.md)** (`agent-skills-spec`) [TESTED/88] ترخيص: Apache-2.0 — وظيفته هنا: معيار صيغة المهارات
 2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: خطة مشهد+previz+أقل تغيير، أصلية مختبرة
-3. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: أقل كود ممكن بلا قطع أمان
-4. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** (`cli-anything`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مهارة بناء CLI لأي برنامج
-5. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مخططات من فكرة/كود
-6. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم بلا مظهر AI
-7. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: استرجاع سياق عند الطلب
-8. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تشخيص أقل تغيير (مكيف عندنا)
-9. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: معاينة رمادية قبل النهائي (مكيفة عندنا)
-10. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تخطيط مشهد قبل الصرف (منهجية مكيفة عندنا)
-11. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: ريلز عربي بكابشن
+3. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
+4. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: أقل كود ممكن بلا قطع أمان
+5. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** (`cli-anything`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مهارة بناء CLI لأي برنامج
+6. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مخططات من فكرة/كود
+7. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم بلا مظهر AI
+8. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: استرجاع سياق عند الطلب
+9. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تشخيص أقل تغيير (مكيف عندنا)
+10. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: معاينة رمادية قبل النهائي (مكيفة عندنا)
+11. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تخطيط مشهد قبل الصرف (منهجية مكيفة عندنا)
 12. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: وصفات لقطات إعلان منتج
 13. **[Superpowers (obra)](../../catalog/cards/obra-superpowers.md)** (`obra-superpowers`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: منهجية مهارات، مراجعة shell — السبب: UNDER_REVIEW
 14. **[Vercel skills CLI](../../catalog/cards/vercel-skills-cli.md)** (`vercel-skills-cli`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: مثبت مهارات، telemetry — السبب: installs third-party code/instructions - security review required per skill

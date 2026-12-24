@@ -49,3 +49,5 @@
 {"date": "2026-12-24", "id": "retention-exit-analyzer", "result": "success", "note": "planted exit 300/300 within 1s; A/B winner correct; cycle 04:26 audience-analytics"}
 {"date": "2026-12-24", "id": "mcp-typescript-sdk", "result": "success", "note": "isolated npm 1.32.3 in-memory add=5; resolved pending; cycle 04:26"}
 {"date": "2026-12-24", "id": "mobile-mcp", "result": "partial", "note": "isolated stdio handshake 1.0.23, 37 tools listed, no device; emulator-only gate"}
+{"date":"2026-12-24","id":"beat-plan-template","result":"success","note":"300 good plans 0 FP; 11 defect types 100/100; cycle 06:26 ready-templates"}
+{"date":"2026-12-24","id":"reel-studio","result":"partial","note":"isolated clone text-check 7/7 no install; Remotion+music gates; TESTED_NARROW 70"}

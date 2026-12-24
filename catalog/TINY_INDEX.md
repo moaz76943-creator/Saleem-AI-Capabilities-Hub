@@ -18,6 +18,7 @@
 - trafilatura [Library/TESTED/84] research,productivity,reels -> catalog/cards/trafilatura.md
 - motion [Programming Library/TESTED/83] animation,reels,video,hooks,transitions,motion-graphics -> catalog/cards/motion.md
 - anime-js [Programming Library/TESTED/82] animation,video,design,transitions,motion-graphics,design-styles -> catalog/cards/anime-js.md
+- beat-plan-template [Template/TESTED/82] ready-templates,reels,hooks,simulation -> catalog/cards/beat-plan-template.md
 - pyscenedetect [Library/TESTED/82] reels,video,engineering,editing,video-reverse-engineering,hooks,simulation,reels-critique-repair -> catalog/cards/pyscenedetect.md
 - rapidfuzz [Programming Library/TESTED/82] monetization,productivity,automation -> catalog/cards/rapidfuzz.md
 - inkscape [Tool/TESTED/81] reels,video,animation,images,design -> catalog/cards/inkscape.md
@@ -56,6 +57,7 @@
 - moviepy [Library/TESTED/72] reels,video,animation,editing,transitions,reels-critique-repair -> catalog/cards/moviepy.md
 - ola [Programming Library/TESTED/72] animation,reels,video -> catalog/cards/ola.md
 - hyperframes [Tool/TESTED/70] ready-templates,reels,video,animation,transitions,viral-reels-makers,top-discovery,motion-graphics -> catalog/cards/hyperframes.md
+- reel-studio [Agent Skill/TESTED/70] agent-skills,reels,ready-templates,viral-reels-makers -> catalog/cards/reel-studio.md
 - transformers [Tool/TESTED/70] ai-models,simulation,top-discovery -> catalog/cards/transformers.md
 - camel-tools [Library/TESTED/68] audio,arabic-voice,reels -> catalog/cards/camel-tools.md
 - mojs [Programming Library/TESTED/68] motion-graphics,animation,reels -> catalog/cards/mojs.md
@@ -106,7 +108,6 @@
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
-- reel-studio [Agent Skill/UNDER_REVIEW/unscored] agent-skills,reels,ready-templates,viral-reels-makers -> catalog/cards/reel-studio.md
 - tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md

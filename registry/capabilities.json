@@ -17758,10 +17758,10 @@
    "cpu_only_supported": true
   },
   {
-   "version": "UNKNOWN",
+   "version": "edition 4.1.2 / engine 1.5.0 (versions.lock.json); commit 7879102 2026-12-19",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "commercial_rights": "allowed (MIT code); model/provider terms separate",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "allowed (Apache-2.0 own code); Remotion engine license separate (free small team, company license >=4 people); third-party kits own licenses in third-party/*/LICENSE*",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
@@ -17773,15 +17773,18 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "UNKNOWN - audit before install",
-   "usage_examples": "UNKNOWN - not tested as-is",
-   "test_results": "Not installed/run 2026-12-23: small project, audit scripts/deps and Arabic caption quality in simulation before score.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
+   "installation_method": "Isolated clone only; do NOT run setup (downloads Windows tools) without audit; pure node:test suites run with no install",
+   "usage_examples": "node --test tests/text-check.test.mjs (7/7 pass 2026-12-24, no install): Arabic on-screen text must be subsequence of spoken words, tashkeel-insensitive",
+   "test_results": "benchmarks/RESULTS-2026-12-24-beat-plan.md: isolated shallow clone 60MB, text-check 7/7 in 0.74s; full render untested",
+   "quality_score": 70,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "SECURITY_REVIEWED narrow: read LICENSE/NOTICE/versions.lock (SHA-256 pinned downloads), ran only stdlib node:test suite in /tmp, no setup/install/network code executed; deleted after test",
    "known_limitations": [
-    "مشروع صغير 182 نجمة",
-    "جودة كابشن عربي غير مختبرة"
+    "محرك Remotion: ترخيص شركة من 4 أشخاص، مجاني لفريقنا الصغير فقط",
+    "ميزات موسيقى موجودة — إبقاؤها مطفأة دائماً بقاعدة المالك",
+    "setup موجه Windows وينزّل أدوات — لا تشغيل بلا تدقيق",
+    "رندر كامل غير مختبر؛ المختبر فحص نص عربي فقط",
+    "مشروع صغير (182 نجمة عند التوثيق)"
    ],
    "primary_alternative": "our templates + libass",
    "secondary_alternative": "UNKNOWN",
@@ -17794,9 +17797,9 @@
    "when_not_to_use": [
     "تدقيق سكربتات قبل تثبيت"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
+   "maintenance_status": "active (HEAD 2026-12-19 verified 2026-12-24)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "TESTED",
    "domains": [
     "agent-skills",
     "reels",
@@ -17821,24 +17824,25 @@
    },
    "usage_stats": "not used yet",
    "domain_priority": {
-    "agent-skills": 82,
-    "reels": 85,
-    "ready-templates": 80,
-    "viral-reels-makers": 82
+    "ready-templates": 70,
+    "reels": 65,
+    "viral-reels-makers": 60,
+    "agent-skills": 55
    },
    "domain_notes": {
-    "agent-skills": "ريلز عربي بكابشن",
-    "reels": "كابشن عربي وموشن",
-    "ready-templates": "قالب ريلز عربي",
-    "viral-reels-makers": "صانعة ريلز عربية"
+    "ready-templates": "بوابة نص الشاشة عربي ⊆ المنطوق مختبرة 7/7؛ قالبنا beat_plan+ffmpeg يبقى الأساسي",
+    "reels": "لا رندر مختبر؛ موسيقى مطفأة دائماً"
    },
    "license_layers": {
     "code": "Apache-2.0",
-    "weights": "UNKNOWN",
-    "data": "UNKNOWN",
-    "audio": "UNKNOWN",
-    "fonts": "UNKNOWN - check Arabic fonts",
-    "service": "UNKNOWN"
+    "engine": "Remotion proprietary, free <=3 people, company license >=4",
+    "setup_downloads": "Node MIT / Git GPL-2.0 / ffmpeg GPL-3.0, SHA-256 pinned, not run",
+    "third_party": "motion kits/icons/emoji separate licenses in third-party/",
+    "audio": "music features exist - must stay OFF per owner rule; SFX kits separate",
+    "weights": "UNKNOWN - no model weights in repo; transcription model separate, verify before use",
+    "data": "UNKNOWN - verify before in-app/commercial use",
+    "fonts": "third-party fonts separate licenses, verify per font",
+    "service": "local only; no paid service required for tested part"
    },
    "last_activity": "2026-12-19",
    "cpu_only_supported": true
@@ -18857,6 +18861,94 @@
    },
    "domain_notes": {
     "audience-analytics": "قدرة 5: أصلح مشهد نافذة الخروج وأعد A/B؛ يكمل SQL في sqlite-utils"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "Apache-2.0, commercial use allowed",
+   "output_rights": "Your databases/data are yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local files only; plugins are code - audit before install",
+   "hardware_requirements": "very light",
+   "dependencies": [
+    "python",
+    "sqlite3"
+   ],
+   "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
+   "usage_examples": "python3 templates/ready-templates/beat_plan.py --init 32 > plan.json && python3 templates/ready-templates/beat_plan.py plan.json",
+   "test_results": "benchmarks/RESULTS-2026-12-24-beat-plan.md: 300 good plans 0 FP; 11 defect types 100/100",
+   "quality_score": 82,
+   "evidence_level": "TESTED",
+   "security_status": "UNDER_REVIEW",
+   "known_limitations": [
+    "هيكل فقط: خطة تمر قد تبقى مملة؛ الجمال والفهم حكم بشري",
+    "لا يقيس احتفاظاً حقيقياً — يُربط بمحلل نقطة الخروج بعد النشر"
+   ],
+   "primary_alternative": "python sqlite3 stdlib (current)",
+   "secondary_alternative": "Datasette (not registered)",
+   "offline_alternative": "sqlite3 CLI",
+   "fallback_instructions": "Stdlib sqlite3 scripts.",
+   "rollback_instructions": "Remove venv; .db files standard SQLite.",
+   "recommended_uses": [
+    "فحص خطة كل ريلز قبل التوليد/الرندر"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على الجمال والفهم"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-30",
+   "current_status": "TESTED",
+   "domains": [
+    "ready-templates",
+    "reels",
+    "hooks",
+    "simulation"
+   ],
+   "id": "beat-plan-template",
+   "name": "Beat Plan Template (ours)",
+   "type": "Template",
+   "category": "reels",
+   "description": "قالبنا: خطة نبضات ريلز 25-40ث ومدققها — تغيّر معنى كل ~2.5ث، هوك ≤9 كلمات، كابشن 2-3، ≥6 صور و≥2 رسم متحرك، سؤال حلقة",
+   "official_url": "templates/ready-templates",
+   "source_repository": "templates/audience-analytics/retention_exit.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/ready-templates",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "ready-templates": 82,
+    "reels": 80,
+    "hooks": 75,
+    "simulation": 70
+   },
+   "domain_notes": {
+    "ready-templates": "بوابة خطة قبل صرف الإنتاج؛ تمنع نبضة ميتة وحركة خلفية",
+    "reels": "إيقاع معنى لا حركة؛ يُستكمل بفحص الإطار الأول ومحلل الاحتفاظ",
+    "hooks": "هوك سؤال ≤9 كلمات شرط خطة قبل الإنتاج",
+    "simulation": "عيوب مزروعة 11 نوعاً 100/100 و300 سليمة بلا إيجابي كاذب"
    }
   }
  ],

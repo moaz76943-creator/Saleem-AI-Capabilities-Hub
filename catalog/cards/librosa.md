@@ -1,4 +1,4 @@
-# librosa (audio analysis) — rank #51 overall
+# librosa (audio analysis) — rank #52 overall
 
 - **ID:** `librosa` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** video-reverse-engineering, audio, reels · **Evidence:** VERIFIED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# youtube-transcript-api (captions fetcher) — rank #33 overall
+# youtube-transcript-api (captions fetcher) — rank #34 overall
 
 - **ID:** `youtube-transcript-api` · **Type:** Tool · **Status:** TESTED · **Score:** 80
 - **Domains:** video-reverse-engineering, research, hooks · **Evidence:** TESTED · **Last verified:** 2026-12-23

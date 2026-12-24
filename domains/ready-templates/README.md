@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[Manim Community](../../catalog/cards/manim.md)** [TESTED/85] — قوالب مشاهد علمية متحركة قابلة لإعادة الاستخدام
-2. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — قالب خطة لقطات بتوقيت ومراجع
-3. **[GSAP (animation library)](../../catalog/cards/gsap.md)** [TESTED/80] — قوالب حركة HTML/CSS قابلة للنسخ والتعديل
+2. **[Beat Plan Template (ours)](../../catalog/cards/beat-plan-template.md)** [TESTED/82] — بوابة خطة قبل صرف الإنتاج؛ تمنع نبضة ميتة وحركة خلفية
+3. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** [TESTED/80] — قالب خطة لقطات بتوقيت ومراجع
 
 ## كيف تختار
 

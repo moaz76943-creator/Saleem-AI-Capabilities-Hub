@@ -1,4 +1,4 @@
-# MarkItDown (documents to Markdown) — rank #29 overall
+# MarkItDown (documents to Markdown) — rank #30 overall
 
 - **ID:** `markitdown` · **Type:** Library · **Status:** TESTED · **Score:** 80
 - **Domains:** productivity, research, language · **Evidence:** TESTED · **Last verified:** 2026-12-23
