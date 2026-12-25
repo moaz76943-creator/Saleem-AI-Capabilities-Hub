@@ -4,4 +4,4 @@ Exceptional new candidates only; stars=discovery signal, no score/adoption witho
 
 لا جديد يستحق اليوم / Nothing exceptional new today.
 
-Filtered noise: {'duplicate': 2, 'known': 11, 'bad_keyword': 2, 'unclear_license': 1, 'documented_no_add': 4} (duplicate/known/bad-keyword/unclear-license/documented-no-add).
+Filtered noise: {'duplicate': 2, 'known': 11, 'bad_keyword': 2, 'unclear_license': 1, 'documented_no_add': 4, 'fork': 0} (duplicate/known/bad-keyword/unclear-license/documented-no-add/fork).

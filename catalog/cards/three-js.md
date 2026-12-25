@@ -1,4 +1,4 @@
-# Three.js — rank #76 overall
+# Three.js — rank #78 overall
 
 - **ID:** `three-js` · **Type:** Programming Library · **Status:** TESTED · **Score:** 76
 - **Domains:** animation, video, design, applications · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

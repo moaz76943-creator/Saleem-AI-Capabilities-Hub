@@ -28,7 +28,7 @@ def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=f
     Returns (kept, dropped) where dropped counts each noise reason.
     2026-12-23 defect: same repo listed twice (two topics), NOASSERTION
     licenses and a voice-cloning tool presented as exceptional."""
-    kept=[]; seen=set(); dropped={"duplicate":0,"known":0,"bad_keyword":0,"unclear_license":0,"documented_no_add":0}
+    kept=[]; seen=set(); dropped={"duplicate":0,"known":0,"bad_keyword":0,"unclear_license":0,"documented_no_add":0,"fork":0}
     for topic,r in items_by_topic:
         name=r["full_name"]
         if name.lower() in seen: dropped["duplicate"]+=1; continue
@@ -37,7 +37,12 @@ def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=f
             dropped["documented_no_add"]+=1; continue
         if r["html_url"].lower().rstrip("/") in known_urls or r["name"].lower() in known_ids:
             dropped["known"]+=1; continue
-        desc=(r.get("description") or "").lower()
+        # 2026-12-25: a fork of a known tool and a voice-cloning repo whose
+        # description was clean (cloning only in topics) both passed as
+        # "exceptional new" in a planted sample (2/2 noise).
+        if r.get("fork"): dropped["fork"]+=1; continue
+        desc=((r.get("description") or "")+" "+r["name"]+" "
+              +" ".join(r.get("topics") or [])).lower().replace("-"," ")
         if any(b in desc for b in BAD): dropped["bad_keyword"]+=1; continue
         lic=(r.get("license") or {}).get("spdx_id") or "UNKNOWN"
         if lic in UNCLEAR_LICENSE: dropped["unclear_license"]+=1; continue
@@ -48,7 +53,10 @@ def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=f
     return kept,dropped
 def main():
     caps=json.load(open(os.path.join(ROOT,"registry/capabilities.json"),encoding="utf-8"))["capabilities"]
-    known={ (c.get("source_repository") or "").lower().rstrip("/") for c in caps}
+    # official_url too: 11 entries carry the GitHub URL only there, so a
+    # source_repository-only known set re-lists them as new.
+    known={ (c.get(k) or "").lower().rstrip("/") for c in caps
+            for k in ("source_repository","official_url")} - {""}
     known_ids={c["id"] for c in caps}
     since=(datetime.date.today()-datetime.timedelta(days=365)).isoformat()
     items=[]; errors=[]
@@ -70,7 +78,7 @@ def main():
         lines.append(f"- [{f['name']}]({f['url']}) ★{f['stars']} {f['license']} pushed {f['pushed']} [{f['topic']}] — {f['desc']}")
     for e in errors:
         lines.append(f"- ⚠ {e['topic']}: {e['error']} (API limit without key ~10/min)")
-    lines.append(f"\nFiltered noise: {dropped} (duplicate/known/bad-keyword/unclear-license/documented-no-add).")
+    lines.append(f"\nFiltered noise: {dropped} (duplicate/known/bad-keyword/unclear-license/documented-no-add/fork).")
     out=os.path.join(ROOT,"catalog","DAILY_TOP.md")
     open(out,"w",encoding="utf-8").write("\n".join(lines)+"\n")
     print("\n".join(lines))

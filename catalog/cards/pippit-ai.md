@@ -1,4 +1,4 @@
-# Pippit AI (CapCut) — rank #288 overall
+# Pippit AI (CapCut) — rank #291 overall
 
 - **ID:** `pippit-ai` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

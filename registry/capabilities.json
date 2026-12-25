@@ -14457,8 +14457,8 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
-   "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "AGPL-3.0 external tool only; never ship inside an app. Output rights depend on providers/assets used; paid provider skills excluded. (Corrected 2026-12-25: card wrongly said Apache-2.0, copy-paste from another entry.)",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
    "supported_platforms": [
@@ -14472,15 +14472,15 @@
    "dependencies": [],
    "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "test_results": "Connector source audit only 2026-12-25 @cdf36a0, no code executed, no score: Python agent video system, .env.example 7.3KB of provider keys, bundled skills incl. ElevenLabs music (paid key, music banned by owner rules) and Remotion rendering (company-license layer). Free fully-local path and CPU cost unmeasured; ffmpeg/GOLDEN pipeline stays primary. Revisit only with an isolated free-path render passing maker_gate --expect-caption.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "security_status": "AUDITED_SOURCE_ONLY 2026-12-25; provider keys in .env = account/secret surface, never run with owner keys; audit deps before any isolated run.",
    "known_limitations": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
-    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed",
-    "Verified GitHub API 2026-12-23: OpenMontageInc/OpenMontage 90,580 stars AGPL-3.0 pushed 2026-12-18; optional paid API keys outside use"
+    "AGPL-3.0 external only, never in-app",
+    "bundled provider skills need paid API keys (ElevenLabs/OpenAI/Flux topics) - excluded; music/BGM skills banned by owner no-music rule",
+    "Remotion rendering layer has its own company-license terms",
+    "free fully-local path, Arabic quality and CPU cost unmeasured; no code executed in audit"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14488,15 +14488,15 @@
    "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
    "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
    "recommended_uses": [
-    "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
+    "مرجع بنيوي لخط إنتاج فيديو بالوكلاء فقط حتى يُقاس مسار محلي مجاني كامل"
    ],
    "when_not_to_use": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "أي مسار بمفاتيح مدفوعة أو موسيقى/BGM",
+    "الشحن داخل تطبيق (AGPL + طبقة Remotion)"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
+   "maintenance_status": "active (pushed 2026-12-24, verified 2026-12-25)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "viral-reels-makers",
     "top-discovery",
@@ -14509,7 +14509,7 @@
    "description": "AI-agent video production from prompt; AGPL external tool, provider costs/keys audit, Arabic unmeasured.",
    "official_url": "https://github.com/OpenMontageInc/OpenMontage",
    "source_repository": "https://github.com/OpenMontageInc/OpenMontage",
-   "license": "AGPL-3.0 (GitHub API 2026-12-23, ~90k stars signal)",
+   "license": "AGPL-3.0 (connector audit 2026-12-25 @cdf36a0, 90,960 stars, pushed 2026-12-24)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -14536,14 +14536,14 @@
     "reels-critique-repair": "تحرير/إصلاح بوكلاء"
    },
    "license_layers": {
-    "code": "AGPL-3.0 (GitHub API 2026-12-23, ~90k stars signal)",
-    "weights": "UNKNOWN - verify per model",
+    "code": "AGPL-3.0 (connector audit 2026-12-25 @cdf36a0)",
+    "weights": "per provider/model - verify separately, paid providers excluded",
     "data": "UNKNOWN",
-    "audio": "UNKNOWN",
-    "fonts": "UNKNOWN",
-    "service": "local; paid APIs excluded"
+    "audio": "provider music/TTS skills excluded (paid + owner no-music rule)",
+    "fonts": "UNKNOWN - verify before use",
+    "service": "local code; provider APIs paid, excluded"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -25519,11 +25519,267 @@
     "quality-gates": "Sentence-start MAE 19ms vs segment boundaries; feeds held-highlight gate"
    },
    "last_activity": "2026-12-25"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light (CPU, 54x96 gray samples + scdet pass)",
+   "dependencies": [
+    "python3",
+    "numpy",
+    "ffmpeg/ffprobe"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/editing/shot_list_guard.py reel.mp4 --plan cuts.json -> JSON pass/defects (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-shot-list-guard.md: planted 12s cuts exact [2,4,8.5,10], flash@8.0 caught, wrong-plan missing+extra caught; real honey-golden-v2 11 cuts=12 shots, 4 shots >2.5s + 3 <1.8s exposed; modcluster scenecut REJECTED head-to-head same sample (10 events vs scdet exact, gradual halos)",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "gradual/dissolve transitions not detected (measured: dissolve MAD 1.1 < in-shot motion 1.7-6.7; neural gradual class noisy on 2.5D)",
+    "scdet thr=5 may miss cuts between near-identical frames; plan comparison catches missing only if plan supplied"
+   ],
+   "primary_alternative": "ffmpeg scdet thr=5 raw (no plan/duration/flash logic); PySceneDetect TESTED 82 offline analysis",
+   "secondary_alternative": "cut_guard.py (plan level) + splice_guard.py (audio splice) + transition_guard (black/dip)",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "manual waveform scrub at cut points.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز نهائي: القطع الفعلية مقابل الخطة ومدد اللقطات وإطارات الفلاش"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "editing",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "shot-list-guard-check",
+   "name": "Shot List Guard (rendered cuts vs plan + durations + flash)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Final-file gate: actual hard cuts (ffmpeg scdet thr=5) vs planned cut times, shot durations vs GOLDEN 1.8-2.5s band, 1-frame flash frames. Plan-level cut_guard cannot see what the render actually did.",
+   "official_url": "templates/editing",
+   "source_repository": "templates/editing/shot_list_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/editing",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (planted + 1 real Reel 2026-12-25)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-25",
+   "domain_priority": {
+    "editing": 80,
+    "quality-gates": 80,
+    "reels": 80
+   },
+   "domain_notes": {
+    "editing": "قطع الملف المُصيَّر مقابل الخطة + مدد لقطات GOLDEN + فلاش.",
+    "quality-gates": "بوابة ملف نهائي: extra/missing cut ومدة لقطة وفلاش.",
+    "reels": "لا لقطة أطول من 2.5s ولا قطع زائد/ناقص عن الخطة."
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "Apache-2.0 code/weights claimed; upstream data terms unverified - do not ship",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light CPU (onnxruntime, 48x27 frames); 10.6s per 774f Reel measured 2 threads",
+   "dependencies": [
+    "python3",
+    "numpy",
+    "onnxruntime",
+    "ffmpeg"
+   ],
+   "installation_method": "none - rejected; test artifact deleted after benchmark, do not install",
+   "usage_examples": "REJECTED 2026-12-25: see benchmarks/RESULTS-2026-12-25-shot-list-guard.md",
+   "test_results": "benchmarks/RESULTS-2026-12-25-shot-list-guard.md: planted 10 events vs truth 4 cuts+flash+pan negatives; scdet thr=5 exact; gradual 31 runs planted / 66 runs honey-golden-v2",
+   "quality_score": null,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "gradual class unusable on 2.5D motion",
+    "flash/pan false hard cuts",
+    "landscape 48x27 input squashes vertical"
+   ],
+   "primary_alternative": "ffmpeg scdet thr=5 + shot-list-guard-check TESTED 80",
+   "secondary_alternative": "PySceneDetect TESTED 82",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "manual waveform scrub at cut points.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "any cut/transition gating on our Reels - measured worse than scdet"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2027-01-01",
+   "current_status": "REJECTED",
+   "domains": [
+    "editing",
+    "quality-gates"
+   ],
+   "id": "modcluster-scenecut",
+   "name": "ModCluster scene-cut detector (int8 ONNX)",
+   "type": "Model",
+   "category": "video-qc",
+   "description": "1.35MB int8 ONNX per-frame none/hard/gradual classifier (48x27). REJECTED head-to-head vs ffmpeg scdet thr=5 on planted + real Reel: equal hard cuts, worse false alarms, gradual class fires halos around cuts and in-shot 2.5D motion.",
+   "official_url": "https://huggingface.co/davolu/modcluster-video-suite",
+   "source_repository": "https://huggingface.co/davolu/modcluster-video-suite",
+   "license": "Apache-2.0 (LICENSE read 2026-12-25); weights data chain ClipShots/AutoShot/Pexels unclear",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 0,
+    "failures": 1,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (planted + 1 real Reel 2026-12-25)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 claimed, data chain unclear",
+    "data": "ClipShots/AutoShot/Pexels - UNKNOWN terms",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-14",
+   "domain_priority": {
+    "editing": 10,
+    "quality-gates": 10
+   },
+   "domain_notes": {
+    "editing": "مرفوض بالقياس: أسوأ من scdet على عينتنا.",
+    "quality-gates": "مرفوض: إنذارات كاذبة gradual/flash/pan."
+   }
+  },
+  {
+   "version": "catalog 0.3.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "CC0 rendered sounds, commercial allowed, no attribution; code MIT",
+   "output_rights": "CC0",
+   "usage_limits": "site audio mp3 lossy; WAV via render/export code (untested); selective download only",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "none - static audio files, no code execution",
+   "hardware_requirements": "CPU trivial; short wavs",
+   "dependencies": [],
+   "installation_method": "Selective mp3 from official site catalog.json + decode, or render CLI after code audit; never commit audio here",
+   "usage_examples": "trim to end+0.05 cap 0.75s + peak-normalize -12dBFS, sfx_guard.py, place at cut-peak",
+   "test_results": "benchmarks/RESULTS-2026-12-25-foleykit-sfx.md: 7 selective, guard 1/7 raw (peaks -1.43..-3.12) vs sfx-kit 6/7, 7/7 after repair; catalog peak error 1-5ms 7/7",
+   "quality_score": 77,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED narrow: static catalog+mp3 only, no code executed in test",
+   "known_limitations": [
+    "raw peaks -1.43..-3.12dBFS (LUFS -16 norm): trim+normalize -12 mandatory",
+    "site audio lossy mp3; no sha256 manifest",
+    "bounce/land/bubble pitch 0.73-0.88 tonal-ish: human ear final",
+    "ui success/notification + game magic + animal calls excluded (music/red-line risk)",
+    "young repo, render CLI untested"
+   ],
+   "primary_alternative": "sfx-kit",
+   "secondary_alternative": "kenney-ui-audio",
+   "offline_alternative": "templates/sfx-clean make_sfx.py",
+   "fallback_instructions": "sfx-kit preferred; foleykit selective for props/nature phenomenon sounds sfx-kit lacks.",
+   "rollback_instructions": "Delete downloaded files; pipeline unchanged.",
+   "recommended_uses": [
+    "props material drops/bounces + nature one-shots انتقائياً بعد قصّ وتطبيع وحارس"
+   ],
+   "when_not_to_use": [
+    "ui success/notification, game magic, mecha alarms, animal calls",
+    "any file failing sfx_guard after repair"
+   ],
+   "maintenance_status": "young, active",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "sfx-clean",
+    "reels",
+    "audio"
+   ],
+   "id": "foleykit",
+   "name": "foleykit (rudqlsdla)",
+   "type": "Asset Library",
+   "category": "sfx-clean",
+   "description": "1000 مؤثر CC0 مولّد بالكود (props/nature/trailer/ui) مع onset/peak/end وLUFS لكل صوت؛ مختبر انتقائياً 7 ملفات",
+   "official_url": "https://github.com/rudqlsdla/foleykit",
+   "source_repository": "https://github.com/rudqlsdla/foleykit",
+   "license": "MIT (code) / CC0-1.0 (rendered sounds)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "sfx-clean": 90,
+    "reels": 75,
+    "audio": 65
+   },
+   "domain_notes": {
+    "sfx-clean": "1000 CC0 مع peak دقيق ≤5ms؛ خام ساخن وmp3، انتقائي بعد إصلاح",
+    "reels": "مؤثرات props/nature للظواهر بعد حارس",
+    "audio": "كتالوج CC0 ببيانات onset/peak/end"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "CC0-1.0",
+    "audio": "CC0-1.0",
+    "fonts": "n/a",
+    "service": "n/a-local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 54,
+  "under_review_cap": 53,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -25911,6 +26167,15 @@
      "concat-editor EXPERIMENTAL (11:26 viral-reels-makers cycle, connector source audit @5e99d5e: Rust/wgpu GUI, AGPL external only, voice-cloning excluded, headless CPU export unmeasured, unscored)"
     ],
     "added": "none - maker_gate now hard-REJECTs any critique defect/score cap incl. merged burned caption + --expect-caption passthrough ours; github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 54,
+    "to": 53,
+    "resolved": [
+     "openmontage EXPERIMENTAL (12:26 top-discovery cycle, connector source audit @cdf36a0: AGPL external only, paid provider/music skills excluded, Remotion license layer, free local path unmeasured, unscored; card Apache/GSAP copy-paste fixed)"
+    ],
+    "added": "none - daily_top fork/topic-cloning/official_url dedupe gate ours; github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

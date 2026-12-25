@@ -21,4 +21,4 @@
 17. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: فحص نطق محلي
 18. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: هندسة عكسية لقطة بلقطة
 19. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: عيب بتوقيت ← إصلاح السطر المسؤول فقط
-20. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: تحرير/إصلاح بوكلاء
+20. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: تحرير/إصلاح بوكلاء

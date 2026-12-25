@@ -1,4 +1,4 @@
-# Apify MCP / Instagram-YouTube scrapers — rank #269 overall
+# Apify MCP / Instagram-YouTube scrapers — rank #271 overall
 
 - **ID:** `apify-mcp` · **Type:** MCP Server · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

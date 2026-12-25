@@ -1,4 +1,4 @@
-# FLUX.1 dev — rank #242 overall
+# FLUX.1 dev — rank #244 overall
 
 - **ID:** `flux1-dev` · **Type:** AI Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

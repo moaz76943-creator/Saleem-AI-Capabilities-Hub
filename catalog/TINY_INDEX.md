@@ -40,6 +40,7 @@
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
+- shot-list-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-list-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
 - slot-planner-check [Tool/TESTED/80] reels,publishing-scheduling -> catalog/cards/slot-planner-check.md
 - splice-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/splice-guard-check.md
@@ -63,6 +64,7 @@
 - svgo [Tool/TESTED/78] images,design,reels,marketing -> catalog/cards/svgo.md
 - two-js [Programming Library/TESTED/78] animation,reels,video -> catalog/cards/two-js.md
 - yt-dlp [Tool/TESTED/78] research,video-reverse-engineering,video,hooks,simulation,top-discovery -> catalog/cards/yt-dlp.md
+- foleykit [Asset Library/TESTED/77] sfx-clean,reels,audio -> catalog/cards/foleykit.md
 - agnix [Tool/TESTED/76] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - givemotion [Tool/TESTED/76] motion-graphics,ready-templates -> catalog/cards/givemotion.md
@@ -137,7 +139,7 @@
 - wan21 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models,viral-reels-makers -> catalog/cards/wan21.md
 - flux1-schnell [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/flux1-schnell.md
 - langflow [Application/UNDER_REVIEW/unscored] automation,mcp,productivity,bots -> catalog/cards/langflow.md
-- openmontage [Tool/UNDER_REVIEW/unscored] viral-reels-makers,top-discovery,reels-critique-repair -> catalog/cards/openmontage.md
+- openmontage [Tool/EXPERIMENTAL/unscored] viral-reels-makers,top-discovery,reels-critique-repair -> catalog/cards/openmontage.md
 - qwen3-4b [AI Model/UNDER_REVIEW/unscored] ai-models -> catalog/cards/qwen3-4b.md
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/audar-tts.md
 - claude-mem [Plugin/UNDER_REVIEW/unscored] productivity,agent-skills,quota-tokens -> catalog/cards/claude-mem.md
@@ -281,6 +283,7 @@
 - kimi-k3-1-pro [Model/REJECTED/unscored] ai-models -> catalog/cards/kimi-k3-1-pro.md
 - minimax-h3-seedance [AI Model/REJECTED/unscored] video-generation,ai-models -> catalog/cards/minimax-h3-seedance.md
 - minimind [Model/REJECTED/unscored] ai-models -> catalog/cards/minimind.md
+- modcluster-scenecut [Model/REJECTED/unscored] editing,quality-gates -> catalog/cards/modcluster-scenecut.md
 - n8n [Tool/REJECTED/unscored] automation,bots -> catalog/cards/n8n.md
 - omniroute [Tool/REJECTED/unscored] quota-tokens -> catalog/cards/omniroute.md
 - open-higgsfield [Application/REJECTED/unscored] video-generation,image-generation -> catalog/cards/open-higgsfield.md

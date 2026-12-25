@@ -1,4 +1,4 @@
-# NeonClipping — rank #232 overall
+# NeonClipping — rank #234 overall
 
 - **ID:** `neonclipping` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

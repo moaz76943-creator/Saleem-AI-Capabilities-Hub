@@ -1,4 +1,4 @@
-# Mitsuba 3 — rank #264 overall
+# Mitsuba 3 — rank #266 overall
 
 - **ID:** `mitsuba-3` · **Type:** Tool · **Status:** REJECTED · **Score:** 62
 - **Domains:** animation, video · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

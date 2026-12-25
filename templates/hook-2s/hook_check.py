@@ -221,6 +221,85 @@ def hook_motion_detail(path):
     cum = sum(1 for x, y in zip(frames[0], last) if abs(x - y) > 25) / n
     return onset, mean_frac, cum
 
+def visual_events(path, seconds=6.0):
+    """Grid visual-event timeline in the first seconds (2026-12-25
+    hook cycle; independent implementation of the documented
+    video-analyzer grid measure, MIT -- clone failed execution-risk
+    check, deleted unrun, no code copied).
+
+    aHash beats + pixel-motion frac cannot tell WHAT changed: a
+    caption chunk change fakes motion/beats while the scene is a
+    still (measured honey-golden-v2: beats [0,1.5,2,5] pass, but the
+    1.9-5.0s split shot is pixel-static outside caption/HUD bands).
+    Gray 90x160 @10fps -> 9x16 cell means; per 0.1s step changed
+    cells = |diff|>12. cut >=55% cells; pop = 2-40% cells, >=70% of
+    them steady for prior 0.3s and new level persists 0.3s (overlay/
+    badge/caption on steady region); else motion. Slow continuous
+    subject motion can read as no event (cell means move <12) -- the
+    defect below therefore also requires pixel-static outside the
+    caption band. Returns (events, longest_event_free_s, window_end).
+    """
+    w, h, gw, gh = 90, 160, 9, 16
+    r = subprocess.run(["ffmpeg", "-v", "error", "-t", str(seconds),
+                        "-i", path, "-vf",
+                        f"fps=10,scale={w}:{h},format=gray",
+                        "-f", "rawvideo", "-"], capture_output=True)
+    n = w * h
+    frames = [r.stdout[i:i + n] for i in range(0, len(r.stdout) - n + 1, n)]
+    if len(frames) < 8:
+        return [], 0.0, 0.0
+    cw, ch = w // gw, h // gh
+    grids = []
+    for f in frames:
+        grids.append([sum(sum(f[y * w + gx * cw:y * w + (gx + 1) * cw])
+                          for y in range(gy * ch, (gy + 1) * ch))
+                      / (cw * ch)
+                      for gy in range(gh) for gx in range(gw)])
+    nc, events = gw * gh, []
+    for i in range(1, len(grids)):
+        changed = [c for c in range(nc)
+                   if abs(grids[i][c] - grids[i - 1][c]) > 12]
+        frac = len(changed) / nc
+        if frac < 0.02:
+            continue
+        t = round(i / 10, 2)
+        if frac >= 0.55:
+            kind = "cut"
+        else:
+            lo = max(0, i - 4)
+            steady = sum(1 for c in changed
+                         if max(grids[j][c] for j in range(lo, i))
+                         - min(grids[j][c] for j in range(lo, i)) <= 6)
+            j = min(len(grids) - 1, i + 3)
+            persist = sum(1 for c in changed
+                          if abs(grids[j][c] - grids[i][c]) <= 8)
+            kind = ("pop" if frac <= 0.40
+                    and steady / len(changed) >= 0.70
+                    and persist / len(changed) >= 0.70 else "motion")
+        if events and events[-1][1] == kind and t - events[-1][0] <= 0.3:
+            continue
+        events.append((t, kind, round(frac, 3)))
+    end = round(len(frames) / 10, 2)
+    marks = [0.0] + [t for t, _, _ in events] + [end]
+    longest = max(b - a for a, b in zip(marks, marks[1:]))
+    return events, round(longest, 2), end
+
+def pixel_motion_excl_caption(path, t0, t1):
+    """Mean changed-pixel frac in [t0,t1] outside caption/HUD bands."""
+    w, h = 135, 240
+    r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t0),
+                        "-t", str(max(0.1, t1 - t0)), "-i", path, "-vf",
+                        f"fps=10,scale={w}:{h},format=gray",
+                        "-f", "rawvideo", "-"], capture_output=True)
+    n = w * h
+    frames = [r.stdout[i:i + n] for i in range(0, len(r.stdout) - n + 1, n)]
+    if len(frames) < 2:
+        return 0.0
+    idx = [y * w + x for y in range(h) if y >= 0.10 * h
+           and not 0.48 * h <= y < 0.66 * h for x in range(w)]
+    return sum(sum(1 for i in idx if abs(a[i] - b[i]) > 25) / len(idx)
+               for a, b in zip(frames, frames[1:])) / (len(frames) - 1)
+
 def check(path, question="", expect_loop=False):
     defects = []
     px, w, h = frame_gray(path)
@@ -301,6 +380,20 @@ def check(path, question="", expect_loop=False):
         defects.append(f"static stretch {longest_static:.1f}s (>3.0s): a "
                        "slideshow segment inside the Reel -- cut it or "
                        "make the meaning change")
+    # --- visual-event timeline (2026-12-25): caption changes must not
+    # fake a beat. Defect only when a >2.5s event-free stretch inside
+    # the first 6s is ALSO pixel-static outside caption/HUD bands
+    # (slow subject motion reads event-free on the grid but moves
+    # pixels: synthetic slide 0.0096 vs honey-v2 static shot 0.0000).
+    v_events, v_longest_free, v_end = visual_events(path)
+    if dur > 4 and v_longest_free > 2.5:
+        marks = [0.0] + [t for t, _, _ in v_events] + [v_end]
+        a, b = max(zip(marks, marks[1:]), key=lambda p: p[1] - p[0])
+        if pixel_motion_excl_caption(path, a, b) < 0.001:
+            defects.append(
+                f"no visual event {a:.1f}-{b:.1f}s ({b - a:.1f}s, first 6s): "
+                "scene is a still and only captions change -- cut or "
+                "transform the subject inside the hook/second-beat window")
     seam = tail_motion = None
     if dur > 2:
         first = ahash_frame(path, 0.05)
@@ -334,7 +427,9 @@ def check(path, question="", expect_loop=False):
                         "tail_motion_1_5s": tail_motion,
                         "beat_times_s": beats,
                         "longest_static_stretch_s": round(longest_static, 1),
-                        "second_beat_distance_2_5s": second_beat}}
+                        "second_beat_distance_2_5s": second_beat,
+                        "visual_events_0_6s": v_events,
+                        "longest_event_free_0_6s": v_longest_free}}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

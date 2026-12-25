@@ -1,4 +1,4 @@
-# Chotu-TTS (tiny English TTS) — rank #107 overall
+# Chotu-TTS (tiny English TTS) — rank #109 overall
 
 - **ID:** `chotu-tts` · **Type:** Model · **Status:** TESTED · **Score:** 70
 - **Domains:** voice-generation, reels · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24
