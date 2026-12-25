@@ -1,4 +1,4 @@
-# Langflow — rank #126 overall
+# Langflow — rank #134 overall
 
 - **ID:** `langflow` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, mcp, productivity, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT (157k stars documented 2026-12-23) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN - hosted/paid tiers excluded
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP
 - **Avoid when:** ثغرتا RCE غير مصادقة في CISA KEV 2025-2026: عزل شبكي وتحديث سريع إلزامي، لا تعريض إنترنت; ثقيل: يحتاج نموذجاً مرخصاً منفصلاً، RAM موصى 4GB
 - **Known limitations:** ثغرتا RCE غير مصادقة في CISA KEV 2025-2026: عزل شبكي وتحديث سريع إلزامي، لا تعريض إنترنت; ثقيل: يحتاج نموذجاً مرخصاً منفصلاً، RAM موصى 4GB

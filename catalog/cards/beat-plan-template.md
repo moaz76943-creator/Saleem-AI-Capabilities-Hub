@@ -1,4 +1,4 @@
-# Beat Plan Template (ours) — rank #20 overall
+# Beat Plan Template (ours) — rank #19 overall
 
 - **ID:** `beat-plan-template` · **Type:** Template · **Status:** TESTED · **Score:** 82
 - **Domains:** ready-templates, reels, hooks, simulation · **Evidence:** TESTED · **Last verified:** 2026-12-24

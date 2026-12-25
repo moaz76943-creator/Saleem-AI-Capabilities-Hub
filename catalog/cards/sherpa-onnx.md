@@ -1,4 +1,4 @@
-# sherpa-onnx (offline speech runtime) — rank #98 overall
+# sherpa-onnx (offline speech runtime) — rank #106 overall
 
 - **ID:** `sherpa-onnx` · **Type:** Library · **Status:** TESTED · **Score:** 70
 - **Domains:** audio, arabic-voice, reels, voice-generation, ai-models · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

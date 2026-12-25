@@ -147,6 +147,32 @@ class CritiqueMissingInput(unittest.TestCase):
         sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
         r=rc.critique("/nonexistent/definitely-missing.mp4")
         self.assertEqual(r["score_proxy"],0); self.assertTrue(r["defects"])
+class CritiqueSilentClipBlackHook(unittest.TestCase):
+    def test_planted_defects_caught_no_false_fire(self):
+        # 2026-12-25: no-audio Reel, +2.3dBTP clipping and black first
+        # frame all passed critique (black->scene inflates hook_motion)
+        if subprocess.run(["ffmpeg","-version"],capture_output=True).returncode: self.skipTest("no ffmpeg")
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        with tempfile.TemporaryDirectory() as d:
+            def mk(name,args):
+                p=os.path.join(d,name)
+                subprocess.run(["ffmpeg","-v","error","-y"]+args+["-c:v","libx264","-pix_fmt","yuv420p",p],check=True)
+                return rc.critique(p)
+            silent=mk("s.mp4",["-f","lavfi","-i","color=c=red:s=160x284:r=10:d=3"])
+            self.assertFalse(silent["has_audio"])
+            self.assertTrue(any("no audio" in x["defect"] for x in silent["defects"]))
+            black=mk("b.mp4",["-f","lavfi","-i","color=c=black:s=160x284:r=10:d=1",
+              "-f","lavfi","-i","color=c=green:s=160x284:r=10:d=2",
+              "-f","lavfi","-i","sine=frequency=220:d=3",
+              "-filter_complex","[0][1]concat=n=2:v=1:a=0[v]","-map","[v]","-map","2:a","-c:a","aac"])
+            self.assertTrue(any("black" in x["defect"] for x in black["defects"]),black["defects"])
+            blue=mk("bl.mp4",["-f","lavfi","-i","color=c=blue:s=160x284:r=10:d=3",
+              "-f","lavfi","-i","sine=frequency=440:d=3","-af","volume=20dB",
+              "-map","0:v","-map","1:a","-c:a","aac","-shortest"])
+            self.assertGreater(blue["true_peak_dbtp"],-1.0)
+            self.assertTrue(any("true peak" in x["defect"] for x in blue["defects"]))
+            self.assertFalse(any("black" in x["defect"] for x in blue["defects"]),
+                             "saturated blue luma ~16 must not false-fire")
 class SfxCleanTemplate(unittest.TestCase):
     def test_fixed_durations_and_peak(self):
         sys.path.insert(0,os.path.join(ROOT,"templates/sfx-clean")); import make_sfx as ms
@@ -195,6 +221,13 @@ class MakerGate(unittest.TestCase):
                  semantic_changes_s=[])
         v=mg.verdict(bad,proxy=True); self.assertEqual(v["verdict"],"REJECT")
         self.assertGreaterEqual(len(v["fails"]),3)
+        # 2026-12-25: gate PASSed planted black-hook/clipping/silent
+        # outputs because it never read critique's new fields
+        good=dict(base,has_audio=True,first_frame_mean=120,true_peak_dbtp=-1.5)
+        self.assertEqual(mg.verdict(good,proxy=True)["verdict"],"PASS")
+        for mod in ({"first_frame_mean":0},{"true_peak_dbtp":2.3},{"has_audio":False}):
+            v=mg.verdict(dict(good,**mod),proxy=True)
+            self.assertEqual(v["verdict"],"REJECT",mod)
 class DailyTopGate(unittest.TestCase):
     def test_duplicate_unclear_license_and_cloning_filtered(self):
         # 2026-12-23: DAILY_TOP listed openmotion twice, NOASSERTION

@@ -1,4 +1,4 @@
-# Higgsfield Previz to Film — rank #139 overall
+# Higgsfield Previz to Film — rank #147 overall
 
 - **ID:** `higgsfield-previz-to-film` · **Type:** Agent Skill · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, simulation, ready-templates · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=UNKNOWN (no license stated) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** معاينة رمادية تحفظ الحركة والكاميرا والقطع قبل اللقطة النهائية
 - **Avoid when:** التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً; لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method
 - **Known limitations:** التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً; لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method

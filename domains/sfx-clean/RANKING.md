@@ -4,7 +4,8 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: مزج/تطبيع المؤثرات مع الصوت -14 LUFS
 2. **[SFX Guard Checker (ours)](../../catalog/cards/sfx-guard-check.md)** (`sfx-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: حارس مؤثر قبل المزج: قص/ذروة/نغمة ممتدة/حجب صوت
-3. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** (`kenney-ui-audio`) [TESTED/76] ترخيص: CC0-1.0 — وظيفته هنا: 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
-4. **[Sonniss #GameAudioGDC SFX Bundle](../../catalog/cards/sonniss-gdc-sfx.md)** (`sonniss-gdc-sfx`) [TESTED/74] ترخيص: Sonniss GDC Bundle License v2.0 — وظيفته هنا: مؤثرات احترافية نظيفة مرخصة تجارياً صراحة للريلز، أوسع من jsfxr الإجرائي؛ تنزيل انتقائي وفلترة خطوط حمراء
-5. **[jsfxr (procedural 8-bit SFX)](../../catalog/cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — وظيفته هنا: click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop
-6. **[earshot (procedural SFX by description)](../../catalog/cards/earshot.md)** (`earshot`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مرشح whoosh/foley بالوصف بعد تدقيق المصدر والأمان؛ استبعد حلقات الموسيقى
+3. **[SFX Kit (wyzowl)](../../catalog/cards/sfx-kit.md)** (`sfx-kit`) [TESTED/78] ترخيص: CC0-1.0 — وظيفته هنا: 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
+4. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** (`kenney-ui-audio`) [TESTED/76] ترخيص: CC0-1.0 — وظيفته هنا: 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
+5. **[Sonniss #GameAudioGDC SFX Bundle](../../catalog/cards/sonniss-gdc-sfx.md)** (`sonniss-gdc-sfx`) [TESTED/74] ترخيص: Sonniss GDC Bundle License v2.0 — وظيفته هنا: مؤثرات احترافية نظيفة مرخصة تجارياً صراحة للريلز، أوسع من jsfxr الإجرائي؛ تنزيل انتقائي وفلترة خطوط حمراء
+6. **[jsfxr (procedural 8-bit SFX)](../../catalog/cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — وظيفته هنا: click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop
+7. **[earshot (procedural SFX by description)](../../catalog/cards/earshot.md)** (`earshot`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مرشح whoosh/foley بالوصف بعد تدقيق المصدر والأمان؛ استبعد حلقات الموسيقى

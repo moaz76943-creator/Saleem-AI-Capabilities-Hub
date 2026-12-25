@@ -1,4 +1,4 @@
-# File Organizer Skill — rank #267 overall
+# File Organizer Skill — rank #275 overall
 
 - **ID:** `file-organizer-skill` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** UNKNOWN
 - **Avoid when:** تنظيم ملفات، ادعاء غير مثبت
 - **Known limitations:** تنظيم ملفات، ادعاء غير مثبت

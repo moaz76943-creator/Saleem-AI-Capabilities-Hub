@@ -1,4 +1,4 @@
-# Higgsfield Creature Sculpt — rank #256 overall
+# Higgsfield Creature Sculpt — rank #264 overall
 
 - **ID:** `higgsfield-creature-sculpt` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=UNKNOWN (no license stated) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** تصميم كائن بمراحل: بطاقة شكل ونحت رمادي وخامات ولقطة استوديو
 - **Avoid when:** التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً; لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method; واقعية كائنات لا تناسب أسلوبنا التخطيطي غالباً
 - **Known limitations:** التوليد Higgsfield/Seedance/Soul Cinema بالكريديتس؛ الخطة المجانية صفر كريديتس وبلا استخدام تجاري (صفحة أسعار Higgsfield الرسمية، تحقق 2026-12-23)؛ لا اعتماد مدفوعاً; لا ترخيص مذكور لملفات المهارة في المصدر الرسمي؛ commercial=UNKNOWN؛ لا نسخ نصها، منهجية مكيفة بكلماتنا في film-scene-method; واقعية كائنات لا تناسب أسلوبنا التخطيطي غالباً

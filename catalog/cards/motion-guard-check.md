@@ -1,4 +1,4 @@
-# Motion Guard Checker (ours) — rank #38 overall
+# Motion Guard Checker (ours) — rank #37 overall
 
 - **ID:** `motion-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** motion-graphics, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

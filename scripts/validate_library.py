@@ -37,6 +37,11 @@ def main():
         im=str(c.get("installation_method",""))
         m=re.search(r"install_skill\.py\s+(\S+)",im)
         if m and m.group(1)!=cid: errors.append(f"{cid}: installation_method installs other skill {m.group(1)}")
+        # 2026-12-25: 26 entries carried hyperframes' install command
+        # copy-pasted; an agent following the card would install the
+        # wrong tool. A distinctive other-tool command is an error.
+        if cid!="hyperframes" and "hyperframes" in im.lower():
+            errors.append(f"{cid}: installation_method mentions hyperframes (copy-paste template)")
         lp=c.get("local_path","")
         if lp and not os.path.isdir(os.path.join(ROOT,lp)): errors.append(f"{cid}: local_path missing {lp}")
         for plat,ev in (c.get("compatibility_evidence") or {}).items():

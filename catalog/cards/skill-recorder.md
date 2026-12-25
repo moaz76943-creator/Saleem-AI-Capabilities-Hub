@@ -1,4 +1,4 @@
-# Microsoft Skill Recorder — rank #280 overall
+# Microsoft Skill Recorder — rank #288 overall
 
 - **ID:** `skill-recorder` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** UNKNOWN
 - **Avoid when:** الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا
 - **Known limitations:** الكود MIT لكن التحليل سحابي عبر Copilot أو BYOK مدفوع؛ أهداف Microsoft Autopilots؛ أعيد تأكيد الرفض بالمقارنة 2026-12-24

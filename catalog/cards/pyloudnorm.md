@@ -1,4 +1,4 @@
-# pyloudnorm (loudness meter) — rank #39 overall
+# pyloudnorm (loudness meter) — rank #38 overall
 
 - **ID:** `pyloudnorm` · **Type:** Tool · **Status:** TESTED · **Score:** 80
 - **Domains:** video-reverse-engineering, audio, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-23

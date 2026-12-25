@@ -12,7 +12,7 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(ROOT,"benchmarks","simulation"); os.makedirs(OUT,exist_ok=True)
 sys.path.insert(0,os.path.join(ROOT,"scripts"))
 from reels_critique import critique
-FONT="/usr/share/fonts/truetype/noto/NotoKufiArabic-Black.ttf"
+FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"  # English-only Reels (owner 2026-12-24)
 def render(variant,path):
     """6s 540x960 proxy: oil layer over water, hook text, optional motion/cuts/silence."""
     t0=time.time()
@@ -20,12 +20,18 @@ def render(variant,path):
     # (verified 2026-12-23: frames at 0.5s/1.5s identical) - motion must be
     # a crop pan over a 1.1x canvas, which is real per-frame motion.
     move = "drawbox=x=87:y=330:w=420:h=180:color=0xF2B705@0.95:t=fill"
-    cuts = ",hue=h='if(gt(t,2),40,0)':s=1" if variant["scene_change"] else ""
-    hook = f"drawtext=fontfile={FONT}:text='لماذا يطفو الزيت؟':fontsize=54:fontcolor=white:x=(w-text_w)/2:y=120:enable='gte(t,{variant['hook_delay_s']})'"
+    # Real meaning change at 2s/4s (layout+colour swap). The old hue shift
+    # was invisible to scene/aHash detectors: scene_change pairs scored
+    # identically in all 34 accumulated trials (measured 2026-12-25).
+    cuts = (",drawbox=x=0:y=0:w=594:h=528:color=0x7A1E5A:t=fill:enable='between(t,2,4)'"
+            ",drawbox=x=87:y=600:w=420:h=180:color=0x1FA35A@0.95:t=fill:enable='gte(t,2)'"
+            ",drawbox=x=0:y=528:w=594:h=500:color=0xB84A0B:t=fill:enable='gte(t,4)'"
+            ) if variant["scene_change"] else ""
+    hook = f"drawtext=fontfile={FONT}:text='Why does oil float?':fontsize=44:fontcolor=white:x=(w-text_w)/2:y=120:enable='gte(t,{variant['hook_delay_s']})'"
     pan = ",crop=540:960:x='27+18*sin(t*2)':y='48+18*cos(t*1.7)'" if variant["motion"] else ",crop=540:960:x=27:y=48"
     vf=f"drawbox=x=0:y=528:w=594:h=500:color=0x1D6FB8:t=fill,{move},{hook}{cuts}{pan},format=yuv420p"
-    audio="anullsrc=r=44100:cl=mono" if variant["silence_s"]>=6 else "sine=frequency=220:duration=6"
-    af=f"atrim=0:6,adelay={int(variant['silence_s']*1000)}:all=1,apad=whole_dur=6,volume=-18dB"
+    audio="anullsrc=r=44100:cl=mono" if variant["silence_s"]>=6 else "sine=frequency=1000:duration=6"
+    af=f"atrim=0:6,adelay={int(variant['silence_s']*1000)}:all=1,apad=whole_dur=6,volume=7dB"
     cmd=["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x0B2A4A:s=594x1056:r=30:d=6",
          "-f","lavfi","-i",audio,"-vf",vf,"-af",af,"-t","6","-c:v","libx264","-preset","veryfast","-c:a","aac",path]
     r=subprocess.run(cmd,capture_output=True,text=True)
@@ -33,7 +39,12 @@ def render(variant,path):
     c=critique(path)
     return {"variant":variant,"render_s":round(time.time()-t0,2),
             "peak_ram_mb":round(resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss/1024),
-            "critique":c,"score":c["score_proxy"]-variant["hook_delay_s"]*5}
+            "critique":c,
+            # Rank on variable defects only: the 6s proxy always trips the
+            # duration<25s defect, a constant that compressed every score.
+            "score":100-15*len([d for d in c["defects"]
+                                if not d["defect"].startswith("duration<")])
+                     -variant["hook_delay_s"]*5}
 def trial(variant):
     path=os.path.join(OUT,f"proxy-{variant['id']}.mp4")
     try: return render(variant,path)

@@ -1,4 +1,4 @@
-# GitDiagram (repo architecture diagram) — rank #86 overall
+# GitDiagram (repo architecture diagram) — rank #93 overall
 
 - **ID:** `gitdiagram` · **Type:** Service · **Status:** TESTED · **Score:** 72
 - **Domains:** engineering, research · **Evidence:** TESTED · **Last verified:** 2026-12-24

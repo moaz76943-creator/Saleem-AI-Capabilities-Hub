@@ -20,10 +20,62 @@ signals "over" early and kills completion/loop), and loop-seam
 distance first<->last frame (metric always; defect only with
 --expect-loop, since a payoff ending is also legitimate).
 """
-import argparse, json, math, subprocess, sys
+import argparse, json, math, re, subprocess, sys
 
 QWORDS = ("لماذا", "كيف", "ماذا", "ما ", "هل", "أين", "متى", "من ",
           "why", "how", "what", "when", "where", "who", "can", "does")
+
+# English hook-text gate (2026-12-25, English-only production): the old
+# gate accepted ANY <=9-word question ("Why does it do that?" passed)
+# and rejected concrete declarative hooks ("One tiny domino can topple
+# a giant."). Research priors: the strange/specific thing must land in
+# the first ~6-7 words / first 2s; vague questions do not open a
+# curiosity gap. Defect-only checks, no surface score:
+_EN_STOP = set("a an the is are was were be been do does did can could "
+               "will would should why how what when where who whom which "
+               "it its this that these those you your i we they he she "
+               "in on of to for with and or but if then than so as at by "
+               "from into over under again just really very".split())
+_EN_GENERIC = set("thing things stuff something anything everything "
+                  "know watch look wait see amazing incredible unbelievable "
+                  "secret secrets trick tricks fact facts video today".split())
+_EN_THROAT = ("did you know", "watch this", "wait for it", "in this video",
+              "today we", "let me show", "check this out", "look at this")
+
+def _syllables(word):
+    w = re.sub(r"[^a-z]", "", word.lower())
+    if not w:
+        return 0
+    n = len(re.findall(r"[aeiouy]+", w))
+    if w.endswith("e") and not w.endswith(("le", "ee", "ye")) and n > 1:
+        n -= 1
+    return max(1, n)
+
+def hook_text_defects(question):
+    """(defects, metrics) for the hook line; Arabic keeps the old gate."""
+    defects, words = [], question.split()
+    if len(words) > 9:
+        defects.append(f"hook {len(words)} words > 9: shorten to one open hook")
+    if re.search(r"[؀-ۿ]", question):  # Arabic: question form required
+        low = question.strip().lower()
+        if not (low.endswith(("?", "؟")) or low.startswith(QWORDS)):
+            defects.append("hook is not an open question (no ؟ and no question word)")
+        return defects, {"hook_syllables": None, "hook_content_words": None}
+    low = question.strip().lower()
+    toks = re.findall(r"[a-z']+", low)
+    content = [t for t in toks if t not in _EN_STOP and t not in _EN_GENERIC]
+    syll = sum(_syllables(t) for t in toks)
+    if low.startswith(_EN_THROAT):
+        defects.append("hook starts with throat-clearing: put the strange, "
+                       "specific thing in the first words, not 'did you know/watch this'")
+    if len(content) < 2:
+        defects.append(f"vague hook: only {len(content)} concrete content word(s) "
+                       f"{content} -- name the subject and what it does; a vague "
+                       "question opens no curiosity gap")
+    if syll > 14:
+        defects.append(f"hook {syll} syllables (~{syll/4.2:.1f}s spoken > 2.5s window): "
+                       "the hook must finish inside the swipe-decision window")
+    return defects, {"hook_syllables": syll, "hook_content_words": len(content)}
 
 def frame_gray(path, t=0.1, w=108, h=192):
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path,
@@ -76,10 +128,10 @@ def duration(path):
     except ValueError:
         return 0.0
 
-def silence_spans(path):
-    """[(start,end)] of silence below -40dB for >=0.25s; None if no audio."""
-    r = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-af",
-                        "silencedetect=noise=-40dB:d=0.25", "-f", "null", "-"],
+def silence_spans(path, noise="-40dB", min_d=0.25):
+    """[(start,end)] of silence below noise for >=min_d; None if no audio."""
+    r = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-vn", "-af",
+                        f"silencedetect=noise={noise}:d={min_d}", "-f", "null", "-"],
                        capture_output=True, text=True)
     if "does not contain any stream" in r.stderr or "Output file does not" in r.stderr:
         return None
@@ -203,12 +255,10 @@ def check(path, question="", expect_loop=False):
         defects.append(f"motion onset {when} (>0.6s): the first frame must "
                        "already be moving inside the swipe-decision window")
     words = question.split()
+    hook_metrics = {"hook_syllables": None, "hook_content_words": None}
     if question:
-        if len(words) > 9:
-            defects.append(f"hook question {len(words)} words > 9: shorten to one open question")
-        low = question.strip().lower()
-        if not (low.endswith(("?", "؟")) or low.startswith(QWORDS)):
-            defects.append("hook is not an open question (no ؟ and no question word)")
+        text_defects, hook_metrics = hook_text_defects(question)
+        defects.extend(text_defects)
     # --- audio channel + ending (2026-12-24 extension) ---
     dur = duration(path)
     spans = silence_spans(path)
@@ -223,6 +273,22 @@ def check(path, question="", expect_loop=False):
                            "voice/SFX must land inside the swipe-decision window")
         if spans and dur and spans[-1][1] >= dur - 0.05:
             tail_silence = dur - spans[-1][0]
+    # --- internal dead air (2026-12-25 editing cycle): onset/tail were
+    # gated, the middle was not. Real English Reels measured at -30dB
+    # (voice gaps under quiet SFX): domino 0.79s at 2.42s right after
+    # the hook, spinning-top 1.01s at 27.1s, suction 4x ~0.44s natural
+    # sentence pauses. Defect only >0.55s internal; 0.35-0.55s spans
+    # are metrics (breathing room), lead/tail keep their own gates.
+    internal_silence = []
+    if spans is not None and dur:
+        for s, e in silence_spans(path, noise="-30dB", min_d=0.2) or []:
+            if s > 0.35 and e < dur - 0.35 and e - s > 0.35:
+                internal_silence.append((round(s, 2), round(e - s, 2)))
+                if e - s > 0.55:
+                    defects.append(
+                        f"internal dead air {e - s:.2f}s at {s:.2f}s (<-30dB, "
+                        ">0.55s): voice stops mid-Reel -- tighten the gap to "
+                        "~0.3s or fill it with a clean SFX beat")
     # --- beat cadence (2026-12-24 extension): meaning must change
     # every ~2.5s, not only inside the hook; a static stretch or a
     # missing second beat (2-5s) is where viewers leave. ---
@@ -257,9 +323,13 @@ def check(path, question="", expect_loop=False):
                         "hook_changed_frac_mean": round(m_mean_frac, 5),
                         "hook_changed_frac_cum_2s": round(m_cum_frac, 5),
                         "question_words": len(words),
+                        **hook_metrics,
                         "duration_s": round(dur, 2),
                         "audio_onset_s": None if onset is None else round(onset, 2),
                         "tail_silence_s": round(tail_silence, 2),
+                        "internal_silence_spans": internal_silence,
+                        "max_internal_silence_s": max(
+                            (d for _, d in internal_silence), default=0.0),
                         "loop_seam_distance": seam,
                         "tail_motion_1_5s": tail_motion,
                         "beat_times_s": beats,

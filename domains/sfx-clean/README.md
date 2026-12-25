@@ -8,7 +8,7 @@
 
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** [TESTED/90] — مزج/تطبيع المؤثرات مع الصوت -14 LUFS
 2. **[SFX Guard Checker (ours)](../../catalog/cards/sfx-guard-check.md)** [TESTED/80] — حارس مؤثر قبل المزج: قص/ذروة/نغمة ممتدة/حجب صوت
-3. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** [TESTED/76] — 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
+3. **[SFX Kit (wyzowl)](../../catalog/cards/sfx-kit.md)** [TESTED/78] — 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
 
 ## كيف تختار
 

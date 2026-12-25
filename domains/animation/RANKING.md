@@ -5,17 +5,17 @@
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: استخراج إطارات مفتاحية وبيانات صوت/صورة من ريلز ناجح لتحليل بنيته.
 2. **[Manim Community](../../catalog/cards/manim.md)** (`manim`) [TESTED/85] ترخيص: MIT — وظيفته هنا: Programmatic mathematical/explainer animation in Python.
 3. **[auto-editor (automatic silence/loudness cutting)](../../catalog/cards/auto-editor.md)** (`auto-editor`) [TESTED/84] ترخيص: Unlicense / public domain — وظيفته هنا: Nim CLI that cuts silent/static parts automatically and can export timelines. 6,566 stars 2026-12-23. Directly relevant to cutting silence >0.22s in Reels.
-4. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/84] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
-5. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
-6. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: Lightweight JavaScript animation engine for DOM/SVG/objects.
-7. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
-8. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
-9. **[Konva](../../catalog/cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Interactive 2D canvas: editors, diagrams, draggable scenes.
-10. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Plays After Effects Lottie JSON animations on web.
-11. **[Step Guard (effective animation frame rate)](../../catalog/cards/step-guard-check.md)** (`step-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: معدل الأنيميشن الفعلي لا احتجاز إطارات داخل 30fps.
-12. **[Two.js](../../catalog/cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — وظيفته هنا: 2D drawing to SVG/Canvas/WebGL.
-13. **[gifenc](../../catalog/cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Fast GIF encoding in JS.
-14. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف
+4. **[Motion](../../catalog/cards/motion.md)** (`motion`) [TESTED/83] ترخيص: MIT — وظيفته هنا: UI animation for React/JS (formerly Framer Motion); springs/layout/gestures.
+5. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: Lightweight JavaScript animation engine for DOM/SVG/objects.
+6. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
+7. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
+8. **[Konva](../../catalog/cards/konva.md)** (`konva`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Interactive 2D canvas: editors, diagrams, draggable scenes.
+9. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: Plays After Effects Lottie JSON animations on web.
+10. **[Step Guard (effective animation frame rate)](../../catalog/cards/step-guard-check.md)** (`step-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: معدل الأنيميشن الفعلي لا احتجاز إطارات داخل 30fps.
+11. **[Two.js](../../catalog/cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — وظيفته هنا: 2D drawing to SVG/Canvas/WebGL.
+12. **[gifenc](../../catalog/cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Fast GIF encoding in JS.
+13. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف
+14. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/76] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
 15. **[Godot (Movie Maker)](../../catalog/cards/godot.md)** (`godot`) [TESTED/72] ترخيص: MIT — وظيفته هنا: MIT 3D engine; Movie Maker offline frame recording from GDScript scenes, Compatibility OpenGL renderer runs on CPU llvmpipe.
 16. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
 17. **[Ola](../../catalog/cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Tiny value-smoothing/animation helper.
@@ -33,3 +33,5 @@
 29. **[Shifty](../../catalog/cards/shifty.md)** (`shifty`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: Standalone tweening engine. — السبب: not yet tested in our pipeline
 30. **[TweenJS](../../catalog/cards/tweenjs.md)** (`tweenjs`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: CreateJS tweening library. — السبب: old release line (2021, recorded 2026-12-22); not yet tested in our pipeline
 31. **[Claude 3D Builds](../../catalog/cards/claude-3d-builds.md)** (`claude-3d-builds`) [REJECTED/unscored] ترخيص: proprietary service — وظيفته هنا: أداة Anthropic لتصميم مجسمات 3D قابلة للطباعة داخل Claude، بيتا مدفوعة — السبب: paid plans only; beta; physical-object CAD, not Reels animation
+32. **[Mitsuba 3](../../catalog/cards/mitsuba-3.md)** (`mitsuba-3`) [REJECTED/62] ترخيص: BSD-3-Clause — وظيفته هنا: path tracer measured 8.88s/f grainy, rejected vs Three.js — السبب: 6.4x slower than Three.js fast track at grainy spp32; dielectric water invisible vs sky, no procedural noise/bump/foam in scene dicts; 305MB venv; research API, no artist pipeline
+33. **[vork (Voyager)](../../catalog/cards/vork.md)** (`vork`) [REJECTED/unscored] ترخيص: vork Preview License — وظيفته هنا: REJECTED: GPU/paid-cloud only — السبب: no CPU rendering route on this VM; license terms for later versions unset; research preview, fog/volumes ignored

@@ -14,6 +14,21 @@ Input JSON: {"now": iso, "lead_minutes": 60, "horizon_days": 14,
   "ledger": [rows like SCHEDULING-LEDGER.jsonl: reel_id, identity,
              scheduled_slot, platforms:{p:{status}}}]}
 Identity -> language is fixed: haltaalam_ar=ar, curious_en=en.
+Scheduling floor (Saleem 2026-12-24 23:00): «الصور» score > 80 AND zero
+defects; 85+ is the standing target, never the floor. English only
+(Saleem 2026-12-24 23:02): haltaalam_ar is PAUSED by default and its
+Reels are rejected with that reason until Saleem reopens it; reopening
+is explicit in the input JSON ("paused_identities": []) so the change
+is auditable, never a silent code drift. This matches schedule_gate.py.
+Account registry (v1.2.0, 2026-12-25): pass "accounts" (the accounts.json
+list from system-gate) and every platform must have an entry for that
+identity with status "active" and a verified email — the same fail-closed
+rule schedule_gate.py enforces per card. Without it the planner assigned
+blocked TikTok/Pinterest, no-entry Instagram, cancelled Snapchat and even
+unknown platforms, and a poisoned multi-platform reel stole the clean
+12:00 slot. If "accounts" is absent the plan is still produced but every
+assignment is marked platforms_verified=false (never silent trust); the
+registry is passed fresh each run, never embedded (stale = wrong identity).
 Occupying ledger statuses block their slot for that identity+platform.
 A reel is assigned ONE slot shared by all its platforms (same moment
 everywhere, per standing rule); the slot must be free on every platform.
@@ -27,6 +42,8 @@ from zoneinfo import ZoneInfo
 
 AMMAN = ZoneInfo("Asia/Amman")
 IDENTITY_LANG = {"haltaalam_ar": "ar", "curious_en": "en"}
+PAUSED_IDENTITIES = {"haltaalam_ar"}  # English-only order 2026-12-24 23:02
+MIN_SCORE_EXCLUSIVE = 80  # >80 floor 2026-12-24 23:00; 85+ stays the target
 OCCUPYING = {"scheduled", "scheduled_cancellation_pending", "proof_recorded"}
 JUDGES = {"الصور", "الصور 2"}
 SLOT_HOURS = (12, 20)
@@ -66,6 +83,15 @@ def plan(data):
     lead = timedelta(minutes=int(data.get("lead_minutes", 60)))
     horizon = now + timedelta(days=int(data.get("horizon_days", 14)))
     occ, done = occupied(data.get("ledger"))
+    paused = data.get("paused_identities")
+    paused = PAUSED_IDENTITIES if paused is None else set(paused)
+    accounts = data.get("accounts")
+    registry = {}
+    if isinstance(accounts, list):
+        for a in accounts:
+            if isinstance(a, dict):
+                registry[(a.get("identity"),
+                          str(a.get("platform") or "").lower())] = a
     rejected, eligible, seen = [], [], {}
     for r in data.get("reels") or []:
         rid, ident = r.get("reel_id"), r.get("identity")
@@ -75,10 +101,15 @@ def plan(data):
         elif r.get("language") != IDENTITY_LANG[ident]:
             why.append(f"language {r.get('language')!r} != identity {ident} "
                        f"({IDENTITY_LANG[ident]}) cross-schedule")
+        if ident in paused:
+            why.append(f"identity {ident} paused (English-only order "
+                       "2026-12-24; reopen only on Saleem's order)")
         if r.get("judge") not in JUDGES:
             why.append(f"judge {r.get('judge')!r} is not «الصور»")
-        if not isinstance(r.get("score"), (int, float)) or r["score"] < 85:
-            why.append(f"score {r.get('score')!r} < 85")
+        if (isinstance(r.get("score"), bool)
+                or not isinstance(r.get("score"), (int, float))
+                or r["score"] <= MIN_SCORE_EXCLUSIVE):
+            why.append(f"score {r.get('score')!r} not > {MIN_SCORE_EXCLUSIVE}")
         if r.get("zero_defects") is not True:
             why.append("zero_defects is not true")
         if rid in seen and seen[rid] != ident:
@@ -86,9 +117,22 @@ def plan(data):
         elif rid in seen:
             why.append("duplicate reel_id in queue")
         seen.setdefault(rid, ident)
-        plats = [str(p).lower() for p in (r.get("platforms") or [])]
+        plats = list(dict.fromkeys(
+            str(p).lower() for p in (r.get("platforms") or [])))
         if not plats:
             why.append("no platforms")
+        if isinstance(accounts, list):
+            for p in plats:
+                entry = registry.get((ident, p))
+                if entry is None:
+                    why.append(f"platform {p}: no registry entry for "
+                               f"{ident} (unknown = fail-closed)")
+                elif entry.get("status") != "active":
+                    why.append(f"platform {p}: account status="
+                               f"{entry.get('status')} for {ident}")
+                elif not entry.get("email"):
+                    why.append(f"platform {p}: email unverified in "
+                               f"registry for {ident} (fail-closed)")
         already = [p for p in plats if (rid, p) in done]
         if already:
             why.append(f"already scheduled on {','.join(already)} (ledger)")
@@ -121,11 +165,15 @@ def plan(data):
             taken[(r["identity"], p, chosen.isoformat())] = (r["reel_id"], "planned")
         assignments.append({"reel_id": r["reel_id"], "identity": r["identity"],
                             "score": r["score"], "platforms": r["platforms"],
+                            "platforms_verified": isinstance(accounts, list),
                             "slot_amman": chosen.isoformat()})
     blocked = [{"identity": k[0], "platform": k[1], "slot_amman": k[2],
                 "reel_id": v[0], "status": v[1]}
                for k, v in sorted(occ.items()) if v[1] == "scheduled_cancellation_pending"]
-    return {"now_amman": now.isoformat(), "assignments": assignments,
+    return {"now_amman": now.isoformat(),
+            "accounts_registry": ("provided" if isinstance(accounts, list)
+                                  else "absent_platforms_unverified"),
+            "assignments": assignments,
             "rejected": rejected, "cancellation_pending_blocking": blocked}
 
 

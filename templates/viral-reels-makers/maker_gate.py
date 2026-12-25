@@ -23,6 +23,14 @@ def verdict(c, proxy=False):
     if c.get("silences_over_0_22s"): fails.append(f"{c['silences_over_0_22s']} silences>0.22s")
     lu = c.get("loudness_lufs")
     if lu is None or abs(lu + 14) > 1.5: fails.append(f"loudness {lu} != -14 LUFS")
+    # 2026-12-25: critique learned silent/clipping/black-hook defects, but
+    # this gate still PASSed all three planted cases (it never read the
+    # new fields). A maker output with any of them is a hard REJECT.
+    if c.get("has_audio") is False: fails.append("no audio stream (silent Reel)")
+    ffm = c.get("first_frame_mean")
+    if ffm is not None and ffm < 12: fails.append(f"black/near-black first frame (mean {ffm}/255)")
+    tp = c.get("true_peak_dbtp")
+    if tp is not None and tp > -1.0: fails.append(f"true peak {tp} dBTP > -1.0 (clipping risk)")
     return {"verdict": "PASS" if not fails else "REJECT", "fails": fails,
             "repairs": [d["repair"] for d in c.get("defects", [])]}
 

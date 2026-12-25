@@ -4,13 +4,13 @@
 
 1. **[sharp](../../catalog/cards/sharp.md)** (`sharp`) [TESTED/86] ترخيص: Apache-2.0 — وظيفته هنا: Fast image resize/composite/format conversion (libvips) for thumbnails, Reel covers, dataset images.
 2. **[@resvg/resvg-js (resvg SVG renderer)](../../catalog/cards/resvg-js.md)** (`resvg-js`) [TESTED/84] ترخيص: MPL-2.0 — وظيفته هنا: Rust resvg SVG-to-PNG renderer via napi-rs: deterministic rendering with explicit font files, no system fontconfig dependence.
-3. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/84] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
-4. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: Lightweight JavaScript animation engine for DOM/SVG/objects.
-5. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
-6. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
-7. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** (`lucide-icons`) [TESTED/78] ترخيص: ISC — وظيفته هنا: 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
-8. **[SVGO (SVG optimizer)](../../catalog/cards/svgo.md)** (`svgo`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
-9. **[OxiPNG (PNG optimizer)](../../catalog/cards/oxipng.md)** (`oxipng`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Multithreaded lossless PNG optimizer in Rust; shrinks app/store/Reels PNG assets without quality loss.
+3. **[Anime.js](../../catalog/cards/anime-js.md)** (`anime-js`) [TESTED/82] ترخيص: MIT — وظيفته هنا: Lightweight JavaScript animation engine for DOM/SVG/objects.
+4. **[Inkscape](../../catalog/cards/inkscape.md)** (`inkscape`) [TESTED/81] ترخيص: GPL-2.0-or-later — وظيفته هنا: رسم وتصدير طبقات شفافة للأنيميشن · SVG to transparent PNG overlays
+5. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: JavaScript animation library: timelines, easing, SVG/CSS/canvas/WebGL property animation; deterministic seek for frame rendering.
+6. **[Lucide Icons (SVG icon set)](../../catalog/cards/lucide-icons.md)** (`lucide-icons`) [TESTED/78] ترخيص: ISC — وظيفته هنا: 2000+ consistent stroke SVG icons, usable in apps, thumbnails and marketing graphics.
+7. **[SVGO (SVG optimizer)](../../catalog/cards/svgo.md)** (`svgo`) [TESTED/78] ترخيص: MIT — وظيفته هنا: Node.js SVG optimizer CLI/library: removes metadata/comments, minifies paths and numbers.
+8. **[OxiPNG (PNG optimizer)](../../catalog/cards/oxipng.md)** (`oxipng`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Multithreaded lossless PNG optimizer in Rust; shrinks app/store/Reels PNG assets without quality loss.
+9. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/76] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
 10. **[VTracer (raster to SVG)](../../catalog/cards/vtracer.md)** (`vtracer`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Converts raster images (PNG/JPG) to vector SVG paths; useful to turn generated/diagram assets into scalable Reels graphics.
 11. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: جودة واجهة
 12. **[FigWright](../../catalog/cards/figwright.md)** (`figwright`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم إلى كود

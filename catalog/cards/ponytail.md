@@ -1,4 +1,4 @@
-# Ponytail (DietrichGebert) — rank #121 overall
+# Ponytail (DietrichGebert) — rank #129 overall
 
 - **ID:** `ponytail` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, engineering, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT (210k stars documented 2026-12-23) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN - hosted/paid tiers excluded
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
 - **Avoid when:** قياس مستقل JetBrains: كلفة -10.3% لا -26% ادعاء المؤلف؛ على بعض النماذج أغلى; hooks جافاسكربت كل جلسة: تدقيق قبل تثبيت، مصدر رسمي فقط (نسخة ملغمة ظهرت 2026)
 - **Known limitations:** قياس مستقل JetBrains: كلفة -10.3% لا -26% ادعاء المؤلف؛ على بعض النماذج أغلى; hooks جافاسكربت كل جلسة: تدقيق قبل تثبيت، مصدر رسمي فقط (نسخة ملغمة ظهرت 2026)

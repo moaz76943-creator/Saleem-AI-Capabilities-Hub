@@ -1,5 +1,17 @@
 #!/usr/bin/env python3
-"""Caption guard for Arabic RTL karaoke SRT/ASS before render (stdlib, MIT, ours).
+"""Caption guard for karaoke SRT/ASS before render (stdlib, MIT, ours).
+
+v2 (2026-12-25, English-only production): language auto-detected (Latin
+majority = English, Arabic majority = Arabic RTL; --lang forces).
+English word-highlight ASS (one Dialogue per spoken word, same chunk
+text, colour tag moves) is grouped into chunks before timing checks:
+flash/CPS/stuck apply to the chunk on screen, not to each word event.
+Bottom safe zone: MarginV scaled < 380 = defect (platform UI:
+description/buttons/progress; documented bottom 380px), 380-439 =
+warning, > 820 = warning (over the hero). English bottom style
+Fontsize scaled < 64 defect / < 76 warning (small-caption defect);
+Arabic keeps < 44. Estimated English line width (0.58em/char, measured DejaVu Bold 0.555-0.621) wider
+than the margin box = defect (overflow / right-rail collision).
 
 Production rule: 2-3 words per caption, synced to voice, readable at a
 glance on a phone. This guard checks the caption file itself before
@@ -115,56 +127,86 @@ def parse_ass(text):
                 raw = row["text"].strip()
                 karaoke_cs = [int(x) for x in KARAOKE.findall(raw)]
                 plain = ASS_TAG.sub("", raw).replace("\\N", "\n").replace("\\n", "\n").strip()
-                cues.append({"start": start, "end": end, "text": plain,
+                cues.append({"start": start, "end": end, "text": plain, "raw": raw,
                              "karaoke_cs": karaoke_cs})
     return cues, errors, meta
 
 
-def analyze(text, duration=None):
+def analyze(text, duration=None, lang="auto"):
     is_ass = "[events]" in text.lower() and "dialogue:" in text.lower()
     if is_ass:
         cues, defects, meta = parse_ass(text)
     else:
         cues, defects, meta = (*parse_srt(text), {})
     warnings = []
+    if lang == "auto":
+        cue_text = " ".join(c["text"] for c in cues)
+        ar_n, la_n = len(ARABIC.findall(cue_text)), len(LATIN.findall(cue_text))
+        lang = "en" if la_n > ar_n else "ar"
+    # group word-highlight events: consecutive same plain text, contiguous,
+    # raw differs (highlight moved) -> one on-screen chunk
+    chunks = []
+    for c in cues:
+        if (chunks and c["text"] == chunks[-1]["text"]
+                and abs(c["start"] - chunks[-1]["end"]) < 0.05
+                and c.get("raw") != chunks[-1]["events"][-1].get("raw")):
+            chunks[-1]["end"] = c["end"]
+            chunks[-1]["events"].append(c)
+        else:
+            chunks.append({"start": c["start"], "end": c["end"],
+                           "text": c["text"], "events": [c]})
     if is_ass:
         if meta.get("PlayResX") != 1080 or meta.get("PlayResY") != 1920:
             warnings.append(f"PlayRes {meta.get('PlayResX')}x{meta.get('PlayResY')} != 1080x1920")
         scale = 1920 / meta["PlayResY"] if meta.get("PlayResY") else 1.0
+        meta["bottom_styles"] = []
         for st in meta.get("styles", []):
             name = st.get("name", "?")
-            try:
-                fs = float(st.get("fontsize", 0)) * scale
-                if fs and fs < 44:
-                    defects.append(f"style {name}: Fontsize {fs:.0f} scaled < 44 (unreadable on phone)")
-            except ValueError:
-                warnings.append(f"style {name}: unparseable Fontsize {st.get('fontsize')!r}")
             try:
                 align = int(st.get("alignment", 2))
             except ValueError:
                 align = 2
+            if align not in (1, 2, 3):
+                continue  # top brand/badge style: not the caption
             if align != 2:
                 warnings.append(f"style {name}: Alignment {align} != 2 (bottom-center)")
-            if align in (1, 2, 3):
-                try:
-                    mv = float(st.get("marginv", 0)) * scale
-                    if mv < 180:
-                        defects.append(f"style {name}: MarginV {mv:.0f} scaled < 180 (under platform UI)")
-                except ValueError:
-                    warnings.append(f"style {name}: unparseable MarginV {st.get('marginv')!r}")
+            try:
+                fs = float(st.get("fontsize", 0)) * scale
+                lo, warn = (64, 76) if lang == "en" else (44, 44)
+                if fs and fs < lo:
+                    defects.append(f"style {name}: Fontsize {fs:.0f} scaled < {lo} (unreadable on phone)")
+                elif fs and fs < warn:
+                    warnings.append(f"style {name}: Fontsize {fs:.0f} scaled < {warn} (small caption)")
+                ml = float(st.get("marginl", 0)) * scale
+                mr = float(st.get("marginr", 0)) * scale
+                meta["bottom_styles"].append((name, fs, ml, mr))
+            except ValueError:
+                warnings.append(f"style {name}: unparseable Fontsize {st.get('fontsize')!r}")
+            try:
+                mv = float(st.get("marginv", 0)) * scale
+                if mv < 380:
+                    defects.append(f"style {name}: MarginV {mv:.0f} scaled < 380 (under platform UI)")
+                elif mv < 440:
+                    warnings.append(f"style {name}: MarginV {mv:.0f} scaled in 380-439 (close to platform UI)")
+                elif mv > 820:
+                    warnings.append(f"style {name}: MarginV {mv:.0f} scaled > 820 (caption over hero)")
+            except ValueError:
+                warnings.append(f"style {name}: unparseable MarginV {st.get('marginv')!r}")
     if not cues:
         defects.append("no cues parsed")
-        return {"pass": False, "defects": defects, "warnings": warnings, "cues": 0}
-    if cues[0]["start"] > 0.5:
-        defects.append(f"first cue late: {cues[0]['start']:.2f}s > 0.50s")
-    for i, c in enumerate(cues):
+        return {"pass": False, "defects": defects, "warnings": warnings, "cues": 0, "lang": lang}
+    if chunks[0]["start"] > 0.5:
+        defects.append(f"first cue late: {chunks[0]['start']:.2f}s > 0.50s")
+    for i, c in enumerate(chunks):
         dur = c["end"] - c["start"]
         words = c["text"].split()
         plain = c["text"].replace("\n", " ")
         if dur <= 0:
             defects.append(f"cue {i+1}: non-positive duration")
-        elif dur < 0.35:
+        elif dur < 0.30:
             defects.append(f"cue {i+1}: flash duration {dur:.2f}s")
+        elif dur < 0.40:
+            warnings.append(f"cue {i+1}: short duration {dur:.2f}s")
         elif dur > 2.0:
             defects.append(f"cue {i+1}: stale duration {dur:.2f}s")
         if not words:
@@ -175,9 +217,10 @@ def analyze(text, duration=None):
             warnings.append(f"cue {i+1}: single-word chunk")
         if dur > 0:
             cps = visible_len(plain) / dur
-            if cps > 21:
-                defects.append(f"cue {i+1}: reading speed {cps:.0f} chars/s > 21")
-            elif cps > 17:
+            cps_hi, cps_warn = (28, 22) if lang == "en" else (21, 17)
+            if cps > cps_hi:
+                defects.append(f"cue {i+1}: reading speed {cps:.0f} chars/s > {cps_hi}")
+            elif cps > cps_warn:
                 warnings.append(f"cue {i+1}: reading speed {cps:.0f} chars/s")
         lines = c["text"].splitlines()
         if len(lines) > 2:
@@ -189,13 +232,15 @@ def analyze(text, duration=None):
         if "ــ" in plain:
             defects.append(f"cue {i+1}: tatweel run")
         ar, la = len(ARABIC.findall(plain)), len(LATIN.findall(plain))
-        if ar + la and la / (ar + la) > 0.4:
+        if lang == "ar" and ar + la and la / (ar + la) > 0.4:
             defects.append(f"cue {i+1}: Latin share {la/(ar+la):.0%} > 40%")
-        if is_ass and dur > 0:
-            ks = c.get("karaoke_cs") or []
-            if not ks:
+        if lang == "en" and ar + la and ar / (ar + la) > 0.4:
+            defects.append(f"cue {i+1}: Arabic share {ar/(ar+la):.0%} > 40% (wrong language)")
+        if is_ass and dur > 0 and len(c["events"]) == 1:
+            ks = c["events"][0].get("karaoke_cs") or []
+            if not ks and not any(len(ch["events"]) > 1 for ch in chunks):
                 warnings.append(f"cue {i+1}: no karaoke tags (static caption)")
-            else:
+            elif ks:
                 if 0 in ks:
                     defects.append(f"cue {i+1}: karaoke segment of 0cs (word never highlights)")
                 if len(ks) < len(words):
@@ -207,10 +252,32 @@ def analyze(text, duration=None):
                     defects.append(f"cue {i+1}: karaoke ends {dur-ksum:.2f}s before cue end (stuck highlight)")
                 elif ksum - dur > 0.25:
                     defects.append(f"cue {i+1}: karaoke overruns cue by {ksum-dur:.2f}s (last words never highlight)")
+        if len(c["events"]) > 1:
+            if len(c["events"]) < len(words):
+                warnings.append(f"cue {i+1}: {len(c['events'])} highlight events < {len(words)} words")
+            for e in c["events"]:
+                hd = e["end"] - e["start"]
+                if hd < 0.05:
+                    warnings.append(f"cue {i+1}: word highlight {hd:.2f}s < 0.05s (invisible flash)")
+                elif hd > 1.20:
+                    # measured 2026-12-25 on 1018 real highlight events:
+                    # median 0.35s, p95 0.79s; >1.20s = highlight held
+                    # through a speech pause (chunk spans sentence gap)
+                    defects.append(f"cue {i+1}: word highlight held {hd:.2f}s > 1.20s (stuck through pause; split chunk at sentence gap)")
+                elif hd > 0.90:
+                    warnings.append(f"cue {i+1}: word highlight held {hd:.2f}s > 0.90s (long hold)")
+        for name, fs, ml, mr in (meta.get("bottom_styles", []) if lang == "en" else []):
+            for l in lines:
+                est = visible_len(l) * fs * 0.58
+                if fs and est > 1080 - ml - mr:
+                    defects.append(f"cue {i+1}: est. line width {est:.0f}px > margin box {1080-ml-mr:.0f}px (overflow/right rail)")
+                    break
         if i:
-            prev = cues[i-1]
-            if c["start"] < prev["end"]:
+            prev = chunks[i-1]
+            if prev["end"] - c["start"] > 0.03:
                 defects.append(f"cue {i+1}: overlaps previous by {prev['end']-c['start']:.2f}s")
+            elif c["start"] < prev["end"]:
+                warnings.append(f"cue {i+1}: overlaps previous by {prev['end']-c['start']:.2f}s (rounding)")
             gap = c["start"] - prev["end"]
             if gap > 1.0:
                 defects.append(f"cue {i+1}: gap {gap:.2f}s > 1.0s")
@@ -218,19 +285,21 @@ def analyze(text, duration=None):
                 warnings.append(f"cue {i+1}: gap {gap:.2f}s")
             if plain and plain == prev["text"].replace("\n", " "):
                 defects.append(f"cue {i+1}: identical to previous (stuck)")
-    if duration is not None and duration - cues[-1]["end"] > 0.6:
-        defects.append(f"last cue ends {duration-cues[-1]['end']:.2f}s before video end")
+    if duration is not None and duration - chunks[-1]["end"] > 0.6:
+        defects.append(f"last cue ends {duration-chunks[-1]['end']:.2f}s before video end")
     return {"pass": not defects, "defects": defects, "warnings": warnings,
-            "cues": len(cues), "span": [cues[0]["start"], cues[-1]["end"]]}
+            "cues": len(cues), "chunks": len(chunks), "lang": lang,
+            "span": [chunks[0]["start"], chunks[-1]["end"]]}
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("captions")
     ap.add_argument("--duration", type=float)
+    ap.add_argument("--lang", choices=["auto", "en", "ar"], default="auto")
     a = ap.parse_args()
     with open(a.captions, encoding="utf-8") as f:
-        r = analyze(f.read(), a.duration)
+        r = analyze(f.read(), a.duration, a.lang)
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["pass"] else 1)
 

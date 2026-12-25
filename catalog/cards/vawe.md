@@ -1,4 +1,4 @@
-# vawe (@vawe/cli) — rank #84 overall
+# vawe (@vawe/cli) — rank #90 overall
 
 - **ID:** `vawe` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** motion-graphics, ready-templates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

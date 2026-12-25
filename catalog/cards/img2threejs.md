@@ -1,4 +1,4 @@
-# img2threejs — rank #268 overall
+# img2threejs — rank #276 overall
 
 - **ID:** `img2threejs` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, motion-graphics, image-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=Apache-2.0 · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** UNKNOWN
 - **Avoid when:** ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية
 - **Known limitations:** ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية

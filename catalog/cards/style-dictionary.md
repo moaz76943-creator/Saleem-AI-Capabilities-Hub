@@ -1,4 +1,4 @@
-# Style Dictionary — rank #104 overall
+# Style Dictionary — rank #112 overall
 
 - **ID:** `style-dictionary` · **Type:** Tool · **Status:** TESTED · **Score:** 68
 - **Domains:** design-styles · **Evidence:** TESTED · **Last verified:** 2026-12-24
@@ -8,7 +8,7 @@
 - **License layers:** code=Apache-2.0 · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة
 - **Avoid when:** يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا; قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط
 - **Known limitations:** researched 2026-12-23, not yet simulation-tested; no score; transitive glob@10.5.0 deprecated with known vulns (npm warning 2026-12-24); local token build only, no network service

@@ -1,4 +1,4 @@
-# Step Guard (effective animation frame rate) — rank #46 overall
+# Step Guard (effective animation frame rate) — rank #45 overall
 
 - **ID:** `step-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** animation, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-24

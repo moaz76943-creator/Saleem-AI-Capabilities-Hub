@@ -1,4 +1,4 @@
-# Claude Video (Watch) — rank #250 overall
+# Claude Video (Watch) — rank #257 overall
 
 - **ID:** `claude-video-watch` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, video-reverse-engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT (documented 2026-12-23) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** إطارات وتفريغ ليشاهد الوكيل فيديو ويفككه لقطة لقطة
 - **Avoid when:** مكرر تماماً بأفضل مختبر عندنا: rea-video وyt-dlp وfaster-whisper وffmpeg
 - **Known limitations:** مكرر تماماً بأفضل مختبر عندنا: rea-video وyt-dlp وfaster-whisper وffmpeg

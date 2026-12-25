@@ -1,4 +1,4 @@
-# Video Shotcraft — rank #154 overall
+# Video Shotcraft — rank #162 overall
 
 - **ID:** `video-shotcraft` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, ready-templates, motion-graphics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=Apache-2.0 (documented 2026-12-23; renders with Remotion, company license from 4 people) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** بطاقات وصفات لقطات وقوالب إعلان منتج سينمائي في Remotion
 - **Avoid when:** Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط; إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد
 - **Known limitations:** Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط; إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد

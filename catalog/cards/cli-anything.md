@@ -1,4 +1,4 @@
-# CLI-Anything (HKUDS) — rank #131 overall
+# CLI-Anything (HKUDS) — rank #139 overall
 
 - **ID:** `cli-anything` · **Type:** Agent Skill · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, engineering, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=Apache-2.0 (75,376 stars documented 2026-12-23) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN - hosted/paid tiers excluded
 - **Cost:** FREE_OPEN_SOURCE_LOCAL · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** يحوّل أي برنامج مفتوح المصدر لواجهة أوامر يستخدمها الوكيل بلا نقر GUI
 - **Avoid when:** آخر دفع 2026-11-20 وإصدار v0.4.0 قديم نسبياً، 385 قضية مفتوحة; أرقام اختباراته ادعاء مشروع غير مستقل؛ تدقيق الكود المولّد قبل تشغيله
 - **Known limitations:** آخر دفع 2026-11-20 وإصدار v0.4.0 قديم نسبياً، 385 قضية مفتوحة; أرقام اختباراته ادعاء مشروع غير مستقل؛ تدقيق الكود المولّد قبل تشغيله

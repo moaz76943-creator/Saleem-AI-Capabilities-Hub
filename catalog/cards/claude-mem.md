@@ -1,4 +1,4 @@
-# claude-mem (thedotmack) — rank #130 overall
+# claude-mem (thedotmack) — rank #138 overall
 
 - **ID:** `claude-mem` · **Type:** Plugin · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, agent-skills, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=Apache-2.0 (124k stars documented 2026-12-23) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN - hosted/paid tiers excluded
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** ذاكرة دائمة للوكلاء: ملاحظات جلسات مضغوطة SQLite وفهرس قصير للجلسة التالية
 - **Avoid when:** المراقب المستضاف تجربة 30 يوماً ببطاقة: خارج الاستخدام، محلي/مفتاحنا فقط; hooks تلقائية وtelemetry افتراضي وخدمة عامل: تدقيق أمان قبل أي تثبيت، لا أسرار في الذاكرة
 - **Known limitations:** المراقب المستضاف تجربة 30 يوماً ببطاقة: خارج الاستخدام، محلي/مفتاحنا فقط; hooks تلقائية وtelemetry افتراضي وخدمة عامل: تدقيق أمان قبل أي تثبيت، لا أسرار في الذاكرة

@@ -1,4 +1,4 @@
-# Deliver Guard (final-file delivery spec) — rank #26 overall
+# Deliver Guard (final-file delivery spec) — rank #25 overall
 
 - **ID:** `deliver-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** editing, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-24

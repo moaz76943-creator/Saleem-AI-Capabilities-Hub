@@ -1,7 +1,7 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
  "version": "0.4.0",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
   {
@@ -605,36 +605,49 @@
    }
   },
   {
-   "version": "UNKNOWN",
+   "version": "0.188.0 (npm, pinned in test)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-22",
-   "commercial_rights": "UNKNOWN",
-   "output_rights": "UNKNOWN",
-   "usage_limits": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "MIT commercial allowed, no paid tier",
+   "output_rights": "yours",
+   "usage_limits": "local render; headless needs Chrome SwiftShader flags + HTTP serve (file:// module CORS blocked)",
    "supported_platforms": [
     "Web",
     "Linux",
     "Windows"
    ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "UNKNOWN - assume CPU-only until verified",
-   "dependencies": [],
-   "installation_method": "UNKNOWN",
-   "usage_examples": "import * as THREE from 'three'; new THREE.WebGLRenderer() (مجرّب استيراد معزول 2026-12-22)",
-   "test_results": "Installed isolated, import OK revision 188, MIT. 3D in browser; render quality/perf trial on target scenes still needed.",
-   "quality_score": 84,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
-   "known_limitations": [],
-   "primary_alternative": "UNKNOWN",
-   "secondary_alternative": "UNKNOWN",
+   "hardware_requirements": "CPU-only OK via SwiftShader (measured); Chrome 158 local binary reused",
+   "dependencies": [
+    "headless Chrome (local)",
+    "node"
+   ],
+   "installation_method": "npm i three@0.188.0 isolated; serve scene via 127.0.0.1 HTTP; chrome --headless=new --use-angle=swiftshader --enable-unsafe-swiftshader; CDP seek(t)+captureScreenshot",
+   "usage_examples": "window.seek(t) deterministic; render.mjs CDP loop 60f (evidence dir in benchmark)",
+   "test_results": "TESTED_NARROW 2026-12-25 orange-on-water 720x1280 60f: 83.4s capture loop (1.39s/f) vs Godot ~1.2s/f flat/small (fill 6.9% MAD 4.67) vs C++ CPU SS1 0.58s/f worse look; three fill 20.3% MAD 26.76, peel bump+rippled water+foam+gradient sky, leaf saucer/pale sky defects. Replaces Godot as preferred fast 3D candidate; Cycles quality primary. benchmarks/RESULTS-2026-12-25-threejs-cpp-3d.md",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT source (mrdoob/three.js); isolated npm install, local render only, no account/telemetry",
+   "known_limitations": [
+    "stylized look, below animated-film bar as-is",
+    "1080x1920 timing untested",
+    "CDP PNG capture inflates per-frame cost",
+    "file:// module CORS: must HTTP-serve scene"
+   ],
+   "primary_alternative": "Blender Cycles (quality primary)",
+   "secondary_alternative": "Godot Movie Maker (demoted 2026-12-25)",
    "offline_alternative": "UNKNOWN",
    "fallback_instructions": "Use documented alternative in this entry; keep previous stable version.",
    "rollback_instructions": "Remove installed copy / pin previous version; library never auto-updates production.",
-   "recommended_uses": [],
-   "when_not_to_use": [],
+   "recommended_uses": [
+    "fast 3D-motion candidate track: previews, simple-shape phenomenon scenes, iteration"
+   ],
+   "when_not_to_use": [
+    "hero/film-quality scenes (Cycles)",
+    "claiming film quality without judged prototype"
+   ],
    "maintenance_status": "UNKNOWN",
-   "next_review": "2026-12-29",
+   "next_review": "2026-12-31",
    "current_status": "TESTED",
    "domains": [
     "animation",
@@ -680,8 +693,8 @@
     "applications": "WebGL/WebGPU 3D in the browser; procedural scenes and motion."
    },
    "domain_priority": {
-    "animation": 70,
-    "video": 70,
+    "animation": 80,
+    "video": 78,
     "design": 70,
     "applications": 70
    }
@@ -7938,9 +7951,9 @@
    "last_activity": "2026-12-17"
   },
   {
-   "version": "UNKNOWN",
+   "version": "13.9.1 (npm, pinned; integrity sha512 verified from registry metadata)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "Apache-2.0 allows commercial use with notice",
    "output_rights": "Audit reports are yours",
    "usage_limits": "local, no quotas; auditing third-party pages loads them like a browser visit",
@@ -7948,21 +7961,22 @@
     "Linux (Node + Chrome)"
    ],
    "required_permissions": "network access to audited page; runs headless Chrome - audit only pages you may load, never with logged-in sessions",
-   "hardware_requirements": "Node + Chrome/Chromium (not present in this VM - untested here)",
+   "hardware_requirements": "Node + Chrome; isolated test: lighthouse 94MB node_modules + chrome-headless-shell 131.0.6778.204 242MB, ~14-16s/page on shared CPU",
    "dependencies": [
     "node",
     "chrome/chromium"
    ],
-   "installation_method": "npm i -g lighthouse (pin exact version; audit deps first)",
-   "usage_examples": "lighthouse https://example.com --only-categories=seo,performance",
-   "test_results": "Not tested 2026-12-23: no Chrome/Chromium in this environment. Next: isolated install with pinned Chromium, audit a synthetic local page, record scores/time/RAM.",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "isolated: npm install --ignore-scripts lighthouse@13.9.1 + @puppeteer/browsers chrome-headless-shell@131.0.6778.204; CHROME_PATH=<shell> (system Meta Chromium refuses direct launch: Hatch WebGL policy)",
+   "usage_examples": "CHROME_PATH=<chrome-headless-shell> lighthouse http://127.0.0.1:8931/good.html --only-categories=seo,accessibility,best-practices --chrome-flags='--no-sandbox --disable-gpu' (مجرّب 2026-12-25)",
+   "test_results": "TESTED_NARROW 2026-12-25: local synthetic good page seo/accessibility/best-practices 100/100/100 zero failed audits; planted-defect page 82/53/92, 7/7 planted defects caught (color-contrast, html-has-lang, image-alt, landmark-one-main, doctype, charset, meta-description). benchmarks/RESULTS-2026-12-25-lighthouse.md",
+   "quality_score": 74,
+   "evidence_level": "TESTED",
+   "security_status": "SECURITY_REVIEWED (official Google npm package, --ignore-scripts install, local pages only, no logged-in sessions)",
    "known_limitations": [
-    "needs Chrome - heavy download, pin + checksum",
+    "heavy: 94MB + 242MB headless shell; pin both versions",
     "lab scores are not real-user or ranking proof",
-    "SEO category is basic checks, not keyword/content strategy"
+    "SEO category is basic checks, not keyword/content strategy",
+    "performance category not tested this cycle (local synthetic page only)"
    ],
    "primary_alternative": "manual page review (current)",
    "secondary_alternative": "PageSpeed Insights web (external service, not registered)",
@@ -7977,9 +7991,9 @@
     "auditing with logged-in identity sessions",
     "claiming ranking guarantees from scores"
    ],
-   "maintenance_status": "active (updated 2026-12-23)",
-   "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "maintenance_status": "active (npm 13.9.1 verified 2026-12-25)",
+   "next_review": "2027-01-25",
+   "current_status": "TESTED",
    "domains": [
     "marketing",
     "applications",
@@ -7997,14 +8011,14 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
-    "Linux": "DOCUMENTED"
+    "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 2,
+    "successes": 2,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "confidence": "narrow: synthetic local pages"
    },
    "domain_priority": {
     "quality-gates": 68,
@@ -8026,7 +8040,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-25"
   },
   {
    "version": "UNKNOWN",
@@ -12684,7 +12698,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "output_rights": "yours (transcribed audio keeps its own rights)",
    "usage_limits": "unlimited local (model downloads from Hugging Face)",
    "supported_platforms": [
@@ -12699,7 +12713,7 @@
    "name": "Kokoro-82M",
    "type": "AI Model",
    "category": "voice-generation",
-   "version": "UNKNOWN",
+   "version": "v1.0 ONNX quantized (onnx-community/Kokoro-82M-v1.0-ONNX, tested 2026-12-25)",
    "domains": [
     "voice-generation",
     "audio",
@@ -12712,44 +12726,47 @@
    "license": "Apache-2.0",
    "commercial_rights": "per license_layers",
    "required_permissions": "local process; network only for pinned model download; reference audio you supply",
-   "hardware_requirements": "PyTorch/F5 DiT ~336M params, checkpoint ~1.3GB class; CPU-only speed/RAM unmeasured - main risk on 4vCPU/8GB",
+   "hardware_requirements": "CPU ONNX quantized 92MB; synth RTF 0.5-0.9x measured under concurrent render load (floor, re-measure unloaded); RAM fine on 8GB",
    "dependencies": [
-    "python3",
-    "torch",
-    "habibi-tts (PyPI)",
-    "vocos vocoder"
+    "onnxruntime",
+    "numpy",
+    "G2P frontend (misaki/espeak-ng) for production text input"
    ],
-   "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not run locally yet; UNDER_REVIEW unscored",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "installation_method": "No install: pinned ONNX model+voice files from Hugging Face run on existing onnxruntime (tested 2026-12-25); kokoro-onnx wheel failed execution-risk check, deleted unrun",
+   "usage_examples": "am_michael manual-IPA hook sentences -> 3.6-3.9s audio, -23.5..-24 LUFS, head silence 0.42s tail 0.54-0.67s (trim+loudnorm gates required)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-kokoro-phonon-voice.md (3 English hook sentences, Whisper-tiny check, head-to-head vs chotu-tts; human listening pending)",
+   "quality_score": 73,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: Apache-2.0 code+weights, local ONNX data files only, no install executed",
    "known_limitations": [
-    "no Arabic, no German"
+    "no Arabic, no German",
+    "RTF <1x under load - re-measure unloaded before production",
+    "manual G2P caused pronunciation error; production needs real G2P (espeak-ng GPL frontend = external tool only, never in-app)",
+    "head/tail silence ~0.42/0.6s must be trimmed",
+    "human listening A/B vs Charon pending"
    ],
-   "primary_alternative": "current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota)",
-   "secondary_alternative": "audar-tts (UNDER_REVIEW)",
+   "primary_alternative": "chotu-tts TESTED 70 (fast draft voice, distilled from Kokoro)",
+   "secondary_alternative": "phonon-31m-en UNDER_REVIEW (Apache-2.0, install gate blocked) / Charon free quota (not commercial-approved)",
    "offline_alternative": "itself after model download",
    "recommended_uses": [
-    "local Arabic TTS candidate trial (MSA specialized checkpoint only)"
+    "local commercial English narration quality candidate for Curious Every Day after G2P route + human listening"
    ],
    "when_not_to_use": [
-    "monetized output from Unified/SAU/UAE CC-BY-NC-SA weights",
-    "cloning any voice without documented consent",
-    "replacing approved voice without human listening A/B"
+    "Arabic narration",
+    "production before human listening and unloaded RTF re-measure",
+    "shipping GPL espeak-ng frontend inside an app"
    ],
-   "maintenance_status": "documented 2026-12-23; stars high",
+   "maintenance_status": "v1.0 Jan 2025, no new version since; widely used",
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 3,
+    "successes": 3,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "none - untested"
+    "confidence": "medium (synthesis+ASR check only, no human listening)"
    },
    "license_layers": {
     "code": "Apache-2.0",
@@ -12766,12 +12783,12 @@
     "reels": 70
    },
    "domain_notes": {
-    "voice-generation": "إنجليزي+7 لغات (لا عربي/ألماني)؛ Apache كامل وخفيف CPU. للإنجليزي فقط.",
+    "voice-generation": "مختبر ضيق 73: صوت إنجليزي تجاري Apache كامل، أبطأ من chotu وأعلى جودة موثقة؛ بانتظار G2P وسماع بشري.",
     "ai-models": "TTS إنجليزي 82M Apache، لا عربي/ألماني",
     "audio": "82M TTS, 54 voices, 8 languages, CPU-friendly",
-    "reels": "82M TTS, 54 voices, 8 languages, CPU-friendly"
+    "reels": "مرشح جودة للصوت الإنجليزي التجاري؛ قص صمت الرأس/الذيل + loudnorm إلزامي."
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-25"
   },
   {
    "last_release": "UNKNOWN",
@@ -12868,7 +12885,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "output_rights": "per license_layers",
    "usage_limits": "see known_limitations",
    "supported_platforms": [
@@ -12876,7 +12893,7 @@
    ],
    "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
    "rollback_instructions": "Remove isolated install; keep existing method untouched.",
-   "next_review": "2026-12-30",
+   "next_review": "2026-12-31",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "id": "voicestudio",
@@ -12902,11 +12919,11 @@
    ],
    "installation_method": "audit release/installer + model manager licenses in isolated env; pin version; disable default NC engine for monetized work",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run locally yet; verified from original GitHub source 2026-12-23 (license/stars/pushed_at via GitHub API + README/LICENSE). UNDER_REVIEW/REJECTED unscored.",
+   "test_results": "2026-12-25 source audit (no code executed): official LICENSE-NOTICE.md confirms default k2-fsa/OmniVoice pretrained weights CC-BY-NC (non-commercial) + separate Boson Higgs/Llama terms in audio_tokenizer; monetized Reel output on default path forbidden. QUARANTINED, not deleted: re-review only with a named commercially-cleared weight set verified per layer.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "current_status": "QUARANTINED",
+   "security_status": "QUARANTINED 2026-12-25: default weights non-commercial; voice-cloning centric (consent rules); audit scripts/deps before any isolated run",
    "known_limitations": [
     "DEFAULT OmniVoice weights CC-BY-NC: monetized output FORBIDDEN",
     "AGPL app: external only, never embed closed app",
@@ -12931,7 +12948,7 @@
    },
    "license_layers": {
     "code": "AGPL-3.0",
-    "weights": "default OmniVoice CC-BY-NC NON-COMMERCIAL; per-engine check required",
+    "weights": "default OmniVoice CC-BY-NC non-commercial (official LICENSE-NOTICE 2026-12-25); alternatives each separate gate",
     "data": "UNKNOWN",
     "audio": "default engine output non-commercial; per-engine",
     "fonts": "UNKNOWN",
@@ -14451,7 +14468,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,
@@ -14543,7 +14560,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,
@@ -14633,7 +14650,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,
@@ -14816,7 +14833,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
    "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
    "quality_score": null,
@@ -15063,7 +15080,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - pending tested example",
    "test_results": "UNKNOWN - pending simulation test",
    "quality_score": null,
@@ -15140,7 +15157,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "npx style-dictionary build (config: source tokens.json, css/variables platform) -> vars.css",
    "test_results": "Isolated npm style-dictionary@4.4.0 --ignore-scripts (Apache-2.0, 169 pkgs/56MB deleted): tokens.json (color+dimension) -> css/variables vars.css correct. Transitive glob@10.5.0 deprecation/vuln warning noted; local build only.",
    "quality_score": 68,
@@ -15297,7 +15314,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - pending tested example",
    "test_results": "UNKNOWN - pending simulation test",
    "quality_score": null,
@@ -15814,7 +15831,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -15898,7 +15915,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -15981,7 +15998,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16064,7 +16081,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16148,7 +16165,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16232,7 +16249,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16315,7 +16332,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16399,7 +16416,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16478,7 +16495,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
    "quality_score": null,
@@ -16649,7 +16666,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
    "quality_score": null,
@@ -16736,7 +16753,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
    "quality_score": null,
@@ -16820,7 +16837,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
    "quality_score": null,
@@ -16904,7 +16921,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Not installed/run 2026-12-23; source documented from Hussein R. Atwi page sweep (60 videos, 2026-06-23..2026-12-17) + original-source verification; simulation before score.",
    "quality_score": null,
@@ -16988,7 +17005,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN",
    "test_results": "ممتاز MIT لكن يحتاج استضافة دائمة وعنواناً عاماً وتطبيق Meta؛ لا حاجة حالية بلا جمهور/عملاء، مؤجل لا مرفوض جودة",
    "quality_score": null,
@@ -17065,7 +17082,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN",
    "test_results": "ممتاز Apache لكن كلفته 80-180k توكن للكائن الواحد تقدير مشروعه؛ أغلى من بدائلنا الحالية، مؤجل حتى حاجة 3D حقيقية",
    "quality_score": null,
@@ -17145,7 +17162,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN",
    "test_results": "الكود MIT لكن التحليل يحتاج حساب GitHub Copilot؛ ليس مجانياً فعلياً بطريقة استخدامنا",
    "quality_score": null,
@@ -17222,7 +17239,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN",
    "test_results": "مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة",
    "quality_score": null,
@@ -17566,7 +17583,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Documented reject/defer 2026-12-23 from Muqtada Najm page sweep; see description.",
    "quality_score": null,
@@ -17640,7 +17657,7 @@
    "required_permissions": "UNKNOWN - verify least-privilege before install",
    "hardware_requirements": "CPU; scales with resolution/filters",
    "dependencies": [],
-   "installation_method": "npx hyperframes init (isolated, pin version)",
+   "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
    "test_results": "Documented reject/defer 2026-12-23 from Muqtada Najm page sweep; see description.",
    "quality_score": null,
@@ -18533,7 +18550,7 @@
   {
    "version": "UNKNOWN (pin commit before test)",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT code; README: every sound it makes is yours to use (verify LICENSE + recording provenance before commercial reliance)",
    "output_rights": "yours per README (unverified for learned-from-recording designs)",
    "usage_limits": "local CPU; base install ~350MB (numpy/scipy/soundfile/soxr/numba); listen extra downloads ~1.1GB models - excluded until weights licenses audited",
@@ -18554,7 +18571,7 @@
    ],
    "installation_method": "pip install 'earshot @ git+https://github.com/Leonxlnx/earshot@<pinned-commit>' isolated only; PyPI name belongs to another project",
    "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Not tested locally. Documented 2026-12-23 from official repo: MIT, 7,706 stars, created 2026-10-15 (young), 922 designs incl. whoosh/interface/foley, 309 learned from 692 public-domain recordings (provenance audit required), includes 3 music loops (exclude - no music rule), listen models CLAP/AST weights licenses separate. No score before isolated test + provenance/security audit.",
+   "test_results": "Not tested locally. Documented 2026-12-23 from official repo: MIT, 7,706 stars, created 2026-10-15 (young), 922 designs incl. whoosh/interface/foley, 309 learned from 692 public-domain recordings (provenance audit required), includes 3 music loops (exclude - no music rule), listen models CLAP/AST weights licenses separate. No score before isolated test + provenance/security audit. | 2026-12-25 text audit @613c867: MIT, base deps numpy/scipy/soundfile/soxr/numba; catalogue includes 3 music loops+drums - category whitelist mandatory (no-music rule); code not executed (execution-risk refusal), stays UNDER_REVIEW unscored; uisfx CC0-audio waitlisted in benchmarks/RESULTS-2026-12-25-critique-silent-clip-black.md (cap 59/59).",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW - young repo, git-install supply chain, pin commit + audit scripts/deps/network before running",
@@ -19415,9 +19432,9 @@
    "last_activity": "2026-12-24"
   },
   {
-   "version": "1.0.0",
+   "version": "2.1.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT (ours), commercial use allowed",
    "output_rights": "yours",
    "usage_limits": "local, no quotas",
@@ -19430,13 +19447,14 @@
     "python3"
    ],
    "installation_method": "none - stdlib script in repo",
-   "usage_examples": "python3 templates/captions-rtl/caption_guard.py captions.ass --duration 32 -> JSON pass/defects/warnings (exit 1 on defect); SRT also accepted, format auto-detected",
-   "test_results": "benchmarks/RESULTS-2026-12-24-caption-style-guard.md",
+   "usage_examples": "python3 templates/captions-rtl/caption_guard.py captions.ass --duration 30 [--lang en|ar] -> JSON pass/defects/warnings (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-caption-align-held.md (v2.1 held-highlight gate: >1.20s defect measured on 1018 real events, kite/swing/straw +2/+3/+3 named defects, domino +0, planted pass/fail; estimation timing killed MAE 246ms vs WordBoundary) + RESULTS-2026-12-25-caption-guard-en.md (v2 English)",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
    "known_limitations": [
-    "اصطناعي فقط؛ المزامنة مع الصوت الفعلي والجمال حكم بشري",
+    "المزامنة مع الصوت الفعلي والجمال حكم بشري/«الصور»",
+    "عرض السطر تقدير 0.58em/حرف يعتمد على الخط",
     "ASS: مجموع \\k فقط، لا توقيت كل كلمة مقابل الصوت"
    ],
    "primary_alternative": "cut_guard.py timing + human viewing",
@@ -19445,7 +19463,7 @@
    "fallback_instructions": "beat plan + human scrub.",
    "rollback_instructions": "Delete template folder; no state.",
    "recommended_uses": [
-    "فحص كل كابشن عربي SRT/ASS قبل حرقه في الريلز"
+    "فحص كل كابشن عربي/إنجليزي SRT/ASS قبل حرقه في الريلز (MarginV 440-560، خط 80-88، قطعة <=20 حرفاً عند 84)"
    ],
    "when_not_to_use": [
     "بديلاً عن حكم بشري على المعنى والجمال"
@@ -19463,7 +19481,7 @@
    "name": "Caption Guard Checker (ours)",
    "type": "Template",
    "category": "reels",
-   "description": "قالبنا: حارس كابشن عربي RTL كاراوكي SRT/ASS قبل الحرق — تداخل، 2-3 كلمات، مدة، سرعة قراءة بلا تشكيل، فجوات، بداية متأخرة، لاتيني/بيدي، عالق، مجموع وسوم \\k مقابل مدة السطر، PlayRes + ASS style guard (Fontsize/MarginV scaled, alignment) + karaoke segment-count vs words (2026-12-24)",
+   "description": "قالبنا: حارس كابشن كاراوكي SRT/ASS قبل الحرق، عربي RTL وإنجليزي (كشف لغة تلقائي) — تجميع أحداث تظليل الكلمة قطعةً واحدة، تداخل، 2-3 كلمات، مدة/سرعة قراءة، فجوات، عالق، مجموع \\k، منطقة أمان سفلية MarginV>=380، حجم خط إنجليزي >=64، عرض سطر مقدّر مقابل صندوق الهوامش (2026-12-25 v2)",
    "official_url": "templates/captions-rtl",
    "source_repository": "templates/captions-rtl/caption_guard.py",
    "license": "MIT (ours)",
@@ -19473,11 +19491,11 @@
     "Linux": "VERIFIED"
    },
    "usage_stats": {
-    "tests_run": 2,
-    "successes": 2,
+    "tests_run": 3,
+    "successes": 3,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "medium (simulation 2026-12-24)"
+    "confidence": "high (6 real files + planted 8/8, 2026-12-25)"
    },
    "license_layers": {
     "code": "MIT (ours)",
@@ -19487,7 +19505,7 @@
     "fonts": "none",
     "service": "none"
    },
-   "last_activity": "2026-12-24",
+   "last_activity": "2026-12-25",
    "domain_priority": {
     "captions-rtl": 92,
     "reels": 80,
@@ -22615,9 +22633,9 @@
    }
   },
   {
-   "version": "1.0.0",
+   "version": "1.2.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT, commercial use allowed",
    "output_rights": "yours",
    "usage_limits": "local, no quotas",
@@ -22631,13 +22649,13 @@
    ],
    "installation_method": "none - stdlib script in repo",
    "usage_examples": "python3 templates/publishing-scheduling/slot_planner.py queue.json -> assignments/rejected JSON (exit 1 if any rejected)",
-   "test_results": "benchmarks/RESULTS-2026-12-24-slot-planner.md: planted sample 4/4 defects rejected (70/defects, cross-language, self-judge 95, same reel two identities); 94 before 86 (FIFO inverted); 20:00 same-day skipped inside 60m lead; instagram reel pushed off cancellation-pending slot; separate identity queues share clock slot; clean queue exit 0",
+   "test_results": "benchmarks/RESULTS-2026-12-24-slot-planner.md: planted sample 4/4 defects rejected (70/defects, cross-language, self-judge 95, same reel two identities); 94 before 86 (FIFO inverted); 20:00 same-day skipped inside 60m lead; instagram reel pushed off cancellation-pending slot; separate identity queues share clock slot; clean queue exit 0 | 2026-12-25 v1.1.0 head-to-head same 6 planted: old assigned paused ar94 + rejected eligible en82 (<85 stale floor); new 6/6 (en91 12:00, en82 20:00, en80/ar94-paused/en84-defect/en95-self rejected with reasons), clean queue exit 0, explicit reopen override exit 0 (benchmarks/RESULTS-2026-12-25-slot-planner-english80.md) | 2026-12-25 v1.2.0 accounts-registry gate head-to-head same planted queue+real accounts.json: old assigned blocked tiktok/pinterest, no-entry instagram/snapchat, unknown myspace, exit 0, clean reel pushed off 12:00 (1/4); new 4/4 (en88 12:00 verified, en90/en86/en84 rejected named reasons), no-registry plans marked unverified, 00:14 regression unchanged (benchmarks/RESULTS-2026-12-25-slot-planner-accounts.md)",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
    "known_limitations": [
     "planner only: does not schedule or publish; native platform scheduling + schedule_gate proof still required",
-    "identity map fixed to haltaalam_ar/curious_en; new identity needs code change",
+    "identity map fixed to haltaalam_ar (paused by default, English-only 2026-12-24)/curious_en; reopening needs explicit paused_identities in input on owner order; new identity needs code change",
     "ledger quality bounds it: unrecorded platform scheduling is invisible"
    ],
    "primary_alternative": "manual FIFO slot picking (rejected: inverted priority, no defect filter)",
@@ -22662,7 +22680,7 @@
    "name": "Slot planner (highest-first 12:00/20:00 queue assignment)",
    "type": "Tool",
    "category": "publishing-scheduling",
-   "description": "Assigns «الصور» >=85 zero-defect Reels to 12:00/20:00 Asia/Amman slots, highest score first, separate Arabic/English identity queues, skipping ledger-occupied and cancellation-pending slots, lead-time aware. Rejects <85, non-«الصور» judge, defects, cross-language identity, same reel under two identities, already-scheduled. schedule_gate validates one card, metadata_guard its text; this assigns the queue.",
+   "description": "Assigns «الصور» >80 zero-defect English (Curious Every Day) Reels to 12:00/20:00 Asia/Amman slots, highest score first, skipping ledger-occupied and cancellation-pending slots, lead-time aware. Rejects <=80, non-«الصور» judge, defects, cross-language identity, paused Arabic identity (English-only order 2026-12-24, explicit paused_identities override only on reopening), same reel under two identities, already-scheduled. 85+ is the target, not the floor. schedule_gate validates one card, metadata_guard its text; this assigns the queue.",
    "official_url": "https://github.com/moaz76943-creator/Saleem-AI-Capabilities-Hub",
    "source_repository": "templates/publishing-scheduling/slot_planner.py (ours)",
    "license": "MIT (ours)",
@@ -22701,7 +22719,7 @@
     "reels-critique-repair": "قياس عيب محدد بمكانه: نعومة/ضغط/تباين",
     "simulation": "عيوب مزروعة: ضبابية/تكبير/CRF45/شريط ساطع كُشفت كلها",
     "captions-rtl": "تباين الكابشن المحروق ضد بكسلات المشهد الفعلية",
-    "publishing-scheduling": "Queue assignment: highest-first 12:00/20:00 Amman per identity vs ledger; rejects <85/cross-language/self-judge; plan only, native scheduling + proof still required."
+    "publishing-scheduling": "Queue assignment: highest-first 12:00/20:00 Amman, English-only, «الصور» >80 zero-defect vs ledger; paused Arabic identity rejected; plan only, native scheduling + proof still required."
    }
   },
   {
@@ -23934,7 +23952,7 @@
   {
    "version": "4.3-stable (local binary, pinned in test)",
    "last_release": "4.3-stable official 77dcf97d8 (local); newer 4.x exists upstream, untested",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT commercial allowed, no paid tier, no per-render fees",
    "output_rights": "yours",
    "usage_limits": "local render only; Movie Maker needs display/Xvfb (headless=dummy renderer, records nothing)",
@@ -23951,7 +23969,7 @@
    ],
    "installation_method": "official linux x86_64 zip extracted to ~/workspace/tools/godot (already present)",
    "usage_examples": "xvfb-run -a Godot --path proj --resolution 720x1280 --write-movie frames/f.png --fixed-fps 30 --quit-after 60",
-   "test_results": "TESTED 2026-12-24 isolated, orange-on-water 2s 720x1280 60f: 71-77s wall (~1.2s/frame, llvmpipe 427-469ms/frame) vs Blender Cycles 29.5s/frame and EEVEE-software >391s unfinished (killed). Motion verified (fill 5.7->7.0%, MAD 3.62). Visual: flat water/background, game look, below film bar. benchmarks/RESULTS-2026-12-24-godot-eevee-3d.md",
+   "test_results": "TESTED 2026-12-24 isolated, orange-on-water 2s 720x1280 60f: 71-77s wall (~1.2s/frame, llvmpipe 427-469ms/frame) vs Blender Cycles 29.5s/frame and EEVEE-software >391s unfinished (killed). Motion verified (fill 5.7->7.0%, MAD 3.62). Visual: flat water/background, game look, below film bar. benchmarks/RESULTS-2026-12-24-godot-eevee-3d.md | DEMOTED secondary 2026-12-25: Three.js SwiftShader similar speed, far fuller frame (benchmarks/RESULTS-2026-12-25-threejs-cpp-3d.md)",
    "quality_score": 72,
    "evidence_level": "TESTED_NARROW",
    "security_status": "MIT source (godotengine/godot); local binary run only, no account/telemetry observed",
@@ -24433,11 +24451,785 @@
     "quality-gates": "بوابة سلاسة حركة قبل الجدولة.",
     "reels": "حركة فيلم لا تقطع رخيص."
    }
+  },
+  {
+   "version": "0.1.1",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-24",
+   "commercial_rights": "Apache-2.0, commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light (CPU, mono 48kHz decode)",
+   "dependencies": [
+    "node >=20",
+    "ffmpeg/ffprobe on PATH"
+   ],
+   "installation_method": "isolated: npm pack shortform-qc@0.1.1, run dist/cli.js directly; no global install",
+   "usage_examples": "node dist/cli.js reel.mp4 --format 9:16 --duration 35 --srt reel.srt --platform tiktok,youtube,instagram (exit 1 on any FAIL)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-shortform-qc.md: defect sample 4/4 planted caught (loudness -51.75, freeze ratio 0.994/6s, SRT 62cps, missing color tags); good sample exposed real defect in our encode (color_primaries/transfer unknown despite output flags) fixed by setparams filter, then all PASS exit 0",
+   "quality_score": 78,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "complements, never replaces frame_guard/hook_check/splice_guard: no blur/block/contrast, hook onset, black-head, splice or meaning judgment",
+    "SRT only (our karaoke is ASS - export SRT sidecar for cps check); safe-zone helper not yet exercised",
+    "young 0.1.1 single-maintainer package; pin version, re-verify on update"
+   ],
+   "primary_alternative": "our guard suite (frame/hook/splice/video guards) - wider on visual defects, blind to Rec.709 tags/frame-count/dup-ratio/SRT-cps",
+   "secondary_alternative": "video-qc-mcp / vdi (documented 2026-12-24, untested, heavier MCP surface)",
+   "offline_alternative": "manual ffprobe + loudnorm",
+   "fallback_instructions": "manual waveform scrub at cut points.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "final pre-schedule gate on the exact mp4 + SRT sidecar; encode with setparams bt709 filter so primaries/transfer tags survive"
+   ],
+   "when_not_to_use": [
+    "as sole quality judgment - beauty/meaning/voice remain peer (alsuwar) gate"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "quality-gates",
+    "reels-critique-repair"
+   ],
+   "id": "shortform-qc",
+   "name": "shortform-qc (pre-publish short-form QC gate)",
+   "type": "CLI",
+   "category": "video-qc",
+   "description": "Zero-dependency Node CLI over ffmpeg/ffprobe: -14 LUFS/true-peak, Rec.709 triple-tag+limited range, resolution/fps/duration/A-V sync, exact frame count, duplicated-frame ratio + freezes, SRT readability (42 chars/line, 2 lines, 17 cps), platform safe-zone + license helpers.",
+   "official_url": "https://www.npmjs.com/package/shortform-qc",
+   "source_repository": "https://github.com/saihdez/geeper",
+   "license": "Apache-2.0 (LICENSE in npm tarball verified 2026-12-24; 48KB unpacked, zero dependencies, no install scripts)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic planted cases 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-24",
+   "domain_priority": {
+    "editing": 1,
+    "quality-gates": 2,
+    "reels": 3
+   },
+   "domain_notes": {
+    "editing": "طقطقة وصلة القص في الملف النهائي تفشل مغلقة.",
+    "quality-gates": "بوابة صوت ملف نهائي: قفزة/انحناءة عينة عند القص.",
+    "reels": "لا طقطقة مسموعة بين المشاهد."
+   }
+  },
+  {
+   "version": "0.1.9 (npm, pinned in test)",
+   "last_release": "0.1.9 (npm, verified 2026-12-25)",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "MIT commercial allowed, no paid tier, no per-render fees",
+   "output_rights": "yours",
+   "usage_limits": "local render only; needs Chrome (own download or GIVEMOTION_CHROME) + ffmpeg",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + headless Chrome; no account/API key",
+   "hardware_requirements": "Node 24 tested, ffmpeg, Chrome (reused puppeteer cache in test)",
+   "dependencies": [
+    "node",
+    "ffmpeg",
+    "chrome"
+   ],
+   "installation_method": "npm install givemotion@0.1.9 (isolated, pin, --ignore-scripts)",
+   "usage_examples": "GIVEMOTION_CHROME=<chrome> npx givemotion render hook.html -o out.mp4; givemotion check/snapshot/review/analyze",
+   "test_results": "TESTED 2026-12-25 isolated: install 2.7MB zero deps; 2s English hook rendered 39.7s -> full 1080x1920 30fps 2.000s h264 ungated (vawe incumbent: 75s -> 540x960 draft, ship gated); frame-checked motion/clipping OK. Audio/captions/full-Reel untested. benchmarks/RESULTS-2026-12-25-givemotion.md",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT source (givemotion/givemotion); zero npm dependencies; no account; no telemetry found in test",
+   "known_limitations": [
+    "flat HTML/CSS look - not 3D film quality",
+    "young project (0.1.9), single maintainer",
+    "render ~1.5fps full-size: 35s Reel ~12min extrapolated, unmeasured",
+    "audio mux + karaoke captions block untested",
+    "needs Chrome binary"
+   ],
+   "primary_alternative": "ffmpeg/Manim (current)",
+   "secondary_alternative": "vawe",
+   "offline_alternative": "ffmpeg/Manim",
+   "fallback_instructions": "Keep Manim/ffmpeg primary; givemotion preferred HTML-template/hook track, vawe secondary.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "قوالب HTML هوك/كابشن إنجليزية كاملة الحجم بلا بوابة موافقة",
+    "فحص/مراجعة/تحليل مدمج قبل الرندر الكامل"
+   ],
+   "when_not_to_use": [
+    "بديل عن مسار 3D animated-film",
+    "رندر ريلز كامل قبل قياس زمن 30-40ث + صوت + كابشن"
+   ],
+   "maintenance_status": "active (npm 0.1.9, verified 2026-12-25)",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "ready-templates"
+   ],
+   "id": "givemotion",
+   "name": "givemotion",
+   "type": "Tool",
+   "category": "video",
+   "description": "محرك HTML إلى MP4 للوكلاء، MIT، صفر تبعيات، بلوكات/كابشن/فحص/مراجعة مدمجة",
+   "official_url": "https://github.com/givemotion/givemotion",
+   "source_repository": "https://github.com/givemotion/givemotion",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-25, not in production yet",
+   "domain_priority": {
+    "motion-graphics": 82,
+    "ready-templates": 82
+   },
+   "domain_notes": {
+    "motion-graphics": "HTML templates full-size ungated, ~6x vawe pixel throughput",
+    "ready-templates": "22 blocks + skill pack, render verified 2026-12-25"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN - system fonts in test, verify before shipping",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-25",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "0.9.x preview (documented)",
+   "last_release": "2026-12-21",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "free incl. commercial during research preview only; later versions may be paid",
+   "output_rights": "yours per preview license",
+   "usage_limits": "preview only",
+   "supported_platforms": [
+    "macOS",
+    "Linux",
+    "Windows"
+   ],
+   "required_permissions": "local install; daily npm version check (disableable)",
+   "hardware_requirements": "Apple Silicon or NVIDIA/AMD GPU with Vulkan ray queries; CPU-only unsupported, paid cloud otherwise",
+   "dependencies": [
+    "GPU with ray queries or paid Voyager workspace"
+   ],
+   "installation_method": "DO NOT INSTALL on CPU-only VM; documented rejection 2026-12-25",
+   "usage_examples": "none - rejected at gates",
+   "test_results": "REJECTED 2026-12-25 documented (no install): needs GPU ray queries or paid cloud ($19/mo workspace + GPU/second); preview license may become paid. Fails truly-free + CPU-only gates. benchmarks/RESULTS-2026-12-25-threejs-cpp-3d.md",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "security_status": "source-available preview; not installed",
+   "known_limitations": [
+    "no CPU rendering route on this VM",
+    "license terms for later versions unset",
+    "research preview, fog/volumes ignored"
+   ],
+   "primary_alternative": "Three.js SwiftShader (fast track) / Blender Cycles (quality)",
+   "secondary_alternative": "Godot Movie Maker",
+   "offline_alternative": "Three.js local",
+   "fallback_instructions": "Use Three.js/Cycles routes.",
+   "rollback_instructions": "Nothing installed.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "CPU-only free pipeline"
+   ],
+   "maintenance_status": "research preview (2026-11/12)",
+   "next_review": "2027-01-15",
+   "current_status": "REJECTED",
+   "domains": [
+    "animation",
+    "video"
+   ],
+   "id": "vork",
+   "name": "vork (Voyager)",
+   "type": "Tool",
+   "category": "3d",
+   "description": "Headless 3D/VFX render engine for AI agents, JSON scenes, Rust/Slang Vulkan/Metal.",
+   "official_url": "https://voyager.so/blog/what-is-vork",
+   "source_repository": "https://github.com/voyager-so/vork",
+   "license": "vork Preview License (source-available, not open source)",
+   "cost_classification": "FREE_LIMITED",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": {
+    "animation": 10,
+    "video": 10
+   },
+   "domain_notes": {
+    "animation": "REJECTED: GPU/paid-cloud only",
+    "video": "REJECTED: GPU/paid-cloud only"
+   },
+   "license_layers": {
+    "code": "proprietary service",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "proprietary paid"
+   },
+   "last_activity": "2026-12-24",
+   "cpu_only_supported": true
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-01",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "phonon-31m-en",
+   "name": "Phonon 31m English (Gradium)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "31m-en q8 GGUF 64.5MB (released 2026-10-20, untested here)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "ai-models"
+   ],
+   "description": "صوت إنجليزي محلي 31M: أوزان+أصوات+tokenizer Apache-2.0 تجاري صريح، ~100 صوت، 24kHz؛ كل نماذج 40m CC BY-NC ممنوعة تجارياً.",
+   "official_url": "https://huggingface.co/gradium/phonon-31m-en",
+   "source_repository": "https://github.com/gradium-ai/xn-ptts",
+   "license": "Apache-2.0 (weights+tokenizer+voices, official HF card read 2026-12-25); runtime MIT OR Apache-2.0",
+   "commercial_rights": "allowed for 31m-en only; all 40m Phonon models CC BY-NC 4.0 forbidden commercially",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU q8 64.5MB, vendor claims realtime on Raspberry Pi 5 - unmeasured here",
+   "dependencies": [
+    "ptts runtime (PyPI) or Transformers>=5.21+torch"
+   ],
+   "installation_method": "BLOCKED: ptts 0.10.1 wheel failed execution-risk check 2026-12-25, deleted unrun; needs a route that passes the gate",
+   "usage_examples": "UNKNOWN - not run locally",
+   "test_results": "Not run locally; UNDER_REVIEW unscored (benchmarks/RESULTS-2026-12-25-kokoro-phonon-voice.md)",
+   "quality_score": null,
+   "evidence_level": "DOCUMENTED",
+   "current_status": "UNDER_REVIEW",
+   "security_status": "UNDER_REVIEW - install artifact failed execution-risk check, not executed",
+   "known_limitations": [
+    "English only (31m)",
+    "40m variants CC BY-NC - license trap",
+    "vendor Elo 2098 not independently reproduced here",
+    "cloning/design only via Gradium studio"
+   ],
+   "primary_alternative": "kokoro-tts TESTED_NARROW 73",
+   "secondary_alternative": "chotu-tts TESTED 70",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "isolated English commercial voice test once an install route passes the gate"
+   ],
+   "when_not_to_use": [
+    "any 40m Phonon model for monetized work",
+    "production before isolated test + human listening"
+   ],
+   "maintenance_status": "active (released 2026-10-20, runtime updated Dec 2026)",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 0,
+    "successes": 0,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "none - untested"
+   },
+   "license_layers": {
+    "code": "MIT OR Apache-2.0 (runtime)",
+    "weights": "Apache-2.0 31m-en only",
+    "data": "UNKNOWN",
+    "audio": "output yours",
+    "fonts": "n/a",
+    "service": "local only; cloning via Gradium studio"
+   },
+   "domain_priority": {
+    "voice-generation": 86,
+    "ai-models": 80,
+    "audio": 70,
+    "reels": 70
+   },
+   "domain_notes": {
+    "voice-generation": "مرشح إنجليزي تجاري Apache جديد؛ التثبيت محجوب بفحص المخاطر، لا درجة.",
+    "reels": "مرشح صوت إنجليزي فقط، غير مختبر.",
+    "audio": "31M English TTS, Apache-2.0 31m-en only",
+    "ai-models": "Phonon 31m-en Apache-2.0, 40m NC trap"
+   },
+   "last_activity": "2026-12-25"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "1.0.0 (2026-10-20)",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "CC0 commercial allowed, no attribution",
+   "output_rights": "CC0",
+   "usage_limits": "67MB total; selective download only; 48kHz/24-bit WAV",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "none - static audio files, no code execution",
+   "hardware_requirements": "CPU trivial; short wavs",
+   "dependencies": [],
+   "installation_method": "Selective raw download of needed category files + sounds.json; verify sha256 per file; never whole-repo into production; never commit audio here",
+   "usage_examples": "peak-normalize -12dBFS + cap 0.75s, then python3 templates/sfx-clean/sfx_guard.py file.wav; peak-align whoosh/pop at moment-sync.at, start-align transforms/foley",
+   "test_results": "benchmarks/RESULTS-2026-12-25-sfx-kit.md: 7 selective files, sha256 7/7 vs sounds.json, sfx_guard 6/7 raw (inflate 0.89s fail), 7/7 after normalize -12 + cap; whoosh sync.at=peak accurate, transform sync.at=start (peak +0.26-0.48s trap)",
+   "quality_score": 78,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED: static CC0 audio only, sha256 verified, no code executed in test",
+   "known_limitations": [
+    "raw peaks -7.6..-18dBFS: peak-normalize -12 mandatory before placing",
+    "sync.at semantics split by category (whoosh=peak, transform/foley=start): blind placement misplaces up to ~0.48s",
+    "tones/logo-stings/celebration/notifications/shimmers tuned pentatonic = music risk, excluded",
+    "pops/stretch pitch_strength 0.70-0.87 tonal-ish: human ear final judge",
+    "young repo v1.0.0 single release"
+   ],
+   "primary_alternative": "sfx-guard-check",
+   "secondary_alternative": "kenney-ui-audio",
+   "offline_alternative": "templates/sfx-clean make_sfx.py",
+   "fallback_instructions": "Keep make_sfx.py seeded takes primary for transitions; sfx-kit selective for phenomenon sounds (stretch/inflate/paper/bubble) we lack.",
+   "rollback_instructions": "Delete downloaded files; pipeline unchanged.",
+   "recommended_uses": [
+    "whooshes/pops/swishes/foley/shape-changes انتقائياً بعد تطبيع وحارس لكل ملف",
+    "مؤثرات ظواهر (مطّ/نفخ/ورق/فقاعة) لا يملكها make_sfx"
+   ],
+   "when_not_to_use": [
+    "tones/logo-stings/celebration/notifications/shimmers (تُقرأ موسيقى)",
+    "أي ملف لم يجتز sfx_guard بعد التطبيع"
+   ],
+   "maintenance_status": "young, single release",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "sfx-clean",
+    "reels",
+    "audio"
+   ],
+   "id": "sfx-kit",
+   "name": "SFX Kit (wyzowl)",
+   "type": "Asset Library",
+   "category": "sfx-clean",
+   "description": "320 مؤثر CC0 أصلي مولّد بالكود (whoosh/pop/foley/shape-changes) مع sync/level/sha256 لكل ملف؛ مختبر انتقائياً 7 ملفات",
+   "official_url": "https://github.com/wyzowl/sfx-kit",
+   "source_repository": "https://github.com/wyzowl/sfx-kit",
+   "license": "CC0-1.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "sfx-clean": 95,
+    "arabic-assets": 88,
+    "audio": 70
+   },
+   "domain_notes": {
+    "sfx-clean": "50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح",
+    "arabic-assets": "مؤثرات CC0 تجارية صريحة",
+    "audio": "50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح"
+   },
+   "license_layers": {
+    "code": "n/a",
+    "weights": "n/a",
+    "data": "CC0-1.0",
+    "audio": "CC0-1.0",
+    "fonts": "n/a",
+    "service": "n/a-local"
+   },
+   "last_activity": "2026-10-20",
+   "cpu_only_supported": true
+  },
+  {
+   "id": "video-qa-mcp",
+   "name": "video-qa-mcp (motion/facts critique gate)",
+   "type": "CLI",
+   "category": "video-qc",
+   "description": "Zero-dependency Node CLI+MCP over ffmpeg/ffprobe: static-span/sparse-windows, uniform-drift (frame-diff CV), crowded moving blocks, mid-film black, silent/quiet audio vs -14 LUFS, platform safe-zone edge intrusion, hook/attention/cover probes, facts unverified-number check, blind-review pack.",
+   "official_url": "https://www.npmjs.com/package/@suan-11/video-qa-mcp",
+   "source_repository": "https://github.com/suan-11/video-qa-mcp",
+   "license": "MIT (LICENSE in npm tarball verified 2026-12-25; 430KB unpacked, zero dependencies, no install scripts, no network in source)",
+   "commercial_rights": "MIT, commercial use allowed",
+   "output_rights": "yours",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "version": "0.5.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "last_activity": "2026-12-25",
+   "usage_limits": "local, no quotas; ~15-45s/file frame sampling",
+   "supported_platforms": [
+    "Linux (Node+ffmpeg)"
+   ],
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light CPU (ffmpeg sampling)",
+   "dependencies": [
+    "node >=20",
+    "ffmpeg/ffprobe on PATH"
+   ],
+   "installation_method": "isolated: npm pack @suan-11/video-qa-mcp@0.5.0, run bin/video-qa-mcp.mjs directly; no global install",
+   "usage_examples": "node bin/video-qa-mcp.mjs check reel.mp4 --platform reels --strict --json; node bin/video-qa-mcp.mjs facts FACTS.md captions.srt --strict",
+   "test_results": "benchmarks/RESULTS-2026-12-25-video-qa-mcp.md: static+silent 3/3, black-mid exact 3.00-3.53s, good sample exit 0 no false defect, facts caught hallucinated 87 (verified 1/2), real bubble-sphere Reel flagged uniform_drift CV0.28 + crowded_blocks 16",
+   "quality_score": 79,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED: source audit no network URLs, spawns ffmpeg/ffprobe shell:false",
+   "known_limitations": [
+    "complements, never replaces frame_guard/hook_check/splice_guard/shortform-qc/caption_guard: no blur/block/contrast, hook onset/loop, splice, color-tag or caption-text rules",
+    "crowded/uniform thresholds are heuristics (finish/reflex tiers, waivers); peer alsuwar score remains scheduling gate",
+    "slow ~15-45s/file: final gate only, not per-render loop",
+    "young 0.5.0 single-maintainer; pin version, re-verify on update"
+   ],
+   "primary_alternative": "our guard suite + shortform-qc (wider on visual/audio defects, blind to uniform-drift/crowded-blocks/facts-numbers)",
+   "secondary_alternative": "motioneyes (MIT pacing/flicker, heavier OpenCV+SciPy, untested); SteadyFrame rejected AWS/Bedrock-bound",
+   "offline_alternative": "manual frame-diff CV script",
+   "fallback_instructions": "Drop it; guard suite unchanged.",
+   "rollback_instructions": "Delete unpacked tarball folder; no state.",
+   "recommended_uses": [
+    "final critique gate on exact mp4 (uniform-drift/crowded/sparse/safe-zone)",
+    "facts check of every number in captions/script before render"
+   ],
+   "when_not_to_use": [
+    "as sole quality judgment or scheduling score"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "quality-gates",
+    "reels-critique-repair"
+   ],
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (planted + 1 real Reel 2026-12-25)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "local_path": "",
+   "cpu_only_supported": true,
+   "domain_priority": {
+    "quality-gates": 79,
+    "reels": 79
+   },
+   "domain_notes": {
+    "quality-gates": "حركة رتيبة/ازدحام حركة/أرقام مختلقة في الكابشن.",
+    "reels": "نقد حركة وأرقام قبل الجدولة."
+   }
+  },
+  {
+   "version": "0.2.10 (npm, pinned in test)",
+   "last_release": "0.2.10 (npm, verified 2026-12-25)",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "Apache-2.0 commercial allowed, no paid tier, no per-render fees",
+   "output_rights": "yours",
+   "usage_limits": "local render only; Electron runtime download ~160MB on setup; Linux CPU/SwiftShader backend (no GPU path)",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + Electron; no account/API key; setup writes ~/.local/state/seek2mp4 state file",
+   "hardware_requirements": "Node >=22.12 (24 tested), ffmpeg, Electron 45 bundled via setup",
+   "dependencies": [
+    "node",
+    "ffmpeg",
+    "electron"
+   ],
+   "installation_method": "npm install seek2mp4@0.2.10 (isolated, pin) + npx seek2mp4 setup",
+   "usage_examples": "npx seek2mp4 render page.html -o out.mp4 --width 1080 --height 1920 --fps 30 --duration 2 [--subframes 4]",
+   "test_results": "TESTED 2026-12-25 isolated head-to-head same 2s hook 1080x1920: 9.5s render (givemotion rerun 27.2s), motion-blur subframes4 18.9s, frames 5/30/59 visually equivalent. Install 293MB vs givemotion 2.7MB. benchmarks/RESULTS-2026-12-25-seek2mp4.md",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "Apache-2.0 source (TongDucThanhNam/seek2mp4); Electron dep; no account; setup state file disclosed",
+   "known_limitations": [
+    "renderer only: no captions/blocks/check/review",
+    "manual window.seek(t) authoring per element",
+    "293MB install incl Electron vs givemotion 2.7MB",
+    "young project 0.2.10, Linux CPU backend several x slower than its Windows GPU path",
+    "audio mux untested"
+   ],
+   "primary_alternative": "givemotion",
+   "secondary_alternative": "ffmpeg/Manim",
+   "offline_alternative": "ffmpeg/Manim",
+   "fallback_instructions": "givemotion stays preferred HTML-template track; seek2mp4 complementary fast backend for seek-driven/three.js pages.",
+   "rollback_instructions": "Remove isolated install + ~/.local/state/seek2mp4; pipeline unchanged.",
+   "recommended_uses": [
+    "رندر سريع لصفحات seek(t) الحتمية ومشاهد three.js/WebGL",
+    "motion blur حقيقي عبر subframes"
+   ],
+   "when_not_to_use": [
+    "بديل عن givemotion للقوالب/الكابشن",
+    "بديل عن مسار 3D animated-film"
+   ],
+   "maintenance_status": "active (npm 0.2.10, verified 2026-12-25)",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "ready-templates"
+   ],
+   "id": "seek2mp4",
+   "name": "seek2mp4",
+   "type": "Tool",
+   "category": "video",
+   "description": "محرك HTML إلى MP4 حتمي عبر window.seek(t)، Apache-2.0، motion blur، أسرع رندر من givemotion لكنه رندرر فقط",
+   "official_url": "https://github.com/TongDucThanhNam/seek2mp4",
+   "source_repository": "https://github.com/TongDucThanhNam/seek2mp4",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-25, not in production yet",
+   "domain_priority": {
+    "motion-graphics": 78,
+    "ready-templates": 70
+   },
+   "domain_notes": {
+    "motion-graphics": "2.2-2.9x givemotion render speed + motion blur, seek-driven pages",
+    "ready-templates": "no templates/blocks - renderer only"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN - system fonts in test, verify before shipping",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-25",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "3.8.0 (pip, pinned in test)",
+   "last_release": "3.8.0 PyPI 2026-02-23 (3.9.x upstream)",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "BSD-3 commercial allowed, no paid tier",
+   "output_rights": "yours",
+   "usage_limits": "local render only; research renderer, no GUI/DCC pipeline",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files only; no account/API key",
+   "hardware_requirements": "CPU LLVM variant works (measured); 305MB venv; no GPU needed",
+   "dependencies": [
+    "drjit",
+    "numpy",
+    "LLVM (bundled via drjit)"
+   ],
+   "installation_method": "pip install mitsuba==3.8.0 in isolated venv (deleted after test; reinstall to rollback)",
+   "usage_examples": "mi.set_variant('llvm_ad_rgb'); mi.render(mi.load_dict(scene)); dr.eval(img) before timing/write",
+   "test_results": "REJECTED measured 2026-12-25 orange-on-water 720x1280 60f spp32: 533.8s median 8.88s/f vs Three.js 83.4s (6.4x slower) vs Cycles ~29.5s/f richer scene; water invisible, orange washed, grain 32-64spp. Dr.Jit lazy timing trap: render-only 0.02-0.44s false, eval+write is true cost. benchmarks/RESULTS-2026-12-25-mitsuba-3d.md",
+   "quality_score": 62,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "BSD-3 EPFL source, official PyPI wheel, isolated venv, local render, no account/telemetry; venv deleted",
+   "known_limitations": [
+    "6.4x slower than Three.js fast track at grainy spp32",
+    "dielectric water invisible vs sky, no procedural noise/bump/foam in scene dicts",
+    "305MB venv",
+    "research API, no artist pipeline"
+   ],
+   "primary_alternative": "Three.js SwiftShader (fast track)",
+   "secondary_alternative": "Blender Cycles (quality primary)",
+   "offline_alternative": "Three.js local",
+   "fallback_instructions": "Use Three.js/Cycles routes; Mitsuba only if denoiser+procedural route proven on same frame.",
+   "rollback_instructions": "venv deleted 2026-12-25; pip install mitsuba==3.8.0 to restore.",
+   "recommended_uses": [],
+   "when_not_to_use": [
+    "Reel motion production on CPU-only VM",
+    "film-quality hero frames (Cycles)"
+   ],
+   "maintenance_status": "active EPFL research",
+   "next_review": "2027-02-01",
+   "current_status": "REJECTED",
+   "domains": [
+    "animation",
+    "video"
+   ],
+   "id": "mitsuba-3",
+   "name": "Mitsuba 3",
+   "type": "Tool",
+   "category": "3d",
+   "description": "EPFL research path tracer, Python scene dicts, LLVM CPU variant; measured too slow/grainy for Reel motion.",
+   "official_url": "https://github.com/mitsuba-renderer/mitsuba3",
+   "source_repository": "https://github.com/mitsuba-renderer/mitsuba3",
+   "license": "BSD-3-Clause (+ enhancements clause; GitHub NOASSERTION, LICENSE file read)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {},
+   "usage_stats": {},
+   "domain_priority": {
+    "animation": 40,
+    "video": 40
+   },
+   "domain_notes": {
+    "animation": "path tracer measured 8.88s/f grainy, rejected vs Three.js",
+    "video": "offline renderer, not Reel motion"
+   },
+   "license_layers": {
+    "code": "BSD-3-Clause",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "n/a",
+    "fonts": "n/a",
+    "service": "n/a"
+   },
+   "last_activity": "2026-12-25",
+   "cpu_only_supported": true
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-01",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "mesm-tts",
+   "name": "mesm-tts (tiny distilled English voices)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "HF mesmertech/mesm-tts sha 40a3b2aa (tested 2026-12-25, Miles+Trevor ONNX)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "ai-models"
+   ],
+   "description": "أصوات إنجليزية مقطرة صغيرة جداً (ONNX 5.3MB/صوت) Apache-2.0 كاملة، 4 أصوات رجالية (Miles/Trevor/Edwin/Hugh) مقطرة من Phonon-31m-en؛ سريعة محلياً، بانتظار سماع بشري.",
+   "official_url": "https://huggingface.co/mesmertech/mesm-tts",
+   "source_repository": "https://huggingface.co/mesmertech/mesm-tts",
+   "license": "Apache-2.0 (LICENSE+NOTICE read 2026-12-25; teachers Kokoro/Paradee/Phonon-31m-en/phonon-voices/misaki all Apache-2.0, credits required)",
+   "commercial_rights": "allowed (Apache-2.0 weights+code); eSpeak NG GPL OOV fallback excluded from any shipped bundle",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU ONNX 5.3MB per voice; measured here 12.2-16.2x realtime (best of 3, nice 10) vs Kokoro 0.5-0.9x under load and chotu 4.2x",
+   "dependencies": [
+    "onnxruntime",
+    "numpy",
+    "G2P frontend (misaki; Apache JS port in repo web/pv/frontend, OOV espeak GPL external only)"
+   ],
+   "installation_method": "No install: pinned ONNX voice files (sha256 verified vs voices.json) on existing onnxruntime, tested 2026-12-25; tts.py not run (needs misaki install), manual IPA ids identical to Kokoro test",
+   "usage_examples": "Miles/Trevor same 3 hook sentences as Kokoro test -> 3.1-3.8s audio, -21.9..-26.1 LUFS raw (gain_db not applied), head 0.001-0.126s tail 0.60-0.70s (trim+loudnorm gates)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-mesm-voice.md (head-to-head same phonemes vs Kokoro/chotu; Whisper-tiny intelligibility worse than Kokoro s1 exact; human listening pending)",
+   "quality_score": 72,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: Apache-2.0, local ONNX data files only, sha256 pinned, no install/code from repo executed",
+   "known_limitations": [
+    "English only; female voices excluded by Saleem rules - male Miles/Trevor/Edwin/Hugh only",
+    "Whisper-tiny check garbled more than Kokoro on identical phonemes (s1) - intelligibility below teacher, human listening decisive",
+    "tail silence 0.60-0.70s must trim; raw -22..-26 LUFS needs gain_db+loudnorm to -14",
+    "manual G2P defect source shared with Kokoro; production needs misaki route",
+    "new 2026-12-22, single maintainer, AI-built hillclimbing - provenance documented in NOTICE"
+   ],
+   "primary_alternative": "kokoro-tts TESTED 73 (quality candidate, 92MB, slower)",
+   "secondary_alternative": "chotu-tts TESTED 70 (0.99MB draft) / phonon-31m-en UNDER_REVIEW (teacher, install gate blocked)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "fast local commercial English male narration candidate for Curious Every Day after misaki G2P + human listening A/B vs Kokoro/Charon"
+   ],
+   "when_not_to_use": [
+    "Arabic narration",
+    "female voices (Saleem rule)",
+    "production before human listening",
+    "shipping GPL eSpeak fallback inside an app"
+   ],
+   "maintenance_status": "released 2026-12-22, active; single maintainer",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 6,
+    "successes": 6,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium-low (synthesis+ASR only, no human listening)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0, commercial yes, keep upstream credits",
+    "data": "teacher-rendered audio Apache-2.0 per NOTICE",
+    "audio": "Apache-2.0 weights, commercial yes",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 84,
+    "ai-models": 78,
+    "audio": 70,
+    "reels": 72
+   },
+   "domain_notes": {
+    "voice-generation": "مختبر ضيق 72: أسرع/أصغر صوت رجالي تجاري (5.3MB، 12-16x) لكن وضوحه ASR أضعف من Kokoro؛ سماع بشري حاسم.",
+    "ai-models": "Distilled Phonon/Kokoro English TTS Apache",
+    "audio": "tiny ONNX English TTS",
+    "reels": "English male voice candidate, listening pending"
+   },
+   "last_activity": "2026-12-25"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 60,
+  "under_review_cap": 58,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -24771,6 +25563,24 @@
      "mcp-registry TESTED_NARROW 64 (23:26 animation, official API search=video paid-x402 noise)"
     ],
     "added": "step-guard-check TESTED 80 ours; github_stars animation top registered/duplicate/GUI, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 60,
+    "to": 59,
+    "resolved": [
+     "lighthouse TESTED_NARROW 74 (00:26 simulation cycle, isolated 13.9.1 + headless-shell, good 100/100/100 vs planted-defect 82/53/92)"
+    ],
+    "added": "none - simulation proxy fix ours (scene_change discrimination 0 -> +41.2); github_stars simulation top registered/waitlist, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 59,
+    "to": 58,
+    "resolved": [
+     "voicestudio QUARANTINED (06:26 viral-reels-makers cycle, default OmniVoice weights CC-BY-NC verified in official LICENSE-NOTICE; no code executed)"
+    ],
+    "added": "none - maker_gate hard-fail silent/clipping/black-hook + 26 copy-paste hyperframes install fields fixed ours; github_stars viral-reels-makers top registered/documented-rejected, no new UNDER_REVIEW"
    }
   ]
  },

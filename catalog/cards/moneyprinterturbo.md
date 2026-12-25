@@ -1,4 +1,4 @@
-# MoneyPrinterTurbo — rank #117 overall
+# MoneyPrinterTurbo — rank #125 overall
 
 - **ID:** `moneyprinterturbo` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** viral-reels-makers, top-discovery, simulation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

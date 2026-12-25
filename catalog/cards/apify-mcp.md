@@ -1,4 +1,4 @@
-# Apify MCP / Instagram-YouTube scrapers — rank #258 overall
+# Apify MCP / Instagram-YouTube scrapers — rank #266 overall
 
 - **ID:** `apify-mcp` · **Type:** MCP Server · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=MIT client code; Actors paid per event under Apify terms · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** PAID · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** سحب حسابات/أرقام منصات عبر Apify Actors
 - **Avoid when:** مدفوع لكل حدث/نتيجة رغم كود عميل MIT؛ حساب وتوكن Apify; سحب منصات قد يخالف شروطها؛ بدائلنا yt-dlp/بيانات رسمية
 - **Known limitations:** مدفوع لكل حدث/نتيجة رغم كود عميل MIT؛ حساب وتوكن Apify; سحب منصات قد يخالف شروطها؛ بدائلنا yt-dlp/بيانات رسمية

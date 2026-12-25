@@ -7,13 +7,16 @@ import argparse, json, re, subprocess, sys
 def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
-    r=run(["ffprobe","-v","error","-select_streams","v:0","-show_entries",
-           "stream=width,height,r_frame_rate:format=duration","-of","json",path])
-    d=json.loads(r.stdout or "{}"); s=(d.get("streams") or [{}])[0]
+    r=run(["ffprobe","-v","error","-show_entries",
+           "stream=codec_type,width,height,r_frame_rate:format=duration","-of","json",path])
+    d=json.loads(r.stdout or "{}")
+    streams=d.get("streams") or []
+    s=next((x for x in streams if x.get("codec_type")=="video"),{})
     fps=0
     if "/" in str(s.get("r_frame_rate","")):
         a,b=s["r_frame_rate"].split("/"); fps=round(int(a)/max(int(b),1),2)
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
+            "has_audio":any(x.get("codec_type")=="audio" for x in streams),
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
 def _sample_hashes(path, step_s=0.5):
     r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vf",
@@ -64,12 +67,22 @@ def critique(path):
         m.update({"freeze_starts_s":[],"silences_over_0.22s":0,"silence_total_s":0,
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
                   "hook_motion_0_2s":0,"dead_zones_s":[],
-                  "loudness_lufs":None,"score_proxy":0,
+                  "loudness_lufs":None,"true_peak_dbtp":None,
+                  "first_frame_mean":None,"score_proxy":0,
                   "defects":[{"defect":"unreadable or missing input (no video stream/duration)",
                               "repair":"fix the path/render first; never trust a score for an unprobed file"}]})
         return m
     if m["duration_s"] and m["duration_s"]<25: defects.append(("duration<25s (sample/proxy only)","extend to 30-40s for production"))
     if m["width"] and m["height"] and m["width"]>=m["height"]: defects.append(("not vertical","render 1080x1920"))
+    # 2026-12-25: a Reel once reached the owner with no sound; a missing
+    # audio stream produced loudness=None and no defect at all.
+    if not m["has_audio"]: defects.append(("no audio stream (silent Reel)","mux the voice track and re-critique; never schedule a silent file"))
+    # Black first frame passes hook_motion (black->scene is a huge distance)
+    # yet the feed shows a black thumbnail and the hook second is wasted.
+    _,means=_sample_hashes(path)
+    m["first_frame_mean"]=round(means[0],1) if means else None
+    # threshold 12: pure black ~0; saturated blue luma ~16 must not false-fire
+    if means and means[0]<12: defects.append((f"black/near-black first frame (mean {m['first_frame_mean']}/255)","open on the phenomenon frame itself; move any fade-in after the hook"))
     # one decode for freeze+scene (2026-12-23: critique took ~20s on a 12s
     # proxy across 5 separate decodes); split feeds both filters.
     r=run(["ffmpeg","-i",path,"-filter_complex",
@@ -104,6 +117,11 @@ def critique(path):
     m["loudness_lufs"]=float(mm.group(1)) if mm else None
     if m["loudness_lufs"] is not None and abs(m["loudness_lufs"]+14)>1.5:
         defects.append((f"loudness {m['loudness_lufs']} LUFS != -14","ffmpeg-normalize to -14 LUFS, TP -1.5"))
+    # Integrated loudness can pass while peaks clip on platform transcode.
+    tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
+    m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
+    if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
+        defects.append((f"true peak {m['true_peak_dbtp']} dBTP > -1.0 (clipping risk)","limit/normalize with TP=-1.5 ceiling, then re-measure"))
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     m["score_proxy"]=max(0,100-15*len(defects)-5*len(freezes))
     return m

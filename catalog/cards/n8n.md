@@ -1,4 +1,4 @@
-# n8n — rank #272 overall
+# n8n — rank #280 overall
 
 - **ID:** `n8n` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, bots · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
@@ -8,7 +8,7 @@
 - **License layers:** code=Sustainable Use License (fair-code, not OSI open source) · weights=UNKNOWN · data=UNKNOWN · audio=UNKNOWN · fonts=UNKNOWN · service=UNKNOWN
 - **Cost:** FREE_LIMITED · **Limits:** UNKNOWN
 - **Platforms:** Linux, Windows, macOS, Android/Termux · **Hardware:** CPU; scales with resolution/filters
-- **Install:** npx hyperframes init (isolated, pin version)
+- **Install:** UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)
 - **Recommended for:** UNKNOWN
 - **Avoid when:** مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة
 - **Known limitations:** مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة
