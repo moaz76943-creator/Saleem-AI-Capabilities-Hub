@@ -11,7 +11,7 @@ Usage: python3 scripts/daily_top_tools.py"""
 import datetime, json, os, urllib.parse, urllib.request
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOPICS=["video-editing","text-to-speech","arabic-nlp","motion-graphics","speech-recognition"]
-BAD=["paid","premium","saas","api-key required","non-commercial","cc-by-nc",
+BAD=["paid","premium","saas","api-key required","non-commercial","noncommercial","cc-by-nc",
      "voice cloning","face swap","clone any viral",
      # 2026-12-25 planted: music-generator and BYOK paid-key tools passed
      # as exceptional (brag/openmotion precedents: music banned, BYOK paid
@@ -20,6 +20,13 @@ BAD=["paid","premium","saas","api-key required","non-commercial","cc-by-nc",
      "background music","music generator","music generation","soundtrack",
      "bgm","byok","bring your own","api key"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
+def _norm(s):
+    # 2026-12-26 planted: desc hyphens were spaced but BAD phrases kept
+    # theirs, so "non-commercial"/"cc-by-nc" could never match (3/4 noise
+    # passed); underscores ("non_commercial") also slipped. Normalize
+    # BOTH sides the same way.
+    return " ".join((s or "").lower().replace("-"," ").replace("_"," ").split())
+BAD_NORM=[_norm(b) for b in BAD]
 def load_documented_no_add(root=ROOT):
     """Repos already evaluated/documented no-add (registry/discovery_seen.json).
     2026-12-25 defect: unsloth/Graphite/FunASR/openmotion, documented no-add
@@ -52,11 +59,16 @@ def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=f
         if r.get("archived"): dropped["archived"]+=1; continue
         if today and r.get("pushed_at","")[:10] < (today-datetime.timedelta(days=365)).isoformat():
             dropped["stale"]+=1; continue
-        desc=((r.get("description") or "")+" "+r["name"]+" "
-              +" ".join(r.get("topics") or [])).lower().replace("-"," ")
-        if any(b in desc for b in BAD): dropped["bad_keyword"]+=1; continue
+        desc=_norm((r.get("description") or "")+" "+r["name"]+" "
+              +" ".join(r.get("topics") or []))
+        if any(b in desc for b in BAD_NORM): dropped["bad_keyword"]+=1; continue
         lic=(r.get("license") or {}).get("spdx_id") or "UNKNOWN"
-        if lic in UNCLEAR_LICENSE: dropped["unclear_license"]+=1; continue
+        # 2026-12-26 planted: a CC-BY-NC-4.0 repo passed as exceptional —
+        # SPDX non-commercial is clear, just banned by owner gate; a
+        # LicenseRef-* is unclear. Neither is "exceptional new".
+        if "-NC" in lic.upper(): dropped["bad_keyword"]+=1; continue
+        if lic in UNCLEAR_LICENSE or lic.startswith("LicenseRef"):
+            dropped["unclear_license"]+=1; continue
         kept.append({"topic":topic,"name":name,"stars":r["stargazers_count"],
                      "license":lic,"pushed":r["pushed_at"][:10],"url":r["html_url"],
                      "desc":(r.get("description") or "")[:140]})

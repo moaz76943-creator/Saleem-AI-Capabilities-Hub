@@ -20,7 +20,7 @@
 16. **[SILMA TTS v1](../../catalog/cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي تشكيل+استنساخ ~336M/1.3GB CPU، MIT كود/Apache أوزان
 17. **[llama.cpp](../../catalog/cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محرك تشغيل نماذج GGUF على CPU، MIT؛ ترخيص النموذج منفصل دائماً
 18. **[Qwen3-4B](../../catalog/cards/qwen3-4b.md)** (`qwen3-4b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: LLM 4B عربي/ألماني/إنجليزي، Q4 ~2.5GB CPU عبر llama.cpp، Apache أوزان
-19. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط
+19. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](../../catalog/cards/habibi-tts.md)** (`habibi-tts`) [EXPERIMENTAL/unscored] ترخيص: MIT code — وظيفته هنا: TTS عربي MSA ~336M CPU، MIT كود/Apache أوزان MSA فقط
 20. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [EXPERIMENTAL/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: واجهة توليد صورة GPL GPU-class، أوزان منفصلة
 21. **[FLUX.1 schnell](../../catalog/cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
 22. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 5B Apache، مثال رسمي 24GB VRAM

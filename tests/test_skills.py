@@ -383,6 +383,25 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,25))
         self.assertEqual([k["name"] for k in kept],["e/music-analysis","f/real-new"])
         self.assertEqual((dropped["archived"],dropped["stale"],dropped["bad_keyword"]),(1,1,2))
+    def test_noncommercial_hyphen_underscore_and_nc_license_filtered(self):
+        # 2026-12-26 planted: desc hyphens were spaced but BAD phrases
+        # kept theirs, so non-commercial/cc-by-nc never matched, and a
+        # CC-BY-NC-4.0 SPDX license passed as exceptional (3/4 noise)
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        import datetime
+        def repo(full,lic="MIT",desc="fast local tool"):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-26T00:00:00Z","license":{"spdx_id":lic},
+              "description":desc,"topics":[]}
+        items=[("t",repo("a/nc-desc",desc="free for non-commercial use")),
+               ("t",repo("b/nc-lic",lic="CC-BY-NC-4.0")),
+               ("t",repo("c/underscore",desc="non_commercial weights")),
+               ("t",repo("d/licenseref",lic="LicenseRef-Proprietary")),
+               ("t",repo("e/clean"))]
+        kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,26))
+        self.assertEqual([k["name"] for k in kept],["e/clean"])
+        self.assertEqual((dropped["bad_keyword"],dropped["unclear_license"]),(3,1))
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis

@@ -97,20 +97,49 @@ _HOUSEKEEPING = (
 )
 
 def opening_script_defects(sentences, wpm=160):
-    """(defects, metrics); sentences = [str] or [(text, start_s)].
+    """(defects, metrics); sentences = [str], [(text, start_s)] or
+    [(text, start_s, end_s)] with real voice timings.
 
     Housekeeping/early-CTA in any sentence starting before 10s (line 1
     included: a greeting hook is housekeeping too) is a defect.
     words_by_3s is a metric only: top-Short studies report 10-11 words
     by 3s, but GOLDEN pace 150-165 WPM yields ~8 -- pace is locked by
     the factory spec, so this never gates, it only makes it visible.
+
+    Opening sentence-length gate (2026-12-26, 0-2s/2-5s pacing split
+    lesson from Shine-audience-lab, applied independently): a sentence
+    starting before 5s that runs >3.5s gives the viewer no new
+    information beat inside the swipe-decision window -- the hook
+    lands, then one long line drags. Real GOLDEN honey timings:
+    line2 2.84s, line3 3.03s, so 3.5s passes real work with margin
+    while a 16-word line (~6s) fails. words_0_2/words_2_5 are
+    metrics only (pace is factory-locked, same reason as words_by_3s).
     """
     defects, t, words_by_3s = [], 0.0, 0.0
+    words_0_2 = words_2_5 = 0.0
     for i, s in enumerate(sentences):
-        text, start = (s, None) if isinstance(s, str) else (s[0], s[1])
+        if isinstance(s, str):
+            text, start, end = s, None, None
+        else:
+            text, start = s[0], s[1]
+            end = s[2] if len(s) > 2 else None
         if start is None:
             start = t
-        dur = len(text.split()) / wpm * 60
+        dur = (end - start) if end is not None else len(text.split()) / wpm * 60
+        n_words = len(text.split())
+        if dur > 0:
+            for lo, hi in ((0.0, 2.0), (2.0, 5.0)):
+                overlap = max(0.0, min(start + dur, hi) - max(start, lo))
+                if lo == 0.0:
+                    words_0_2 += n_words * overlap / dur
+                else:
+                    words_2_5 += n_words * overlap / dur
+        if start < 5.0 and dur > 3.5:
+            defects.append(
+                f"opening sentence {i+1} runs {dur:.1f}s from {start:.1f}s "
+                f"(>3.5s, {n_words} words): {text.strip()!r} -- no new "
+                "information beat inside the 0-5s window; split it so "
+                "proof/value lands as its own short line")
         if start < 3.0:
             words_by_3s += len(text.split()) * min(1.0, (3.0 - start) / dur) if dur else 0
         if start < 10.0:
@@ -125,6 +154,8 @@ def opening_script_defects(sentences, wpm=160):
                     break
         t = start + dur
     return defects, {"words_by_3s_est": round(words_by_3s, 1),
+                     "words_0_2_est": round(words_0_2, 1),
+                     "words_2_5_est": round(words_2_5, 1),
                      "opening_sentences_checked": len(sentences)}
 
 def frame_gray(path, t=0.1, w=108, h=192):

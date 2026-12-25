@@ -1,7 +1,7 @@
 # Habibi-TTS (Arabic dialectal TTS, MSA specialized model) — rank #140 overall
 
-- **ID:** `habibi-tts` · **Type:** Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
-- **Domains:** audio, reels, language-learning, voice-generation, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
+- **ID:** `habibi-tts` · **Type:** Model · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
+- **Domains:** audio, reels, language-learning, voice-generation, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-26
 - **What it solves:** F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 - **Official source:** https://github.com/SWivid/Habibi-TTS
 - **License:** MIT code (LICENSE verified 2026-12-23; 404 stars); specialized ALG/EGY/IRQ/MAR/MSA model weights Apache-2.0 per official README/PyPI; Unified/SAU/UAE weights CC-BY-NC-SA-4.0 (non-commercial, excluded) · **Commercial rights:** MSA specialized weights Apache-2.0 per official README - re-verify exact checkpoint card + hash before any commercial/monetized use; Unified model NOT commercial · **Output rights:** yours (transcribed audio keeps its own rights)
@@ -14,7 +14,7 @@
 - **Known limitations:** zero-shot reference conditioning = voice-cloning risk: only own/consented/licensed reference voices, never clone others; CPU-only latency unknown; dialect/MSA pronunciation and diacritic accuracy unproven locally; license split per checkpoint - wrong checkpoint breaks commercial gate
 - **Alternatives:** primary=current approved Arabic voice (edge-tts Hamed / Gemini Charon free quota) · secondary=audar-tts (UNDER_REVIEW) · offline=itself after model download
 - **Fallback:** Keep previous stable version / current method; library never auto-updates production. · **Rollback:** Remove isolated install; keep existing method untouched.
-- **Test results:** Not tested this cycle (heavy torch stack, no unaudited install). Next: isolated MSA-specialized run on one diacritized Arabic sentence vs current voice, CPU time/RAM, human pronunciation/tashkeel judgment before any score. · **Security:** UNDER_REVIEW · **Next review:** 2026-12-30
-- **Last activity:** 2026-12-23 · **Example:** UNKNOWN
+- **Test results:** Not run: connector source audit 2026-12-26 HEAD 7ed86e1 (v0.1.4, 2026-12-20), LICENSE MIT re-read, README license split re-verified: specialized MSA/EGY/ALG/IRQ/MAR weights Apache-2.0, unified/SAU/UAE weights CC-BY-NC-SA-4.0 excluded. No code executed, no weights downloaded: heavy torch/F5 stack, CPU latency/RAM on 4vCPU unmeasured, reference conditioning = cloning risk (own/consented voice only), Arabic pronunciation/tashkeel needs human listening gate. EXPERIMENTAL unscored; Kokoro/current voice stays primary. Retest: isolated MSA-specialized checkpoint (pinned hash) on one diacritized sentence, CPU time/RAM + human judgment. · **Security:** Source audit only 2026-12-26 (HEAD 7ed86e1); no code executed; pin checkpoint hash before any isolated test · **Next review:** 2026-12-30
+- **Last activity:** 2026-12-20 · **Example:** UNKNOWN
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

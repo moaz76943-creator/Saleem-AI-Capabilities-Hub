@@ -6436,7 +6436,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (transcribed audio keeps its own rights)",
    "usage_limits": "unlimited local (model downloads from Hugging Face)",
    "supported_platforms": [
@@ -6474,11 +6474,11 @@
    ],
    "installation_method": "UNKNOWN - audit package scripts/deps, pin version + MSA checkpoint hash, isolated venv; never Unified/SAU/UAE weights for monetized work",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not tested this cycle (heavy torch stack, no unaudited install). Next: isolated MSA-specialized run on one diacritized Arabic sentence vs current voice, CPU time/RAM, human pronunciation/tashkeel judgment before any score.",
+   "test_results": "Not run: connector source audit 2026-12-26 HEAD 7ed86e1 (v0.1.4, 2026-12-20), LICENSE MIT re-read, README license split re-verified: specialized MSA/EGY/ALG/IRQ/MAR weights Apache-2.0, unified/SAU/UAE weights CC-BY-NC-SA-4.0 excluded. No code executed, no weights downloaded: heavy torch/F5 stack, CPU latency/RAM on 4vCPU unmeasured, reference conditioning = cloning risk (own/consented voice only), Arabic pronunciation/tashkeel needs human listening gate. EXPERIMENTAL unscored; Kokoro/current voice stays primary. Retest: isolated MSA-specialized checkpoint (pinned hash) on one diacritized sentence, CPU time/RAM + human judgment.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
+   "security_status": "Source audit only 2026-12-26 (HEAD 7ed86e1); no code executed; pin checkpoint hash before any isolated test",
    "known_limitations": [
     "zero-shot reference conditioning = voice-cloning risk: only own/consented/licensed reference voices, never clone others",
     "CPU-only latency unknown",
@@ -6529,7 +6529,7 @@
     "reels": "F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.",
     "language-learning": "F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails."
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-20"
   },
   {
    "last_release": "UNKNOWN",
@@ -26399,7 +26399,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 46,
+  "under_review_cap": 45,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26859,6 +26859,15 @@
      "wan21 EXPERIMENTAL (01:26 viral-reels-makers cycle, hardware gate measured: no GPU/7GB RAM vs ~8GB VRAM floor, weights not downloaded, unscored; simulate.py current-pipeline proxy 100/14.67s stays primary)"
     ],
     "added": "none - github_stars viral-reels-makers top registered/documented (hypit face-swap NOASSERTION, Pixelle stale waitlist, openmotion/brag documented no-add), daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 46,
+    "to": 45,
+    "resolved": [
+     "habibi-tts EXPERIMENTAL (02:26 top-discovery cycle, connector audit HEAD 7ed86e1 v0.1.4 2026-12-20, MIT code, MSA-specialized weights Apache-2.0, unified/SAU/UAE CC-BY-NC-SA excluded, heavy torch CPU unmeasured, cloning-risk reference, human listening gate, unscored, no code executed)"
+    ],
+    "added": "none - daily_top gate now normalizes hyphen/underscore both sides + drops CC-BY-NC SPDX/LicenseRef (planted non-commercial noise 3/4 passed before, 0 after); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

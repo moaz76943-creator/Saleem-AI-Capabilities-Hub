@@ -95,3 +95,4 @@
 {"date": "2026-12-25", "id": "postiz", "result": "partial", "note": "connector HEAD 326cae9 re-check + 2026-12-24 platform audit only: token custody, AGPL external, paid cloud excluded, stack unmeasured, EXPERIMENTAL unscored 2026-12-25"}
 {"date": "2026-12-25", "id": "losslesscut", "result": "partial", "note": "connector audit HEAD 89a3d70 only: GPL-2.0 external, Electron GUI, keyframe-snapped cuts, ffmpeg stream-copy stays primary, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "wan21", "result": "partial", "note": "hardware gate only: no GPU/7GB RAM vs ~8GB VRAM floor, weights not downloaded, EXPERIMENTAL unscored 2026-12-26; simulate.py current pipeline proxy 100 render 14.67s"}
+{"date": "2026-12-26", "id": "habibi-tts", "result": "partial", "note": "connector audit HEAD 7ed86e1 only: MIT code, MSA-specialized weights Apache-2.0, unified/SAU/UAE CC-BY-NC-SA excluded, CPU/human-listening unmeasured, EXPERIMENTAL unscored 2026-12-26"}

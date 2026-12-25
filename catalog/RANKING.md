@@ -141,7 +141,7 @@
 137. **[ComfyUI](cards/comfyui.md)** (`comfyui`) [EXPERIMENTAL/unscored] ترخيص: GPL-3.0 code — Node-based runner for open image/video models; partner/paid nodes excluded
 138. **[MoneyPrinterTurbo](cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [EXPERIMENTAL/unscored] ترخيص: MIT — Topic/keyword to HD short video automated workflow; LLM/TTS providers may be paid - local/free path only, Arabic quality unmeasured, no virality guarantee.
 139. **[shadcn/ui](cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — مكونات وقوالب ستايل للوكلاء
-140. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
+140. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [EXPERIMENTAL/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 141. **[llama.cpp](cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً
 142. **[Ponytail (DietrichGebert)](cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
 143. **[rea-video](cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
