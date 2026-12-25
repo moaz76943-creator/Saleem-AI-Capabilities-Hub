@@ -65,7 +65,6 @@
 - agnix [Tool/TESTED/76] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - givemotion [Tool/TESTED/76] motion-graphics,ready-templates -> catalog/cards/givemotion.md
-- gl-transitions [Library/TESTED/76] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
 - kenney-ui-audio [Dataset/TESTED/76] sfx-clean,audio,arabic-assets -> catalog/cards/kenney-ui-audio.md
 - llmfit [Tool/TESTED/76] ai-models,quota-tokens -> catalog/cards/llmfit.md
 - mcp-python-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-python-sdk.md
@@ -77,6 +76,7 @@
 - vtracer [Tool/TESTED/76] images,design,reels -> catalog/cards/vtracer.md
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
 - youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
+- gl-transitions [Library/TESTED/75] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - ichkil [AI Model/TESTED/74] reels,arabic-voice,audio -> catalog/cards/ichkil.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
@@ -177,7 +177,6 @@
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
-- edge-tts [Tool/UNDER_REVIEW/unscored] audio,arabic-voice,reels,voice-generation -> catalog/cards/edge-tts.md
 - llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
@@ -235,6 +234,7 @@
 - androguard [Tool/QUARANTINED/unscored] applications,android -> catalog/cards/androguard.md
 - arabic-reshaper-bidi [Library/REJECTED/unscored] images,design,reels,language-learning,arabic-assets -> catalog/cards/arabic-reshaper-bidi.md
 - argos-translate [Library/QUARANTINED/unscored] language-learning,research,productivity,localization -> catalog/cards/argos-translate.md
+- edge-tts [Tool/QUARANTINED/unscored] audio,arabic-voice,reels,voice-generation -> catalog/cards/edge-tts.md
 - fasih [Tool/REJECTED/unscored] audio,language-learning,voice-generation,ai-models -> catalog/cards/fasih.md
 - ffmpeg-skill [Agent Skill/QUARANTINED/unscored] video,reels,automation -> catalog/cards/ffmpeg-skill.md
 - flux1-dev [AI Model/REJECTED/unscored] image-generation,reels,ai-models -> catalog/cards/flux1-dev.md

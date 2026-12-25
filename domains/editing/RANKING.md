@@ -9,7 +9,7 @@
 5. **[libass](../../catalog/cards/libass.md)** (`libass`) [TESTED/80] ترخيص: ISC — وظيفته هنا: حرق الكابشن العربي ASS بتوقيته على الفيديو عبر ffmpeg؛ يعالج كابشن RTL.
 6. **[pysubs2 (subtitle file editing, ASS karaoke)](../../catalog/cards/pysubs2.md)** (`pysubs2`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تحرير ترجمات ASS/SRT مع وسوم كاراوكي؛ لبناء كابشن عربي كلمة-كلمة.
 7. **[Splice Guard (audio click at cuts)](../../catalog/cards/splice-guard-check.md)** (`splice-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: طقطقة وصلة القص في الملف النهائي تفشل مغلقة.
-8. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات GLSL داخل المونتاج
+8. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: انتقالات GLSL داخل المونتاج
 9. **[ffmpeg-normalize (EBU R128 loudness normalization)](../../catalog/cards/ffmpeg-normalize.md)** (`ffmpeg-normalize`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات.
 10. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً.
 11. **[LosslessCut (lossless trim/merge)](../../catalog/cards/losslesscut.md)** (`losslesscut`) [UNDER_REVIEW/unscored] ترخيص: GPL-2.0-only — وظيفته هنا: قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت.

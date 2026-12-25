@@ -14,16 +14,27 @@ TOPICS=["video-editing","text-to-speech","arabic-nlp","motion-graphics","speech-
 BAD=["paid","premium","saas","api-key required","non-commercial","cc-by-nc",
      "voice cloning","face swap","clone any viral"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
-def filter_candidates(items_by_topic, known_urls, known_ids):
+def load_documented_no_add(root=ROOT):
+    """Repos already evaluated/documented no-add (registry/discovery_seen.json).
+    2026-12-25 defect: unsloth/Graphite/FunASR/openmotion, documented no-add
+    on 2026-12-23, were re-listed as 'exceptional new' because dedupe only
+    checked registry entries, never the documented rejections."""
+    path=os.path.join(root,"registry","discovery_seen.json")
+    if not os.path.exists(path): return frozenset()
+    data=json.load(open(path,encoding="utf-8"))
+    return frozenset(e["repo"].lower() for e in data.get("documented_no_add",[]))
+def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=frozenset()):
     """Pure gate, replayable in tests. items_by_topic: [(topic, repo_dict)].
     Returns (kept, dropped) where dropped counts each noise reason.
     2026-12-23 defect: same repo listed twice (two topics), NOASSERTION
     licenses and a voice-cloning tool presented as exceptional."""
-    kept=[]; seen=set(); dropped={"duplicate":0,"known":0,"bad_keyword":0,"unclear_license":0}
+    kept=[]; seen=set(); dropped={"duplicate":0,"known":0,"bad_keyword":0,"unclear_license":0,"documented_no_add":0}
     for topic,r in items_by_topic:
         name=r["full_name"]
         if name.lower() in seen: dropped["duplicate"]+=1; continue
         seen.add(name.lower())
+        if name.lower() in documented_no_add:
+            dropped["documented_no_add"]+=1; continue
         if r["html_url"].lower().rstrip("/") in known_urls or r["name"].lower() in known_ids:
             dropped["known"]+=1; continue
         desc=(r.get("description") or "").lower()
@@ -50,7 +61,7 @@ def main():
         except Exception as e:
             errors.append({"topic":topic,"error":str(e)[:200]}); continue
         items += [(topic,r) for r in data.get("items",[])]
-    found,dropped=filter_candidates(items,known,known_ids)
+    found,dropped=filter_candidates(items,known,known_ids,load_documented_no_add())
     lines=[f"# Daily Top Tools — {datetime.date.today().isoformat()}","",
            "Exceptional new candidates only; stars=discovery signal, no score/adoption without simulation test + license/security gates.",""]
     if not found:
@@ -59,7 +70,7 @@ def main():
         lines.append(f"- [{f['name']}]({f['url']}) ★{f['stars']} {f['license']} pushed {f['pushed']} [{f['topic']}] — {f['desc']}")
     for e in errors:
         lines.append(f"- ⚠ {e['topic']}: {e['error']} (API limit without key ~10/min)")
-    lines.append(f"\nFiltered noise: {dropped} (duplicate/known/bad-keyword/unclear-license).")
+    lines.append(f"\nFiltered noise: {dropped} (duplicate/known/bad-keyword/unclear-license/documented-no-add).")
     out=os.path.join(ROOT,"catalog","DAILY_TOP.md")
     open(out,"w",encoding="utf-8").write("\n".join(lines)+"\n")
     print("\n".join(lines))

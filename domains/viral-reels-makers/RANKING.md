@@ -5,7 +5,7 @@
 1. **[FFmpeg](../../catalog/cards/ffmpeg.md)** (`ffmpeg`) [TESTED/90] ترخيص: LGPL-2.1+ / GPL depending on build configuration - verify your build — وظيفته هنا: خط إنتاج حتمي سريع
 2. **[Manim Community](../../catalog/cards/manim.md)** (`manim`) [TESTED/85] ترخيص: MIT — وظيفته هنا: مشاهد علمية متحركة
 3. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: حركة ويب دقيقة
-4. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: انتقالات جاهزة
+4. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: انتقالات جاهزة
 5. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: HTML/GSAP إلى MP4 للوكلاء
 6. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
 7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي

@@ -10906,7 +10906,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "output_rights": "UNKNOWN for commercial use",
    "usage_limits": "undocumented service limits; rate/block risk",
    "supported_platforms": [
@@ -10942,27 +10942,27 @@
    ],
    "installation_method": "pip pinned edge-tts==7.4.2 isolated; never send private text",
    "usage_examples": "Arabic neural voiceover (Hamed) - current method, rights gate open",
-   "test_results": "NOT TESTED this cycle (no text sent to the service); prior environment evidence: SSL failures. No score. Next: verify Microsoft terms from official source; test Habibi MSA local fallback.",
+   "test_results": "QUARANTINED 2026-12-25 (top-discovery cycle, audit only, no text sent to service): unofficial client for Microsoft Edge online TTS; service/voice commercial rights UNVERIFIED and endpoint can break/block anytime, so it fails the truly-free/commercial gate for monetized Reels until official terms are verified. Not deleted: re-review only with official Microsoft terms explicitly allowing this use. benchmarks/RESULTS-2026-12-25-top-discovery-seen-gate.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "current_status": "QUARANTINED",
+   "security_status": "QUARANTINED 2026-12-25: unofficial Microsoft endpoint, script text leaves the machine, commercial/monetization terms unverified, SSL failures observed here; no score",
    "known_limitations": [
     "unofficial endpoint can break/block anytime",
     "commercial rights unverified",
     "SSL failures observed here",
-    "not offline"
+    "not offline",
+    "2026-12-25 QUARANTINED for monetized/commercial use; English-only production now, local Apache voices preferred"
    ],
    "primary_alternative": "habibi-tts specialized MSA weights Apache-2.0 candidate (registered, untested)",
    "secondary_alternative": "audar-tts (registered)",
    "offline_alternative": "habibi-tts local candidate (registered)",
    "recommended_uses": [
-    "current voice only while a licensed local fallback is tested"
+    "none for monetized Reels until official terms verified"
    ],
    "when_not_to_use": [
-    "private/confidential text",
-    "assuming monetization rights",
-    "sole production dependency without fallback"
+    "monetized/commercial Reels",
+    "sending private script text to an unofficial endpoint"
    ],
    "maintenance_status": "active (updated 2026-12-23)",
    "compatibility_evidence": {
@@ -10995,7 +10995,7 @@
     "arabic-voice": "CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment.",
     "reels": "CURRENT Arabic voice route (Hamed) documented honestly: unofficial client for Microsoft Edge online TTS, no API key. 12,908 stars 2026-12-23. Sends script text to Microsoft servers; service terms/commercial rights for monetized Reels UNVERIFIED; SSL failures observed in this environment."
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-25"
   },
   {
    "last_verified": "2026-12-23",
@@ -13661,9 +13661,9 @@
    "last_activity": "2026-12-23"
   },
   {
-   "version": "UNKNOWN",
+   "version": "3.9.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT commercial allowed; per-file header governs",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -13678,13 +13678,14 @@
    "dependencies": [],
    "installation_method": "npm install gl-transitions (isolated, pin version)",
    "usage_examples": "npm install gl-transitions (isolated, pin version)",
-   "test_results": "TESTED 2026-12-23: npm isolated install 77s, package exposes 501 transitions all with GLSL. Render host/WebGL not yet measured; per-file license check mandatory.",
-   "quality_score": 76,
-   "evidence_level": "TESTED",
+   "test_results": "TESTED 2026-12-23: npm isolated install 77s, 501 transitions all GLSL. RENDER-MEASURED 2026-12-25 (benchmarks/RESULTS-2026-12-25-gl-transitions-render.md): headless Chrome SwiftShader, 540x960 0.4s transition same sample vs xfade/minterpolate: Morph spike 9.3x + color fringing, CrossZoom 36.6x blur rush, xfade fade 7.0x/1.3s/zero-install stays seamless default; endpoints exact; 30MB npm; traps: GLSL declares own param uniforms (redeclare=white frames), screenshot strip cap ~8192px. Score 76->75.",
+   "quality_score": 75,
+   "evidence_level": "TESTED_NARROW",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
-    "يحتاج مضيف WebGL/رندر؛ تحقق ترخيص كل انتقال بملفه",
-    "غير مختبر عندنا CPU بعد"
+    "يحتاج مضيف WebGL (SwiftShader headless مثبت 2026-12-25)؛ ترخيص كل انتقال بملفه",
+    "Morph حواف ملوّنة وCrossZoom قفزة 36.6x على عينة اصطناعية؛ xfade أنعم للوصل السلس",
+    "انتقال أسلوبي قصير فقط ≤0.4ث، أبداً بديلاً عن حركة حقيقية"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -13695,8 +13696,9 @@
     "مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف"
    ],
    "when_not_to_use": [
-    "يحتاج مضيف WebGL/رندر؛ تحقق ترخيص كل انتقال بملفه",
-    "غير مختبر عندنا CPU بعد"
+    "يحتاج مضيف WebGL (SwiftShader headless مثبت 2026-12-25)؛ ترخيص كل انتقال بملفه",
+    "Morph حواف ملوّنة وCrossZoom قفزة 36.6x على عينة اصطناعية؛ xfade أنعم للوصل السلس",
+    "انتقال أسلوبي قصير فقط ≤0.4ث، أبداً بديلاً عن حركة حقيقية"
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
@@ -13726,11 +13728,11 @@
     "Android/Termux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 1,
-    "successes": 1,
+    "tests_run": 2,
+    "successes": 2,
     "failures": 0,
     "time_saved": "UNKNOWN",
-    "confidence": "medium (isolated measured test 2026-12-23, narrow scope)"
+    "confidence": "medium (render-measured 2026-12-25, synthetic sample)"
    },
    "domain_priority": {
     "transitions": 90,
@@ -13756,7 +13758,7 @@
     "fonts": "n/a",
     "service": "n/a - local"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-25",
    "cpu_only_supported": true
   },
   {
@@ -18825,7 +18827,7 @@
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "allowed (MIT, ours)",
    "output_rights": "yours",
    "usage_limits": "local, no quotas",
@@ -18838,15 +18840,16 @@
     "python3"
    ],
    "installation_method": "in-repo template, stdlib only, nothing to install",
-   "usage_examples": "python3 templates/audience-analytics/retention_exit.py curve.csv curveB.csv (مجرّب: 300 منحنى مزروع، benchmarks/RESULTS-2026-12-24-retention-exit.md)",
-   "test_results": "TESTED 2026-12-24: planted exit within 1s 300/300 synthetic curves; A/B fixed-exit winner correct (mean 0.834 vs 0.757). benchmarks/RESULTS-2026-12-24-retention-exit.md",
+   "usage_examples": "python3 templates/audience-analytics/retention_exit.py curve.csv curveB.csv (مجرّب: 300 منحنى مزروع، benchmarks/RESULTS-2026-12-24-retention-exit.md) ; python3 templates/audience-analytics/signal_calibration.py reels.csv",
+   "test_results": "TESTED 2026-12-24: planted exit within 1s 300/300 synthetic curves; A/B fixed-exit winner correct (mean 0.834 vs 0.757). benchmarks/RESULTS-2026-12-24-retention-exit.md | 2026-12-25 signal_calibration: planted predictive+ rho0.992 / predictive- rho-0.957 / noise UNPROVEN / constant UNPROVEN, immature excluded, small-n INSUFFICIENT (benchmarks/RESULTS-2026-12-25-signal-calibration.md)",
    "quality_score": 78,
    "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "synthetic validation only - real per-second platform export still needed",
     "sparse points interpolate exit window (warns)",
-    "measures exit, does not guarantee retention or virality"
+    "measures exit, does not guarantee retention or virality",
+    "calibration synthetic only - real PREDICTIVE verdicts need >=12 mature published Reels with platform outcomes"
    ],
    "primary_alternative": "platform analytics UI (no exit-window math)",
    "secondary_alternative": "ab-decision-guard for winner significance",
@@ -18874,7 +18877,7 @@
    "name": "Retention Exit Analyzer (ours)",
    "type": "Template",
    "category": "audience-growth-packaging",
-   "description": "Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner.",
+   "description": "Per-second retention CSV -> hook 2s, completion, mean, biggest drop, 3s exit window, A/B winner; plus signal_calibration.py backtesting whether trusted pre-publish signals predict real outcomes on mature published Reels.",
    "official_url": "templates/audience-analytics/",
    "source_repository": "templates/audience-analytics/retention_exit.py",
    "license": "MIT (ours)",
@@ -25229,7 +25232,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 58,
+  "under_review_cap": 57,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -25581,6 +25584,15 @@
      "voicestudio QUARANTINED (06:26 viral-reels-makers cycle, default OmniVoice weights CC-BY-NC verified in official LICENSE-NOTICE; no code executed)"
     ],
     "added": "none - maker_gate hard-fail silent/clipping/black-hook + 26 copy-paste hyperframes install fields fixed ours; github_stars viral-reels-makers top registered/documented-rejected, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 58,
+    "to": 57,
+    "resolved": [
+     "edge-tts QUARANTINED (08:26 top-discovery cycle, unofficial endpoint + commercial terms unverified; audit only)"
+    ],
+    "added": "none - daily_top documented-no-add gate ours (registry/discovery_seen.json); github_stars top-discovery only awesome lists, no candidate"
    }
   ]
  },

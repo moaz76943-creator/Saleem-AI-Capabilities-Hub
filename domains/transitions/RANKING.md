@@ -9,7 +9,7 @@
 5. **[GSAP (animation library)](../../catalog/cards/gsap.md)** (`gsap`) [TESTED/80] ترخيص: Proprietary GSAP standard license, 100% free incl. all plugins and commercial use per official README — وظيفته هنا: انتقالات حركة مبرمجة بين المشاهد
 6. **[Lottie Web](../../catalog/cards/lottie-web.md)** (`lottie-web`) [TESTED/80] ترخيص: MIT — وظيفته هنا: انتقالات Lottie جاهزة
 7. **[Transition Guard (black/dip frames)](../../catalog/cards/transition-guard-check.md)** (`transition-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: يفحص بكسلات الملف النهائي: غمسة/إطارات سوداء وسط الريلز عيب مغلق.
-8. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
+8. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: 100+ انتقال GLSL مفتوح MIT (تحقق ترخيص كل ملف)
 9. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: دمج مقاطع بانتقالات برمجية بسيطة
 10. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: بلوكات انتقالات shader ضمن كتالوج القوالب
 11. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: انتقالات خط زمني جاهزة بالمحرر

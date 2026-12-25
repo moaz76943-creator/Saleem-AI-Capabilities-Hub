@@ -1,4 +1,4 @@
-# TweenJS — rank #224 overall
+# TweenJS — rank #223 overall
 
 - **ID:** `tweenjs` · **Type:** Programming Library · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** animation, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

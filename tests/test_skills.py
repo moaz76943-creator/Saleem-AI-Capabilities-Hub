@@ -245,7 +245,23 @@ class DailyTopGate(unittest.TestCase):
                ("video-editing",repo("d/known","MIT","editor"))]
         kept,dropped=dt.filter_candidates(items,{"https://github.com/d/known"},set())
         self.assertEqual([k["name"] for k in kept],["a/openmotion"])
-        self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1})
+        self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1,"documented_no_add":0})
+    def test_documented_no_add_not_relisted(self):
+        # 2026-12-25: unsloth/Graphite/FunASR/openmotion documented no-add
+        # 2026-12-23 were re-listed as exceptional new (4/4 noise)
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        def repo(full):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-25T00:00:00Z",
+              "license":{"spdx_id":"Apache-2.0"},"description":"tool"}
+        items=[("text-to-speech",repo("unslothai/unsloth")),
+               ("motion-graphics",repo("GraphiteEditor/Graphite")),
+               ("video-editing",repo("nexu-io/openmotion")),
+               ("video-editing",repo("new/real-candidate"))]
+        kept,dropped=dt.filter_candidates(items,set(),set(),dt.load_documented_no_add())
+        self.assertEqual([k["name"] for k in kept],["new/real-candidate"])
+        self.assertEqual(dropped["documented_no_add"],3)
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis

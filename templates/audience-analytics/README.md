@@ -12,3 +12,12 @@ synthetic detection is not viewer proof. See `benchmarks/RESULTS-2026-12-24-rete
 guard: WINNER only p<0.05 and >=5% lift, else INCONCLUSIVE + views needed.
 Repeat only a WINNER. Measured 2026-12-24: see
 `benchmarks/RESULTS-2026-12-24-ab-decision.md`.
+
+`signal_calibration.py reels.csv` — CSV `id,age_days,outcome,<signals...>`:
+backtests whether each trusted pre-publish signal (hook syllables, fill %,
+peer score...) actually predicts the real outcome on our mature (>=14d)
+published Reels. Spearman + permutation p + BH q; INSUFFICIENT below 12
+mature Reels, PREDICTIVE only q<0.05 and |rho|>=0.40, else UNPROVEN.
+Measured 2026-12-25: planted predictive+/-, noise, constant, immature and
+small-n cases 4/4 + fail-closed. See
+`benchmarks/RESULTS-2026-12-25-signal-calibration.md`.

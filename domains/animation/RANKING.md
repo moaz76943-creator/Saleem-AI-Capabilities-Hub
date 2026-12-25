@@ -14,8 +14,8 @@
 10. **[Step Guard (effective animation frame rate)](../../catalog/cards/step-guard-check.md)** (`step-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: معدل الأنيميشن الفعلي لا احتجاز إطارات داخل 30fps.
 11. **[Two.js](../../catalog/cards/two-js.md)** (`two-js`) [TESTED/78] ترخيص: MIT — وظيفته هنا: 2D drawing to SVG/Canvas/WebGL.
 12. **[gifenc](../../catalog/cards/gifenc.md)** (`gifenc`) [TESTED/76] ترخيص: MIT — وظيفته هنا: Fast GIF encoding in JS.
-13. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/76] ترخيص: MIT — وظيفته هنا: مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف
-14. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/76] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
+13. **[Three.js](../../catalog/cards/three-js.md)** (`three-js`) [TESTED/76] ترخيص: MIT — وظيفته هنا: WebGL/WebGPU 3D in the browser; procedural scenes and motion.
+14. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: مكتبة 100+ انتقال GLSL مفتوح بين صورتين/مشهدين، MIT مع ترخيص كل ملف
 15. **[Godot (Movie Maker)](../../catalog/cards/godot.md)** (`godot`) [TESTED/72] ترخيص: MIT — وظيفته هنا: MIT 3D engine; Movie Maker offline frame recording from GDScript scenes, Compatibility OpenGL renderer runs on CPU llvmpipe.
 16. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Python video compositing/editing over ffmpeg. 15,398 stars 2026-12-23. Heavier deps (opencv-headless, imageio-ffmpeg downloads its own ffmpeg binary = audit point).
 17. **[Ola](../../catalog/cards/ola.md)** (`ola`) [TESTED/72] ترخيص: MIT — وظيفته هنا: Tiny value-smoothing/animation helper.

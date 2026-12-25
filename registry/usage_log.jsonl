@@ -84,3 +84,4 @@
 {"date": "2026-12-25", "id": "lighthouse", "result": "success", "note": "isolated 13.9.1 good 100/100/100 vs defect page 82/53/92, 7/7 planted caught 2026-12-25"}
 {"date": "2026-12-25", "id": "reels-visual-critic", "result": "success", "note": "critique now catches silent/clipping/black-hook 3/3 planted, 0 false fire 2026-12-25"}
 {"date": "2026-12-25", "id": "voicestudio", "result": "partial", "note": "source audit only: default OmniVoice weights CC-BY-NC in official LICENSE-NOTICE, QUARANTINED 2026-12-25"}
+{"date": "2026-12-25", "id": "edge-tts", "result": "partial", "note": "audit only: unofficial endpoint + commercial terms unverified, QUARANTINED 2026-12-25"}
