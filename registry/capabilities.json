@@ -27,7 +27,7 @@
    ],
    "installation_method": "scripts/install_skill.py reels-visual-critic --platform <p> --apply",
    "usage_examples": "python3 skills/reels/reels-visual-critic/scripts/analyze_reel.py reel.mp4 (مجرّب: اختبار static-vs-moving في tests/test_skills.py)",
-   "test_results": "benchmarks/RESULTS-2026-12-22.md",
+   "test_results": "benchmarks/RESULTS-2026-12-22.md; benchmarks/RESULTS-2026-12-25-segment-loudness.md: segment loudness jump gate (2 consecutive 2s windows beyond +-5dB vs median) planted -9dB/6s segment passes integrated -14.64 LUFS + TP -1.09 old-blind -> new FAIL 4 pairs -10.38..-7.43dB, 6 real Reels 0 false pairs",
    "quality_score": 84,
    "evidence_level": "TESTED",
    "security_status": "SECURITY_REVIEWED (own code, read-only analyzer)",
@@ -11381,7 +11381,7 @@
     "viral-reels-makers"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/comfyanonymous/ComfyUI",
@@ -11392,10 +11392,10 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "last_release": "UNKNOWN",
    "next_review": "2026-12-30",
-   "maintenance_status": "GitHub stars ~151,908 (documented 2026-12-23 search)",
+   "maintenance_status": "Active: HEAD 9d14e33 pushed 2026-12-25 (connector list_commits); repo moved Comfy-Org/ComfyUI",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
    "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
@@ -11409,13 +11409,15 @@
    "dependencies": [
     "pinned weights + runtime (ComfyUI/diffusers)"
    ],
-   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
+   "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum, no custom nodes without audit",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "test_results": "Source-audited 2026-12-25 via connector, no code executed: README @74f3d6c + LICENSE GPL-3.0 @f288702 + HEAD 9d14e33. Official README: local engine saturating GPU, biggest models on as low as 4GB VRAM+8GB RAM; partner nodes = closed/paid models (Nano Banana/Seedance) excluded; cloud excluded. No GPU here and CPU-only path unmeasured, so EXPERIMENTAL unscored; reconsider only with an isolated CPU run of a named commercially-licensed weights set, pinned+checksummed, custom nodes audited one by one (each is code execution).",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "GPU-class; custom nodes = code execution, audit each",
-    "GPL code: external tool only, never embed"
+    "GPU-class per official README (4GB VRAM floor for big models); CPU-only unmeasured here",
+    "custom nodes = code execution, audit each before install",
+    "GPL-3.0 code: external tool only, never embed in app",
+    "partner nodes/cloud = paid closed models, excluded; weights license separate per model"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11437,12 +11439,12 @@
     "confidence": "none - untested"
    },
    "license_layers": {
-    "code": "GPL-3.0 code",
-    "weights": "per loaded model - separate gate each",
+    "code": "GPL-3.0 (LICENSE @f288702 verified 2026-12-25) external tool only",
+    "weights": "per loaded model - separate commercial gate each, UNKNOWN until named",
     "data": "UNKNOWN - training data rights not documented here",
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
-    "service": "local only; hosted APIs excluded"
+    "service": "local only; partner nodes (closed/paid) and cloud excluded"
    },
    "domain_priority": {
     "image-generation": 95,
@@ -11456,7 +11458,7 @@
     "viral-reels-makers": "توليد صور GPU",
     "reels": "Node-based runner for open image/video models; partner/paid nodes excluded"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-25"
   },
   {
    "id": "flux1-schnell",
@@ -19181,7 +19183,7 @@
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT (ours), commercial use allowed",
    "output_rights": "yours",
    "usage_limits": "local, no quotas",
@@ -19196,7 +19198,7 @@
    ],
    "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
    "usage_examples": "python3 templates/sfx-clean/make_sfx.py out/ --seed 1 && python3 templates/sfx-clean/sfx_guard.py out/whoosh.wav --voice voice.wav --at 1.85 -> JSON pass/defects/metrics (exit 1 on defect)",
-   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed) + RESULTS-2026-12-24-sfx-seeded-takes.md (make_sfx v2: --seed variant takes, swipe/thud added, sha256 manifest; seed0 originals byte-identical, guard 18/18 across seeds 0/1/2)",
+   "test_results": "benchmarks/RESULTS-2026-12-24-sfx-guard.md (300 good 0 FP; 7 planted 100/100) + RESULTS-2026-12-24-sfx-stereo-kenney.md (8/16/24/32-bit + stereo anti-phase/one-silent: 60 clean 0 FP, planted detected; real Kenney pack 1/51 raw -> 51/51 trimmed) + RESULTS-2026-12-24-sfx-seeded-takes.md (make_sfx v2: --seed variant takes, swipe/thud added, sha256 manifest; seed0 originals byte-identical, guard 18/18 across seeds 0/1/2) + RESULTS-2026-12-25-sfx-boundary-click.md (boundary-click gate: endpoint within 18dB of peak defect; 61 real files 0 FP, planted mid-waveform trims old PASS 4/4 -> new FAIL 4/4, 5ms-fade repair PASS)",
    "quality_score": 80,
    "evidence_level": "TESTED",
    "security_status": "REVIEWED",
@@ -26222,7 +26224,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 52,
+  "under_review_cap": 51,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26628,6 +26630,15 @@
      "microsoft-skillopt EXPERIMENTAL (13:26 simulation cycle, connector source audit @6f3f8ca: MIT but model-call cost per epoch, local-model path unmeasured, unscored)"
     ],
     "added": "none - simulate rank_score now respects critique hard caps ours (no-audio 85->20, black-hook 70->20); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 52,
+    "to": 51,
+    "resolved": [
+     "comfyui EXPERIMENTAL (18:26 viral-reels-makers cycle, connector source audit README@74f3d6c/LICENSE GPL-3.0/HEAD 9d14e33, GPU-class 4GB VRAM floor, partner/cloud paid excluded, CPU unmeasured, unscored)"
+    ],
+    "added": "none - maker_gate now hard-REJECTs non-9:16/low-res<720/<24fps maker outputs ours; github_stars viral top registered/documented (brag documented no-add: music+HyperFrames duplicate), daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

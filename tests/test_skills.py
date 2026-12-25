@@ -179,6 +179,27 @@ class CritiqueSilentClipBlackHook(unittest.TestCase):
             self.assertLessEqual(black["score_proxy"],20)
             self.assertLessEqual(silent["score_proxy"],20)
             self.assertTrue(black["score_caps"])
+class CritiqueSegmentLoudnessJump(unittest.TestCase):
+    def test_quiet_segment_caught_clean_passes(self):
+        # 2026-12-25: a -9dB/6s segment passed integrated -14.64 LUFS
+        # and TP -1.09; per-segment jump gate catches it, clean passes.
+        if subprocess.run(["ffmpeg","-version"],capture_output=True).returncode: self.skipTest("no ffmpeg")
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        with tempfile.TemporaryDirectory() as d:
+            def mk(name,af):
+                p=os.path.join(d,name)
+                subprocess.run(["ffmpeg","-v","error","-y","-f","lavfi",
+                  "-i","color=c=green:s=160x284:r=10:d=12","-f","lavfi",
+                  "-i","sine=frequency=220:d=12","-af",af,"-map","0:v",
+                  "-map","1:a","-c:v","libx264","-pix_fmt","yuv420p",
+                  "-c:a","aac","-shortest",p],check=True)
+                return p
+            clean=mk("c.mp4","volume=-12dB")
+            self.assertEqual(rc.segment_loudness_jumps(clean),[])
+            quiet=mk("q.mp4","volume=-12dB,volume=-9dB:enable='between(t,4,10)'")
+            jumps=rc.segment_loudness_jumps(quiet)
+            self.assertTrue(jumps,jumps)
+            self.assertTrue(all(v<=-5 for j in jumps for v in j["dev_db"]))
 class SfxCleanTemplate(unittest.TestCase):
     def test_fixed_durations_and_peak(self):
         sys.path.insert(0,os.path.join(ROOT,"templates/sfx-clean")); import make_sfx as ms
@@ -271,6 +292,17 @@ class MakerGate(unittest.TestCase):
         dur=dict(good,defects=[{"defect":"duration<25s (sample/proxy only)","repair":"extend"}])
         self.assertEqual(mg.verdict(dur,proxy=True)["verdict"],"PASS")
         self.assertEqual(mg.verdict(dur)["verdict"],"REJECT")
+        # 2026-12-25: "vertical" alone PASSed 720x900 (4:5), 360x640
+        # low-res and 12fps maker outputs (all measured PASS before)
+        prod=dict(good,duration_s=28,width=1080,height=1920,fps=30,
+                  semantic_changes_s=[2,4,6,8,10,12,14])
+        self.assertEqual(mg.verdict(prod)["verdict"],"PASS")
+        self.assertEqual(mg.verdict(dict(prod,width=720,height=1280,fps=24))["verdict"],"PASS")
+        for mod in ({"width":720,"height":900},{"width":360,"height":640},{"fps":12}):
+            self.assertEqual(mg.verdict(dict(prod,**mod))["verdict"],"REJECT",mod)
+        # proxy waives resolution/fps, never the 9:16 shape
+        self.assertEqual(mg.verdict(dict(good,width=540,height=960),proxy=True)["verdict"],"PASS")
+        self.assertEqual(mg.verdict(dict(good,width=540,height=675),proxy=True)["verdict"],"REJECT")
 class CritiqueCaptionOcr(unittest.TestCase):
     def test_merged_and_wrong_words_caught_clean_passes(self):
         # 2026-12-25: burned-caption merged/wrong words passed every
@@ -371,3 +403,13 @@ class SimulateRankCaps(unittest.TestCase):
         self.assertLess(sim.rank_score(c(["duration<25s","no audio"],[20])),clean)
         self.assertEqual(sim.rank_score(c(["duration<25s"])),100)
         self.assertEqual(sim.rank_score(c(["duration<25s"]),1.5),92.5)
+class CritiqueSteppedAnimation(unittest.TestCase):
+    def test_stepped_detected_smooth_and_twos_pass(self):
+        # 2026-12-25: step_guard existed standalone, critique never called
+        # it; planted 6fps-in-30fps scored 55 = smooth twin 55
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        stepped=rc.stepped_from_diffs(([0.0]*4+[10.0])*25,30.0)
+        self.assertTrue(stepped["defects"]); self.assertEqual(stepped["effective_fps"],6.0)
+        self.assertFalse(rc.stepped_from_diffs([5.0]*180,30.0)["defects"])
+        self.assertFalse(rc.stepped_from_diffs(([0.0]+[10.0])*60,30.0)["defects"])
+        self.assertFalse(rc.stepped_from_diffs([0.0]*180,30.0)["defects"])

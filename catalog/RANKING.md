@@ -136,7 +136,7 @@
 132. **[Sculta](cards/sculta.md)** (`sculta`) [SECURITY_REVIEWED/unscored] ترخيص: GPL-3.0 — Pure-Rust 1.2MB 3D modeling engine for AI agents (B-rep, CLI, MCP), positioned as headless-Blender alternative. Trending Dec 2026; claims unverified.
 133. **[SILMA TTS v1](cards/silma-tts.md)** (`silma-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — Bilingual Arabic/English TTS 150M, tashkeel, zero-shot cloning
 134. **[Wan 2.2 TI2V 5B](cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — توليد فيديو من نص أو صورة · text/image to video
-135. **[ComfyUI](cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — Node-based runner for open image/video models; partner/paid nodes excluded
+135. **[ComfyUI](cards/comfyui.md)** (`comfyui`) [EXPERIMENTAL/unscored] ترخيص: GPL-3.0 code — Node-based runner for open image/video models; partner/paid nodes excluded
 136. **[MoneyPrinterTurbo](cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — Topic/keyword to HD short video automated workflow; LLM/TTS providers may be paid - local/free path only, Arabic quality unmeasured, no virality guarantee.
 137. **[shadcn/ui](cards/shadcn-ui.md)** (`shadcn-ui`) [UNDER_REVIEW/unscored] ترخيص: MIT — مكونات وقوالب ستايل للوكلاء
 138. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [UNDER_REVIEW/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.

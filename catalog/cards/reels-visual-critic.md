@@ -14,7 +14,7 @@
 - **Known limitations:** no music/beauty/pronunciation detection; synthetic-video test only so far; cut offset -0.5s fixed and retested 2026-12-23: known cut at 2.0s reported exactly 2.0 (benchmarks/RESULTS-2026-12-23-visual-critic-retest.md)
 - **Alternatives:** primary=manual viewing checklist · secondary=UNKNOWN · offline=checklist in SKILL.md
 - **Fallback:** Use documented alternative in this entry; keep previous stable version. · **Rollback:** Remove installed copy / pin previous version; library never auto-updates production.
-- **Test results:** benchmarks/RESULTS-2026-12-22.md · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
+- **Test results:** benchmarks/RESULTS-2026-12-22.md; benchmarks/RESULTS-2026-12-25-segment-loudness.md: segment loudness jump gate (2 consecutive 2s windows beyond +-5dB vs median) planted -9dB/6s segment passes integrated -14.64 LUFS + TP -1.09 old-blind -> new FAIL 4 pairs -10.38..-7.43dB, 6 real Reels 0 false pairs · **Security:** SECURITY_REVIEWED (own code, read-only analyzer) · **Next review:** 2026-12-29
 - **Last activity:** UNKNOWN · **Example:** python3 skills/reels/reels-visual-critic/scripts/analyze_reel.py reel.mp4 (مجرّب: اختبار static-vs-moving في tests/test_skills.py)
 
 Agent guidance: use only if it solves your current problem and beats your current method. Approved+scored first; unscored are candidates, not recommendations. Project/owner rules override this card.

@@ -3,7 +3,7 @@
 معيار الترتيب (دائم): الخاملة ⏳ (لا تحديث >12 شهراً، last_activity) تنزل آخر طبقتها.  1) المعتمدة/المختبرة بدرجة مختبرة تنازلياً. 2) قيد المراجعة بلا درجة مخترعة، مرتبة بـ domain_priority الصريح في السجل (ملاءمة لضعفنا الموثق + صيانة + ترخيص؛ الافتراضي 50 إن غاب). 3) المهجورة ثم المحجورة/المرفوضة آخراً مع السبب. كل سطر: الاسم، الحالة، الدرجة، الترخيص، وملاحظة وظيفة القسم (domain_notes) أو الوصف.
 
 1. **[Image Guard Checker (ours)](../../catalog/cards/image-guard-check.md)** (`image-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: قدرة 2/4: صورة هوك ومشاهد مختلفة 9:16 حادة قبل الإنتاج
-2. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع
+2. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [EXPERIMENTAL/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: مشغّل نماذج صور/فيديو بعقد؛ بوابة تشغيل موحدة بلا API مدفوع
 3. **[FLUX.1 schnell](../../catalog/cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صور بطل للمشهد بسرعة 1-4 خطوات؛ أوزان Apache تجارية
 4. **[Qwen-Image](../../catalog/cards/qwen-image.md)** (`qwen-image`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صور ونص داخل الصورة؛ أوزان Apache
 5. **[Z-Image-Turbo](../../catalog/cards/z-image-turbo.md)** (`z-image-turbo`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: صور سريعة عالية التقييم؛ أوزان Apache

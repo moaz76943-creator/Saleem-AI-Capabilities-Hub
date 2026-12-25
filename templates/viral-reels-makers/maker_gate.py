@@ -13,6 +13,20 @@ def verdict(c, proxy=False):
     fails = []
     if not c.get("duration_s"): fails.append("unreadable input")
     if c.get("width") and c["width"] >= c["height"]: fails.append("not vertical")
+    # 2026-12-25: "vertical" alone PASSed a 720x900 (4:5) maker output,
+    # a 360x640 low-res master and a 12fps render -- all measured PASS
+    # before this fix. A Reel maker must deliver 9:16; production also
+    # needs >=720 wide and >=24fps (1080x1920@30 is the target, 720p is
+    # the usable floor). Proxy samples keep the aspect rule (a proxy of
+    # the wrong shape proves nothing) but waive resolution/fps.
+    w,h = c.get("width"), c.get("height")
+    if w and h and abs(w/h - 9/16) > 0.02:
+        fails.append(f"aspect {w}x{h} is not 9:16")
+    if not proxy and w and w < 720:
+        fails.append(f"width {w} < 720 (low-res master; render 1080x1920)")
+    fps = c.get("fps")
+    if not proxy and fps is not None and fps < 24:
+        fails.append(f"fps {fps} < 24 (choppy maker render)")
     if not proxy and c.get("duration_s", 0) < 25: fails.append("duration<25s")
     if c.get("hook_motion_0_2s", 0) < 6: fails.append(f"static hook ({c.get('hook_motion_0_2s')}<6)")
     if c.get("dead_zones_s"): fails.append(f"dead zones {c['dead_zones_s']}")

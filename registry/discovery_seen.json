@@ -1,9 +1,30 @@
 {
   "purpose": "Repos already evaluated and documented no-add/waitlist in daily-log; daily_top_tools must not re-list them as exceptional new. Reconsider only when new evidence answers the recorded reason (then remove the entry with a dated note).",
   "documented_no_add": [
-    {"repo": "unslothai/unsloth", "date": "2026-12-23", "reason": "GPU-only fine-tuning, CPU env cannot test; waitlist conditional on GPU, no exceptional Reel-capability gap"},
-    {"repo": "graphiteeditor/graphite", "date": "2026-12-23", "reason": "heavy 2D design app duplicating registered design tools, no proven gap"},
-    {"repo": "modelscope/funasr", "date": "2026-12-23", "reason": "duplicates whisper ASR already registered/tested, Arabic unproven"},
-    {"repo": "nexu-io/openmotion", "date": "2026-12-23", "reason": "useful path is BYOK paid models + paid cloud; duplicates hyperframes/opencut/concat"}
+    {
+      "repo": "unslothai/unsloth",
+      "date": "2026-12-23",
+      "reason": "GPU-only fine-tuning, CPU env cannot test; waitlist conditional on GPU, no exceptional Reel-capability gap"
+    },
+    {
+      "repo": "graphiteeditor/graphite",
+      "date": "2026-12-23",
+      "reason": "heavy 2D design app duplicating registered design tools, no proven gap"
+    },
+    {
+      "repo": "modelscope/funasr",
+      "date": "2026-12-23",
+      "reason": "duplicates whisper ASR already registered/tested, Arabic unproven"
+    },
+    {
+      "repo": "nexu-io/openmotion",
+      "date": "2026-12-23",
+      "reason": "useful path is BYOK paid models + paid cloud; duplicates hyperframes/opencut/concat"
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "date": "2026-12-25",
+      "reason": "launch-video skill on HyperFrames (already TESTED 70) with music/soundtrack included (music banned) + hosted letsbrag.app funnel; duplicates registered maker stack, no science-Reel gap"
+    }
   ]
 }

@@ -3,7 +3,7 @@
 Usage: python3 scripts/reels_critique.py video.mp4 [--json]
 Checks: duration/res/fps, freeze segments, silence, scene changes, loudness.
 No audience claim: retention needs platform data; this finds fixable defects."""
-import argparse, json, re, subprocess, sys
+import argparse, array, json, math, re, statistics, subprocess, sys
 def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
@@ -102,6 +102,80 @@ def first_frame_std(path):
     if len(px)<100: return None
     mu=sum(px)/len(px)
     return round((sum((b-mu)**2 for b in px)/len(px))**0.5,2)
+def segment_loudness_jumps(path):
+    """Sustained per-segment loudness jump (2026-12-25): integrated LUFS
+    and true peak can both pass while one sentence/scene take sits far
+    below or above the rest (mixed TTS takes, one gain error) -- the
+    viewer hears a quiet/loud sentence no gate caught. RMS in 2s
+    windows (1s hop); reference = median of clearly-voiced windows;
+    evaluate every non-silence window (evaluating only voiced windows
+    would exclude the quiet segment itself, its voiced fraction
+    collapses). Defect = 2 consecutive windows both beyond +-5 dB on
+    the same side. Calibrated on 6 real Reels: worst single-window
+    deviation -4.86 dB, zero sustained pairs; planted -9 dB/6s segment
+    (integrated -14.64 LUFS, TP -1.09, both clean) deviates -8.2..-10.4
+    dB across 4 pairs. Returns [{t, dev_db:[a,b]}]."""
+    r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vn","-ac","1",
+                      "-ar","16000","-f","s16le","-"],capture_output=True)
+    if r.returncode or len(r.stdout)<2*16000*2: return []
+    x=array.array("h"); x.frombytes(r.stdout[:len(r.stdout)//2*2])
+    win,hop=2*16000,16000; ws=[]
+    for s in range(0,len(x)-win+1,hop):
+        w=x[s:s+win]
+        rms=math.sqrt(sum(v*v for v in w)/win)/32768.0
+        db=20*math.log10(rms+1e-9)
+        voiced=sum(1 for v in w if abs(v)>328)/win  # > -40 dBFS
+        ws.append((s/16000,db,voiced))
+    ref=[db for _,db,v in ws if db>-45 and v>0.25]
+    if len(ref)<5: return []
+    med=statistics.median(ref)
+    active=[(t,db-med) for t,db,v in ws if db>med-20 and v>0.02]
+    jumps=[]
+    for (ta,da),(tb,db) in zip(active,active[1:]):
+        if tb-ta==1.0 and ((da<=-5 and db<=-5) or (da>=5 and db>=5)):
+            jumps.append({"t":ta,"dev_db":[round(da,2),round(db,2)]})
+    return jumps
+def stepped_from_diffs(diffs,fps=30.0):
+    """Stepped-animation verdict from per-frame mean-abs diffs (ported
+    from templates/animation/step_guard.py, 2026-12-25: the guard existed
+    standalone but critique never called it, so a 6fps-effective clip in
+    a 30fps container scored identically to its smooth twin, 55=55).
+    Defect = >=8 hold-jump cycles, >=40% coverage, median hold >=3
+    frames (effective <=7.5fps). Animation on twos (hold 1) and static
+    scenes (other guards own those) pass. Pure function for testing."""
+    if not diffs: return {"defects":[],"cycles":0,"coverage":0,
+                          "median_hold_frames":0,"effective_fps":None}
+    scale=sorted(diffs)[min(len(diffs)-1,int(0.95*len(diffs)))]
+    held,jump=0.20*scale,0.60*scale
+    runs,run=[],0
+    for d in diffs if scale>=0.05 else []:
+        if d<=held: run+=1
+        elif d>=jump:
+            if run: runs.append(run)
+            run=0
+        else: run=0
+    stepped=[r for r in runs if r>=2]
+    cycles=len(stepped)
+    coverage=(sum(r+1 for r in stepped)/len(diffs)) if diffs else 0
+    median_hold=statistics.median(stepped) if stepped else 0
+    eff=round(fps/(median_hold+1),1) if median_hold else None
+    defects=[]
+    if cycles>=8 and coverage>=0.40 and median_hold>=3:
+        defects.append(f"stepped animation: {cycles} hold-jump cycles, "
+            f"median hold {median_hold:g} frames = effective {eff} fps "
+            f"in a {fps:g} fps container over {coverage:.0%} of the clip")
+    return {"defects":defects,"cycles":cycles,"coverage":round(coverage,3),
+            "median_hold_frames":median_hold,"effective_fps":eff}
+def stepped_animation(path,fps):
+    fps=min(30.0,fps or 30.0)
+    r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vf",
+        f"fps={fps:g},scale=54:96,format=gray","-f","rawvideo","-"],
+        capture_output=True)
+    size=54*96
+    frames=[r.stdout[i:i+size] for i in range(0,len(r.stdout)-size+1,size)]
+    diffs=[sum(abs(x-y) for x,y in zip(a,b))/size
+           for a,b in zip(frames,frames[1:])]
+    return stepped_from_diffs(diffs,fps)
 def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m=probe(path); defects=[]
     if not m["duration_s"] or not m["width"]:
@@ -109,8 +183,10 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
         m.update({"freeze_starts_s":[],"silences_over_0.22s":0,"silence_total_s":0,
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
                   "hook_motion_0_2s":0,"dead_zones_s":[],
-                  "loudness_lufs":None,"true_peak_dbtp":None,
+                  "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
+                  "stepped_animation":{"defects":[],"cycles":0,"coverage":0,
+                                       "median_hold_frames":0,"effective_fps":None},
                   "defects":[{"defect":"unreadable or missing input (no video stream/duration)",
                               "repair":"fix the path/render first; never trust a score for an unprobed file"}]})
         return m
@@ -175,6 +251,12 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
         defects.append((f"true peak {m['true_peak_dbtp']} dBTP > -1.0 (clipping risk)","limit/normalize with TP=-1.5 ceiling, then re-measure"))
+    # Integrated loudness passes while one segment is far quieter/louder
+    # than the rest; see segment_loudness_jumps calibration.
+    m["segment_loudness_jumps"]=segment_loudness_jumps(path) if m["has_audio"] else []
+    if m["segment_loudness_jumps"]:
+        j=m["segment_loudness_jumps"][0]
+        defects.append((f"segment loudness jump at {j['t']}s (deviation {j['dev_db']} dB vs median segment, sustained)","re-gain that sentence/scene take to match the rest, then re-measure; integrated LUFS alone will not show it"))
     # Burned-caption text was invisible to critique: merged/wrong caption
     # words passed every pixel/audio check (2026-12-25). Opt-in because
     # it needs the script line + Tesseract; unavailable OCR is a defect,
@@ -192,6 +274,13 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
             if not ok:
                 defects.append((f"burned caption reads {got} != script {exp}",
                                 "fix caption text/spacing in the job file and re-render; merged or wrong words bar scheduling"))
+    # Stepped animation (frame-duplicated render/AI clip) passed every
+    # check above: freezedetect needs >=1.5s holds, hook/semantic sample
+    # at 0.5s. step_guard.py measured it standalone since 2026-12-24 but
+    # was never wired in (2026-12-25 A/B: smooth 55 = stepped 55).
+    m["stepped_animation"]=stepped_animation(path,m["fps"])
+    for d in m["stepped_animation"]["defects"]:
+        defects.append((d,"re-render at full frame rate; do not duplicate frames or hold stills"))
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     score=max(0,100-15*len(defects)-5*len(freezes))
     # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
@@ -208,6 +297,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
         caps.append(("freeze from 0s",20))
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
         caps.append(("true peak clipping",40))
+    if m.get("stepped_animation",{}).get("defects"):
+        caps.append(("stepped animation",40))
     m["score_caps"]=[{"reason":r,"cap":c} for r,c in caps]
     for _,c in caps: score=min(score,c)
     m["score_proxy"]=score

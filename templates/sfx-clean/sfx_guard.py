@@ -5,8 +5,12 @@ Capability 4+2 (meaning-change beat + hook): an SFX must mark the beat
 without competing with pronunciation and without reading as music.
 Checks (stdlib only): clipping, peak above -6 dBFS, duration > 0.8 s,
 head silence > 60 ms (late hit), tail mostly silence, DC offset,
-sustained flat tonal energy (music risk), and stereo anti-phase /
-one-silent-channel (mono phone playback cancels or halves the hit).
+sustained flat tonal energy (music risk), stereo anti-phase /
+one-silent-channel (mono phone playback cancels or halves the hit),
+and boundary clicks: first/last sample within 18 dB of peak (a foley
+file trimmed mid-waveform steps from silence to near-peak in one
+sample when spliced into the mix; real CC0 packs measured <= -24 dB
+relative, 2026-12-25 calibration on 61 files).
 Reads 8/16/24/32-bit PCM wav (Sonniss/Kenney-style packs are often
 24-bit stereo; the old 16-bit-only reader crashed on them).
 With --voice/--at it also
@@ -91,6 +95,16 @@ def check(samples, sr, voice=None, at=None, channels=None):
         defects.append(f"tail silence {tail_silence:.2f}s is >40% of file: trim before placing")
     if abs(dc) > 0.02:
         defects.append(f"DC offset {dc:.3f}: clicks on mix, high-pass or regenerate")
+    chans = channels if channels else [samples]
+    ch_peak = max((abs(s) for c in chans for s in c), default=0.0)
+    first_amp = max((abs(c[0]) for c in chans if c), default=0.0)
+    last_amp = max((abs(c[-1]) for c in chans if c), default=0.0)
+    for label, amp in (("start", first_amp), ("end", last_amp)):
+        if ch_peak > 0 and amp > 0 and db(amp) - db(ch_peak) > -18 and db(amp) > -36:
+            defects.append(
+                f"boundary click at {label}: first/last sample {db(amp)} dBFS "
+                f"({db(amp) - db(ch_peak):.1f} dB rel peak) steps in one sample "
+                f"when spliced; apply a 3-5ms fade or re-trim at a zero crossing")
     if dur > 0.25 and first_rms > 0 and last_rms > 0.5 * first_rms and pitch_strength > 0.85:
         defects.append("sustained flat tonal energy: music risk, human ear gate required")
     if channels and len(channels) >= 2:
@@ -105,7 +119,9 @@ def check(samples, sr, voice=None, at=None, channels=None):
             defects.append("one stereo channel silent: convert to mono before placing")
     metrics = {"duration_s": round(dur, 3), "peak_dbfs": db(peak),
                "rms_dbfs": db(rms(samples)), "head_silence_ms": round(head * 1000),
-               "pitch_strength": round(pitch_strength, 3)}
+               "pitch_strength": round(pitch_strength, 3),
+               "endpoint_start_rel_db": round(db(first_amp) - db(ch_peak), 1) if ch_peak else None,
+               "endpoint_end_rel_db": round(db(last_amp) - db(ch_peak), 1) if ch_peak else None}
     if voice is not None and at is not None:
         vs, vsr = voice
         start = int(at * vsr)
