@@ -1,4 +1,4 @@
-# Sonniss #GameAudioGDC SFX Bundle — rank #88 overall
+# Sonniss #GameAudioGDC SFX Bundle — rank #90 overall
 
 - **ID:** `sonniss-gdc-sfx` · **Type:** Asset Library · **Status:** TESTED · **Score:** 74
 - **Domains:** sfx-clean, reels · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

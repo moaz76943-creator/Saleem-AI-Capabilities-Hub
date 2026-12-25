@@ -7,8 +7,8 @@
 ## أفضل 3
 
 1. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — بوابة نص قبل أي نموذج صوت
-2. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** [TESTED/73] — مختبر ضيق 73: صوت إنجليزي تجاري Apache كامل، أبطأ من chotu وأعلى جودة موثقة؛ بانتظار G2P وسماع بشري.
-3. **[mesm-tts (tiny distilled English voices)](../../catalog/cards/mesm-tts.md)** [TESTED/72] — مختبر ضيق 72: أسرع/أصغر صوت رجالي تجاري (5.3MB، 12-16x) لكن وضوحه ASR أضعف من Kokoro؛ سماع بشري حاسم.
+2. **[Pocket TTS (Kyutai 100M CPU English)](../../catalog/cards/pocket-tts.md)** [TESTED/74] — مختبر ضيق 74: أوضح بديل مقاس لـKokoro بنص مباشر وصمت رأس صفر، لكن CC-BY و198MB وسرعة ~1x؛ سماع بشري وقرار Saleem قبل أي استبدال.
+3. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** [TESTED/73] — مختبر ضيق 73: صوت إنجليزي تجاري Apache كامل، أبطأ من chotu وأعلى جودة موثقة؛ بانتظار G2P وسماع بشري.
 
 ## كيف تختار
 

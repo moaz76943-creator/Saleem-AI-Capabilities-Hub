@@ -60,7 +60,39 @@ def ahash_semantic_changes(path, step_s=0.5, window_s=2.0, threshold=12):
         if d>=threshold and (not events or i*step_s-events[-1]>=1.5):
             events.append(round(i*step_s,2))
     return events,maxd
-def critique(path):
+def _norm_words(text):
+    return re.findall(r"[a-z0-9']+",(text or "").lower())
+def caption_words_match(expected,ocr_text):
+    """Pure matcher: burned caption must read back as the script words,
+    in order. Catches merged words ('Honeynever') and wrong words that
+    every pixel/audio check passes. Returns (ok, expected, got)."""
+    exp,got=_norm_words(expected),_norm_words(ocr_text)
+    return exp==got,exp,got
+def caption_ocr(path,at_s,tessdata=None,lang="eng"):
+    """OCR the caption band (y 49%-65% of height, our caption zone) of one
+    frame via Tesseract (tesserocr). Measured 2026-12-25: gray+threshold
+    crop read 7/7 planted frames exactly (clean/merged/wrong/karaoke/
+    small/low-contrast/hook, ~0.13s) while 2x-upscaled crop read 3/7.
+    Returns text, or None when OCR is unavailable (caller must defect,
+    never silently pass)."""
+    try:
+        import tesserocr
+    except ImportError:
+        return None
+    import os,tempfile
+    with tempfile.TemporaryDirectory() as d:
+        png=os.path.join(d,"cap.png")
+        r=run(["ffmpeg","-v","error","-ss",str(at_s),"-i",path,"-frames:v","1",
+               "-vf","crop=iw:ih*0.16:0:ih*0.49,format=gray,"
+                     "lut=y='if(gt(val,170),255,0)'","-y",png])
+        if r.returncode or not os.path.exists(png): return None
+        try:
+            with tesserocr.PyTessBaseAPI(path=tessdata,lang=lang) as api:
+                api.SetImageFile(png)
+                return api.GetUTF8Text().strip()
+        except Exception:
+            return None
+def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m=probe(path); defects=[]
     if not m["duration_s"] or not m["width"]:
         # Found 2026-12-23: a missing file scored 100 with zero defects.
@@ -122,6 +154,23 @@ def critique(path):
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
         defects.append((f"true peak {m['true_peak_dbtp']} dBTP > -1.0 (clipping risk)","limit/normalize with TP=-1.5 ceiling, then re-measure"))
+    # Burned-caption text was invisible to critique: merged/wrong caption
+    # words passed every pixel/audio check (2026-12-25). Opt-in because
+    # it needs the script line + Tesseract; unavailable OCR is a defect,
+    # not a silent pass.
+    m["caption_ocr"]=None
+    if expect_caption:
+        at=caption_at if caption_at is not None else round(m["duration_s"]/2,2)
+        txt=caption_ocr(path,at,tessdata=tessdata)
+        m["caption_ocr"]={"at_s":at,"expected":expect_caption,"read":txt}
+        if txt is None:
+            defects.append(("caption OCR unavailable (tesserocr/tessdata missing)",
+                            "install tesserocr + eng.traineddata isolated, or verify caption by eye; do not schedule unverified"))
+        else:
+            ok,exp,got=caption_words_match(expect_caption,txt)
+            if not ok:
+                defects.append((f"burned caption reads {got} != script {exp}",
+                                "fix caption text/spacing in the job file and re-render; merged or wrong words bar scheduling"))
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     score=max(0,100-15*len(defects)-5*len(freezes))
     # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
@@ -141,5 +190,10 @@ def critique(path):
     m["score_proxy"]=score
     return m
 if __name__=="__main__":
-    ap=argparse.ArgumentParser(); ap.add_argument("video"); a=ap.parse_args()
-    print(json.dumps(critique(a.video),ensure_ascii=False,indent=1))
+    ap=argparse.ArgumentParser(); ap.add_argument("video")
+    ap.add_argument("--expect-caption",help="script line burned at --caption-at")
+    ap.add_argument("--caption-at",type=float)
+    ap.add_argument("--tessdata",help="dir holding eng.traineddata")
+    a=ap.parse_args()
+    print(json.dumps(critique(a.video,expect_caption=a.expect_caption,
+        caption_at=a.caption_at,tessdata=a.tessdata),ensure_ascii=False,indent=1))

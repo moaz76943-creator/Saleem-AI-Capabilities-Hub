@@ -72,6 +72,7 @@
 - oxipng [Tool/TESTED/76] images,design,applications -> catalog/cards/oxipng.md
 - price-parser [Programming Library/TESTED/76] monetization,productivity,automation -> catalog/cards/price-parser.md
 - reelbench-skills [Agent Skill/TESTED/76] simulation,reels-critique-repair,video-reverse-engineering,quality-gates -> catalog/cards/reelbench-skills.md
+- tesseract-ocr [Tool/TESTED/76] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
 - three-js [Programming Library/TESTED/76] animation,video,design,applications -> catalog/cards/three-js.md
 - vtracer [Tool/TESTED/76] images,design,reels -> catalog/cards/vtracer.md
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
@@ -84,6 +85,7 @@
 - mcp-reference-servers [Tool/TESTED/74] mcp,engineering -> catalog/cards/mcp-reference-servers.md
 - multilingual-e5-small [AI Model/TESTED/74] ai-models -> catalog/cards/multilingual-e5-small.md
 - pandoc [Tool/TESTED/74] productivity,research,localization -> catalog/cards/pandoc.md
+- pocket-tts [AI Model/TESTED/74] voice-generation,audio,reels,ai-models -> catalog/cards/pocket-tts.md
 - scrapling [Application/TESTED/74] research,productivity -> catalog/cards/scrapling.md
 - seek2mp4 [Tool/TESTED/74] motion-graphics,ready-templates -> catalog/cards/seek2mp4.md
 - sonniss-gdc-sfx [Asset Library/TESTED/74] sfx-clean,reels -> catalog/cards/sonniss-gdc-sfx.md
@@ -158,7 +160,6 @@
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
 - postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
-- tesseract-ocr [Tool/UNDER_REVIEW/unscored] video-reverse-engineering,reels,quality-gates,ai-models,reels-critique-repair -> catalog/cards/tesseract-ocr.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
 - video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md

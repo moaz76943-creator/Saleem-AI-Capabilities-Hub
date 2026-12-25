@@ -1,4 +1,4 @@
-# takecheck (duplicate-replay/blank take QC) — rank #89 overall
+# takecheck (duplicate-replay/blank take QC) — rank #91 overall
 
 - **ID:** `takecheck` · **Type:** CLI · **Status:** TESTED · **Score:** 74
 - **Domains:** reels, quality-gates, reels-critique-repair · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

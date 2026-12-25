@@ -1,4 +1,4 @@
-# BTCPay Server (Bitcoin payments) — rank #200 overall
+# BTCPay Server (Bitcoin payments) — rank #201 overall
 
 - **ID:** `btcpay-server` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

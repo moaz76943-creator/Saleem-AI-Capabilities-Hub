@@ -1,4 +1,4 @@
-# rembg (background removal) — rank #177 overall
+# rembg (background removal) — rank #178 overall
 
 - **ID:** `rembg` · **Type:** Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

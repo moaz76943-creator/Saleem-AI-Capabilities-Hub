@@ -28,12 +28,12 @@
 24. **[GitHub Spec Kit](../../catalog/cards/spec-kit.md)** (`spec-kit`) [TESTED/78] ترخيص: MIT — وظيفته هنا: بوابات clarify/analyze/checklist قبل التنفيذ.
 25. **[agnix (agent config linter)](../../catalog/cards/agnix.md)** (`agnix`) [TESTED/76] ترخيص: MIT OR Apache-2.0 — وظيفته هنا: فحص ملفات تعليمات الوكلاء ومهارات MCP؛ يمنع تعليمات مكسورة.
 26. **[reelbench-skills (video-shots/video-sync/video-scrub)](../../catalog/cards/reelbench-skills.md)** (`reelbench-skills`) [TESTED/76] ترخيص: Apache-2.0 — وظيفته هنا: 15 بوابة جودة على كل استدعاء حسب المصدر
-27. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** (`lighthouse`) [TESTED/74] ترخيص: Apache-2.0 — وظيفته هنا: تدقيق صفحات ويب (أداء/SEO/وصولية) محلياً؛ لصفحات البيع لا الريلزات.
-28. **[takecheck (duplicate-replay/blank take QC)](../../catalog/cards/takecheck.md)** (`takecheck`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تكرار إطارات غير متتالٍ + إطارات فارغة؛ frozen/flicker استشاري فقط.
-29. **[Wasmer (WebAssembly runtime)](../../catalog/cards/wasmer.md)** (`wasmer`) [TESTED/72] ترخيص: MIT — وظيفته هنا: بوابة عزل للأدوات بصيغة Wasm قبل أي تشغيل.
-30. **[eSpeak NG (formant speech synthesizer)](../../catalog/cards/espeak-ng.md)** (`espeak-ng`) [TESTED/62] ترخيص: GPL-3.0 — وظيفته هنا: فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز.
-31. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
-32. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.
+27. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [TESTED/76] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: بوابة كابشن: قراءة النص المحروق من إطارات للتحقق من سلامته.
+28. **[Lighthouse (web audit: performance/SEO/accessibility)](../../catalog/cards/lighthouse.md)** (`lighthouse`) [TESTED/74] ترخيص: Apache-2.0 — وظيفته هنا: تدقيق صفحات ويب (أداء/SEO/وصولية) محلياً؛ لصفحات البيع لا الريلزات.
+29. **[takecheck (duplicate-replay/blank take QC)](../../catalog/cards/takecheck.md)** (`takecheck`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تكرار إطارات غير متتالٍ + إطارات فارغة؛ frozen/flicker استشاري فقط.
+30. **[Wasmer (WebAssembly runtime)](../../catalog/cards/wasmer.md)** (`wasmer`) [TESTED/72] ترخيص: MIT — وظيفته هنا: بوابة عزل للأدوات بصيغة Wasm قبل أي تشغيل.
+31. **[eSpeak NG (formant speech synthesizer)](../../catalog/cards/espeak-ng.md)** (`espeak-ng`) [TESTED/62] ترخيص: GPL-3.0 — وظيفته هنا: فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز.
+32. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
 33. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
 34. **[detekt (Kotlin static analysis)](../../catalog/cards/detekt.md)** (`detekt`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد.
 35. **[RapidOCR (light OCR, ONNX)](../../catalog/cards/rapidocr.md)** (`rapidocr`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 code and derived PaddleOCR weights — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات بخفة CPU

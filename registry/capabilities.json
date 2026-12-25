@@ -11273,7 +11273,7 @@
    "last_activity": "2026-10-28"
   },
   {
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "output_rights": "yours (recognized text; source media rights separate)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -11302,21 +11302,21 @@
    "official_url": "https://github.com/tesseract-ocr/tesseract",
    "source_repository": "https://github.com/tesseract-ocr/tesseract",
    "license": "Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause",
-   "commercial_rights": "allowed (Apache-2.0, incl. embedding with notices)",
+   "commercial_rights": "allowed (Apache-2.0 code + Apache-2.0 tessdata models; Leptonica BSD-2-Clause; tesserocr wrapper MIT)",
    "required_permissions": "LOW local files only; no network; pin version (security advisory Nov 2026 noted - use latest 5.5.x)",
    "hardware_requirements": "CPU-only CLI, light; Arabic accuracy on stylized captions unmeasured",
    "dependencies": [
     "leptonica",
     "tessdata ara/eng traineddata"
    ],
-   "installation_method": "UNKNOWN - pinned distro/package build with checksum, isolated",
-   "usage_examples": "OCR hook frame + caption frames from a Reel contact sheet; verify our burned captions match script",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: Arabic caption frames (Cairo/Tajawal bold, karaoke highlight) accuracy vs ground truth.",
+   "installation_method": "isolated venv: pip install tesserocr==2.13.0 (manylinux wheel bundles Tesseract 5.5.4+Leptonica, no apt/root) + eng.traineddata from tesseract-ocr/tessdata_fast (sha256 7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2); rollback = delete venv",
+   "usage_examples": "python3 scripts/reels_critique.py reel.mp4 --expect-caption \"Honey never spoils\" --caption-at 3 --tessdata <dir-with-eng.traineddata> (مجرّب 2026-12-25: merged/wrong flagged, clean/karaoke pass, OCR missing = explicit defect)",
+   "test_results": "TESTED_NARROW 2026-12-25: isolated tesserocr 2.13.0 (bundles Tesseract 5.5.4) + eng.traineddata tessdata_fast sha256 7d4322bd; caption crop+gray+threshold170 read 7/7 planted frames exactly (clean/merged/wrong/karaoke/small/low-contrast/hook, ~0.13s) vs 3/7 for 2x-upscaled crop; merged/wrong caption defects exposed in reels_critique before/after. benchmarks/RESULTS-2026-12-25-tesseract-caption-ocr.md",
    "known_limitations": [
+    "TESTED_NARROW: synthetic English frames only; no real Reel frame or Arabic ara test yet",
     "Arabic RTL word order in output can reverse (known upstream issue)",
-    "stylized/colored karaoke text may degrade accuracy",
-    "needs per-language traineddata install",
-    "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed"
+    "assumes bright caption text in y 49-65% band; dark-on-light needs inverted threshold",
+    "2x-upscaling the caption crop destroys accuracy (3/7) - crop 1x + gray + threshold 170 is the tested recipe"
    ],
    "primary_alternative": "manual keyframe reading",
    "secondary_alternative": "docling OCR (registered, weights gate)",
@@ -11330,19 +11330,19 @@
     "unpinned old versions (advisories)"
    ],
    "maintenance_status": "active (5.5.6 2026-12-19)",
-   "quality_score": null,
-   "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
    "security_status": "UNDER_REVIEW",
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
    "usage_stats": {
-    "tests_run": 0,
-    "successes": 0,
+    "tests_run": 7,
+    "successes": 7,
     "failures": 0,
-    "time_saved": "UNKNOWN",
-    "confidence": "UNKNOWN"
+    "time_saved": "UNKNOWN (not measured)",
+    "confidence": "medium (synthetic planted frames, exact ground truth; real-frame test pending)"
    },
    "domain_priority": {
     "video-reverse-engineering": 80,
@@ -11359,12 +11359,12 @@
     "reels": "قراءة نص الهوك/الكابشن المحروق من الإطارات (عربي) للتعلم البنيوي فقط."
    },
    "license_layers": {
-    "code": "Apache-2.0 code and tessdata models (LICENSE verified 2026-12-23; ~78k stars); Leptonica BSD-2-Clause",
-    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
-    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
-    "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
-    "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
-    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+    "code": "Apache-2.0 (Tesseract) + MIT (tesserocr wrapper)",
+    "weights": "Apache-2.0 (tessdata/tessdata_fast traineddata, eng verified 2026-12-25)",
+    "data": "Apache-2.0 traineddata; no other data",
+    "audio": "n/a",
+    "fonts": "n/a (reads rendered text, ships no fonts)",
+    "service": "none - fully local/offline"
    },
    "last_activity": "2026-12-21"
   },
@@ -25325,11 +25325,106 @@
     "subtitle-residue check on clean master before caption burn-in"
    ],
    "limits": "frozen/flicker false-positive on slow subject over static background and at scene cuts (verified on real Reel) — advisory only, never scheduling gate; default thresholds unusable (flicker 0.35 misses 14% swing, frozen 200ms false-fires) — calibrated spec required; subtitle check only for clean masters; v0.1.0 single maintainer, pin version"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-01",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "pocket-tts",
+   "name": "Pocket TTS (Kyutai 100M CPU English)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "kyutai/pocket-tts-without-voice-cloning CC-BY-4.0; sherpa-onnx int8 export csukuangfj2 2026-01-26 (tested 2026-12-25, bill_boerst CC0 ref)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "ai-models"
+   ],
+   "description": "صوت إنجليزي تجاري 100M على CPU بنص مباشر دون G2P يدوي؛ وضوح ASR بمستوى Kokoro وأعلى من mesm، صمت رأس صفر، لكن أوزان CC-BY وملاحظة بيانات تدريب NC جزئياً وحجم 198MB.",
+   "official_url": "https://github.com/kyutai-labs/pocket-tts",
+   "source_repository": "https://huggingface.co/kyutai/pocket-tts-without-voice-cloning",
+   "license": "Weights CC-BY-4.0 (commercial with attribution), code MIT; sherpa-onnx Apache-2.0 (README+LICENSE read 2026-12-25)",
+   "commercial_rights": "allowed with attribution (CC-BY-4.0); training-data taint note: 4/8 corpora NC/research-only per third-party audit, weights CC-BY regardless",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU int8 198MB set; measured here 0.72-1.01x realtime (2 threads, shared CPU) vs Kokoro 0.5-0.9x, mesm 12-16x",
+   "dependencies": [
+    "sherpa-onnx 2.0.4 (Apache-2.0)",
+    "numpy",
+    "reference voice wav (CC0 voice-zero used)"
+   ],
+   "installation_method": "Isolated venv pip sherpa-onnx==2.0.4 + pinned int8 ONNX set, tested 2026-12-25; venv+model deleted after test",
+   "usage_examples": "bill_boerst ref + same 3 hook sentences as Kokoro/mesm -> 2.24-2.56s audio, head 0.000s tail 0.11-0.19s, WPM 169-214 (speed param untested)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-pocket-voice.md (head-to-head same sentences; Whisper-tiny near-exact, above mesm; human listening pending)",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: CC-BY weights data files, sherpa-onnx Apache wheel, isolated venv, no repo code run",
+   "known_limitations": [
+    "CC-BY attribution required; training-data NC taint documented - license chain weaker than Kokoro/mesm Apache",
+    "198MB int8 set vs Kokoro 92MB, mesm 5.3MB/voice; RT only ~1x on shared CPU",
+    "WPM 169-214 above factory 150-165 target; speed control untested",
+    "voice = reference-audio conditioning; use only CC0/consented male references, female excluded by Saleem rules",
+    "does NOT replace Saleem-locked Kokoro factory voice without his decision + human listening"
+   ],
+   "primary_alternative": "kokoro-tts TESTED 73 (factory-locked quality candidate, Apache clean)",
+   "secondary_alternative": "mesm-tts TESTED 72 (5.3MB fast draft, weaker intelligibility)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "Kokoro challenger/backup English male narration after human listening A/B + speed test + attribution line"
+   ],
+   "when_not_to_use": [
+    "Arabic narration",
+    "female voices (Saleem rule)",
+    "production before human listening",
+    "replacing locked factory voice without Saleem decision"
+   ],
+   "maintenance_status": "active (Kyutai); sherpa-onnx export maintained by csukuangfj2",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 3,
+    "successes": 3,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium-low (synthesis+ASR only, no human listening)"
+   },
+   "license_layers": {
+    "code": "MIT (Kyutai) / Apache-2.0 (sherpa-onnx)",
+    "weights": "CC-BY-4.0, commercial yes with attribution",
+    "data": "mixed corpora, 4/8 NC/research-only per audit - taint note",
+    "audio": "CC-BY-4.0 weights; reference voice CC0",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 85,
+    "ai-models": 80,
+    "audio": 72,
+    "reels": 74
+   },
+   "domain_notes": {
+    "voice-generation": "مختبر ضيق 74: أوضح بديل مقاس لـKokoro بنص مباشر وصمت رأس صفر، لكن CC-BY و198MB وسرعة ~1x؛ سماع بشري وقرار Saleem قبل أي استبدال.",
+    "ai-models": "Kyutai Pocket TTS 100M CPU CC-BY",
+    "audio": "int8 ONNX English TTS via sherpa-onnx",
+    "reels": "English male voice challenger, listening pending"
+   },
+   "last_activity": "2026-12-25"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 56,
+  "under_review_cap": 55,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -25699,6 +25794,15 @@
      "llmlingua EXPERIMENTAL (09:26 simulation cycle, weights license MIT/Apache-2.0 verified on HF cards; local test blocked no torch/RAM, unscored)"
     ],
     "added": "none - critique hard-fail score caps ours (black-hook real-reel A/B 55->20); github_stars simulation top registered/documented no-add, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 56,
+    "to": 55,
+    "resolved": [
+     "tesseract-ocr TESTED_NARROW 76 (10:26 reels-critique-repair cycle, isolated tesserocr 2.13.0/Tesseract 5.5.4, caption crop+gray+threshold 7/7 planted frames, critique --expect-caption gate)"
+    ],
+    "added": "none - github_stars reels-critique-repair top registered/documented (rea-video/PySceneDetect/VideoPipe/claude-real-video/claude-video-vision/reelbench), daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

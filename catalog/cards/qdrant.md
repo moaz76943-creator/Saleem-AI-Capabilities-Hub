@@ -1,4 +1,4 @@
-# Qdrant (vector search engine) — rank #101 overall
+# Qdrant (vector search engine) — rank #103 overall
 
 - **ID:** `qdrant` · **Type:** Service · **Status:** TESTED · **Score:** 72
 - **Domains:** research, productivity · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

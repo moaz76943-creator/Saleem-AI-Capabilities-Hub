@@ -1,4 +1,4 @@
-# Astryx (Meta design system) — rank #188 overall
+# Astryx (Meta design system) — rank #189 overall
 
 - **ID:** `astryx` · **Type:** Library · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** design, design-styles, agent-skills · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-24

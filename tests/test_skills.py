@@ -234,6 +234,17 @@ class MakerGate(unittest.TestCase):
         for mod in ({"first_frame_mean":0},{"true_peak_dbtp":2.3},{"has_audio":False}):
             v=mg.verdict(dict(good,**mod),proxy=True)
             self.assertEqual(v["verdict"],"REJECT",mod)
+class CritiqueCaptionOcr(unittest.TestCase):
+    def test_merged_and_wrong_words_caught_clean_passes(self):
+        # 2026-12-25: burned-caption merged/wrong words passed every
+        # pixel/audio check; Tesseract gray+threshold crop read 7/7
+        # planted frames exactly, 2x-upscaled crop only 3/7
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertTrue(rc.caption_words_match("Honey never spoils","Honey never spoils")[0])
+        self.assertTrue(rc.caption_words_match("Honey never spoils!","honey  never\nspoils")[0])
+        self.assertFalse(rc.caption_words_match("Honey never spoils","Honeynever spoils")[0])
+        self.assertFalse(rc.caption_words_match("Honey never spoils","Honey never boils")[0])
+        self.assertFalse(rc.caption_words_match("Honey never spoils","")[0])
 class DailyTopGate(unittest.TestCase):
     def test_duplicate_unclear_license_and_cloning_filtered(self):
         # 2026-12-23: DAILY_TOP listed openmotion twice, NOASSERTION

@@ -1,4 +1,4 @@
-# ViralForge — rank #231 overall
+# ViralForge — rank #232 overall
 
 - **ID:** `viralforge` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24
