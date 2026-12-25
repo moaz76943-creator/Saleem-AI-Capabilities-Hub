@@ -25,6 +25,16 @@ def rank_score(critique_result,hook_delay_s=0):
     for c in critique_result.get("score_caps") or []:
         score=min(score,c["cap"])
     return score
+def variant_key(variant):
+    """Identity of a variant = its parameters, never its round id."""
+    return json.dumps({k:v for k,v in variant.items() if k!="id"},sort_keys=True)
+def is_stable_round(top,best,best_score):
+    """Stable only when the SAME full variant wins again without improving.
+    Measured 2026-12-25: the old motion-only check declared stability
+    after 2 rounds in which scene_change/hook changed every round, so
+    the learner stopped while its winner was still moving."""
+    return bool(best) and variant_key(top["variant"])==variant_key(best) \
+        and top["score"]<=best_score
 def render(variant,path):
     """6s 540x960 proxy: oil layer over water, hook text, optional motion/cuts/silence."""
     t0=time.time()
@@ -65,21 +75,27 @@ def trial(variant):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--rounds",type=int,default=2)
     ap.add_argument("--workers",type=int,default=2); ap.add_argument("--budget-s",type=float,default=600)
-    a=ap.parse_args(); start=time.time(); best=None; stable=0
+    a=ap.parse_args(); start=time.time(); best=None; stable=0; seen={}
     grid=[{"motion":m,"scene_change":s,"hook_delay_s":h,"silence_s":sil}
           for m,s,h,sil in itertools.product([True,False],[True,False],[0,1.5],[0,1.0])]
     for rnd in range(1,a.rounds+1):
         if time.time()-start>a.budget_s: print("budget cap reached"); break
         variants=[dict(v,id=f"r{rnd}-{i}") for i,v in enumerate(grid)]
+        # identical parameters are never re-rendered: the all-good winner
+        # used to be rendered again every round (~23s/proxy on shared CPU)
+        fresh=[v for v in variants if variant_key(v) not in seen]
         with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(a.workers,4))) as ex:
-            results=list(ex.map(trial,variants))  # parallel, bounded
+            for r in ex.map(trial,fresh): seen[variant_key(r["variant"])]=r
+        results=[dict(seen[variant_key(v)],variant=v,
+                      cached=variant_key(v) not in {variant_key(f) for f in fresh})
+                 for v in variants]
         results.sort(key=lambda r:-r["score"])
         with open(os.path.join(OUT,"results.jsonl"),"a",encoding="utf-8") as f:
             for r in results: f.write(json.dumps({"round":rnd,**r},ensure_ascii=False)+"\n")
         top=results[0]
         print(f"round {rnd}: {len(results)} trials parallel workers={a.workers} "
               f"best={top['variant']} score={top['score']} render_s={top.get('render_s')}")
-        if best and top["variant"]["motion"]==best["motion"] and top["score"]<=best_score: stable+=1
+        if is_stable_round(top,best,best_score if best else None): stable+=1
         else: stable=0
         best, best_score = top["variant"], top["score"]
         if stable>=2: print("best stable 2 rounds - stop"); break

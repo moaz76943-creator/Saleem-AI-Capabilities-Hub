@@ -27,3 +27,13 @@ python3 shot_variety_guard.py reel.mp4 [--plan cuts.json]  # JSON، خروج 1 �
 ```
 
 الدليل: `benchmarks/RESULTS-2026-12-25-shot-variety.md`.
+
+## حارس سكون حواف اللقطة shot_edge_guard.py (2026-12-25)
+
+لقطة تتحرك في وسطها وساكنة في أول/آخر 0.4ث (حركة 2.5D انتهت مبكراً وحُمل الإطار، أو بدأت متأخرة بعد القطع) تمرّ على scene_pulse وfreezedetect وmotion_guard وshot_list. قياس MAD عند 10fps: عيب = وسط >=1.0 وحافة <0.6 وأقل من 20% من الوسط؛ آخر لقطة مستثناة الحافة الأخيرة (حمل الحلقة)؛ اللقطة الساكنة كلها ملاحظة لا عيب هنا. معايرة عسل v1/v2: حواف متحركة >=1.30/1.81، ساكنة وسطها 0.08. بوابة استمرارية لون الخلفية قُتلت بالقياس (قفزات 0.6-48.7 dE على قطع طبيعية).
+
+```bash
+python3 shot_edge_guard.py reel.mp4 [--plan cuts.json]  # JSON، خروج 1 عند عيب
+```
+
+الدليل: `benchmarks/RESULTS-2026-12-25-shot-edge.md`.

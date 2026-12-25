@@ -25,6 +25,26 @@
       "repo": "latent-spaces/brag",
       "date": "2026-12-25",
       "reason": "launch-video skill on HyperFrames (already TESTED 70) with music/soundtrack included (music banned) + hosted letsbrag.app funnel; duplicates registered maker stack, no science-Reel gap"
+    },
+    {
+      "repo": "trypostit/trypost",
+      "date": "2026-12-25",
+      "reason": "AGPL self-hosted scheduler holding social OAuth tokens; same audit/token-custody wall as Postiz (UNDER_REVIEW), narrower than our proven official-API publisher, no judge gate"
+    },
+    {
+      "repo": "SamurAIGPT/postiz-cheap",
+      "date": "2026-12-25",
+      "reason": "MIT Postiz alternative, same token-custody/audit wall; AI post writer not a Reels gap; official-API publisher already proven"
+    },
+    {
+      "repo": "getopenpost/openpost",
+      "date": "2026-12-25",
+      "reason": "AGPL hosted/self-hosted scheduler, same token-custody wall as Postiz; no judge/hash gate"
+    },
+    {
+      "repo": "brightbeanxyz/brightbean-studio",
+      "date": "2026-12-25",
+      "reason": "AGPL self-hosted scheduler, same class/wall as Postiz/Mixpost; no judge/hash gate"
     }
   ]
 }

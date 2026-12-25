@@ -14,8 +14,8 @@ Input JSON: {"now": iso, "lead_minutes": 60, "horizon_days": 14,
   "ledger": [rows like SCHEDULING-LEDGER.jsonl: reel_id, identity,
              scheduled_slot, platforms:{p:{status}}}]}
 Identity -> language is fixed: haltaalam_ar=ar, curious_en=en.
-Scheduling floor (Saleem 2026-12-24 23:00): «الصور» score > 80 AND zero
-defects; 85+ is the standing target, never the floor. English only
+Scheduling floor (Saleem 2026-12-25 22:15): «الصور» score >= 85 AND zero
+defects (raised from >80). English only
 (Saleem 2026-12-24 23:02): haltaalam_ar is PAUSED by default and its
 Reels are rejected with that reason until Saleem reopens it; reopening
 is explicit in the input JSON ("paused_identities": []) so the change
@@ -43,7 +43,7 @@ from zoneinfo import ZoneInfo
 AMMAN = ZoneInfo("Asia/Amman")
 IDENTITY_LANG = {"haltaalam_ar": "ar", "curious_en": "en"}
 PAUSED_IDENTITIES = {"haltaalam_ar"}  # English-only order 2026-12-24 23:02
-MIN_SCORE_EXCLUSIVE = 80  # >80 floor 2026-12-24 23:00; 85+ stays the target
+MIN_SCORE = 85  # >=85 floor, Saleem 2026-12-25 22:15 (raised from >80)
 OCCUPYING = {"scheduled", "scheduled_cancellation_pending", "proof_recorded"}
 JUDGES = {"الصور", "الصور 2"}
 SLOT_HOURS = (12, 20)
@@ -108,8 +108,8 @@ def plan(data):
             why.append(f"judge {r.get('judge')!r} is not «الصور»")
         if (isinstance(r.get("score"), bool)
                 or not isinstance(r.get("score"), (int, float))
-                or r["score"] <= MIN_SCORE_EXCLUSIVE):
-            why.append(f"score {r.get('score')!r} not > {MIN_SCORE_EXCLUSIVE}")
+                or r["score"] < MIN_SCORE):
+            why.append(f"score {r.get('score')!r} not >= {MIN_SCORE}")
         if r.get("zero_defects") is not True:
             why.append("zero_defects is not true")
         if rid in seen and seen[rid] != ident:

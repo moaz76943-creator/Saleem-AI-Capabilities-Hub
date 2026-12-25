@@ -1,4 +1,4 @@
-# Dahl Inference — rank #273 overall
+# Dahl Inference — rank #274 overall
 
 - **ID:** `dahl-inference` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# ComfyUI — rank #136 overall
+# ComfyUI — rank #137 overall
 
 - **ID:** `comfyui` · **Type:** AI Model · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** image-generation, reels, ai-models, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25

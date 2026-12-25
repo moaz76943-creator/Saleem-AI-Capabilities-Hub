@@ -1,4 +1,4 @@
-# MiniMind — rank #290 overall
+# MiniMind — rank #291 overall
 
 - **ID:** `minimind` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

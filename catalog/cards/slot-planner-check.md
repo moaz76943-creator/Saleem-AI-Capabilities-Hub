@@ -1,4 +1,4 @@
-# Slot planner (highest-first 12:00/20:00 queue assignment) — rank #46 overall
+# Slot planner (highest-first 12:00/20:00 queue assignment) — rank #47 overall
 
 - **ID:** `slot-planner-check` · **Type:** Tool · **Status:** TESTED · **Score:** 80
 - **Domains:** reels, publishing-scheduling · **Evidence:** TESTED · **Last verified:** 2026-12-25

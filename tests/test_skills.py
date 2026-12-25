@@ -423,6 +423,24 @@ class SimulateRankCaps(unittest.TestCase):
         self.assertLess(sim.rank_score(c(["duration<25s","no audio"],[20])),clean)
         self.assertEqual(sim.rank_score(c(["duration<25s"])),100)
         self.assertEqual(sim.rank_score(c(["duration<25s"]),1.5),92.5)
+class SimulateStabilityCache(unittest.TestCase):
+    def test_stable_needs_same_full_variant_and_key_ignores_id(self):
+        # 2026-12-25: motion-only stability stopped the learner after 2
+        # rounds where scene_change/hook changed every round; the all-good
+        # winner was also re-rendered identically each round
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import simulate as sim
+        best={"motion":True,"scene_change":False,"hook_delay_s":1.5,"silence_s":1.0}
+        moved={"variant":dict(best,scene_change=True,id="r2-0"),"score":65}
+        self.assertFalse(sim.is_stable_round(moved,best,70))
+        same={"variant":dict(best,id="r2-0"),"score":70}
+        self.assertTrue(sim.is_stable_round(same,best,70))
+        better={"variant":dict(best,id="r2-0"),"score":75}
+        self.assertFalse(sim.is_stable_round(better,best,70))
+        self.assertFalse(sim.is_stable_round(same,None,None))
+        self.assertEqual(sim.variant_key(dict(best,id="r1-3")),
+                         sim.variant_key(dict(best,id="r9-0")))
+        self.assertNotEqual(sim.variant_key(best),
+                            sim.variant_key(dict(best,motion=False)))
 class CritiqueSteppedAnimation(unittest.TestCase):
     def test_stepped_detected_smooth_and_twos_pass(self):
         # 2026-12-25: step_guard existed standalone, critique never called

@@ -1,4 +1,4 @@
-# YAMNet zero-music guard (Google Apache-2.0 ONNX) — rank #54 overall
+# YAMNet zero-music guard (Google Apache-2.0 ONNX) — rank #55 overall
 
 - **ID:** `yamnet-music-guard` · **Type:** Model · **Status:** TESTED · **Score:** 80
 - **Domains:** reels, audio, measurement · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

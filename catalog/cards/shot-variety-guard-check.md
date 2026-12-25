@@ -1,4 +1,4 @@
-# Shot Variety Guard (fake/jump cut + reused shot) — rank #44 overall
+# Shot Variety Guard (fake/jump cut + reused shot) — rank #45 overall
 
 - **ID:** `shot-variety-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** editing, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-25

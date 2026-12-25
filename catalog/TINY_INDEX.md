@@ -41,6 +41,7 @@
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
+- shot-edge-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-edge-guard-check.md
 - shot-list-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-list-guard-check.md
 - shot-variety-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-variety-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
@@ -168,7 +169,7 @@
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
-- postiz [Application/UNDER_REVIEW/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
+- postiz [Application/EXPERIMENTAL/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
 - video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md

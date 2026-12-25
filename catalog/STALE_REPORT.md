@@ -7,7 +7,7 @@
 - transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 - gitingest [TESTED] آخر نشاط 2025-08-16
 
-## نشاط غير موثق UNKNOWN (70)
+## نشاط غير موثق UNKNOWN (69)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
@@ -49,7 +49,6 @@
 - satori [DEPRECATED]
 - rembg [EXPERIMENTAL]
 - fabric-js [DEPRECATED]
-- postiz [UNDER_REVIEW]
 - umami [DEPRECATED]
 - listmonk [DEPRECATED]
 - medusa [DEPRECATED]

@@ -1,4 +1,4 @@
-# Transition Guard (black/dip frames) — rank #49 overall
+# Transition Guard (black/dip frames) — rank #50 overall
 
 - **ID:** `transition-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** transitions, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# Concat — rank #157 overall
+# Concat — rank #158 overall
 
 - **ID:** `concat-editor` · **Type:** Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** viral-reels-makers, editing, top-discovery · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25

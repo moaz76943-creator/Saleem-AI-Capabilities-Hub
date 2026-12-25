@@ -1,4 +1,4 @@
-# MCP Inspector (official) — rank #192 overall
+# MCP Inspector (official) — rank #193 overall
 
 - **ID:** `mcp-inspector` · **Type:** CLI Tool · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** mcp, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-22

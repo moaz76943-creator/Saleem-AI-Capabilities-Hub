@@ -1,4 +1,4 @@
-# Voice assemble (trimmed clips, exact gaps, honest voice-times) — rank #52 overall
+# Voice assemble (trimmed clips, exact gaps, honest voice-times) — rank #53 overall
 
 - **ID:** `voice-assemble-check` · **Type:** Tool · **Status:** TESTED · **Score:** 80
 - **Domains:** voice-generation, reels, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-25
