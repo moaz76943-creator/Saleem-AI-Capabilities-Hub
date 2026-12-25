@@ -73,6 +73,26 @@ def validate(plan):
             errs.append(f"image beats {kinds.get('image',0)} < 6")
         if kinds.get("drawing", 0) < 2:
             errs.append(f"animated-drawing beats {kinds.get('drawing',0)} < 2")
+    # Shot-recipe diversity (2026-12-25, video-shotcraft card lesson applied
+    # independently): kind=image alone lets 12 identical macro push-ins pass;
+    # fake variety was only caught post-render by shot_variety_guard.
+    # Opt-in per plan: any beat declaring `shot` makes it mandatory on all.
+    shots = [(b.get("shot") or "").strip().lower() for b in beats]
+    if any(shots):
+        if not all(shots):
+            errs.append(f"shot recipe missing on {shots.count('')}/{len(shots)} beats (partial declaration)")
+        else:
+            for i in range(1, len(shots)):
+                if shots[i] == shots[i - 1]:
+                    errs.append(f"beat {i}: same shot recipe as previous ({shots[i]}), fake variety")
+            distinct = len(set(shots))
+            if distinct < -(-len(shots) * 3 // 5):
+                errs.append(f"shot recipes {distinct} distinct < 60% of {len(shots)} beats")
+            for s in set(shots):
+                if shots.count(s) > 2:
+                    errs.append(f"shot recipe {s} used {shots.count(s)}x > 2")
+    elif golden:
+        warns.append("no shot recipes declared; plan-level variety unverified (add shot per beat)")
     loop = (plan.get("loop_question") or "").strip()
     if not loop:
         errs.append("missing loop/comment question")

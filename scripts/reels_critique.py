@@ -135,6 +135,32 @@ def segment_loudness_jumps(path):
         if tb-ta==1.0 and ((da<=-5 and db<=-5) or (da>=5 and db>=5)):
             jumps.append({"t":ta,"dev_db":[round(da,2),round(db,2)]})
     return jumps
+def silence_verdict(segments,duration_s,has_audio,loudness_lufs):
+    """Silent-track + late-voice verdict from silencedetect segments
+    [(start,end),...]. Measured 2026-12-26 on honey-golden-v2 (85):
+    replacing its audio with a silent track still scored 85 (one long
+    silence = one defect, loudness None = no defect), and delaying the
+    voice 2s also scored 85 (leading silence was never distinguished
+    from mid-sentence pauses). A present-but-silent track is the same
+    viewer defect as no audio stream (cap 20); voice starting after
+    1.0s wastes half the 0-2s hook window (cap 40). Pure for testing."""
+    total=sum(max(0.0,e-s) for s,e in segments)
+    leading=segments[0][1] if segments and segments[0][0]<=0.05 else 0.0
+    ratio=(total/duration_s) if duration_s else 0.0
+    defects=[]; caps=[]
+    if has_audio and duration_s and (loudness_lufs is None or ratio>=0.90):
+        defects.append((f"silent/near-silent audio track ({total:.1f}s of "
+            f"{duration_s:.1f}s silence, loudness {loudness_lufs})",
+            "mux the real voice track and re-critique; a silent track "
+            "with a stream present is still a silent Reel"))
+        caps.append(("silent/near-silent audio track",20))
+    elif has_audio and leading>1.0:
+        defects.append((f"voice starts late: {leading:.2f}s leading silence",
+            "trim leading silence so the hook word lands inside 0-1s, "
+            "then re-critique"))
+        caps.append(("voice starts after 1s",40))
+    return {"leading_silence_s":round(leading,2),
+            "silence_ratio":round(ratio,3),"defects":defects,"caps":caps}
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -184,6 +210,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
+                  "leading_silence_s":None,"silence_ratio":None,
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   "stepped_animation":{"defects":[],"cycles":0,"coverage":0,
                                        "median_hold_frames":0,"effective_fps":None},
@@ -226,6 +253,10 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     r=run(["ffmpeg","-i",path,"-af","silencedetect=n=-45dB:d=0.22","-f","null","-"])
     sils=re.findall(r"silence_duration: ([\d.]+)",r.stderr)
     m["silences_over_0.22s"]=len(sils); m["silence_total_s"]=round(sum(map(float,sils)),2)
+    _starts=[float(x) for x in re.findall(r"silence_start: ([\d.]+)",r.stderr)]
+    _ends=[float(x) for x in re.findall(r"silence_end: ([\d.]+)",r.stderr)]
+    if len(_ends)<len(_starts): _ends.append(m["duration_s"])
+    _sil_segments=list(zip(_starts,_ends))
     if sils: defects.append((f"{len(sils)} silences >0.22s ({m['silence_total_s']}s)","auto-editor/ffmpeg silenceremove with margin, verify sentence joins by ear"))
     sem,maxd=ahash_semantic_changes(path)
     m["semantic_changes_s"]=sem; m["ahash_max_distance_2s"]=maxd
@@ -251,6 +282,13 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
         defects.append((f"true peak {m['true_peak_dbtp']} dBTP > -1.0 (clipping risk)","limit/normalize with TP=-1.5 ceiling, then re-measure"))
+    # Silent track / late voice (2026-12-26): both scored 85 = the clean
+    # original before this verdict; see silence_verdict.
+    _sv=silence_verdict(_sil_segments,m["duration_s"],m["has_audio"],
+                        m["loudness_lufs"])
+    m["leading_silence_s"]=_sv["leading_silence_s"]
+    m["silence_ratio"]=_sv["silence_ratio"]
+    defects.extend(_sv["defects"])
     # Integrated loudness passes while one segment is far quieter/louder
     # than the rest; see segment_loudness_jumps calibration.
     m["segment_loudness_jumps"]=segment_loudness_jumps(path) if m["has_audio"] else []
@@ -289,6 +327,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     # A hard defect must never outscore the clean original.
     caps=[]
     if not m["has_audio"]: caps.append(("no audio stream",20))
+    caps.extend(_sv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))
     elif m.get("first_frame_std") is not None and m["first_frame_std"]<=2.0:

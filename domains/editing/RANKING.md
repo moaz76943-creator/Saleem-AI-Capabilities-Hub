@@ -15,7 +15,7 @@
 11. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: انتقالات GLSL داخل المونتاج
 12. **[ffmpeg-normalize (EBU R128 loudness normalization)](../../catalog/cards/ffmpeg-normalize.md)** (`ffmpeg-normalize`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات.
 13. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً.
-14. **[LosslessCut (lossless trim/merge)](../../catalog/cards/losslesscut.md)** (`losslesscut`) [UNDER_REVIEW/unscored] ترخيص: GPL-2.0-only — وظيفته هنا: قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت.
+14. **[LosslessCut (lossless trim/merge)](../../catalog/cards/losslesscut.md)** (`losslesscut`) [EXPERIMENTAL/unscored] ترخيص: GPL-2.0-only — وظيفته هنا: قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت.
 15. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: مونتاج مع MCP
 16. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL).
 17. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.

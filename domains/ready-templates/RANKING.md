@@ -15,7 +15,7 @@
 11. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: بوابة نص الشاشة عربي ⊆ المنطوق مختبرة 7/7؛ قالبنا beat_plan+ffmpeg يبقى الأساسي
 12. **[Presenton](../../catalog/cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب عروض جاهزة
 13. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قالب خطة لقطات بتوقيت ومراجع
-14. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب Remotion لقطات منتج
+14. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: قوالب Remotion لقطات منتج
 15. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قالب معاينة حركة/كاميرا
 16. **[OpenCut](../../catalog/cards/opencut.md)** (`opencut`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: محرر/قوالب CapCut بديل مفتوح MIT (classic للاستخدام اليوم) — السبب: إعادة كتابة جارية؛ classic هو القابل للاستخدام; ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا; Deprecated 2026-12-24: classic archived/unmaintained, rewrite stalled; openreel-video wider/maintained candidate (comparison in daily-log).
 17. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: قوالب أنيميشن برمجية (بطيء التطوير، مهجور عندنا) — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline

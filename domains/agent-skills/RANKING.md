@@ -18,7 +18,7 @@
 14. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تشخيص أقل تغيير (مكيف عندنا)
 15. **[Higgsfield Previz to Film](../../catalog/cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: معاينة رمادية قبل النهائي (مكيفة عندنا)
 16. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: تخطيط مشهد قبل الصرف (منهجية مكيفة عندنا)
-17. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: وصفات لقطات إعلان منتج
+17. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: وصفات لقطات إعلان منتج
 18. **[Astryx (Meta design system)](../../catalog/cards/astryx.md)** (`astryx`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: نظام تصميم Meta مفتوح: 150+ مكوّن React 19 وStyleX وCLI جاهز للوكلاء، بيتا
 19. **[Superpowers (obra)](../../catalog/cards/obra-superpowers.md)** (`obra-superpowers`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: منهجية مهارات، مراجعة shell — السبب: UNDER_REVIEW
 20. **[Vercel skills CLI](../../catalog/cards/vercel-skills-cli.md)** (`vercel-skills-cli`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: مثبت مهارات، telemetry — السبب: installs third-party code/instructions - security review required per skill

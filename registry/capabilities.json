@@ -1,7 +1,7 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
  "version": "0.4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
   {
@@ -11184,7 +11184,7 @@
    "last_activity": "2026-12-22"
   },
   {
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (edited media keeps its own rights; no music/assets bundled by us)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -11201,8 +11201,8 @@
    "category": "video-editing",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
+   "security_status": "EXPERIMENTAL",
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
    },
@@ -11234,11 +11234,12 @@
    ],
    "installation_method": "UNKNOWN - pinned official GitHub release with checksum, isolated; never curl-pipe-shell",
    "usage_examples": "Extract best 30-40s segment, merge scene clips, remux captions without quality loss",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: keyframe cut accuracy on Reel clips, merge A/V sync check, time vs ffmpeg stream-copy commands.",
+   "test_results": "EXPERIMENTAL unscored 2026-12-26: connector audit only, no code executed. HEAD 89a3d70 (2026-12-16) active; GPL-2.0-only external tool only, never embedded; Electron GUI, keyframe-snapped lossless cuts (frame accuracy limited), no compositing. Our ffmpeg stream-copy path stays primary for agent pipelines; GUI value unmeasured here. Reconsider only with isolated pinned-release test: keyframe cut accuracy + A/V sync vs ffmpeg.",
    "known_limitations": [
     "cuts snap to keyframes in lossless mode - frame accuracy limited",
     "no effects/timeline compositing",
-    "Electron footprint"
+    "Electron GUI footprint; headless/agent use unmeasured",
+    "GPL-2.0-only: external tool only, never shipped inside an app"
    ],
    "primary_alternative": "ffmpeg stream copy (registered ffmpeg)",
    "secondary_alternative": "auto-editor (registered)",
@@ -11251,7 +11252,7 @@
     "frame-accurate cuts without re-encode",
     "embedding in a shipped app (GPL)"
    ],
-   "maintenance_status": "active (3.70.2 2026-10-28; commits Dec 2026)",
+   "maintenance_status": "active (HEAD 89a3d70 2026-12-16 via connector; stable 3.70.2 2026-10-28 documented)",
    "domain_priority": {
     "editing": 85,
     "reels": 70,
@@ -11270,7 +11271,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-10-28"
+   "last_activity": "2026-12-16"
   },
   {
    "last_verified": "2026-12-25",
@@ -16328,7 +16329,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "commercial=UNKNOWN",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -16343,13 +16344,14 @@
    "dependencies": [],
    "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested as-is",
-   "test_results": "Not installed/run as-is 2026-12-23; method/documented source only, no score.",
+   "test_results": "Resolved 2026-12-25 templates cycle, method only, unscored, no code executed: engine NOT adopted (Remotion company-license layer + bundled BGM music banned + 1920x1080 product-promo + Freesound downloads); shot-recipe-card lesson applied independently as beat_plan shot-diversity gate, planted head-to-head old PASS 4/4 monotony -> new FAIL 4/4, varied+legacy PASS. benchmarks/RESULTS-2026-12-25-shot-recipe.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "Source documented 2026-12-23; audit skill scripts/deps before any install; least privilege.",
    "known_limitations": [
-    "Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط",
-    "إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد"
+    "Remotion ترخيص شركة من 4 أشخاص؛ طبقة ترخيص فوق Apache-2.0",
+    "BGM مضمّن (موسيقى محظورة) + إعلان منتج أفقي 1920x1080 لا ريلز علمي عمودي",
+    "المحرك غير معتمد؛ الدرس فقط: بطاقات وصفات لقطات مسمّاة طُبقت في beat_plan"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -16360,12 +16362,13 @@
     "بطاقات وصفات لقطات وقوالب إعلان منتج سينمائي في Remotion"
    ],
    "when_not_to_use": [
-    "Remotion ترخيص شركة من 4 أشخاص؛ مجاني لفريقنا الصغير فقط",
-    "إعلان منتج لا ريلز علمي؛ غير مختبر عندنا، محاكاة قبل اعتماد"
+    "Remotion ترخيص شركة من 4 أشخاص؛ طبقة ترخيص فوق Apache-2.0",
+    "BGM مضمّن (موسيقى محظورة) + إعلان منتج أفقي 1920x1080 لا ريلز علمي عمودي",
+    "المحرك غير معتمد؛ الدرس فقط: بطاقات وصفات لقطات مسمّاة طُبقت في beat_plan"
    ],
-   "maintenance_status": "active (verified 2026-12-23)",
+   "maintenance_status": "active (verified 2026-12-25: 29,012 stars, 190 commits, Apache-2.0, 124 cards/150 shots)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "agent-skills",
     "ready-templates",
@@ -18919,7 +18922,7 @@
   {
    "version": "1.0.0",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "Apache-2.0, commercial use allowed",
    "output_rights": "Your databases/data are yours",
    "usage_limits": "local, no quotas",
@@ -18934,7 +18937,7 @@
    ],
    "installation_method": "pip pinned (tested 3.39) in venv; removed after test",
    "usage_examples": "python3 templates/ready-templates/beat_plan.py --init 32 > plan.json && python3 templates/ready-templates/beat_plan.py plan.json",
-   "test_results": "benchmarks/RESULTS-2026-12-24-beat-plan.md: 300 good plans 0 FP; 11 defect types 100/100",
+   "test_results": "benchmarks/RESULTS-2026-12-24-beat-plan.md: 300 good plans 0 FP; 11 defect types 100/100; benchmarks/RESULTS-2026-12-25-shot-recipe.md: shot-recipe diversity gate (consecutive/distinct<60%/>2 uses/partial declaration) planted old PASS 4/4 monotony -> new FAIL 4/4, varied+legacy PASS",
    "quality_score": 82,
    "evidence_level": "TESTED",
    "security_status": "UNDER_REVIEW",
@@ -26395,7 +26398,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 49,
+  "under_review_cap": 47,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26828,6 +26831,24 @@
      "postiz EXPERIMENTAL (23:26 simulation cycle, connector HEAD 326cae9 active 2026-12-23; 2026-12-24 audit: TikTok internal-tool route closed, token custody, AGPL external, paid cloud excluded, stack unmeasured, unscored)"
     ],
     "added": "none - simulate stability now needs same full variant + identical variants never re-rendered ours; github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 49,
+    "to": 48,
+    "resolved": [
+     "video-shotcraft EXPERIMENTAL (23:44 templates cycle, source audit: Apache-2.0 but Remotion license layer + bundled BGM banned + landscape product promo; engine not adopted, shot-card lesson applied as beat_plan diversity gate, unscored, no code executed)"
+    ],
+    "added": "none - clipframe re-checked still not on npm (1 star, 0 releases, rejection stands); synthixx/reels-engine/agent-video-toolkit documented no-add (Remotion layer/music/paid avatar-cloud)"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 48,
+    "to": 47,
+    "resolved": [
+     "losslesscut EXPERIMENTAL (00:26 reels-critique-repair cycle, connector HEAD 89a3d70 active 2026-12-16; GPL-2.0 external only, Electron GUI, keyframe-snapped cuts, ffmpeg stream-copy stays primary, unscored, no code executed)"
+    ],
+    "added": "none - critique silent-track/late-voice hard caps ours (silent track 85->20, voice delayed 2s 85->40, clean original 85 unchanged); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

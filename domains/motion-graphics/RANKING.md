@@ -16,7 +16,7 @@
 12. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: رندر موشن HTML/CSS إلى MP4
 13. **[mo.js](../../catalog/cards/mojs.md)** (`mojs`) [TESTED/68] ترخيص: MIT — وظيفته هنا: حركة أشكال ويب خفيفة
 14. **[dotLottie-web](../../catalog/cards/dotlottie-web.md)** (`dotlottie-web`) [TESTED/66] ترخيص: MIT — وظيفته هنا: مشغل dotLottie WASM؛ استيراد مختبر فقط، lottie-web يبقى الأساسي حتى رندر مقاس
-15. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة
+15. **[Video Shotcraft](../../catalog/cards/video-shotcraft.md)** (`video-shotcraft`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: حركة إعلان منتج بوصفات جاهزة
 16. **[Remotion (Skills)](../../catalog/cards/remotion.md)** (`remotion`) [DEPRECATED/unscored] ترخيص: Remotion License — وظيفته هنا: React MP4 مشروط ترخيص الشركة — السبب: not open source; free only for individuals/teams <=3, larger companies pay; not yet tested in our pipeline
 17. **[Motion Canvas](../../catalog/cards/motion-canvas.md)** (`motion-canvas`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: خامل الصيانة — السبب: development pace slow (recorded 2026-12-22); not yet tested in our pipeline
 18. **[Revideo](../../catalog/cards/revideo.md)** (`revideo`) [REJECTED/unscored] ترخيص: MIT — وظيفته هنا: محرك موشن TS بديل Motion Canvas — السبب: render crash measured 2026-12-24, no output; 3 undeclared package deps; repo stale since 2026-07-15, team moved to Midrender; 387MB + 413MB Chrome; telemetry opt-out required

@@ -168,11 +168,11 @@
 - phonon-31m-en [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/phonon-31m-en.md
 - changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
-- losslesscut [Application/UNDER_REVIEW/unscored] editing,reels,video -> catalog/cards/losslesscut.md
+- losslesscut [Application/EXPERIMENTAL/unscored] editing,reels,video -> catalog/cards/losslesscut.md
 - postiz [Application/EXPERIMENTAL/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md
 - higgsfield-film-scene-plan [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,simulation -> catalog/cards/higgsfield-film-scene-plan.md
 - mochi1 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/mochi1.md
-- video-shotcraft [Agent Skill/UNDER_REVIEW/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md
+- video-shotcraft [Agent Skill/EXPERIMENTAL/unscored] agent-skills,ready-templates,motion-graphics -> catalog/cards/video-shotcraft.md
 - genoffice [Application/UNDER_REVIEW/unscored] productivity,monetization,automation -> catalog/cards/genoffice.md
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md

@@ -451,3 +451,18 @@ class CritiqueSteppedAnimation(unittest.TestCase):
         self.assertFalse(rc.stepped_from_diffs([5.0]*180,30.0)["defects"])
         self.assertFalse(rc.stepped_from_diffs(([0.0]+[10.0])*60,30.0)["defects"])
         self.assertFalse(rc.stepped_from_diffs([0.0]*180,30.0)["defects"])
+class CritiqueSilentTrackLateVoice(unittest.TestCase):
+    def test_silent_track_and_late_voice_capped_clean_passes(self):
+        # 2026-12-26: honey-golden-v2 (85) with silent track scored 85 and
+        # voice delayed 2s scored 85; loudness None was no defect and
+        # leading silence was not distinguished from pauses
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        silent=rc.silence_verdict([(0,25.79)],25.81,True,None)
+        self.assertEqual(silent["caps"],[("silent/near-silent audio track",20)])
+        late=rc.silence_verdict([(0,2.09),(3.93,4.16)],25.81,True,-14.55)
+        self.assertEqual(late["caps"],[("voice starts after 1s",40)])
+        clean=rc.silence_verdict([(1.93,2.16),(4.91,5.24)],25.81,True,-14.48)
+        self.assertFalse(clean["defects"]); self.assertFalse(clean["caps"])
+        self.assertEqual(clean["leading_silence_s"],0.0)
+        # no-audio-stream case stays owned by its own cap, not doubled
+        self.assertFalse(rc.silence_verdict([],25.81,False,None)["caps"])
