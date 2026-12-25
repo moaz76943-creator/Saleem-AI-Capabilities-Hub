@@ -31,10 +31,25 @@ def verdict(c, proxy=False):
     if ffm is not None and ffm < 12: fails.append(f"black/near-black first frame (mean {ffm}/255)")
     tp = c.get("true_peak_dbtp")
     if tp is not None and tp > -1.0: fails.append(f"true peak {tp} dBTP > -1.0 (clipping risk)")
+    # 2026-12-25: critique learned burned-caption OCR + hard score caps,
+    # but this gate PASSed a merged-caption output and a capped output
+    # because it only echoed defects as repairs. Any critique defect is
+    # a hard REJECT here (proxy samples exempt only the duration defect,
+    # which the gate itself already waives with --proxy).
+    for d in c.get("defects", []):
+        text = d.get("defect", "") if isinstance(d, dict) else str(d)
+        if proxy and text.startswith("duration<25s"): continue
+        if text and text not in fails: fails.append(text)
+    for cap in c.get("score_caps", []):
+        fails.append(f"score cap {cap.get('cap')}: {cap.get('reason')}")
     return {"verdict": "PASS" if not fails else "REJECT", "fails": fails,
             "repairs": [d["repair"] for d in c.get("defects", [])]}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("video"); ap.add_argument("--proxy", action="store_true")
-    a = ap.parse_args(); v = verdict(critique(a.video), a.proxy)
+    ap.add_argument("--expect-caption", help="script line burned at --caption-at (OCR-checked)")
+    ap.add_argument("--caption-at", type=float); ap.add_argument("--tessdata")
+    a = ap.parse_args()
+    v = verdict(critique(a.video, expect_caption=a.expect_caption,
+                         caption_at=a.caption_at, tessdata=a.tessdata), a.proxy)
     print(json.dumps(v, ensure_ascii=False, indent=1)); sys.exit(0 if v["verdict"] == "PASS" else 1)

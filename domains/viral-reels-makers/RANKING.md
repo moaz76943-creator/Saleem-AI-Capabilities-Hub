@@ -10,7 +10,7 @@
 6. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
 7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي
 8. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: إنتاج فيديو بوكلاء AI
-9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
+9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
 10. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.
 11. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: توليد صور GPU
 12. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache GPU

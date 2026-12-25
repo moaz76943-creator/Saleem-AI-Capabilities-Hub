@@ -234,6 +234,16 @@ class MakerGate(unittest.TestCase):
         for mod in ({"first_frame_mean":0},{"true_peak_dbtp":2.3},{"has_audio":False}):
             v=mg.verdict(dict(good,**mod),proxy=True)
             self.assertEqual(v["verdict"],"REJECT",mod)
+        # 2026-12-25: merged burned caption + hard score cap PASSed
+        # because defects were only echoed as repairs
+        cap_bad=dict(good,defects=[{"defect":"burned caption reads ['honeynever'] != script","repair":"fix"}])
+        self.assertEqual(mg.verdict(cap_bad,proxy=True)["verdict"],"REJECT")
+        capped=dict(good,score_caps=[{"reason":"freeze from 0s","cap":20}])
+        self.assertEqual(mg.verdict(capped,proxy=True)["verdict"],"REJECT")
+        # proxy waives only the duration defect critique always adds <25s
+        dur=dict(good,defects=[{"defect":"duration<25s (sample/proxy only)","repair":"extend"}])
+        self.assertEqual(mg.verdict(dur,proxy=True)["verdict"],"PASS")
+        self.assertEqual(mg.verdict(dur)["verdict"],"REJECT")
 class CritiqueCaptionOcr(unittest.TestCase):
     def test_merged_and_wrong_words_caught_clean_passes(self):
         # 2026-12-25: burned-caption merged/wrong words passed every

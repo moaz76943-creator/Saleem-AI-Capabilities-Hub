@@ -1,4 +1,4 @@
-# Godot (Movie Maker) — rank #97 overall
+# Godot (Movie Maker) — rank #98 overall
 
 - **ID:** `godot` · **Type:** Tool · **Status:** TESTED · **Score:** 72
 - **Domains:** animation, video, reels · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

@@ -1,4 +1,4 @@
-# reelbench-skills (video-shots/video-sync/video-scrub) — rank #73 overall
+# reelbench-skills (video-shots/video-sync/video-scrub) — rank #74 overall
 
 - **ID:** `reelbench-skills` · **Type:** Agent Skill · **Status:** TESTED · **Score:** 76
 - **Domains:** simulation, reels-critique-repair, video-reverse-engineering, quality-gates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

@@ -13,7 +13,7 @@
 9. **[ffmpeg-normalize (EBU R128 loudness normalization)](../../catalog/cards/ffmpeg-normalize.md)** (`ffmpeg-normalize`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تطبيع جهارة الصوت EBU R128 دفعياً نحو هدف ‎-14 LUFS‎ للريلزات.
 10. **[moviepy (Python video editing)](../../catalog/cards/moviepy.md)** (`moviepy`) [TESTED/72] ترخيص: MIT — وظيفته هنا: تركيب فيديو برمجياً فوق ffmpeg؛ تبعيات أثقل وتنزيل ffmpeg خاص يحتاج تدقيقاً.
 11. **[LosslessCut (lossless trim/merge)](../../catalog/cards/losslesscut.md)** (`losslesscut`) [UNDER_REVIEW/unscored] ترخيص: GPL-2.0-only — وظيفته هنا: قص ودمج بلا إعادة ترميز؛ استخراج مقاطع فوري بلا خسارة جودة أو وقت.
-12. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [UNDER_REVIEW/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: مونتاج مع MCP
+12. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: مونتاج مع MCP
 13. **[Kdenlive (non-linear video editor)](../../catalog/cards/kdenlive.md)** (`kdenlive`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0 — وظيفته هنا: محرر خط زمني متعدد المسارات مع بروكسي وكابشن؛ إصلاح إيقاع وهوك يدوياً. خارجي فقط (GPL).
 14. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.
 15. **[Shotcut (non-linear video editor)](../../catalog/cards/shotcut.md)** (`shotcut`) [UNDER_REVIEW/unscored] ترخيص: GPL-3.0-or-later — وظيفته هنا: محرر خط زمني واسع الصيغ مع عدادات صوت؛ إصلاح جهارة وكابشن. خارجي فقط (GPL).

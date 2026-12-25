@@ -1,4 +1,4 @@
-# Claude 3D Builds — rank #250 overall
+# Claude 3D Builds — rank #251 overall
 
 - **ID:** `claude-3d-builds` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** design, animation · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# faster-whisper (CTranslate2 Whisper ASR) — rank #95 overall
+# faster-whisper (CTranslate2 Whisper ASR) — rank #96 overall
 
 - **ID:** `faster-whisper` · **Type:** Library · **Status:** TESTED · **Score:** 72
 - **Domains:** reels, video, audio, language, video-reverse-engineering, ai-models, reels-critique-repair · **Evidence:** VERIFIED · **Last verified:** 2026-12-23

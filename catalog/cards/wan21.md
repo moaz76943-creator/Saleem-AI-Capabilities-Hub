@@ -1,4 +1,4 @@
-# Wan 2.1 — rank #135 overall
+# Wan 2.1 — rank #136 overall
 
 - **ID:** `wan21` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, reels, ai-models, viral-reels-makers · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

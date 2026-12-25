@@ -51,6 +51,7 @@
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - video-qa-mcp [CLI/TESTED/79] reels,quality-gates,reels-critique-repair -> catalog/cards/video-qa-mcp.md
 - ab-decision-guard [Template/TESTED/78] audience-analytics,reels,simulation -> catalog/cards/ab-decision-guard.md
+- fairforth-align [AI Model/TESTED/78] captions-rtl,reels,ai-models,quality-gates -> catalog/cards/fairforth-align.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
 - imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
@@ -146,7 +147,7 @@
 - microsoft-skillopt [Framework/UNDER_REVIEW/unscored] agent-skills,simulation,quality-gates -> catalog/cards/microsoft-skillopt.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - archify [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,engineering,productivity -> catalog/cards/archify.md
-- concat-editor [Tool/UNDER_REVIEW/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
+- concat-editor [Tool/EXPERIMENTAL/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
 - higgsfield-film-take-check [Agent Skill/EXPERIMENTAL/unscored] agent-skills,reels-critique-repair,simulation -> catalog/cards/higgsfield-film-take-check.md
 - higgsfield-previz-to-film [Agent Skill/EXPERIMENTAL/unscored] agent-skills,simulation,ready-templates -> catalog/cards/higgsfield-previz-to-film.md
 - languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md

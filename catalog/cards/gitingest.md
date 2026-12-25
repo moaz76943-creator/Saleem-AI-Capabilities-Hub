@@ -1,4 +1,4 @@
-# GitIngest (repo to LLM digest, local CLI) — rank #122 overall
+# GitIngest (repo to LLM digest, local CLI) — rank #123 overall
 
 - **ID:** `gitingest` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** engineering, research, quota-tokens · **Evidence:** TESTED · **Last verified:** 2026-12-24

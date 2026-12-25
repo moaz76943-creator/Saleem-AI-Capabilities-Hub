@@ -1,4 +1,4 @@
-# Retention Exit Analyzer (ours) — rank #57 overall
+# Retention Exit Analyzer (ours) — rank #58 overall
 
 - **ID:** `retention-exit-analyzer` · **Type:** Template · **Status:** TESTED · **Score:** 78
 - **Domains:** audience-analytics, reels, simulation, reels-critique-repair · **Evidence:** TESTED · **Last verified:** 2026-12-25

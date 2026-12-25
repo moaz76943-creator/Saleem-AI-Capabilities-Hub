@@ -14549,7 +14549,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -14560,17 +14560,19 @@
     "Android/Termux"
    ],
    "required_permissions": "UNKNOWN - verify least-privilege before install",
-   "hardware_requirements": "CPU; scales with resolution/filters",
+   "hardware_requirements": "GPU-class GUI (wgpu); CPU-only headless untested",
    "dependencies": [],
    "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
-   "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "usage_examples": "UNKNOWN - not run; audit only 2026-12-25, no score claimed",
+   "test_results": "Source audit only 2026-12-25 via GitHub connector @5e99d5e (no code executed): Rust GUI editor, 29,641 stars, pushed 2026-12-25, wgpu GPU playback/export path, sign-in tests in tree, voice-cloning topic excluded by owner rules. Headless CPU export of 1080x1920 unmeasured in our env, so EXPERIMENTAL unscored; ffmpeg (TESTED 90) stays primary maker path. Re-review only with an isolated pinned headless export test on the unified sample through maker_gate.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
    "known_limitations": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "GUI/GPU editor (Rust+wgpu): headless CPU export unmeasured here; not our pipeline default",
+    "AGPL-3.0: external tool only, never embed in app",
+    "voice-cloning features/topics excluded by owner rules; sign-in surfaces not used",
+    "templates/models Pro paid paths excluded; core only if ever tested"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14581,12 +14583,14 @@
     "إطار HTML/CSS+GSAP إلى MP4 حتمي للوكلاء، Apache-2.0 بلا رسوم رندر، قوالب جاهزة"
    ],
    "when_not_to_use": [
-    "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
-    "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط"
+    "GUI/GPU editor (Rust+wgpu): headless CPU export unmeasured here; not our pipeline default",
+    "AGPL-3.0: external tool only, never embed in app",
+    "voice-cloning features/topics excluded by owner rules; sign-in surfaces not used",
+    "templates/models Pro paid paths excluded; core only if ever tested"
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "viral-reels-makers",
     "editing",
@@ -14626,14 +14630,14 @@
     "top-discovery": "اكتشاف يومي"
    },
    "license_layers": {
-    "code": "AGPL-3.0 (GitHub API 2026-12-23, ~29k stars signal)",
-    "weights": "UNKNOWN - verify per model",
+    "code": "AGPL-3.0 (GitHub API 2026-12-23; repo active 2026-12-25 @5e99d5e)",
+    "weights": "UNKNOWN - per model, voice-cloning excluded",
     "data": "UNKNOWN",
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
-    "service": "local; paid APIs excluded"
+    "service": "local GUI; sign-in/paid Pro paths excluded"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-25",
    "cpu_only_supported": true
   },
   {
@@ -25420,11 +25424,106 @@
     "reels": "English male voice challenger, listening pending"
    },
    "last_activity": "2026-12-25"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "output_rights": "yours (timings of your own audio/script)",
+   "usage_limits": "unlimited local after pinned model download; HF anonymous quota warning seen - cache blob",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-01",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "fairforth-align",
+   "name": "Fairforth Align (20M CPU forced aligner)",
+   "type": "AI Model",
+   "category": "captions-rtl",
+   "version": "fairforth-align 0.2.0 (PyPI 2026-12-20) + Fairforth/align-20m-v2 int8 ONNX 27MB (tested 2026-12-25)",
+   "domains": [
+    "captions-rtl",
+    "reels",
+    "ai-models",
+    "quality-gates"
+   ],
+   "description": "محاذاة قسرية خفيفة 20M على CPU: توقيت كلمات من نص معروف وصوت محلي (Kokoro) — MAE ‏47ms و100% ضمن 100ms مقابل تقدير نسبي 246ms؛ يغلق فجوة كاراوكي الصوت المحلي.",
+   "official_url": "https://pypi.org/project/fairforth-align/",
+   "source_repository": "https://huggingface.co/Fairforth/align-20m-v2",
+   "license": "Apache-2.0 code and weights (PyPI + model card verified 2026-12-25)",
+   "commercial_rights": "allowed (Apache-2.0 code+weights; training LibriSpeech/FLEURS CC BY 4.0 per model card)",
+   "required_permissions": "local process; network only for pinned model download",
+   "hardware_requirements": "CPU only, no torch/GPU; venv 201MB, model 27MB; load 4.1s warm, align ~2.7s per 25.8s voice (shared CPU)",
+   "dependencies": [
+    "onnxruntime",
+    "numpy",
+    "soundfile",
+    "soxr",
+    "huggingface-hub"
+   ],
+   "installation_method": "Isolated venv pip fairforth-align==0.2.0, tested 2026-12-25; delete venv+HF cache to roll back",
+   "usage_examples": "Aligner()(voice.wav, script) -> 71/71 honey words; sentence starts MAE 19ms vs Kokoro segment boundaries",
+   "test_results": "benchmarks/RESULTS-2026-12-25-fairforth-align.md (kite 62w START MAE 47ms 100% within 100ms vs proportional 246ms/31%; honey karaoke lag max 280ms exposed)",
+   "quality_score": 78,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: Apache wheel+ONNX data model, isolated venv, no repo code run, local audio only",
+   "known_limitations": [
+    "English sample only; 60-language/Arabic claims untested (Arabic production paused)",
+    "reference was edge WordBoundary, not human marks; vendor 66%-within-20ms NOT reproduced (8% here)",
+    "201MB venv (onnxruntime stack) vs 27MB model",
+    "HF download needed once - pin/cache blob, never live-download mid-render"
+   ],
+   "primary_alternative": "edge-tts WordBoundary when edge voice used (exact by construction)",
+   "secondary_alternative": "chunk-only captions (no word highlight) if aligner unavailable",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "Word-highlight karaoke timing for local-voice (Kokoro) English Reels: align script to final voice wav, chunk from measured starts, break at sentence gaps"
+   ],
+   "when_not_to_use": [
+    "proportional/estimated timing substitute claims beyond measured sample",
+    "Arabic captions before an Arabic A/B test",
+    "live model download during render"
+   ],
+   "maintenance_status": "active (0.2.0 2026-12-20, model v2)",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (62w reference + 71w real Kokoro voice)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0, commercial yes",
+    "data": "LibriSpeech MFA times + FLEURS, CC BY 4.0 per model card",
+    "audio": "none (your audio)",
+    "fonts": "none",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "captions-rtl": 90,
+    "reels": 82,
+    "ai-models": 78,
+    "quality-gates": 76
+   },
+   "domain_notes": {
+    "captions-rtl": "مختبر ضيق 78: توقيت كلمات مقاس لصوت Kokoro المحلي، MAE 47ms؛ بديل التقدير النسبي المقتول.",
+    "reels": "Measured karaoke timing for local-voice English Reels; exposes current 280ms highlight lag.",
+    "ai-models": "20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0",
+    "quality-gates": "Sentence-start MAE 19ms vs segment boundaries; feeds held-highlight gate"
+   },
+   "last_activity": "2026-12-25"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 55,
+  "under_review_cap": 54,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -25803,6 +25902,15 @@
      "tesseract-ocr TESTED_NARROW 76 (10:26 reels-critique-repair cycle, isolated tesserocr 2.13.0/Tesseract 5.5.4, caption crop+gray+threshold 7/7 planted frames, critique --expect-caption gate)"
     ],
     "added": "none - github_stars reels-critique-repair top registered/documented (rea-video/PySceneDetect/VideoPipe/claude-real-video/claude-video-vision/reelbench), daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 55,
+    "to": 54,
+    "resolved": [
+     "concat-editor EXPERIMENTAL (11:26 viral-reels-makers cycle, connector source audit @5e99d5e: Rust/wgpu GUI, AGPL external only, voice-cloning excluded, headless CPU export unmeasured, unscored)"
+    ],
+    "added": "none - maker_gate now hard-REJECTs any critique defect/score cap incl. merged burned caption + --expect-caption passthrough ours; github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

@@ -1,4 +1,4 @@
-# Wasmer (WebAssembly runtime) — rank #104 overall
+# Wasmer (WebAssembly runtime) — rank #105 overall
 
 - **ID:** `wasmer` · **Type:** Tool · **Status:** TESTED · **Score:** 72
 - **Domains:** engineering, automation, quality-gates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

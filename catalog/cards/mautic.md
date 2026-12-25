@@ -1,4 +1,4 @@
-# Mautic (marketing automation) — rank #210 overall
+# Mautic (marketing automation) — rank #211 overall
 
 - **ID:** `mautic` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** marketing, monetization, audience-analytics · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23
