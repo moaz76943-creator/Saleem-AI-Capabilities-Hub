@@ -1,4 +1,4 @@
-# foleykit (rudqlsdla) — rank #66 overall
+# foleykit (rudqlsdla) — rank #67 overall
 
 - **ID:** `foleykit` · **Type:** Asset Library · **Status:** TESTED · **Score:** 77
 - **Domains:** sfx-clean, reels, audio · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

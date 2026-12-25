@@ -1,4 +1,4 @@
-# ffmpeg-normalize (EBU R128 loudness normalization) — rank #83 overall
+# ffmpeg-normalize (EBU R128 loudness normalization) — rank #84 overall
 
 - **ID:** `ffmpeg-normalize` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** reels, video, audio, editing · **Evidence:** TESTED · **Last verified:** 2026-12-23

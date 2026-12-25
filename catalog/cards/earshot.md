@@ -1,4 +1,4 @@
-# earshot (procedural SFX by description) — rank #162 overall
+# earshot (procedural SFX by description) — rank #163 overall
 
 - **ID:** `earshot` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** sfx-clean, audio · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25

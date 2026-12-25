@@ -12,7 +12,7 @@ TOPICS={"motion-graphics":["motion-graphics","animation"],"design-styles":["desi
 "video-generation":["text-to-video","video-generation"],"simulation":["video-analysis","shot-analysis","scene-detection"],"reels-critique-repair":["video-analysis","scene-detection"],"viral-reels-makers":["short-video","video-generation"],"top-discovery":["awesome-list","discovery"],
 "editing":["video-editor","video-editing"],"video-reverse-engineering":["video-analysis","scene-detection"],
 "quality-gates":["testing","linting"],"publishing-scheduling":["social-media-scheduler"],
-"audience-analytics":["web-analytics"],"arabic-assets":["arabic-font","arabic"],
+"audience-analytics":["web-analytics"],"measurement":["audio-classification","video-analysis"],"arabic-assets":["arabic-font","arabic"],
 "quota-tokens":["tokenizer","llm-router"],"backup-recovery":["backup"],
 "localization":["i18n","localization"],"captions-rtl":["subtitles","captions"],"voice-generation":["text-to-speech","tts"],"reels":["short-video"],"audio":["text-to-speech","arabic-tts"],
 "research":["search-engine"],"engineering":["code-review"],"mcp":["mcp-server"],

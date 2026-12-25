@@ -11,7 +11,7 @@
 7. **[GPT-code-video-skills (catalog + reverse probe)](../../catalog/cards/gpt-code-video-skills.md)** (`gpt-code-video-skills`) [TESTED/68] ترخيص: MIT — وظيفته هنا: مهارة صينية التوثيق.
 8. **[Ponytail (DietrichGebert)](../../catalog/cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: أقل كود ممكن بلا قطع أمان
 9. **[CLI-Anything (HKUDS)](../../catalog/cards/cli-anything.md)** (`cli-anything`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مهارة بناء CLI لأي برنامج
-10. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
+10. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
 11. **[Archify](../../catalog/cards/archify.md)** (`archify`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: مخططات من فكرة/كود
 12. **[Hallmark](../../catalog/cards/hallmark.md)** (`hallmark`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تصميم بلا مظهر AI
 13. **[claude-mem (thedotmack)](../../catalog/cards/claude-mem.md)** (`claude-mem`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: استرجاع سياق عند الطلب

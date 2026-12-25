@@ -1,4 +1,4 @@
-# text2tashkeel (rawi ONNX picker) — rank #260 overall
+# text2tashkeel (rawi ONNX picker) — rank #261 overall
 
 - **ID:** `text2tashkeel` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, arabic-voice · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

@@ -19357,7 +19357,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT code; model API usage separate and may cost",
    "output_rights": "yours (skill text)",
    "usage_limits": "needs LLM rollouts; free quota only for us",
@@ -19370,15 +19370,15 @@
     "python3"
    ],
    "installation_method": "not installed; isolated test pending",
-   "usage_examples": "pending isolated test with free quota on one of our skills",
-   "test_results": "none yet; execution-risk check blocked running cloned code 2026-12-24, documented only",
+   "usage_examples": "UNKNOWN - not tested yet; local-model-only trial required before any use",
+   "test_results": "Connector source audit only 2026-12-25 @6f3f8ca (README SHA f527557), no code executed, no score: MIT skill-training framework (epochs/batch/validation gate, skillopt-sleep nightly CLI); every epoch spends model calls, so not truly free in our use unless a local model drives it - local-model quality/CPU unmeasured and vendor gains unverified here. Our simulate.py + critique caps stay primary. Revisit only with an isolated local-model-only trial on one of our skills, quota-budgeted, held-out validation gate, measured before/after.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "DOCUMENTED",
    "known_limitations": [
-    "يستهلك نداءات نموذج",
-    "مكاسب البائع غير مؤكدة عندنا",
-    "لم يُختبر بعد"
+    "MIT code, but each training epoch consumes model API calls - paid/quota cost in default use, excluded",
+    "local-model-only path quality and CPU cost unmeasured; no code executed in audit",
+    "vendor benchmark gains unverified on our skills; never auto-apply a trained skill without held-out gate + owner rules"
    ],
    "primary_alternative": "Qubot nightly/weekly loops (ours)",
    "secondary_alternative": "manual skill editing with validation",
@@ -19393,7 +19393,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-31",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "agent-skills",
     "simulation",
@@ -19437,7 +19437,7 @@
     "simulation": "محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة",
     "quality-gates": "محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة"
    },
-   "last_activity": "2026-12-24"
+   "last_activity": "2026-12-25"
   },
   {
    "version": "2.1.0",
@@ -25775,11 +25775,97 @@
    },
    "last_activity": "2026-12-23",
    "cpu_only_supported": true
+  },
+  {
+   "version": "yamnet.onnx (audiomagic export, opset15)",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "allowed (Apache-2.0 model+code; AudioSet labels CC-BY-4.0)",
+   "output_rights": "yours (scores)",
+   "usage_limits": "16MB model download; CPU onnxruntime; 16kHz mono",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "none - local inference, no code from source executed",
+   "hardware_requirements": "CPU trivial; 16MB model",
+   "dependencies": [
+    "python3",
+    "onnxruntime",
+    "ffmpeg"
+   ],
+   "installation_method": "Download yamnet.onnx from audiomagic/yamnet-onnx (HF), verify sha256 d3835ffb...; never commit model here",
+   "usage_examples": "music_guard.py final_reel.mp4 -> PASS/FAIL exit 0/1 (Music max>0.08 or mean>0.03 = FAIL)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-yamnet-music-guard.md: clean max<=0.024 (5 real + dings), music bed mean 0.905, voice+bed -25dB max 0.107 caught; old no-detector 0/3",
+   "quality_score": 80,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED narrow: model file only, sha256 pinned, run in existing onnxruntime",
+   "known_limitations": [
+    "synthetic bed only; real recorded music untested",
+    "bed below ~-30dB likely passes (inaudible)",
+    "tonal Foley near threshold: human ear final",
+    "scores uncalibrated; Music class only"
+   ],
+   "primary_alternative": "none (zero-music was unmeasured)",
+   "secondary_alternative": "PANNs CNN14 (323MB, documented)",
+   "offline_alternative": "human listening checklist",
+   "fallback_instructions": "If model unavailable, human ear check; never skip zero-music check silently.",
+   "rollback_instructions": "Delete model+script; pipeline unchanged.",
+   "recommended_uses": [
+    "بوابة صفر-موسيقى أخيرة على الملف النهائي قبل الجدولة"
+   ],
+   "when_not_to_use": [
+    "as quality/beauty score",
+    "detecting singing/women voice (untested classes)"
+   ],
+   "maintenance_status": "upstream Google model, stable",
+   "next_review": "2027-01-08",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "audio",
+    "measurement"
+   ],
+   "id": "yamnet-music-guard",
+   "name": "YAMNet zero-music guard (Google Apache-2.0 ONNX)",
+   "type": "Model",
+   "category": "measurement",
+   "description": "كاشف موسيقى YAMNet على الموجة الخام: بوابة صفر-موسيقى مقاسة، تلتقط فراشاً مدفوناً ‎-25dB تحت الصوت",
+   "official_url": "https://huggingface.co/audiomagic/yamnet-onnx",
+   "source_repository": "https://github.com/tensorflow/models/tree/master/research/audioset/yamnet",
+   "license": "Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "measurement": 90,
+    "reels": 85,
+    "audio": 80
+   },
+   "domain_notes": {
+    "measurement": "أول كاشف مقاس لخط صفر-موسيقى؛ عتبة max0.08/mean0.03 بهامش 3.3x عن النظيف"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "CC0-1.0",
+    "audio": "CC0-1.0",
+    "fonts": "n/a",
+    "service": "n/a-local"
+   },
+   "last_activity": "2026-12-23",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 53,
+  "under_review_cap": 52,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26176,6 +26262,15 @@
      "openmontage EXPERIMENTAL (12:26 top-discovery cycle, connector source audit @cdf36a0: AGPL external only, paid provider/music skills excluded, Remotion license layer, free local path unmeasured, unscored; card Apache/GSAP copy-paste fixed)"
     ],
     "added": "none - daily_top fork/topic-cloning/official_url dedupe gate ours; github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 53,
+    "to": 52,
+    "resolved": [
+     "microsoft-skillopt EXPERIMENTAL (13:26 simulation cycle, connector source audit @6f3f8ca: MIT but model-call cost per epoch, local-model path unmeasured, unscored)"
+    ],
+    "added": "none - simulate rank_score now respects critique hard caps ours (no-audio 85->20, black-hook 70->20); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

@@ -1,4 +1,4 @@
-# A/B Decision Guard (ours) — rank #53 overall
+# A/B Decision Guard (ours) — rank #54 overall
 
 - **ID:** `ab-decision-guard` · **Type:** Template · **Status:** TESTED · **Score:** 78
 - **Domains:** audience-analytics, reels, simulation · **Evidence:** TESTED · **Last verified:** 2026-12-24

@@ -1,4 +1,4 @@
-# LLMLingua (prompt/context compression) — rank #184 overall
+# LLMLingua (prompt/context compression) — rank #185 overall
 
 - **ID:** `llmlingua` · **Type:** Library · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, quota-tokens · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25

@@ -36,7 +36,7 @@
 32. **[Wasmer (WebAssembly runtime)](../../catalog/cards/wasmer.md)** (`wasmer`) [TESTED/72] ترخيص: MIT — وظيفته هنا: بوابة عزل للأدوات بصيغة Wasm قبل أي تشغيل.
 33. **[eSpeak NG (formant speech synthesizer)](../../catalog/cards/espeak-ng.md)** (`espeak-ng`) [TESTED/62] ترخيص: GPL-3.0 — وظيفته هنا: فحص فونيمات عربي دون اتصال لاكتشاف أخطاء نطق؛ ليس صوت ريلز.
 34. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: بوابة نطق: تفريغ الصوت المولّد ومقارنته بالنص قبل الرندر.
-35. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
+35. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
 36. **[detekt (Kotlin static analysis)](../../catalog/cards/detekt.md)** (`detekt`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد.
 37. **[RapidOCR (light OCR, ONNX)](../../catalog/cards/rapidocr.md)** (`rapidocr`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 code and derived PaddleOCR weights — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات بخفة CPU
 38. **[Roborazzi (JVM Android screenshot testing)](../../catalog/cards/roborazzi.md)** (`roborazzi`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: اختبار لقطات شاشة أندرويد على JVM بلا جهاز؛ كشف كسر واجهة.

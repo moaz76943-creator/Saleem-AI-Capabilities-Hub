@@ -1,4 +1,4 @@
-# video-qa-mcp (motion/facts critique gate) — rank #52 overall
+# video-qa-mcp (motion/facts critique gate) — rank #53 overall
 
 - **ID:** `video-qa-mcp` · **Type:** CLI · **Status:** TESTED · **Score:** 79
 - **Domains:** reels, quality-gates, reels-critique-repair · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

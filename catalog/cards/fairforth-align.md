@@ -1,4 +1,4 @@
-# Fairforth Align (20M CPU forced aligner) — rank #54 overall
+# Fairforth Align (20M CPU forced aligner) — rank #55 overall
 
 - **ID:** `fairforth-align` · **Type:** AI Model · **Status:** TESTED · **Score:** 78
 - **Domains:** captions-rtl, reels, ai-models, quality-gates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

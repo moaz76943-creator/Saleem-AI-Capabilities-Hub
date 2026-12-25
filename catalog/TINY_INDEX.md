@@ -49,6 +49,7 @@
 - tts-script-guard-check [Template/TESTED/80] voice-generation,arabic-voice,reels,simulation,quality-gates -> catalog/cards/tts-script-guard-check.md
 - video-guard-check [Template/TESTED/80] video-generation,reels,simulation,quality-gates -> catalog/cards/video-guard-check.md
 - voice-guard-check [Template/TESTED/80] arabic-voice,reels,simulation,quality-gates -> catalog/cards/voice-guard-check.md
+- yamnet-music-guard [Model/TESTED/80] reels,audio,measurement -> catalog/cards/yamnet-music-guard.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - video-qa-mcp [CLI/TESTED/79] reels,quality-gates,reels-critique-repair -> catalog/cards/video-qa-mcp.md
 - ab-decision-guard [Template/TESTED/78] audience-analytics,reels,simulation -> catalog/cards/ab-decision-guard.md
@@ -146,7 +147,7 @@
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
 - cogvideox-2b [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
 - hallmark [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,design-styles -> catalog/cards/hallmark.md
-- microsoft-skillopt [Framework/UNDER_REVIEW/unscored] agent-skills,simulation,quality-gates -> catalog/cards/microsoft-skillopt.md
+- microsoft-skillopt [Framework/EXPERIMENTAL/unscored] agent-skills,simulation,quality-gates -> catalog/cards/microsoft-skillopt.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
 - archify [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,engineering,productivity -> catalog/cards/archify.md
 - concat-editor [Tool/EXPERIMENTAL/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md

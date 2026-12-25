@@ -1,4 +1,4 @@
-# Open Higgsfield (synvia-corp) — rank #288 overall
+# Open Higgsfield (synvia-corp) — rank #289 overall
 
 - **ID:** `open-higgsfield` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, image-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -327,3 +327,20 @@ class RetentionExit(unittest.TestCase):
         self.assertEqual(a["biggest_step_drop"]["to_s"],12.0)
         self.assertGreater(b["mean_retention"],a["mean_retention"])
         self.assertIsNone(a["warning"])
+class SimulateRankCaps(unittest.TestCase):
+    def test_rank_never_above_hard_caps(self):
+        # 2026-12-25: simulate's inline rank ignored critique score_caps,
+        # ranking no-audio 85 / black-hook 70 above clean-with-3-minor 55,
+        # so the learner mutated toward hard-defect variants
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import simulate as sim
+        def c(defects,caps=None):
+            return {"defects":[{"defect":d} for d in defects],
+                    "score_caps":[{"cap":x} for x in (caps or [])]}
+        clean=sim.rank_score(c(["duration<25s","silence","loudness","dead zone"]))
+        self.assertEqual(clean,55)
+        self.assertEqual(sim.rank_score(c(["duration<25s","no audio"],[20])),20)
+        self.assertEqual(sim.rank_score(c(["duration<25s","black","static"],[20])),20)
+        self.assertEqual(sim.rank_score(c(["duration<25s","true peak"],[40])),40)
+        self.assertLess(sim.rank_score(c(["duration<25s","no audio"],[20])),clean)
+        self.assertEqual(sim.rank_score(c(["duration<25s"])),100)
+        self.assertEqual(sim.rank_score(c(["duration<25s"]),1.5),92.5)

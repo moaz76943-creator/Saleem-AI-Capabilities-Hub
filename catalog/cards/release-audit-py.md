@@ -1,4 +1,4 @@
-# release-audit.py (ambiguous) — rank #293 overall
+# release-audit.py (ambiguous) — rank #294 overall
 
 - **ID:** `release-audit-py` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** quality-gates, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

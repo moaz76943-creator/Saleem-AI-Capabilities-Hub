@@ -13,6 +13,18 @@ OUT=os.path.join(ROOT,"benchmarks","simulation"); os.makedirs(OUT,exist_ok=True)
 sys.path.insert(0,os.path.join(ROOT,"scripts"))
 from reels_critique import critique
 FONT="/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"  # English-only Reels (owner 2026-12-24)
+def rank_score(critique_result,hook_delay_s=0):
+    """Rank variants on variable defects only (the 6s proxy always trips
+    duration<25s, a constant that compressed every score), but never
+    above critique's hard caps: measured 2026-12-25, the old inline
+    formula ranked a no-audio variant 85 and a black-hook variant 70
+    above a clean 3-minor-defect variant at 55, so the learner mutated
+    toward hard-defect variants critique had already capped at 20."""
+    score=100-15*len([d for d in critique_result["defects"]
+                      if not d["defect"].startswith("duration<")])-hook_delay_s*5
+    for c in critique_result.get("score_caps") or []:
+        score=min(score,c["cap"])
+    return score
 def render(variant,path):
     """6s 540x960 proxy: oil layer over water, hook text, optional motion/cuts/silence."""
     t0=time.time()
@@ -40,11 +52,7 @@ def render(variant,path):
     return {"variant":variant,"render_s":round(time.time()-t0,2),
             "peak_ram_mb":round(resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss/1024),
             "critique":c,
-            # Rank on variable defects only: the 6s proxy always trips the
-            # duration<25s defect, a constant that compressed every score.
-            "score":100-15*len([d for d in c["defects"]
-                                if not d["defect"].startswith("duration<")])
-                     -variant["hook_delay_s"]*5}
+            "score":rank_score(c,variant["hook_delay_s"])}
 def trial(variant):
     path=os.path.join(OUT,f"proxy-{variant['id']}.mp4")
     try: return render(variant,path)

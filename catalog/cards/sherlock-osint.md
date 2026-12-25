@@ -1,4 +1,4 @@
-# Sherlock (username OSINT) — rank #259 overall
+# Sherlock (username OSINT) — rank #260 overall
 
 - **ID:** `sherlock-osint` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

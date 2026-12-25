@@ -8,7 +8,7 @@
 
 1. **[pyloudnorm (loudness meter)](../../catalog/cards/pyloudnorm.md)** [TESTED/80] — قياس جهارة الريلز الناجح LUFS لمقارنتها بريلزنا
 2. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — كشف مقاطع الكلام والصمت؛ قياس إيقاع الكلام والسكتات بالريلز الناجح.
-3. **[SFX Kit (wyzowl)](../../catalog/cards/sfx-kit.md)** [TESTED/78] — 50 مؤثر صوتي واجهة CC0 نظيف بلا موسيقى، تجاري صريح
+3. **[YAMNet zero-music guard (Google Apache-2.0 ONNX)](../../catalog/cards/yamnet-music-guard.md)** [TESTED/80] — كاشف موسيقى YAMNet على الموجة الخام: بوابة صفر-موسيقى مقاسة، تلتقط فراشاً مدفوناً ‎-25dB تحت الصوت
 
 ## كيف تختار
 
