@@ -1,4 +1,4 @@
-# Whacka — rank #290 overall
+# Whacka — rank #291 overall
 
 - **ID:** `whacka` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

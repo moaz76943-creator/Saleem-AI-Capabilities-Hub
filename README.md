@@ -17,5 +17,5 @@ A public, optional, shared library of tested AI capabilities. It is not a contro
 - No private project data, secrets, accounts or internal plans in this public repository, ever.
 
 ## State (2026-12-25)
-292 registered capabilities: 3 original skills APPROVED within tested scope (84–88/100, A/B evidence in `benchmarks/`), 116 TESTED, 58 UNDER_REVIEW (WIP cap 58 enforced, resolve-before-add), 9 EXPERIMENTAL, 1 DISCOVERED and 2 SECURITY_REVIEWED unscored (no invented scores), 7 QUARANTINED, 60 REJECTED, 36 DEPRECATED/archived with documented resolutions. Arabic domain landing pages in `domains/*/README.md`; stale report `catalog/STALE_REPORT.md`. Daily discovery log in `daily-log/`.
+293 registered capabilities: 3 original skills APPROVED within tested scope (84–88/100, A/B evidence in `benchmarks/`), 117 TESTED, 56 UNDER_REVIEW (WIP cap 56 enforced, resolve-before-add), 10 EXPERIMENTAL, 1 DISCOVERED and 2 SECURITY_REVIEWED unscored (no invented scores), 8 QUARANTINED, 60 REJECTED, 36 DEPRECATED/archived with documented resolutions. Arabic domain landing pages in `domains/*/README.md`; stale report `catalog/STALE_REPORT.md`. Daily discovery log in `daily-log/`.
 Original content: MIT (see LICENSE). Referenced third-party resources keep their own licenses.

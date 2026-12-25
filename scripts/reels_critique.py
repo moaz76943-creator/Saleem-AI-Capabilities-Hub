@@ -123,7 +123,22 @@ def critique(path):
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
         defects.append((f"true peak {m['true_peak_dbtp']} dBTP > -1.0 (clipping risk)","limit/normalize with TP=-1.5 ceiling, then re-measure"))
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
-    m["score_proxy"]=max(0,100-15*len(defects)-5*len(freezes))
+    score=max(0,100-15*len(defects)-5*len(freezes))
+    # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
+    # 0.5s scored 55 vs the original's 40 because black->scene inflates
+    # hook_motion and fakes a semantic change, erasing two defects.
+    # A hard defect must never outscore the clean original.
+    caps=[]
+    if not m["has_audio"]: caps.append(("no audio stream",20))
+    if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
+        caps.append(("black/near-black first frame",20))
+    if m["freeze_starts_s"] and m["freeze_starts_s"][0]<0.5:
+        caps.append(("freeze from 0s",20))
+    if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:
+        caps.append(("true peak clipping",40))
+    m["score_caps"]=[{"reason":r,"cap":c} for r,c in caps]
+    for _,c in caps: score=min(score,c)
+    m["score_proxy"]=score
     return m
 if __name__=="__main__":
     ap=argparse.ArgumentParser(); ap.add_argument("video"); a=ap.parse_args()

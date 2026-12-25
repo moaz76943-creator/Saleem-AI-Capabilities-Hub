@@ -87,6 +87,7 @@
 - scrapling [Application/TESTED/74] research,productivity -> catalog/cards/scrapling.md
 - seek2mp4 [Tool/TESTED/74] motion-graphics,ready-templates -> catalog/cards/seek2mp4.md
 - sonniss-gdc-sfx [Asset Library/TESTED/74] sfx-clean,reels -> catalog/cards/sonniss-gdc-sfx.md
+- takecheck [CLI/TESTED/74] reels,quality-gates,reels-critique-repair -> catalog/cards/takecheck.md
 - tatoeba-corpus [Dataset/TESTED/74] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - vawe [Tool/TESTED/74] motion-graphics,ready-templates -> catalog/cards/vawe.md
 - kokoro-tts [AI Model/TESTED/73] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md
@@ -177,7 +178,7 @@
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
-- llmlingua [Library/UNDER_REVIEW/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
+- llmlingua [Library/EXPERIMENTAL/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md

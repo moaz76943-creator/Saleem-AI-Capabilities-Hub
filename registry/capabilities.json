@@ -9147,7 +9147,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "MIT code; model weights (e.g. LLMLingua-2 checkpoints on HF) need separate license check before any commercial use",
    "output_rights": "Compressed text derived from your input",
    "usage_limits": "local, no quotas; needs a small LM checkpoint download",
@@ -9164,14 +9164,14 @@
    ],
    "installation_method": "pip pinned in isolated venv; NOT installed - weights license + CPU cost first",
    "usage_examples": "compress long research notes/logs before an LLM call; token-cost reduction experiments",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Risk: compression may drop Arabic/diacritics/numbers - must A/B on Arabic sample.",
+   "test_results": "benchmarks/RESULTS-2026-12-25-critique-hard-caps.md (license audit section); not run locally",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "weights license unverified",
-    "may silently drop critical details (numbers, diacritics)",
-    "torch heavy"
+    "weights license verified 2026-12-25 (was UNKNOWN gate); local test blocked: no torch/onnxruntime in env, 2.2GB weights vs ~1.7GB RAM available - EXPERIMENTAL unscored, no adoption claim",
+    "may silently drop critical details (numbers, diacritics) - never compress scripts/numbers without diff check",
+    "torch heavy; bert-base variant is the only plausible CPU route here"
    ],
    "primary_alternative": "manual summarization / rg-targeted excerpts (current)",
    "secondary_alternative": "repomix/code2prompt (registered) for code context",
@@ -9187,7 +9187,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "productivity",
     "research",
@@ -9200,7 +9200,7 @@
    "description": "Microsoft prompt compression (LLMLingua/LLMLingua-2/LongLLMLingua): shrink long context before sending to an LLM, claims up to 20x with small loss. 7,132 stars 2026-12-23.",
    "official_url": "https://github.com/microsoft/LLMLingua",
    "source_repository": "https://github.com/microsoft/LLMLingua",
-   "license": "MIT code (LICENSE verified 2026-12-23); compressor model weights license NOT yet verified - separate gate",
+   "license": "MIT code; weights MIT (xlm-roberta-large) / Apache-2.0 (bert-base-multilingual), commercial allowed (HF model cards verified 2026-12-25)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -9219,13 +9219,13 @@
    },
    "license_layers": {
     "code": "MIT code (LICENSE verified 2026-12-23); compressor model weights license NOT yet verified - separate gate",
-    "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "weights": "MIT microsoft/llmlingua-2-xlm-roberta-large-meetingbank (559M, 2.2GB) / Apache-2.0 bert-base-multilingual variant; commercial explicitly allowed",
     "data": "UNKNOWN - not documented; verify before in-app/commercial use",
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-22"
+   "last_activity": "2026-12-24"
   },
   {
    "version": "UNKNOWN",
@@ -14639,7 +14639,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-25",
    "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -14662,7 +14662,8 @@
     "يحتاج Node 22+ وChrome headless؛ كلفة CPU غير مقاسة عندنا",
     "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
     "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed",
-    "Agent skill+CLI (ffmpeg+Python3.10), needs vision-capable agent to judge shots; not standalone deterministic; untested here."
+    "Agent skill+CLI (ffmpeg+Python3.10), needs vision-capable agent to judge shots; not standalone deterministic; untested here.",
+    "2026-12-25 connector audit @f5226ae: ~55 Python modules in rea_video/ (cli.py 78KB, generation.py 96KB, packaging.py 115KB) + scripts/install_skill.sh shell installer + vlm.py/gemini.py/claude_reader.py vision-LLM modules; not executed (unaudited code volume + VLM dependence), stays UNDER_REVIEW unscored"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14725,7 +14726,7 @@
     "fonts": "UNKNOWN",
     "service": "local; paid APIs excluded"
    },
-   "last_activity": "2026-12-22",
+   "last_activity": "2026-12-24",
    "cpu_only_supported": true
   },
   {
@@ -25228,11 +25229,107 @@
     "reels": "English male voice candidate, listening pending"
    },
    "last_activity": "2026-12-25"
+  },
+  {
+   "id": "takecheck",
+   "name": "takecheck (duplicate-replay/blank take QC)",
+   "type": "CLI",
+   "category": "video-qc",
+   "description": "Spec-driven (takes.yml) mechanical QC over ffmpeg: duplicate-frame replay (non-consecutive), blank/black frames, frozen, luma flicker, motion, subtitle residue, audio LUFS/peak. Duplicate-replay is a signal none of our other guards measure; frozen/flicker false-fire on slow-subject/static-background Reels and are advisory only.",
+   "official_url": "https://pypi.org/project/takecheck/",
+   "source_repository": "https://github.com/yqyq-ai/takecheck",
+   "license": "MIT (LICENSE in 0.1.0 wheel read 2026-12-25; 35KB wheel, deps numpy+PyYAML, source audit subprocess=ffmpeg/ffprobe only, no network)",
+   "commercial_rights": "MIT, commercial use allowed",
+   "output_rights": "yours",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "version": "0.1.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "last_activity": "2026-12-25",
+   "usage_limits": "local, no quotas; 20.7s on 29.77s 1080x1920 Reel measured",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light CPU (ffmpeg sampling)",
+   "dependencies": [
+    "python3",
+    "numpy",
+    "PyYAML",
+    "ffmpeg/ffprobe on PATH"
+   ],
+   "installation_method": "isolated: pip download takecheck==0.1.0 --no-deps, unzip wheel, PYTHONPATH run; no global install",
+   "usage_examples": "python3 -m takecheck check reel.mp4 --spec spec_reels.yml --json out.json  # flicker_max 0.08, frozen_max_ms 500, subtitles allowed",
+   "test_results": "benchmarks/RESULTS-2026-12-25-takecheck.md: planted 7 variants, calibrated spec good PASS + 5/5 defects FAIL (duplicate exact 14/106 first 2.00s, blank exact); default spec misses 14% flicker and false-fires frozen; real metal-cold-en Reel frozen/flicker false positives verified by frame diff (MAD 6.0 during 'frozen'), duplicate 2.7% new signal",
+   "quality_score": 74,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "REVIEWED: source audit no network/eval, spawns ffmpeg/ffprobe only",
+   "known_limitations": [
+    "complements, never replaces frame_guard/hook_check/splice_guard/shortform-qc/caption_guard: no blur/block/contrast, hook onset/loop, splice, color-tag or caption-text rules",
+    "crowded/uniform thresholds are heuristics (finish/reflex tiers, waivers); peer alsuwar score remains scheduling gate",
+    "slow ~15-45s/file: final gate only, not per-render loop",
+    "young 0.5.0 single-maintainer; pin version, re-verify on update"
+   ],
+   "primary_alternative": "our guard suite + shortform-qc (wider on visual/audio defects, blind to uniform-drift/crowded-blocks/facts-numbers)",
+   "secondary_alternative": "motioneyes (MIT pacing/flicker, heavier OpenCV+SciPy, untested); SteadyFrame rejected AWS/Bedrock-bound",
+   "offline_alternative": "manual frame-diff CV script",
+   "fallback_instructions": "Drop it; guard suite unchanged.",
+   "rollback_instructions": "Delete unpacked tarball folder; no state.",
+   "recommended_uses": [
+    "final critique gate on exact mp4 (uniform-drift/crowded/sparse/safe-zone)",
+    "facts check of every number in captions/script before render"
+   ],
+   "when_not_to_use": [
+    "gating scheduling on frozen/flicker (false positives on our style)",
+    "default thresholds (35% flicker, 200ms frozen)",
+    "as sole quality judgment"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "reels",
+    "quality-gates",
+    "reels-critique-repair"
+   ],
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (planted 7 + 1 real Reel 2026-12-25)"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "local_path": "",
+   "cpu_only_supported": true,
+   "domain_priority": {
+    "quality-gates": 74,
+    "reels": 74
+   },
+   "domain_notes": {
+    "quality-gates": "تكرار إطارات غير متتالٍ + إطارات فارغة؛ frozen/flicker استشاري فقط.",
+    "reels": "فحص تكرار/فراغ قبل الجدولة بعتبات معايرة."
+   },
+   "when_to_use": [
+    "duplicate-replay + blank check on final mp4 with calibrated spec",
+    "subtitle-residue check on clean master before caption burn-in"
+   ],
+   "limits": "frozen/flicker false-positive on slow subject over static background and at scene cuts (verified on real Reel) — advisory only, never scheduling gate; default thresholds unusable (flicker 0.35 misses 14% swing, frozen 200ms false-fires) — calibrated spec required; subtitle check only for clean masters; v0.1.0 single maintainer, pin version"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 57,
+  "under_review_cap": 56,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -25593,6 +25690,15 @@
      "edge-tts QUARANTINED (08:26 top-discovery cycle, unofficial endpoint + commercial terms unverified; audit only)"
     ],
     "added": "none - daily_top documented-no-add gate ours (registry/discovery_seen.json); github_stars top-discovery only awesome lists, no candidate"
+   },
+   {
+    "date": "2026-12-25",
+    "from": 57,
+    "to": 56,
+    "resolved": [
+     "llmlingua EXPERIMENTAL (09:26 simulation cycle, weights license MIT/Apache-2.0 verified on HF cards; local test blocked no torch/RAM, unscored)"
+    ],
+    "added": "none - critique hard-fail score caps ours (black-hook real-reel A/B 55->20); github_stars simulation top registered/documented no-add, no new UNDER_REVIEW"
    }
   ]
  },

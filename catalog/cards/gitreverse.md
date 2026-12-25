@@ -1,4 +1,4 @@
-# GitReverse (repo to prompt) — rank #292 overall
+# GitReverse (repo to prompt) — rank #293 overall
 
 - **ID:** `gitreverse` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering, research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

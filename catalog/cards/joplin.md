@@ -1,4 +1,4 @@
-# Joplin (local-first notes) — rank #204 overall
+# Joplin (local-first notes) — rank #205 overall
 
 - **ID:** `joplin` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

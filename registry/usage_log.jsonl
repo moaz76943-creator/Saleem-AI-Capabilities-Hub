@@ -85,3 +85,5 @@
 {"date": "2026-12-25", "id": "reels-visual-critic", "result": "success", "note": "critique now catches silent/clipping/black-hook 3/3 planted, 0 false fire 2026-12-25"}
 {"date": "2026-12-25", "id": "voicestudio", "result": "partial", "note": "source audit only: default OmniVoice weights CC-BY-NC in official LICENSE-NOTICE, QUARANTINED 2026-12-25"}
 {"date": "2026-12-25", "id": "edge-tts", "result": "partial", "note": "audit only: unofficial endpoint + commercial terms unverified, QUARANTINED 2026-12-25"}
+{"date": "2026-12-25", "id": "llmlingua", "result": "partial", "note": "license audit only: weights MIT/Apache-2.0 verified on HF cards, local test blocked (no torch/RAM), EXPERIMENTAL unscored 2026-12-25"}
+{"date": "2026-12-25", "id": "rea-video", "result": "partial", "note": "connector audit @f5226ae: ~55 modules + VLM dependence + shell installer, not executed, stays UNDER_REVIEW 2026-12-25"}

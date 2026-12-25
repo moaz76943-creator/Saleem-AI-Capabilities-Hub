@@ -173,6 +173,12 @@ class CritiqueSilentClipBlackHook(unittest.TestCase):
             self.assertTrue(any("true peak" in x["defect"] for x in blue["defects"]))
             self.assertFalse(any("black" in x["defect"] for x in blue["defects"]),
                              "saturated blue luma ~16 must not false-fire")
+            # 2026-12-25 real-reel A/B: black first 0.5s scored 55 vs
+            # original 40 (black->scene inflates hook_motion and fakes a
+            # semantic change). Hard defects cap the score instead.
+            self.assertLessEqual(black["score_proxy"],20)
+            self.assertLessEqual(silent["score_proxy"],20)
+            self.assertTrue(black["score_caps"])
 class SfxCleanTemplate(unittest.TestCase):
     def test_fixed_durations_and_peak(self):
         sys.path.insert(0,os.path.join(ROOT,"templates/sfx-clean")); import make_sfx as ms

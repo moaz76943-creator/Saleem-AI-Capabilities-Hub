@@ -1,4 +1,4 @@
-# Repomix (repo-to-AI-file packer) — rank #190 overall
+# Repomix (repo-to-AI-file packer) — rank #191 overall
 
 - **ID:** `repomix` · **Type:** CLI Tool · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, research, quota-tokens · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22
