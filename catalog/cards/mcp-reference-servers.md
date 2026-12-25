@@ -1,4 +1,4 @@
-# MCP Reference Servers (official) — rank #88 overall
+# MCP Reference Servers (official) — rank #92 overall
 
 - **ID:** `mcp-reference-servers` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** mcp, engineering · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

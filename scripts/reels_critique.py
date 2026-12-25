@@ -92,6 +92,16 @@ def caption_ocr(path,at_s,tessdata=None,lang="eng"):
                 return api.GetUTF8Text().strip()
         except Exception:
             return None
+def first_frame_std(path):
+    """Spatial std of frame 0 at 54x96 gray. Solid colour cards measure
+    <=0.1; textured/real frames >=4.5 (measured 2026-12-25). 8x8 std
+    is useless here: heavy noise averages down to 1.9 at that size."""
+    r=subprocess.run(["ffmpeg","-v","error","-i",path,"-frames:v","1",
+        "-vf","scale=54:96,format=gray","-f","rawvideo","-"],capture_output=True)
+    px=r.stdout
+    if len(px)<100: return None
+    mu=sum(px)/len(px)
+    return round((sum((b-mu)**2 for b in px)/len(px))**0.5,2)
 def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m=probe(path); defects=[]
     if not m["duration_s"] or not m["width"]:
@@ -100,7 +110,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,
-                  "first_frame_mean":None,"score_proxy":0,
+                  "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   "defects":[{"defect":"unreadable or missing input (no video stream/duration)",
                               "repair":"fix the path/render first; never trust a score for an unprobed file"}]})
         return m
@@ -113,8 +123,19 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     # yet the feed shows a black thumbnail and the hook second is wasted.
     _,means=_sample_hashes(path)
     m["first_frame_mean"]=round(means[0],1) if means else None
+    # Uniform first frame (white/blue/gray card, fade-from-white) games
+    # hook_motion exactly like black did: measured 2026-12-25 white-first
+    # and blue-first scored 55 vs clean 40. Mean alone misses it (blue
+    # luma ~28, gray ~128); spatial std at 54x96 separates solid cards
+    # (std<=0.1) from textured/real frames (gradient 16.7, real honey
+    # Reel 50.0, heavy noise 4.5). 8x8 std is useless: noise averages
+    # to 1.9 there. Threshold 2.0; blurred near-uniform close-ups are
+    # the documented borderline.
+    m["first_frame_std"]=first_frame_std(path)
     # threshold 12: pure black ~0; saturated blue luma ~16 must not false-fire
     if means and means[0]<12: defects.append((f"black/near-black first frame (mean {m['first_frame_mean']}/255)","open on the phenomenon frame itself; move any fade-in after the hook"))
+    elif m["first_frame_std"] is not None and m["first_frame_std"]<=2.0:
+        defects.append((f"uniform/blank first frame (std {m['first_frame_std']}, mean {m['first_frame_mean']}/255)","open on the phenomenon frame itself; a solid colour card wastes the hook second and the thumbnail"))
     # one decode for freeze+scene (2026-12-23: critique took ~20s on a 12s
     # proxy across 5 separate decodes); split feeds both filters.
     r=run(["ffmpeg","-i",path,"-filter_complex",
@@ -181,6 +202,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     if not m["has_audio"]: caps.append(("no audio stream",20))
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))
+    elif m.get("first_frame_std") is not None and m["first_frame_std"]<=2.0:
+        caps.append(("uniform/blank first frame",20))
     if m["freeze_starts_s"] and m["freeze_starts_s"][0]<0.5:
         caps.append(("freeze from 0s",20))
     if m["true_peak_dbtp"] is not None and m["true_peak_dbtp"]>-1.0:

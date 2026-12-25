@@ -25861,6 +25861,363 @@
    },
    "last_activity": "2026-12-23",
    "cpu_only_supported": true
+  },
+  {
+   "id": "mosio",
+   "name": "Mosio",
+   "type": "Tool",
+   "category": "video",
+   "description": "محرك مشاهد HTML إلى MP4 حتمي للوكلاء، كاش لكل مشهد يعيد رندر المتغير فقط، CLI/MCP/مهارات",
+   "official_url": "https://github.com/usemosio/mosio",
+   "source_repository": "https://github.com/usemosio/mosio",
+   "license": "MIT OR Apache-2.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "version": "0.1.5 (npm @usemosio/cli, pinned in test)",
+   "last_release": "0.1.5 (npm, verified 2026-12-25; repo created 2026-12-21, preview 0.1.0-next)",
+   "last_verified": "2026-12-25",
+   "last_activity": "2026-12-25",
+   "commercial_rights": "MIT OR Apache-2.0 commercial allowed, local engine no account/credits; Mosio Cloud paid/credits excluded",
+   "output_rights": "yours",
+   "usage_limits": "local CLI only; MOSIO_TELEMETRY=off + DO_NOT_TRACK=1 mandatory (Sentry on by default in release binaries); TMPDIR on roomy disk; cloud/voice/music/posting features excluded",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + headless Chromium (no sandbox as root: own HTML only); no account/API key for local engine",
+   "hardware_requirements": "Node >=22.12 for npm path; setup downloads pinned Chromium+ffmpeg+fonts+libraries 213.7MB, ~535MB total footprint; peak RSS 847MB measured at 1080x1920",
+   "dependencies": [
+    "node",
+    "chromium (pinned, setup)",
+    "ffmpeg (pinned, setup)"
+   ],
+   "installation_method": "npm install @usemosio/cli@0.1.5 (isolated, --ignore-scripts), then mosio setup into isolated MOSIO_HOME",
+   "usage_examples": "MOSIO_TELEMETRY=off DO_NOT_TRACK=1 mosio init ./v --width 1080 --height 1920; mosio check/plan/inspect ./v; mosio render ./v -o out.mp4",
+   "test_results": "TESTED 2026-12-25 isolated: 2-scene 2s English hook 1080x1920 30fps full render 20.8s; edit 1 scene re-render 7.2s (30/60 frames, plan hit/miss exact); unchanged re-render 0.38s 0 frames byte-identical sha256; frames visually verified; E_TMP_SPACE fail-closed. Audio/captions/transitions/full-Reel untested. benchmarks/RESULTS-2026-12-25-mosio-templates.md",
+   "quality_score": 75,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT OR Apache-2.0 source; npm tarball 9 files no install scripts/deps, platform pkg 70MB; Sentry telemetry ON by default in release binaries (opt-out env verified in docs, set in test); init writes third-party AGENTS.md/CLAUDE.md (untrusted, not followed)",
+   "known_limitations": [
+    "preview 0.1.0-next, repo 4 days old, 16 stars at test",
+    "~535MB footprint vs givemotion 2.7MB; setup download 213.7MB/115s",
+    "telemetry on by default unless MOSIO_TELEMETRY=off/DO_NOT_TRACK=1",
+    "default capture lossy jpeg:95; png lossless mode untested",
+    "flat HTML look - not 3D film quality; audio/captions untested",
+    "not in locked GOLDEN factory (five tools only until GOLDEN_V1 passes)"
+   ],
+   "primary_alternative": "givemotion",
+   "secondary_alternative": "seek2mp4",
+   "offline_alternative": "ffmpeg/Manim",
+   "fallback_instructions": "givemotion stays preferred HTML-template authoring, seek2mp4 fastest full render; Mosio only for multi-scene iteration where per-scene cache pays.",
+   "rollback_instructions": "Remove isolated install + MOSIO_HOME toolchain; production pipeline unchanged (done after test).",
+   "recommended_uses": [
+    "إعادة رندر مشهد واحد متغير في قوالب HTML/HUD متعددة المشاهد بدل الكل",
+    "فحص plan/inspect/check JSON قبل الرندر"
+   ],
+   "when_not_to_use": [
+    "داخل مصنع GOLDEN المقفل قبل تجاوز GOLDEN_V1",
+    "رندر كامل من الصفر (seek2mp4 أسرع) أو تأليف بلوكات/كابشن (givemotion)",
+    "أي استخدام سحابي/صوت/موسيقى/نشر من Mosio Cloud"
+   ],
+   "maintenance_status": "active preview (0.1.5, verified 2026-12-25)",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "ready-templates"
+   ],
+   "compatibility_evidence": {
+    "Linux": "VERIFIED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-25, not in production",
+   "domain_priority": {
+    "motion-graphics": 80,
+    "ready-templates": 80
+   },
+   "domain_notes": {
+    "motion-graphics": "per-scene cache: edit 1/2 scenes 7.2s vs 20.8s full, measured 2026-12-25",
+    "ready-templates": "HTML scene per file + mosio.json, plan/inspect JSON"
+   },
+   "license_layers": {
+    "code": "MIT OR Apache-2.0",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN - cloud voice/sound excluded",
+    "fonts": "Inter + Noto Color Emoji SIL OFL 1.1 in setup (stated by setup output)",
+    "service": "local only; cloud excluded"
+   },
+   "cpu_only_supported": true
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "output_rights": "yours (depth maps of your own images)",
+   "usage_limits": "unlimited local after pinned model download; cap input short side <=308 on this VM (518 OOM-killed)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-01",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "depth-anything-v2-small",
+   "name": "Depth Anything V2 Small (ONNX depth parallax)",
+   "type": "AI Model",
+   "category": "3d-motion",
+   "version": "onnx-community/depth-anything-v2-small fp32 ONNX 99,060,839B sha256 afb6a5c2..df10c (tested 2026-12-25)",
+   "domains": [
+    "3d-motion",
+    "reels",
+    "ai-models"
+   ],
+   "description": "عمق أحادي من صورة واحدة لبارالاكس 2.5D مستمر: على صورة عسل GOLDEN فصل نظيف (موضوع 0.918 مقابل خلفية 0.455)، حركة داخل الموضوع std 0.63px مقابل 0 لطبقتَي rembg، وخ seam أنعم (max grad 11.5 مقابل 19.6)؛ كلفة 99MB و6-7s/صورة CPU وسقف إدخال 308 (518 OOM).",
+   "official_url": "https://huggingface.co/onnx-community/depth-anything-v2-small",
+   "source_repository": "https://github.com/DepthAnything/Depth-Anything-V2",
+   "license": "Apache-2.0 Small code+weights ONLY (Base/Large/Giant CC-BY-NC-4.0 - never use)",
+   "commercial_rights": "allowed for Small checkpoint (Apache-2.0); larger checkpoints non-commercial",
+   "required_permissions": "local process; network only for pinned model download",
+   "hardware_requirements": "CPU only, no torch/GPU; venv 201MB, model 27MB; load 4.1s warm, align ~2.7s per 25.8s voice (shared CPU)",
+   "dependencies": [
+    "onnxruntime",
+    "numpy",
+    "soundfile",
+    "soxr",
+    "huggingface-hub"
+   ],
+   "installation_method": "Isolated venv pip fairforth-align==0.2.0, tested 2026-12-25; delete venv+HF cache to roll back",
+   "usage_examples": "Aligner()(voice.wav, script) -> 71/71 honey words; sentence starts MAE 19ms vs Kokoro segment boundaries",
+   "test_results": "benchmarks/RESULTS-2026-12-25-fairforth-align.md (kite 62w START MAE 47ms 100% within 100ms vs proportional 246ms/31%; honey karaoke lag max 280ms exposed)",
+   "quality_score": 78,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: Apache wheel+ONNX data model, isolated venv, no repo code run, local audio only",
+   "known_limitations": [
+    "English sample only; 60-language/Arabic claims untested (Arabic production paused)",
+    "reference was edge WordBoundary, not human marks; vendor 66%-within-20ms NOT reproduced (8% here)",
+    "201MB venv (onnxruntime stack) vs 27MB model",
+    "HF download needed once - pin/cache blob, never live-download mid-render"
+   ],
+   "primary_alternative": "edge-tts WordBoundary when edge voice used (exact by construction)",
+   "secondary_alternative": "chunk-only captions (no word highlight) if aligner unavailable",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "Word-highlight karaoke timing for local-voice (Kokoro) English Reels: align script to final voice wav, chunk from measured starts, break at sentence gaps"
+   ],
+   "when_not_to_use": [
+    "proportional/estimated timing substitute claims beyond measured sample",
+    "Arabic captions before an Arabic A/B test",
+    "live model download during render"
+   ],
+   "maintenance_status": "active (0.2.0 2026-12-20, model v2)",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 2,
+    "successes": 2,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (62w reference + 71w real Kokoro voice)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0, commercial yes",
+    "data": "LibriSpeech MFA times + FLEURS, CC BY 4.0 per model card",
+    "audio": "none (your audio)",
+    "fonts": "none",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "captions-rtl": 90,
+    "reels": 82,
+    "ai-models": 78,
+    "quality-gates": 76
+   },
+   "domain_notes": {
+    "captions-rtl": "مختبر ضيق 78: توقيت كلمات مقاس لصوت Kokoro المحلي، MAE 47ms؛ بديل التقدير النسبي المقتول.",
+    "reels": "Measured karaoke timing for local-voice English Reels; exposes current 280ms highlight lag.",
+    "ai-models": "20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0",
+    "quality-gates": "Sentence-start MAE 19ms vs segment boundaries; feeds held-highlight gate"
+   },
+   "last_activity": "2026-12-25",
+   "score": 74,
+   "status": "TESTED_NARROW"
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "MIT, commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "CPU trivial",
+   "dependencies": [
+    "python3 stdlib"
+   ],
+   "installation_method": "none - stdlib script in repo",
+   "usage_examples": "check(text, phonemes, overrides={'lead':'lˈɛd'}) -> (defects, corrected_phonemes)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-phoneme-guard.md: planted 8/8 caught vs old pipeline 0/8 (read/lead/close/bass/minute wrong variants, $5, kg, undeclared), clean honey script 6/6 PASS, corrected lead synthesizes 1.45s vs wrong 1.56s",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "21 heteronyms listed; unlisted heteronyms/OOV science terms still pass silently - misaki unk-reporting remains the wider fix (wheel failed execution-risk check 2026-12-25, deleted unrun)",
+    "correction replaces first wrong variant only; same heteronym twice with two meanings needs rewrite",
+    "espeak-ng GPL phonemizer is external tool only, never shipped in app"
+   ],
+   "primary_alternative": "misaki Apache-2.0 G2P (documented no-add: wheel failed execution-risk check, deleted unrun)",
+   "secondary_alternative": "manual phoneme proofreading (rejected: ASR-blind defect class)",
+   "offline_alternative": "rewrite script avoiding heteronyms",
+   "fallback_instructions": "rewrite the sentence without the heteronym/unit/currency token.",
+   "rollback_instructions": "Delete phoneme_guard.py; no state.",
+   "recommended_uses": [
+    "before every Kokoro synthesis in reel_factory: phonemize, gate, synthesize corrected phonemes"
+   ],
+   "when_not_to_use": [
+    "as pronunciation proof for unlisted words; human listening still decisive"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2026-12-31",
+   "current_status": "TESTED",
+   "domains": [
+    "voice-generation",
+    "reels",
+    "quality-gates"
+   ],
+   "id": "phoneme-guard-check",
+   "name": "Phoneme guard (Kokoro/espeak heteronym gate)",
+   "type": "Tool",
+   "category": "voice-generation",
+   "description": "بوابتنا: فحص فونيمات Kokoro قبل التوليد — كلمات heteronym بلا فونيمات مقصودة معلنة = عيب، وتصحيح الفونيمات الخاطئة لـ is_phonemes؛ رموز عملة ووحدات مختصرة عيب. ASR لا يمسك heteronym (نفس الإملاء).",
+   "official_url": "https://github.com/moaz76943-creator/Saleem-AI-Capabilities-Hub",
+   "source_repository": "templates/voice-generation/phoneme_guard.py (ours)",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/voice-generation",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthetic unified sample + 2 real files 2026-12-24)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-25",
+   "domain_priority": {
+    "voice-generation": 90,
+    "reels": 88,
+    "quality-gates": 85
+   },
+   "domain_notes": {
+    "voice-generation": "يمسك نطق heteronym الخاطئ قبل توليد Kokoro",
+    "reels": "عيب نطق لا يراه ASR فيمنع ريلزاً معيباً",
+    "quality-gates": "بوابة fail-closed قبل التوليد"
+   }
+  },
+  {
+   "version": "1.0.0",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-25",
+   "commercial_rights": "MIT (ours), commercial use allowed",
+   "output_rights": "yours",
+   "usage_limits": "local, no quotas",
+   "supported_platforms": [
+    "Linux (Python+ffmpeg)"
+   ],
+   "required_permissions": "LOW: local files only",
+   "hardware_requirements": "light (CPU, 54x96 gray samples + scdet pass)",
+   "dependencies": [
+    "python3",
+    "numpy",
+    "ffmpeg/ffprobe"
+   ],
+   "installation_method": "none - stdlib script in repo, ffmpeg on PATH",
+   "usage_examples": "python3 templates/editing/shot_variety_guard.py reel.mp4 [--plan cuts.json] -> JSON pass/defects/pairs (exit 1 on defect)",
+   "test_results": "benchmarks/RESULTS-2026-12-25-shot-variety.md: planted defect video old shot_list PASS blind -> new FAIL fake cut corr0.925 + reused corr1.0; brightness-only fake corr1.0 caught (MAD17 would pass MAD-only); good+loop-return PASS; real honey v1/v2 PASS max consecutive corr 0.611/0.504",
+   "quality_score": 80,
+   "evidence_level": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "mid-shot frame only: a shot that morphs into the next framing mid-shot can pass",
+    "corr thresholds calibrated on honey stills + 2 real Reels; recalibrate on more styles",
+    "intentional match-cut/before-after same framing will defect — that is the point, human overrides with reason"
+   ],
+   "primary_alternative": "shot-list-guard-check TESTED 80 (cuts/durations/flash, blind to framing similarity); takecheck TESTED_NARROW 74 (exact segment replay only)",
+   "secondary_alternative": "scene-pulse-check (dead zone) + transition_guard (black/dip)",
+   "offline_alternative": "manual frame scrub",
+   "fallback_instructions": "manual waveform scrub at cut points.",
+   "rollback_instructions": "Delete template folder; no state.",
+   "recommended_uses": [
+    "فحص كل ريلز نهائي: لا قطع وهمي/قفزي بين لقطتين شبه متطابقتين ولا لقطة معادة"
+   ],
+   "when_not_to_use": [
+    "بديلاً عن حكم بشري على المعنى والجمال"
+   ],
+   "maintenance_status": "active",
+   "next_review": "2027-01-01",
+   "current_status": "TESTED",
+   "domains": [
+    "editing",
+    "quality-gates",
+    "reels"
+   ],
+   "id": "shot-variety-guard-check",
+   "name": "Shot Variety Guard (fake/jump cut + reused shot)",
+   "type": "Template",
+   "category": "reels",
+   "description": "Final-file gate: mid-shot fingerprints (54x96 gray, caption band excluded, brightness/contrast-invariant correlation) — consecutive shots corr>=0.88 = fake/jump cut, non-consecutive corr>=0.92 = reused shot (loop pair exempt). GOLDEN same-anchor stills make near-identical consecutive framing a real risk no prior guard measured.",
+   "official_url": "templates/editing",
+   "source_repository": "templates/editing/shot_variety_guard.py",
+   "license": "MIT (ours)",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "templates/editing",
+   "compatibility_evidence": {
+    "Linux": "VERIFIED"
+   },
+   "usage_stats": {
+    "tests_run": 1,
+    "successes": 1,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (planted + 2 real Reels 2026-12-25)"
+   },
+   "license_layers": {
+    "code": "MIT (ours)",
+    "weights": "none",
+    "data": "none",
+    "audio": "none",
+    "fonts": "none",
+    "service": "none"
+   },
+   "last_activity": "2026-12-25",
+   "domain_priority": {
+    "editing": 80,
+    "quality-gates": 80,
+    "reels": 80
+   },
+   "domain_notes": {
+    "editing": "تنوّع اللقطات: قطع وهمي/قفزي + لقطة معادة.",
+    "quality-gates": "بوابة ملف نهائي ببصمة منتصف اللقطة خارج الكابشن.",
+    "reels": "صور نفس الـanchor لا تصنع لقطتين متتاليتين شبه متطابقتين."
+   }
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",

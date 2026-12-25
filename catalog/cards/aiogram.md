@@ -1,4 +1,4 @@
-# aiogram — rank #109 overall
+# aiogram — rank #113 overall
 
 - **ID:** `aiogram` · **Type:** Tool · **Status:** TESTED · **Score:** 70
 - **Domains:** bots · **Evidence:** TESTED · **Last verified:** 2026-12-24

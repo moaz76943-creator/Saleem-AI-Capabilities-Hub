@@ -36,11 +36,13 @@
 - metadata-guard-check [Template/TESTED/80] publishing-scheduling,reels,quality-gates,simulation -> catalog/cards/metadata-guard-check.md
 - model-guard-check [Template/TESTED/80] ai-models,reels,simulation,quality-gates -> catalog/cards/model-guard-check.md
 - motion-guard-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/motion-guard-check.md
+- phoneme-guard-check [Tool/TESTED/80] voice-generation,reels,quality-gates -> catalog/cards/phoneme-guard-check.md
 - pyloudnorm [Tool/TESTED/80] video-reverse-engineering,audio,quality-gates -> catalog/cards/pyloudnorm.md
 - pysubs2 [Library/TESTED/80] reels,video,editing -> catalog/cards/pysubs2.md
 - scene-pulse-check [Template/TESTED/80] motion-graphics,reels,simulation,quality-gates -> catalog/cards/scene-pulse-check.md
 - sfx-guard-check [Template/TESTED/80] sfx-clean,reels,simulation,quality-gates -> catalog/cards/sfx-guard-check.md
 - shot-list-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-list-guard-check.md
+- shot-variety-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/shot-variety-guard-check.md
 - silero-vad [Model/TESTED/80] audio,arabic-voice,reels,quality-gates,video-reverse-engineering,hooks,ai-models,reels-critique-repair -> catalog/cards/silero-vad.md
 - slot-planner-check [Tool/TESTED/80] reels,publishing-scheduling -> catalog/cards/slot-planner-check.md
 - splice-guard-check [Template/TESTED/80] editing,quality-gates,reels -> catalog/cards/splice-guard-check.md
@@ -53,6 +55,7 @@
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - video-qa-mcp [CLI/TESTED/79] reels,quality-gates,reels-critique-repair -> catalog/cards/video-qa-mcp.md
 - ab-decision-guard [Template/TESTED/78] audience-analytics,reels,simulation -> catalog/cards/ab-decision-guard.md
+- depth-anything-v2-small [AI Model/TESTED/78] 3d-motion,reels,ai-models -> catalog/cards/depth-anything-v2-small.md
 - fairforth-align [AI Model/TESTED/78] captions-rtl,reels,ai-models,quality-gates -> catalog/cards/fairforth-align.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
@@ -82,6 +85,7 @@
 - wordfreq [Library/TESTED/76] language-learning,research,localization -> catalog/cards/wordfreq.md
 - youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
 - gl-transitions [Library/TESTED/75] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
+- mosio [Tool/TESTED/75] motion-graphics,ready-templates -> catalog/cards/mosio.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - ichkil [AI Model/TESTED/74] reels,arabic-voice,audio -> catalog/cards/ichkil.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md

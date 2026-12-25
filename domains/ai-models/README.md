@@ -8,7 +8,7 @@
 
 1. **[Model Card Guard Checker (ours)](../../catalog/cards/model-guard-check.md)** [TESTED/80] — بوابة ترخيص أوزان وحجم قبل التنزيل
 2. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** [TESTED/80] — VAD كشف كلام خفيف MIT CPU
-3. **[Fairforth Align (20M CPU forced aligner)](../../catalog/cards/fairforth-align.md)** [TESTED/78] — 20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0
+3. **[Depth Anything V2 Small (ONNX depth parallax)](../../catalog/cards/depth-anything-v2-small.md)** [TESTED/78] — 20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0
 
 ## كيف تختار
 

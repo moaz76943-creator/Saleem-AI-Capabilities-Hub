@@ -211,6 +211,10 @@ def analyze(text, duration=None, lang="auto"):
             defects.append(f"cue {i+1}: stale duration {dur:.2f}s")
         if not words:
             defects.append(f"cue {i+1}: empty text")
+        elif not any(ch.isalnum() for ch in plain):
+            # v2.2 orphan punctuation chunk (cornball subtitles lesson:
+            # filter punctuation-only tokens before karaoke emission)
+            defects.append(f"cue {i+1}: punctuation-only chunk {plain!r} (orphan)")
         elif len(words) > 3:
             defects.append(f"cue {i+1}: {len(words)} words > 3 (karaoke chunk)")
         elif len(words) == 1:
@@ -283,6 +287,13 @@ def analyze(text, duration=None, lang="auto"):
                 defects.append(f"cue {i+1}: gap {gap:.2f}s > 1.0s")
             elif gap > 0.5:
                 warnings.append(f"cue {i+1}: gap {gap:.2f}s")
+            elif 0.005 < gap < 0.08:
+                # v2.2 flicker gap (broadcast min_gap 80ms lesson,
+                # lattifai-captions documented 2026-12-25): caption
+                # blinks off for 1-2 frames between chunks; extend the
+                # previous chunk to this start instead. Real honey
+                # captions.ass passed with seven 0.02s blinks.
+                defects.append(f"cue {i+1}: flicker gap {gap:.3f}s < 0.08s (caption blinks; extend previous chunk)")
             if plain and plain == prev["text"].replace("\n", " "):
                 defects.append(f"cue {i+1}: identical to previous (stuck)")
     if duration is not None and duration - chunks[-1]["end"] > 0.6:

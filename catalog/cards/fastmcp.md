@@ -1,4 +1,4 @@
-# FastMCP (Python MCP framework) — rank #56 overall
+# FastMCP (Python MCP framework) — rank #59 overall
 
 - **ID:** `fastmcp` · **Type:** Library · **Status:** TESTED · **Score:** 78
 - **Domains:** mcp, engineering · **Evidence:** TESTED · **Last verified:** 2026-12-22

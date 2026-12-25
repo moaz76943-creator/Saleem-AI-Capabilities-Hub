@@ -1,4 +1,4 @@
-# Cal.diy (calcom) — rank #275 overall
+# Cal.diy (calcom) — rank #279 overall
 
 - **ID:** `cal-diy` · **Type:** Application · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** automation, publishing-scheduling · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

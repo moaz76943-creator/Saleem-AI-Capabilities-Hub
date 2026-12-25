@@ -6,6 +6,12 @@ post text. This checks title/description/hashtags before scheduling:
 identity-language match (Arabic title on the English account = cross-
 schedule defect), platform length limits, hashtag count, banned terms,
 owner name / contact leak, duplicate title vs a titles file.
+Packaging trio (2026-12-25): when the card carries cover_text/hook,
+title+cover+hook are checked as one pair-set — cover duplicating the
+title, cover too wordy for the grid, vague-stacked title with no
+concrete word, ALL-CAPS spam title. Lesson from cliffhanger
+package.mjs (documented, unrun: clone failed execution-risk check);
+rules implemented independently here, defect-only, no score.
 Exit 1 on any defect. JSON in (file arg or stdin), JSON out.
 """
 import json, re, sys
@@ -22,6 +28,16 @@ LAT = re.compile(r"[A-Za-z]")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 PHONE = re.compile(r"\+?\d[\d\s-]{7,}\d")
 TAG = re.compile(r"#(\S+)")
+WORD = re.compile(r"[a-z0-9']+|[\u0600-\u06FF]+|[\u0660-\u0669]+")
+STOP = set("the a an and or of to in on for with why how what when where "
+           "does do did is are was were can could you your it its this that "
+           "في من إلى على أن إن ما لا لم لن هو هي هذا هذه ذلك مع عند بعد قبل لماذا كيف ماذا هل".split())
+VAGUE = set("amazing incredible shocking unbelievable secret trick hack "
+            "insane crazy ultimate perfect wow unbelievable mindblowing".split())
+
+def content_words(text):
+    return {w for w in WORD.findall((text or "").lower())
+            if w not in STOP and w not in VAGUE and len(w) > 1}
 
 def script_ratio(text):
     ar, lat = len(AR.findall(text)), len(LAT.findall(text))
@@ -58,9 +74,42 @@ def check(card, known_titles=()):
     norm = re.sub(r"\s+", " ", title.lower())
     if norm and norm in {re.sub(r"\s+", " ", t.lower()) for t in known_titles}:
         defects.append("duplicate title already used")
+    # --- packaging trio: title + cover + hook as one pair-set ---
+    cover = (card.get("cover_text") or card.get("cover") or "").strip()
+    hook = (card.get("hook") or "").strip()
+    t_words, c_words = content_words(title), content_words(cover)
+    vague = [w for w in WORD.findall(title.lower()) if w in VAGUE]
+    alpha = [w for w in title.split() if any(ch.isalpha() for ch in w)]
+    caps = (sum(1 for w in alpha if w.upper() == w and w.lower() != w)
+            / len(alpha)) if alpha else 0.0
+    overlap = (len(t_words & c_words) / len(t_words | c_words)
+               if t_words and c_words else 0.0)
+    if cover and len(cover.split()) > 6:
+        defects.append(f"cover text {len(cover.split())} words > 6: "
+                       "unreadable at grid size, keep one angle/number")
+    if cover and len(cover.split()) >= 2 and not c_words:
+        defects.append("cover text has no concrete word: vague cover "
+                       "stops no scroll")
+    if cover and overlap >= 0.6:
+        defects.append(f"cover duplicates title (content overlap "
+                       f"{overlap:.2f}): cover must add a new angle, "
+                       "number or contrast, not repeat the title")
+    if len(vague) >= 2 and len(t_words) < 2:
+        defects.append(f"vague-stacked title ({', '.join(vague)}) with "
+                       f"{len(t_words)} concrete word(s): name the "
+                       "strange specific thing")
+    if len(alpha) >= 4 and caps > 0.6:
+        defects.append(f"title ALL-CAPS ratio {caps:.2f}: spam look, "
+                       "caps one word at most")
+    if hook and title and not (content_words(hook) & t_words):
+        warnings.append("title shares no concrete word with the hook: "
+                        "packaging promises a different video")
     return {"ok": not defects, "defects": defects, "warnings": warnings,
             "metrics": {"title_chars": len(title), "desc_chars": len(desc),
-                        "hashtags": len(tags), "ar_chars": ar, "lat_chars": lat}}
+                        "hashtags": len(tags), "ar_chars": ar, "lat_chars": lat,
+                        "cover_words": len(cover.split()) if cover else 0,
+                        "title_cover_overlap": round(overlap, 3),
+                        "vague_words": len(vague), "caps_ratio": round(caps, 3)}}
 
 def main(argv):
     known = []

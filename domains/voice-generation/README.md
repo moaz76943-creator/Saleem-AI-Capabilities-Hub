@@ -6,9 +6,9 @@
 
 ## أفضل 3
 
-1. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — بوابة نص قبل أي نموذج صوت
-2. **[Pocket TTS (Kyutai 100M CPU English)](../../catalog/cards/pocket-tts.md)** [TESTED/74] — مختبر ضيق 74: أوضح بديل مقاس لـKokoro بنص مباشر وصمت رأس صفر، لكن CC-BY و198MB وسرعة ~1x؛ سماع بشري وقرار Saleem قبل أي استبدال.
-3. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** [TESTED/73] — مختبر ضيق 73: صوت إنجليزي تجاري Apache كامل، أبطأ من chotu وأعلى جودة موثقة؛ بانتظار G2P وسماع بشري.
+1. **[Phoneme guard (Kokoro/espeak heteronym gate)](../../catalog/cards/phoneme-guard-check.md)** [TESTED/80] — يمسك نطق heteronym الخاطئ قبل توليد Kokoro
+2. **[TTS Script Guard Checker (ours)](../../catalog/cards/tts-script-guard-check.md)** [TESTED/80] — بوابة نص قبل أي نموذج صوت
+3. **[Pocket TTS (Kyutai 100M CPU English)](../../catalog/cards/pocket-tts.md)** [TESTED/74] — مختبر ضيق 74: أوضح بديل مقاس لـKokoro بنص مباشر وصمت رأس صفر، لكن CC-BY و198MB وسرعة ~1x؛ سماع بشري وقرار Saleem قبل أي استبدال.
 
 ## كيف تختار
 

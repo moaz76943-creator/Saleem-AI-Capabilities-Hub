@@ -1,4 +1,4 @@
-# SFX Guard Checker (ours) — rank #41 overall
+# SFX Guard Checker (ours) — rank #42 overall
 
 - **ID:** `sfx-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** sfx-clean, reels, simulation, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-24

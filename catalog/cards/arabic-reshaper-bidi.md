@@ -1,4 +1,4 @@
-# python-arabic-reshaper + python-bidi — rank #240 overall
+# python-arabic-reshaper + python-bidi — rank #244 overall
 
 - **ID:** `arabic-reshaper-bidi` · **Type:** Library · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** images, design, reels, language-learning, arabic-assets · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

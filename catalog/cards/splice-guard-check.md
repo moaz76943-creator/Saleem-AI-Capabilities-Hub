@@ -1,4 +1,4 @@
-# Splice Guard (audio click at cuts) — rank #45 overall
+# Splice Guard (audio click at cuts) — rank #47 overall
 
 - **ID:** `splice-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** editing, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-24

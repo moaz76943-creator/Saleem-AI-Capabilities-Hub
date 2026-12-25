@@ -8,7 +8,7 @@ free/weakness gates and stay UNDER_REVIEW unscored until a real test.
 Usage: python3 scripts/github_stars.py --domain image-generation [--min-stars 1000] [--days 365]
        python3 scripts/github_stars.py --domain editing --sample-file sample.json  (offline parse test)"""
 import argparse,datetime,json,urllib.parse,urllib.request
-TOPICS={"motion-graphics":["motion-graphics","animation"],"design-styles":["design-system","ui-components"],"bots":["telegram-bot","discord-bot"],"agent-skills":["agent-skills","claude-skills"],"image-generation":["text-to-image","image-generation","stable-diffusion"],
+TOPICS={"3d-motion":["3d-animation","threejs","blender"],"motion-graphics":["motion-graphics","animation"],"design-styles":["design-system","ui-components"],"bots":["telegram-bot","discord-bot"],"agent-skills":["agent-skills","claude-skills"],"image-generation":["text-to-image","image-generation","stable-diffusion"],
 "video-generation":["text-to-video","video-generation"],"simulation":["video-analysis","shot-analysis","scene-detection"],"reels-critique-repair":["video-analysis","scene-detection"],"viral-reels-makers":["short-video","video-generation"],"top-discovery":["awesome-list","discovery"],
 "editing":["video-editor","video-editing"],"video-reverse-engineering":["video-analysis","scene-detection"],
 "quality-gates":["testing","linting"],"publishing-scheduling":["social-media-scheduler"],

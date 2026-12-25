@@ -1,4 +1,4 @@
-# Shot List Guard (rendered cuts vs plan + durations + flash) — rank #42 overall
+# Shot List Guard (rendered cuts vs plan + durations + flash) — rank #43 overall
 
 - **ID:** `shot-list-guard-check` · **Type:** Template · **Status:** TESTED · **Score:** 80
 - **Domains:** editing, quality-gates, reels · **Evidence:** TESTED · **Last verified:** 2026-12-25

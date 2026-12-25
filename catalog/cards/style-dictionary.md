@@ -1,4 +1,4 @@
-# Style Dictionary — rank #119 overall
+# Style Dictionary — rank #123 overall
 
 - **ID:** `style-dictionary` · **Type:** Tool · **Status:** TESTED · **Score:** 68
 - **Domains:** design-styles · **Evidence:** TESTED · **Last verified:** 2026-12-24

@@ -214,6 +214,33 @@ class CritiqueDeadZoneHook(unittest.TestCase):
               "[0][1]concat=n=2:v=1:a=0","-y",move],check=True)
             self.assertLess(rc.hook_motion(still),6)
             self.assertGreaterEqual(rc.hook_motion(move),6)
+class CritiqueUniformFirstFrame(unittest.TestCase):
+    def test_white_and_blue_cards_capped_textured_passes(self):
+        # 2026-12-25: white-first and blue-first hooks scored 55 vs
+        # clean 40 (uniform->scene inflates hook_motion, mean misses
+        # blue/gray); spatial std separates cards from real frames
+        if subprocess.run(["ffmpeg","-version"],capture_output=True).returncode: self.skipTest("no ffmpeg")
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        with tempfile.TemporaryDirectory() as d:
+            def clip(name,first):
+                out=os.path.join(d,name)
+                subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i",
+                  f"{first}:s=160x284:d=0.5:r=10","-f","lavfi","-i",
+                  "testsrc2=s=160x284:d=2.5:r=10","-filter_complex",
+                  "[0][1]concat=n=2:v=1:a=0","-y",out],check=True)
+                return out
+            for name,first in (("w.mp4","color=white"),("b.mp4","color=blue")):
+                m=rc.critique(clip(name,first))
+                self.assertLessEqual(m["first_frame_std"],2.0,name)
+                self.assertTrue(any("uniform/blank first frame" in x["defect"]
+                                    for x in m["defects"]),name)
+                self.assertLessEqual(m["score_proxy"],20,name)
+            clean=os.path.join(d,"c.mp4")
+            subprocess.run(["ffmpeg","-v","error","-f","lavfi","-i",
+              "testsrc2=s=160x284:d=3:r=10","-y",clean],check=True)
+            m=rc.critique(clean)
+            self.assertGreater(m["first_frame_std"],2.0)
+            self.assertFalse(any("uniform/blank" in x["defect"] for x in m["defects"]))
 class MakerGate(unittest.TestCase):
     def test_gate_rejects_slideshow_passes_semantic(self):
         # 2026-12-23: makers claim virality; gate verdict from measured critique

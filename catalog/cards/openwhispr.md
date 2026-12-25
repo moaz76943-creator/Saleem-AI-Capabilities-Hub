@@ -1,4 +1,4 @@
-# OpenWhispr — rank #178 overall
+# OpenWhispr — rank #182 overall
 
 - **ID:** `openwhispr` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, audio · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# Meilisearch (self-hosted search engine) — rank #217 overall
+# Meilisearch (self-hosted search engine) — rank #221 overall
 
 - **ID:** `meilisearch` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research, applications, productivity · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-22

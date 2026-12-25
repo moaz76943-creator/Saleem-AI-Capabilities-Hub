@@ -1,4 +1,4 @@
-# edge-tts (Microsoft Edge online TTS client) — rank #242 overall
+# edge-tts (Microsoft Edge online TTS client) — rank #246 overall
 
 - **ID:** `edge-tts` · **Type:** Tool · **Status:** QUARANTINED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, arabic-voice, reels, voice-generation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25
