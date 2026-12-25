@@ -31,4 +31,4 @@
 27. **[Higgsfield Film Take Check](../../catalog/cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: قبل/بعد بأقل تغيير وقياس
 28. **[Higgsfield Film Scene Plan](../../catalog/cards/higgsfield-film-scene-plan.md)** (`higgsfield-film-scene-plan`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — وظيفته هنا: خطة قابلة للفحص قبل المحاكاة
 29. **[Microsoft SkillOpt](../../catalog/cards/microsoft-skillopt.md)** (`microsoft-skillopt`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: محسن مهارات وكلاء ببوابات تحقق؛ اختبار معزول قبل درجة
-30. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة
+30. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: يُختبر على عينة موحدة

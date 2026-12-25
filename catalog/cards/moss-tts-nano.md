@@ -1,4 +1,4 @@
-# MOSS-TTS-Nano (OpenMOSS) — rank #160 overall
+# MOSS-TTS-Nano (OpenMOSS) — rank #161 overall
 
 - **ID:** `moss-tts-nano` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** arabic-voice, voice-generation, ai-models, reels · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

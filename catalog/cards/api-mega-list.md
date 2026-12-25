@@ -1,4 +1,4 @@
-# API Mega List — rank #257 overall
+# API Mega List — rank #258 overall
 
 - **ID:** `api-mega-list` · **Type:** Dataset · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** research · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

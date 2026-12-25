@@ -1,4 +1,4 @@
-# seek2mp4 — rank #97 overall
+# seek2mp4 — rank #98 overall
 
 - **ID:** `seek2mp4` · **Type:** Tool · **Status:** TESTED · **Score:** 74
 - **Domains:** motion-graphics, ready-templates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

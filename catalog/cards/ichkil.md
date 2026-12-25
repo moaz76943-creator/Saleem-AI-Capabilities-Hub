@@ -1,4 +1,4 @@
-# Ichkil (Arabic tashkeel ONNX) — rank #89 overall
+# Ichkil (Arabic tashkeel ONNX) — rank #90 overall
 
 - **ID:** `ichkil` · **Type:** AI Model · **Status:** TESTED · **Score:** 74
 - **Domains:** reels, arabic-voice, audio · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

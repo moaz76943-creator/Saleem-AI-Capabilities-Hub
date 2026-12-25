@@ -77,6 +77,56 @@ def hook_text_defects(question):
                        "the hook must finish inside the swipe-decision window")
     return defects, {"hook_syllables": syll, "hook_content_words": len(content)}
 
+# Opening-housekeeping gate (2026-12-25 hook cycle): retention studies
+# (47-Short line-matched curves; 235-Short second-line value 27% hits
+# vs 14% average) show seconds 4-10 lose ~31% of 4s survivors, mostly
+# to housekeeping (series counts, names, "in this video", background,
+# early CTA). hook_text_defects only saw line 1, so a strong hook
+# followed by housekeeping passed blind. Defect-only, first 10s only;
+# the same lines late (CTA at the end) stay legal.
+_HOUSEKEEPING = (
+    r"\bin this video\b", r"\btoday we(?:'ll| will| are)?\b",
+    r"\bwelcome (?:back|to)\b", r"\bhi (?:guys|everyone|there)\b",
+    r"\bmy name is\b", r"\bpart (?:\d+|one|two|three)\b",
+    r"\bepisode \d+\b", r"\bday \d+ of\b",
+    r"\blet me (?:explain|tell you|show you)\b",
+    r"\bfirst,? (?:of all|let'?s|we need)\b",
+    r"\bbefore we (?:start|begin)\b",
+    r"\b(?:subscribe|follow me|like and|comment below|share this)\b",
+    r"\bas (?:we|you) (?:all )?know\b", r"\bsince the beginning of time\b",
+)
+
+def opening_script_defects(sentences, wpm=160):
+    """(defects, metrics); sentences = [str] or [(text, start_s)].
+
+    Housekeeping/early-CTA in any sentence starting before 10s (line 1
+    included: a greeting hook is housekeeping too) is a defect.
+    words_by_3s is a metric only: top-Short studies report 10-11 words
+    by 3s, but GOLDEN pace 150-165 WPM yields ~8 -- pace is locked by
+    the factory spec, so this never gates, it only makes it visible.
+    """
+    defects, t, words_by_3s = [], 0.0, 0.0
+    for i, s in enumerate(sentences):
+        text, start = (s, None) if isinstance(s, str) else (s[0], s[1])
+        if start is None:
+            start = t
+        dur = len(text.split()) / wpm * 60
+        if start < 3.0:
+            words_by_3s += len(text.split()) * min(1.0, (3.0 - start) / dur) if dur else 0
+        if start < 10.0:
+            low = text.lower()
+            for pat in _HOUSEKEEPING:
+                if re.search(pat, low):
+                    defects.append(
+                        f"opening housekeeping at {start:.1f}s (sentence {i+1}): "
+                        f"{text.strip()!r} -- seconds 4-10 lose the viewers the "
+                        "hook caught; give value/proof in line 2, move "
+                        "series/CTA/background after 10s or cut it")
+                    break
+        t = start + dur
+    return defects, {"words_by_3s_est": round(words_by_3s, 1),
+                     "opening_sentences_checked": len(sentences)}
+
 def frame_gray(path, t=0.1, w=108, h=192):
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path,
                         "-frames:v", "1", "-vf", f"scale={w}:{h},format=gray",
@@ -436,7 +486,16 @@ if __name__ == "__main__":
     ap.add_argument("video")
     ap.add_argument("--question", default="")
     ap.add_argument("--expect-loop", action="store_true")
+    ap.add_argument("--script", default="",
+                    help="script text file; opening-housekeeping gate on its sentences")
     a = ap.parse_args()
     r = check(a.video, a.question, expect_loop=a.expect_loop)
+    if a.script:
+        text = open(a.script, encoding="utf-8").read()
+        sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
+        d, m = opening_script_defects(sents)
+        r["defects"] += d
+        r["metrics"].update(m)
+        r["ok"] = not r["defects"]
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["ok"] else 1)

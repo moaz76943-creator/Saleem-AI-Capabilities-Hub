@@ -1,4 +1,4 @@
-# SFX Kit (wyzowl) — rank #64 overall
+# SFX Kit (wyzowl) — rank #65 overall
 
 - **ID:** `sfx-kit` · **Type:** Asset Library · **Status:** TESTED · **Score:** 78
 - **Domains:** sfx-clean, reels, audio · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

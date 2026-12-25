@@ -91,3 +91,4 @@
 {"date": "2026-12-25", "id": "concat-editor", "result": "partial", "note": "connector source audit @5e99d5e only: Rust/wgpu GUI, AGPL external, voice-cloning excluded, headless CPU unmeasured, EXPERIMENTAL unscored 2026-12-25"}
 {"date": "2026-12-25", "id": "microsoft-skillopt", "result": "partial", "note": "connector source audit @6f3f8ca only: MIT but model-call cost per epoch, local-model path unmeasured, EXPERIMENTAL unscored 2026-12-25"}
 {"date": "2026-12-25", "id": "comfyui", "result": "partial", "note": "connector source audit README@74f3d6c GPL-3.0 HEAD 9d14e33 only: GPU-class, partner/cloud paid excluded, CPU unmeasured, EXPERIMENTAL unscored 2026-12-25"}
+{"date": "2026-12-25", "id": "moneyprinterturbo", "result": "partial", "note": "2026-12-24 source audit + connector HEAD 1e44d3c re-check only: defaults paid LLM/Pexels/copyright-unknown BGM/proprietary fonts/0.0.0.0, free local path unmeasured, EXPERIMENTAL unscored 2026-12-25"}

@@ -11,7 +11,11 @@ description/buttons/progress; documented bottom 380px), 380-439 =
 warning, > 820 = warning (over the hero). English bottom style
 Fontsize scaled < 64 defect / < 76 warning (small-caption defect);
 Arabic keeps < 44. Estimated English line width (0.58em/char, measured DejaVu Bold 0.555-0.621) wider
-than the margin box = defect (overflow / right-rail collision).
+than the margin box = defect (overflow), and the estimated right edge
+past x=940 = defect (under the ~140px right action rail even when the
+line fits its margin box). v2.3: geometry checks follow the dominant
+Dialogue style at any alignment (top/middle captions were skipped);
+top-aligned MarginV < 190 = defect (under top platform UI).
 
 Production rule: 2-3 words per caption, synced to voice, readable at a
 glance on a phone. This guard checks the caption file itself before
@@ -128,7 +132,8 @@ def parse_ass(text):
                 karaoke_cs = [int(x) for x in KARAOKE.findall(raw)]
                 plain = ASS_TAG.sub("", raw).replace("\\N", "\n").replace("\\n", "\n").strip()
                 cues.append({"start": start, "end": end, "text": plain, "raw": raw,
-                             "karaoke_cs": karaoke_cs})
+                             "karaoke_cs": karaoke_cs,
+                             "style": row.get("style", "").strip()})
     return cues, errors, meta
 
 
@@ -160,15 +165,23 @@ def analyze(text, duration=None, lang="auto"):
             warnings.append(f"PlayRes {meta.get('PlayResX')}x{meta.get('PlayResY')} != 1080x1920")
         scale = 1920 / meta["PlayResY"] if meta.get("PlayResY") else 1.0
         meta["bottom_styles"] = []
+        # v2.3: the caption style is the one most Dialogue events use,
+        # whatever its alignment. Old guard skipped non-bottom styles
+        # wholesale, so a top/middle caption (our honey v2 is Alignment
+        # 7) escaped fontsize/safe-zone/width checks entirely; a tiny
+        # 36px top caption and one under the top UI both passed.
+        from collections import Counter
+        dominant = Counter(c.get("style", "") for c in cues).most_common(1)
+        dominant = dominant[0][0] if dominant else None
         for st in meta.get("styles", []):
             name = st.get("name", "?")
             try:
                 align = int(st.get("alignment", 2))
             except ValueError:
                 align = 2
-            if align not in (1, 2, 3):
+            if align not in (1, 2, 3) and name != dominant:
                 continue  # top brand/badge style: not the caption
-            if align != 2:
+            if align in (1, 3):
                 warnings.append(f"style {name}: Alignment {align} != 2 (bottom-center)")
             try:
                 fs = float(st.get("fontsize", 0)) * scale
@@ -179,16 +192,22 @@ def analyze(text, duration=None, lang="auto"):
                     warnings.append(f"style {name}: Fontsize {fs:.0f} scaled < {warn} (small caption)")
                 ml = float(st.get("marginl", 0)) * scale
                 mr = float(st.get("marginr", 0)) * scale
-                meta["bottom_styles"].append((name, fs, ml, mr))
+                meta["bottom_styles"].append((name, fs, ml, mr, align))
             except ValueError:
                 warnings.append(f"style {name}: unparseable Fontsize {st.get('fontsize')!r}")
             try:
                 mv = float(st.get("marginv", 0)) * scale
-                if mv < 380:
+                if align in (7, 8, 9):
+                    # MarginV counts from the TOP here; platform header/
+                    # search strip is ~190px (10% of 1920, documented
+                    # 2026-12-25 safe-zone sources).
+                    if mv < 190:
+                        defects.append(f"style {name}: top MarginV {mv:.0f} scaled < 190 (under top platform UI)")
+                elif align in (1, 2, 3) and mv < 380:
                     defects.append(f"style {name}: MarginV {mv:.0f} scaled < 380 (under platform UI)")
-                elif mv < 440:
+                elif align in (1, 2, 3) and mv < 440:
                     warnings.append(f"style {name}: MarginV {mv:.0f} scaled in 380-439 (close to platform UI)")
-                elif mv > 820:
+                elif align in (1, 2, 3) and mv > 820:
                     warnings.append(f"style {name}: MarginV {mv:.0f} scaled > 820 (caption over hero)")
             except ValueError:
                 warnings.append(f"style {name}: unparseable MarginV {st.get('marginv')!r}")
@@ -270,11 +289,37 @@ def analyze(text, duration=None, lang="auto"):
                     defects.append(f"cue {i+1}: word highlight held {hd:.2f}s > 1.20s (stuck through pause; split chunk at sentence gap)")
                 elif hd > 0.90:
                     warnings.append(f"cue {i+1}: word highlight held {hd:.2f}s > 0.90s (long hold)")
-        for name, fs, ml, mr in (meta.get("bottom_styles", []) if lang == "en" else []):
+        for name, fs, ml, mr, align in (meta.get("bottom_styles", []) if lang == "en" else []):
             for l in lines:
                 est = visible_len(l) * fs * 0.58
-                if fs and est > 1080 - ml - mr:
-                    defects.append(f"cue {i+1}: est. line width {est:.0f}px > margin box {1080-ml-mr:.0f}px (overflow/right rail)")
+                if not fs:
+                    break
+                # v2.3 right action rail: fitting the margin box is not
+                # enough when MarginR is small — a centred 974px line
+                # with 40/40 margins fits its 1000px box yet ends at
+                # x=1027, under the like/comment/share rail (~140px,
+                # 13% of width, documented 2026-12-25). GOLDEN
+                # MarginR 220 ends the same line at x=937.
+                if align in (1, 4, 7):
+                    left = ml
+                elif align in (3, 6, 9):
+                    left = 1080 - mr - est
+                else:
+                    left = (ml + 1080 - mr) / 2 - est / 2
+                right = left + est
+                # The margin box was a proxy for the rail before the
+                # rendered edge could be computed; measured honey v2
+                # lines exceed their 720px box yet end at x<=874 (safe),
+                # so box overflow alone is now a warning and the actual
+                # edge is the defect.
+                if right > 940:
+                    defects.append(f"cue {i+1}: est. line right edge {right:.0f}px > 940 (under right action rail; widen MarginR)")
+                    break
+                if left < 40:
+                    defects.append(f"cue {i+1}: est. line left edge {left:.0f}px < 40 (clipped at frame edge)")
+                    break
+                if est > 1080 - ml - mr:
+                    warnings.append(f"cue {i+1}: est. line width {est:.0f}px > margin box {1080-ml-mr:.0f}px (wider than planned zone, edge x={right:.0f} safe)")
                     break
         if i:
             prev = chunks[i-1]

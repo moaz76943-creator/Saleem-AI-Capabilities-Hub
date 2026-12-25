@@ -1,4 +1,4 @@
-# Atoms (atoms.dev, ex-MGX) — rank #283 overall
+# Atoms (atoms.dev, ex-MGX) — rank #284 overall
 
 - **ID:** `atoms-dev` · **Type:** Service · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** applications, engineering · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

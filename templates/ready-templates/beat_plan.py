@@ -14,17 +14,21 @@ BACKGROUND_ONLY = {"zoom", "pan", "background", "خلفية", "زوم", "تحر�
 
 def validate(plan):
     errs, warns = [], []
+    golden = plan.get("profile") == "golden"
     total = plan.get("total_s", 0)
-    if not (25 <= total <= 40):
-        errs.append(f"total_s {total} outside 25-40")
+    lo, hi = (27.0, 29.5) if golden else (25, 40)
+    if not (lo <= total <= hi):
+        errs.append(f"total_s {total} outside {lo}-{hi}")
     hook = (plan.get("hook_question") or "").strip()
     if not hook:
         errs.append("missing hook_question")
     else:
         if len(hook.split()) > 9:
             errs.append(f"hook {len(hook.split())} words > 9")
-        if not hook.rstrip().endswith(("؟", "?")):
+        if not golden and not hook.rstrip().endswith(("؟", "?")):
             errs.append("hook is not a question")
+        if golden and any("\u0600" <= c <= "\u06ff" for c in hook):
+            errs.append("golden hook must be English (English-only order)")
     beats = plan.get("beats") or []
     if not beats:
         errs.append("no beats")
@@ -36,7 +40,9 @@ def validate(plan):
         dur = b.get("end", 0) - b.get("start", 0)
         if dur <= 0:
             errs.append(f"beat {i}: non-positive duration")
-        elif dur > 4.0:
+        elif golden and not (1.8 <= dur <= 2.5):
+            errs.append(f"beat {i}: {dur:.2f}s outside GOLDEN shot 1.8-2.5s")
+        elif not golden and dur > 4.0:
             errs.append(f"beat {i}: {dur:.1f}s without meaning change (>4s)")
         elif dur < 1.2:
             warns.append(f"beat {i}: {dur:.1f}s very short, comprehension risk")
@@ -46,17 +52,27 @@ def validate(plan):
         elif mc.lower() in BACKGROUND_ONLY:
             errs.append(f"beat {i}: background motion only ({mc}), no meaning change")
         cw = b.get("caption_words")
-        if cw is not None and not (2 <= cw <= 3):
+        if cw is not None and golden and not (1 <= cw <= 2):
+            errs.append(f"beat {i}: caption chunk {cw} words, GOLDEN need <=2/event")
+        elif cw is not None and not golden and not (2 <= cw <= 3):
             errs.append(f"beat {i}: caption chunk {cw} words, need 2-3")
         kinds[b.get("kind", "?")] = kinds.get(b.get("kind", "?"), 0) + 1
         if i and abs(b.get("start", 0) - beats[i-1].get("end", 0)) > 0.01:
             errs.append(f"beat {i}: gap/overlap with previous beat")
     if abs(beats[-1].get("end", 0) - total) > 0.01:
         errs.append("last beat end != total_s")
-    if kinds.get("image", 0) < 6:
-        errs.append(f"image beats {kinds.get('image',0)} < 6")
-    if kinds.get("drawing", 0) < 2:
-        errs.append(f"animated-drawing beats {kinds.get('drawing',0)} < 2")
+    if golden:
+        if not (11 <= len(beats) <= 13):
+            errs.append(f"golden shots {len(beats)} outside 11-13")
+        if kinds.get("drawing", 0):
+            errs.append(f"golden drawing beats {kinds['drawing']} banned (flat/programmatic)")
+        if kinds.get("image", 0) < 10:
+            errs.append(f"golden image beats {kinds.get('image',0)} < 10")
+    else:
+        if kinds.get("image", 0) < 6:
+            errs.append(f"image beats {kinds.get('image',0)} < 6")
+        if kinds.get("drawing", 0) < 2:
+            errs.append(f"animated-drawing beats {kinds.get('drawing',0)} < 2")
     loop = (plan.get("loop_question") or "").strip()
     if not loop:
         errs.append("missing loop/comment question")

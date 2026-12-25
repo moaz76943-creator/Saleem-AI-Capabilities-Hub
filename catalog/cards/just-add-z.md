@@ -1,4 +1,4 @@
-# just-add-z — rank #238 overall
+# just-add-z — rank #239 overall
 
 - **ID:** `just-add-z` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

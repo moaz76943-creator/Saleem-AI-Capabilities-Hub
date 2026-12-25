@@ -1,4 +1,4 @@
-# LTX-Video — rank #180 overall
+# LTX-Video — rank #181 overall
 
 - **ID:** `ltx-video` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

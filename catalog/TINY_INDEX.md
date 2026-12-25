@@ -50,6 +50,7 @@
 - transition-guard-check [Template/TESTED/80] transitions,quality-gates,reels -> catalog/cards/transition-guard-check.md
 - tts-script-guard-check [Template/TESTED/80] voice-generation,arabic-voice,reels,simulation,quality-gates -> catalog/cards/tts-script-guard-check.md
 - video-guard-check [Template/TESTED/80] video-generation,reels,simulation,quality-gates -> catalog/cards/video-guard-check.md
+- voice-assemble-check [Tool/TESTED/80] voice-generation,reels,quality-gates -> catalog/cards/voice-assemble-check.md
 - voice-guard-check [Template/TESTED/80] arabic-voice,reels,simulation,quality-gates -> catalog/cards/voice-guard-check.md
 - yamnet-music-guard [Model/TESTED/80] reels,audio,measurement -> catalog/cards/yamnet-music-guard.md
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
@@ -134,7 +135,7 @@
 - silma-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/silma-tts.md
 - wan22-ti2v-5b [AI Model/DISCOVERED/unscored] reels,video,animation,video-generation,ai-models -> catalog/cards/wan22-ti2v-5b.md
 - comfyui [AI Model/EXPERIMENTAL/unscored] image-generation,reels,ai-models,viral-reels-makers -> catalog/cards/comfyui.md
-- moneyprinterturbo [Tool/UNDER_REVIEW/unscored] viral-reels-makers,top-discovery,simulation -> catalog/cards/moneyprinterturbo.md
+- moneyprinterturbo [Tool/EXPERIMENTAL/unscored] viral-reels-makers,top-discovery,simulation -> catalog/cards/moneyprinterturbo.md
 - shadcn-ui [Tool/UNDER_REVIEW/unscored] design-styles -> catalog/cards/shadcn-ui.md
 - habibi-tts [Model/UNDER_REVIEW/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/habibi-tts.md
 - llama-cpp [Tool/UNDER_REVIEW/unscored] ai-models -> catalog/cards/llama-cpp.md

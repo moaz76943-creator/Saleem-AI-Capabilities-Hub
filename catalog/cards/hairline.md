@@ -1,4 +1,4 @@
-# Hairline (isometric line figures) — rank #260 overall
+# Hairline (isometric line figures) — rank #261 overall
 
 - **ID:** `hairline` · **Type:** Agent Skill · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** design, motion-graphics · **Evidence:** UNVERIFIED · **Last verified:** 2026-12-24

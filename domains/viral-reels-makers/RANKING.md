@@ -8,7 +8,7 @@
 4. **[GL Transitions](../../catalog/cards/gl-transitions.md)** (`gl-transitions`) [TESTED/75] ترخيص: MIT — وظيفته هنا: انتقالات جاهزة
 5. **[HyperFrames](../../catalog/cards/hyperframes.md)** (`hyperframes`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: HTML/GSAP إلى MP4 للوكلاء
 6. **[Reel Studio](../../catalog/cards/reel-studio.md)** (`reel-studio`) [TESTED/70] ترخيص: Apache-2.0 — وظيفته هنا: مهارة عربية: شرح/حلقة إلى ريلز بكابشن عربي وموشن يوضح الفكرة
-7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي
+7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي
 8. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: إنتاج فيديو بوكلاء AI
 9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
 10. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.

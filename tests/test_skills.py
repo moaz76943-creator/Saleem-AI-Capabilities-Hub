@@ -331,7 +331,7 @@ class DailyTopGate(unittest.TestCase):
                ("video-editing",repo("d/known","MIT","editor"))]
         kept,dropped=dt.filter_candidates(items,{"https://github.com/d/known"},set())
         self.assertEqual([k["name"] for k in kept],["a/openmotion"])
-        self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1,"documented_no_add":0,"fork":0})
+        self.assertEqual(dropped,{"duplicate":1,"known":1,"bad_keyword":1,"unclear_license":1,"documented_no_add":0,"fork":0,"archived":0,"stale":0})
     def test_documented_no_add_not_relisted(self):
         # 2026-12-25: unsloth/Graphite/FunASR/openmotion documented no-add
         # 2026-12-23 were re-listed as exceptional new (4/4 noise)
@@ -363,6 +363,26 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set())
         self.assertEqual([k["name"] for k in kept],["z/real-new"])
         self.assertEqual((dropped["fork"],dropped["bad_keyword"]),(1,1))
+    def test_archived_stale_music_byok_filtered(self):
+        # 2026-12-25 planted: archived, 2021-stale, background-music
+        # generator and BYOK paid-key tools all passed as exceptional new
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        import datetime
+        def repo(full,**kw):
+            r={"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-25T00:00:00Z","license":{"spdx_id":"MIT"},
+              "description":"fast local tool","fork":False,"topics":[]}
+            r.update(kw); return r
+        items=[("video-editing",repo("a/archived-tool",archived=True)),
+               ("video-editing",repo("b/stale-tool",pushed_at="2021-01-01T00:00:00Z")),
+               ("video-editing",repo("c/music-tool",description="auto background music generator")),
+               ("video-editing",repo("d/byok-tool",description="bring your own OpenAI API key")),
+               ("video-editing",repo("e/music-analysis",description="detect music in audio to reject it")),
+               ("video-editing",repo("f/real-new"))]
+        kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,25))
+        self.assertEqual([k["name"] for k in kept],["e/music-analysis","f/real-new"])
+        self.assertEqual((dropped["archived"],dropped["stale"],dropped["bad_keyword"]),(1,1,2))
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis
