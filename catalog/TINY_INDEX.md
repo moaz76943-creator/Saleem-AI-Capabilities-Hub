@@ -143,7 +143,7 @@
 - ponytail [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,quota-tokens -> catalog/cards/ponytail.md
 - rea-video [Tool/UNDER_REVIEW/unscored] reels-critique-repair,video-reverse-engineering,top-discovery -> catalog/cards/rea-video.md
 - uptime-kuma [Tool/UNDER_REVIEW/unscored] bots -> catalog/cards/uptime-kuma.md
-- wan21 [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models,viral-reels-makers -> catalog/cards/wan21.md
+- wan21 [AI Model/EXPERIMENTAL/unscored] video-generation,reels,ai-models,viral-reels-makers -> catalog/cards/wan21.md
 - flux1-schnell [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/flux1-schnell.md
 - langflow [Application/UNDER_REVIEW/unscored] automation,mcp,productivity,bots -> catalog/cards/langflow.md
 - openmontage [Tool/EXPERIMENTAL/unscored] viral-reels-makers,top-discovery,reels-critique-repair -> catalog/cards/openmontage.md

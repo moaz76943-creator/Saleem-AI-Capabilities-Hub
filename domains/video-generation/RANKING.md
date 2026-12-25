@@ -5,7 +5,7 @@
 1. **[Film Scene Method (ours)](../../catalog/cards/film-scene-method.md)** (`film-scene-method`) [TESTED/80] ترخيص: MIT — وظيفته هنا: تحضير لقطة لبدائل توليد مفتوحة
 2. **[Video Guard Checker (ours)](../../catalog/cards/video-guard-check.md)** (`video-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: حارس ناتج أي نموذج فيديو قبل التركيب؛ النماذج نفسها GPU غير مختبرة CPU
 3. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: أحدث Wan؛ TI2V 5B أوزان Apache، GPU 24GB مثال رسمي، CPU غير مختبر.
-4. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة
+4. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: فيديو نص/صورة؛ أصغر نسخة 1.3B وأوزان Apache كاملة
 5. **[CogVideoX-2B](../../catalog/cards/cogvideox-2b.md)** (`cogvideox-2b`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: أخف فيديو؛ 2B Apache صريح و5B مستبعد لترخيصه
 6. **[Mochi 1](../../catalog/cards/mochi1.md)** (`mochi1`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: فيديو Apache كامل لكن ثقيل جداً
 7. **[Open-Sora](../../catalog/cards/open-sora.md)** (`open-sora`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: إطار فيديو Apache ونجوم عالية؛ ثقيل تدريب/استدلال

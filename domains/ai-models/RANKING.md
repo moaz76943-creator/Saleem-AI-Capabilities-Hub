@@ -26,7 +26,7 @@
 22. **[Wan 2.2 TI2V 5B](../../catalog/cards/wan22-ti2v-5b.md)** (`wan22-ti2v-5b`) [DISCOVERED/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو 5B Apache، مثال رسمي 24GB VRAM
 23. **[Audar-TTS-V1-Flash](../../catalog/cards/audar-tts.md)** (`audar-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code; AudarAI Open License v1.0 weights — وظيفته هنا: TTS عربي GGUF CPU، ترخيص مخصص يقرأ قبل تجاري
 24. **[Qwen-Image](../../catalog/cards/qwen-image.md)** (`qwen-image`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class
-25. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache أوزان، GPU-class
+25. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache أوزان، GPU-class
 26. **[MOSS-TTS-Nano (OpenMOSS)](../../catalog/cards/moss-tts-nano.md)** (`moss-tts-nano`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code — وظيفته هنا: 0.1B ONNX بلا PyTorch؛ بوابة model_guard مرت على البطاقة المعلنة
 27. **[Qwen3-TTS](../../catalog/cards/qwen3-tts.md)** (`qwen3-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: TTS متعدد لغات Apache، حجم/عربي غير مقاس عندنا
 28. **[Z-Image-Turbo](../../catalog/cards/z-image-turbo.md)** (`z-image-turbo`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد صورة Apache أوزان، GPU-class

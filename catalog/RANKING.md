@@ -146,7 +146,7 @@
 142. **[Ponytail (DietrichGebert)](cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
 143. **[rea-video](cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
 144. **[Uptime Kuma](cards/uptime-kuma.md)** (`uptime-kuma`) [UNDER_REVIEW/unscored] ترخيص: MIT — مراقبة وتنبيه Telegram/Discord ذاتياً
-145. **[Wan 2.1](cards/wan21.md)** (`wan21`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Text/image-to-video, 1.3B variant ~8GB VRAM
+145. **[Wan 2.1](cards/wan21.md)** (`wan21`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — Text/image-to-video, 1.3B variant ~8GB VRAM
 146. **[FLUX.1 schnell](cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Fast distilled text-to-image, Apache-2.0 weights
 147. **[Langflow](cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — باني وكلاء وسير عمل بصري مفتوح: عقد LLM/RAG/أدوات، يصدّر API وMCP
 148. **[OpenMontage](cards/openmontage.md)** (`openmontage`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — AI-agent video production from prompt; AGPL external tool, provider costs/keys audit, Arabic unmeasured.

@@ -11819,7 +11819,7 @@
     "viral-reels-makers"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/Wan-Video/Wan2.1",
@@ -11830,9 +11830,9 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "last_release": "UNKNOWN",
-   "next_review": "2026-12-30",
+   "next_review": "2027-01-26",
    "maintenance_status": "GitHub stars ~17,739 (documented 2026-12-23 search)",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
@@ -11849,10 +11849,11 @@
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "test_results": "Not run: hardware gate measured 2026-12-26 on this VM (4 vCPU, 7GB RAM total/~1GB available, no GPU) vs 1.3B variant ~8GB VRAM documented requirement; CPU path infeasible here, weights not downloaded, no code executed. Simulation A/B same cycle: current ffmpeg pipeline proxy best score 100 render 14.67s (simulate.py round 1, workers=2) stays primary. EXPERIMENTAL unscored; retest only with real GPU access; successor Wan2.2 (Apache-2.0) noted from github_stars 2026-12-26.",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "GPU required practically; CPU untested"
+    "GPU required practically (~8GB VRAM for 1.3B); this VM has no GPU and 7GB RAM, CPU infeasible measured 2026-12-26",
+    "Superseded upstream by Wan2.2; evaluate that first if GPU access appears"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -26398,7 +26399,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 47,
+  "under_review_cap": 46,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26849,6 +26850,15 @@
      "losslesscut EXPERIMENTAL (00:26 reels-critique-repair cycle, connector HEAD 89a3d70 active 2026-12-16; GPL-2.0 external only, Electron GUI, keyframe-snapped cuts, ffmpeg stream-copy stays primary, unscored, no code executed)"
     ],
     "added": "none - critique silent-track/late-voice hard caps ours (silent track 85->20, voice delayed 2s 85->40, clean original 85 unchanged); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 47,
+    "to": 46,
+    "resolved": [
+     "wan21 EXPERIMENTAL (01:26 viral-reels-makers cycle, hardware gate measured: no GPU/7GB RAM vs ~8GB VRAM floor, weights not downloaded, unscored; simulate.py current-pipeline proxy 100/14.67s stays primary)"
+    ],
+    "added": "none - github_stars viral-reels-makers top registered/documented (hypit face-swap NOASSERTION, Pixelle stale waitlist, openmotion/brag documented no-add), daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

@@ -137,7 +137,20 @@ def parse_ass(text):
     return cues, errors, meta
 
 
-def analyze(text, duration=None, lang="auto"):
+def _norm_words(s):
+    """Word sequence for script comparison: case/punctuation/diacritic
+    differences are display choices, a dropped/duplicated/reordered word
+    is a defect. Internal apostrophes kept (don't != dont is display)."""
+    out = []
+    for w in s.replace("\\N", " ").replace("\n", " ").split():
+        w = "".join(ch for ch in w if not unicodedata.combining(ch))
+        w = w.strip(".,!?;:\"'()[]{}<>«»…—–-").lower().replace("’", "'")
+        if w:
+            out.append(w)
+    return out
+
+
+def analyze(text, duration=None, lang="auto", script=None):
     is_ass = "[events]" in text.lower() and "dialogue:" in text.lower()
     if is_ass:
         cues, defects, meta = parse_ass(text)
@@ -343,6 +356,33 @@ def analyze(text, duration=None, lang="auto"):
                 defects.append(f"cue {i+1}: identical to previous (stuck)")
     if duration is not None and duration - chunks[-1]["end"] > 0.6:
         defects.append(f"last cue ends {duration-chunks[-1]['end']:.2f}s before video end")
+    if script is not None:
+        # v2.4: captions are generated from a known script (aligner input),
+        # but nothing verified the burned words ARE the script words: a
+        # dropped/duplicated/reordered word passed every timing/geometry
+        # check. Compare grouped chunk word sequence vs script exactly.
+        import difflib
+        from collections import Counter
+        dominant = Counter(c.get("style", "") for c in cues).most_common(1)
+        dominant = dominant[0][0] if dominant else None
+        # non-dominant styles are title/badge overlays, not spoken words
+        # (real honey v2 Title "WATER SPLASHES. HONEY FOLDS." false-fired)
+        spoken = [c for c in chunks
+                  if c["events"][0].get("style", "") == dominant]
+        want, got = _norm_words(script), _norm_words(
+            " ".join(c["text"] for c in spoken))
+        if want != got:
+            shown = 0
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(
+                    None, want, got, autojunk=False).get_opcodes():
+                if tag == "equal" or shown >= 5:
+                    continue
+                shown += 1
+                defects.append(
+                    f"script mismatch at word {i1+1}: script "
+                    f"{' '.join(want[i1:i2]) or '(nothing)'!r} vs caption "
+                    f"{' '.join(got[j1:j2]) or '(nothing)'!r} "
+                    f"(script {len(want)} words, caption {len(got)})")
     return {"pass": not defects, "defects": defects, "warnings": warnings,
             "cues": len(cues), "chunks": len(chunks), "lang": lang,
             "span": [chunks[0]["start"], chunks[-1]["end"]]}
@@ -353,9 +393,15 @@ def main():
     ap.add_argument("captions")
     ap.add_argument("--duration", type=float)
     ap.add_argument("--lang", choices=["auto", "en", "ar"], default="auto")
+    ap.add_argument("--script", help="file with the exact spoken script; "
+                    "caption words must match it word-for-word")
     a = ap.parse_args()
+    script = None
+    if a.script:
+        with open(a.script, encoding="utf-8") as f:
+            script = f.read()
     with open(a.captions, encoding="utf-8") as f:
-        r = analyze(f.read(), a.duration, a.lang)
+        r = analyze(f.read(), a.duration, a.lang, script)
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["pass"] else 1)
 
