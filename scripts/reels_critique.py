@@ -8,14 +8,19 @@ def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
     r=run(["ffprobe","-v","error","-show_entries",
-           "stream=codec_type,width,height,r_frame_rate:format=duration","-of","json",path])
+           "stream=codec_type,width,height,r_frame_rate,duration:format=duration","-of","json",path])
     d=json.loads(r.stdout or "{}")
     streams=d.get("streams") or []
     s=next((x for x in streams if x.get("codec_type")=="video"),{})
     fps=0
     if "/" in str(s.get("r_frame_rate","")):
         a,b=s["r_frame_rate"].split("/"); fps=round(int(a)/max(int(b),1),2)
+    a=next((x for x in streams if x.get("codec_type")=="audio"),{})
+    def _dur(x):
+        try: return round(float(x.get("duration")),2)
+        except (TypeError,ValueError): return None
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
+            "video_duration_s":_dur(s),"audio_duration_s":_dur(a),
             "has_audio":any(x.get("codec_type")=="audio" for x in streams),
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
 def _sample_hashes(path, step_s=0.5):
@@ -316,6 +321,29 @@ def loudness_verdict(loudness_lufs):
             caps.append(("loudness far from -14 LUFS",40))
     return {"defects":defects,"caps":caps}
 
+def stream_duration_verdict(video_duration_s,audio_duration_s,has_audio):
+    """Audio/video stream-length verdict. Measured 2026-12-26:
+    honey-golden-v2 (85) with its audio stream truncated at 20.0s of
+    25.8s scored 85 = clean -- silencedetect sees no trailing segment
+    because the stream simply ends, so the trailing-silence verdict
+    never fires and the last scenes play mute. A stream ending >1.0s
+    before the other caps at 40 (mirror of trailing silence); small
+    container/priming differences and unknown durations pass. Pure."""
+    defects=[]; caps=[]
+    if has_audio and video_duration_s and audio_duration_s:
+        gap=round(video_duration_s-audio_duration_s,2)
+        if gap>1.0:
+            defects.append((f"audio stream ends {gap}s before the video "
+                f"({audio_duration_s}s vs {video_duration_s}s; last scenes play mute)",
+                "re-mux the full voice track to the video length, then re-critique"))
+            caps.append(("audio stream shorter than video",40))
+        elif gap<-1.0:
+            defects.append((f"audio stream runs {-gap}s past the video "
+                f"({audio_duration_s}s vs {video_duration_s}s; voice is cut at the loop)",
+                "trim/extend so voice and video end together with a safe loop tail, then re-critique"))
+            caps.append(("audio stream longer than video",40))
+    return {"defects":defects,"caps":caps}
+
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -473,6 +501,11 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     # see loudness_verdict.
     _lv=loudness_verdict(m["loudness_lufs"])
     defects.extend(_lv["defects"])
+    # Truncated audio stream (2026-12-26): scored 85 = clean; see
+    # stream_duration_verdict.
+    _sdv=stream_duration_verdict(m.get("video_duration_s"),
+                                 m.get("audio_duration_s"),m["has_audio"])
+    defects.extend(_sdv["defects"])
     # Integrated loudness can pass while peaks clip on platform transcode.
     tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
@@ -552,6 +585,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_wv["caps"])
     caps.extend(_fv2["caps"])
     caps.extend(_lv["caps"])
+    caps.extend(_sdv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

@@ -11004,7 +11004,7 @@
    "last_activity": "2026-12-25"
   },
   {
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (edited media keeps its own rights; no music/assets bundled by us)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -11014,14 +11014,14 @@
    ],
    "fallback_instructions": "Keep current ffmpeg/programmatic pipeline; library never auto-updates production.",
    "rollback_instructions": "Uninstall isolated copy; existing pipeline untouched.",
-   "next_review": "2026-12-30",
+   "next_review": "2027-01-26",
    "local_path": "",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "type": "Application",
    "category": "video-editing",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "security_status": "UNDER_REVIEW",
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
@@ -11035,7 +11035,7 @@
    },
    "id": "kdenlive",
    "name": "Kdenlive (non-linear video editor)",
-   "version": "26.12.0 (2026-12-13, documented)",
+   "version": "26.12.0 (released 2026-12-15 per kdenlive.org)",
    "domains": [
     "editing",
     "reels",
@@ -11056,7 +11056,7 @@
    ],
    "installation_method": "UNKNOWN - pinned official AppImage/Flatpak with checksum, isolated; never curl-pipe-shell",
    "usage_examples": "Assemble Reel scenes on timeline, fix pacing/hook first 2s, subtitle track, proxy render",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: headless/GUI feasibility on 4vCPU/8GB, Arabic RTL subtitle shaping test, 1080x1920 export time vs ffmpeg pipeline.",
+   "test_results": "AUDIT ONLY 2026-12-26, no code executed, unscored: official kdenlive.org lists 26.12.0 released 2026-12-15; GPL-3.0 external tool only, no paid tier/watermark. No kdenlive/shotcut/melt binary in this VM, so headless export, Arabic RTL caption shaping and 1080x1920 export time vs the ffmpeg pipeline are unmeasured; ffmpeg line stays primary. Excellent tool kept, not removed for non-use. Retest: isolated install, Arabic caption shaping + headless melt export A/B vs ffmpeg.",
    "known_limitations": [
     "GUI-first: weak for fully automated agent pipelines",
     "Arabic RTL caption shaping unverified",
@@ -11073,7 +11073,7 @@
     "embedding in a shipped app (GPL)",
     "fully headless mass production before testing"
    ],
-   "maintenance_status": "active (26.12.0 released 2026-12-13)",
+   "maintenance_status": "active (26.12.0 released 2026-12-15, 32 crash fixes)",
    "domain_priority": {
     "editing": 80,
     "transitions": 72,
@@ -11094,7 +11094,8 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-13"
+   "last_activity": "2026-12-15",
+   "last_release": "26.12.0 2026-12-15"
   },
   {
    "last_verified": "2026-12-23",
@@ -26772,7 +26773,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 32,
+  "under_review_cap": 31,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27342,6 +27343,15 @@
      "deepfilternet EXPERIMENTAL (17:26 simulation cycle, live web audit 5288 stars MIT/Apache-2.0 code, release 0.5.6 2023-08-31 dormant upstream, weights license UNKNOWN, numpy<2, ffmpeg afftdn stays primary, unscored, no code executed)"
     ],
     "added": "none - critique far-off loudness hard cap ours (-30.54 LUFS honey-golden-v2 scored 70 uncapped before, 40 after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 32,
+    "to": 31,
+    "resolved": [
+     "kdenlive EXPERIMENTAL (18:26 reels-critique-repair cycle, live web audit: 26.12.0 released 2026-12-15 per kdenlive.org, GPL-3.0 external only, no kdenlive/melt binary in VM so RTL shaping/headless export unmeasured, ffmpeg stays primary, unscored, no code executed)"
+    ],
+    "added": "none - critique stream-duration hard cap ours (audio truncated at 20s of 25.8s honey-golden-v2 scored 85 before, 40 after); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

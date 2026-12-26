@@ -668,3 +668,17 @@ class CritiqueLoudnessFarOff(unittest.TestCase):
         self.assertTrue(rc.loudness_verdict(-17)["defects"])
         self.assertFalse(rc.loudness_verdict(-17)["caps"])
         self.assertFalse(rc.loudness_verdict(None)["defects"])
+class CritiqueStreamDuration(unittest.TestCase):
+    def test_truncated_audio_capped_aligned_and_unknown_pass(self):
+        # 2026-12-26: honey-golden-v2 (85) with audio truncated at
+        # 20.0s of 25.8s scored 85 = clean (no trailing-silence
+        # segment exists when the stream simply ends); a stream
+        # ending >1s before the other caps at 40.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.stream_duration_verdict(25.8,20.0,True)
+        self.assertEqual(v["caps"],[("audio stream shorter than video",40)])
+        self.assertEqual(rc.stream_duration_verdict(25.8,27.5,True)["caps"],
+                         [("audio stream longer than video",40)])
+        self.assertFalse(rc.stream_duration_verdict(25.8,25.81,True)["defects"])
+        self.assertFalse(rc.stream_duration_verdict(25.8,None,True)["defects"])
+        self.assertFalse(rc.stream_duration_verdict(25.8,20.0,False)["defects"])
