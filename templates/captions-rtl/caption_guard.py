@@ -131,8 +131,15 @@ def parse_ass(text):
                 raw = row["text"].strip()
                 karaoke_cs = [int(x) for x in KARAOKE.findall(raw)]
                 plain = ASS_TAG.sub("", raw).replace("\\N", "\n").replace("\\n", "\n").strip()
+                def _m(k):
+                    try:
+                        return float(row.get(k, 0) or 0)
+                    except ValueError:
+                        return 0.0
                 cues.append({"start": start, "end": end, "text": plain, "raw": raw,
                              "karaoke_cs": karaoke_cs,
+                             "marginl": _m("marginl"), "marginr": _m("marginr"),
+                             "marginv": _m("marginv"),
                              "style": row.get("style", "").strip()})
     return cues, errors, meta
 
@@ -244,6 +251,44 @@ def analyze(text, duration=None, lang="auto", script=None):
                                    f"(BackColour alpha {alpha:02X}) — locked spec: transparent, no black box")
                 else:
                     warnings.append(f"style {name}: BorderStyle 3 but BackColour fully transparent")
+            # v2.8 style-level invisibility/shrink bypasses: PrimaryColour
+            # alpha (00=opaque..FF=transparent) and ScaleX/ScaleY were
+            # never read, so a perfect 94px/MarginV580 style could burn
+            # 75%-transparent or 50%-squashed text. Measured 2026-12-26:
+            # 3 of our own styles carry PrimaryColour alpha 99.
+            pm = re.match(r"&H([0-9A-Fa-f]{2})([0-9A-Fa-f]{6})",
+                          st.get("primarycolour", ""))
+            if pm:
+                pa = int(pm.group(1), 16)
+                if pa >= 0xC0:
+                    defects.append(f"style {name}: PrimaryColour alpha "
+                                   f"{pa:02X} >= C0 (caption near-invisible)")
+                elif pa >= 0x80:
+                    warnings.append(f"style {name}: PrimaryColour alpha "
+                                    f"{pa:02X} >= 80 (caption washed out)")
+                # Karaoke fill uses SecondaryColour: same RGB as primary
+                # (or transparent) = highlight moves invisibly. Only
+                # when this style is dominant AND the file really uses
+                # \\k tags (title styles legitimately share colours).
+                if name == dominant and any(c.get("karaoke_cs") for c in cues):
+                    sm = re.match(r"&H([0-9A-Fa-f]{2})([0-9A-Fa-f]{6})",
+                                  st.get("secondarycolour", ""))
+                    if sm and int(sm.group(1), 16) >= 0xC0:
+                        defects.append(f"style {name}: SecondaryColour alpha "
+                                       f"{sm.group(1).upper()} >= C0 "
+                                       f"(karaoke highlight invisible)")
+                    elif sm and sm.group(2).upper() == pm.group(2).upper():
+                        defects.append(f"style {name}: SecondaryColour == "
+                                       f"PrimaryColour (karaoke highlight "
+                                       f"indistinguishable)")
+            for axis in ("scalex", "scaley"):
+                try:
+                    sv = float(st.get(axis, 100) or 100)
+                except ValueError:
+                    continue
+                if sv < 70:
+                    defects.append(f"style {name}: {axis} {sv:.0f}% < 70% "
+                                   f"(caption squashed unreadable)")
             try:
                 fs = float(st.get("fontsize", 0)) * scale
                 lo, warn = (64, 76) if lang == "en" else (44, 44)
@@ -459,6 +504,37 @@ def analyze(text, duration=None, lang="auto", script=None):
                 if m and int(m.group(1), 16) >= 0xC0:
                     _seen.add(f"inline \\{tag}&H{m.group(1).upper()}& makes "
                               f"caption near-invisible (alpha >= C0)")
+            # v2.8 per-event Dialogue MarginL/R/V fields override the
+            # style when non-zero (ASS spec) and were never parsed:
+            # MarginV=175 events exist in our own prototypes, under
+            # the platform UI, passing a perfect style. \\fad longer
+            # than half the cue never reaches full opacity; \\clip
+            # shorter than the font cuts the glyphs themselves.
+            emv = c.get("marginv", 0) * _scale
+            if emv and align in (1, 2, 3) and emv < 380:
+                _seen.add(f"event MarginV {emv:.0f} scaled < 380 (under "
+                          f"platform UI; style MarginV overridden)")
+            if emv and align in (7, 8, 9) and emv < 190:
+                _seen.add(f"event MarginV {emv:.0f} scaled < 190 (under "
+                          f"top platform UI; style MarginV overridden)")
+            emr = c.get("marginr", 0) * _scale
+            if emr and emr < 140:
+                _seen.add(f"event MarginR {emr:.0f} scaled < 140 (text "
+                          f"under right action rail; style overridden)")
+            dur_ms = (c["end"] - c["start"]) * 1000
+            for fa, fb in re.findall(r"\\fad\((\d+),(\d+)\)", raw):
+                fa, fb = int(fa), int(fb)
+                if fa > 600 and fa > dur_ms / 2:
+                    _seen.add(f"inline \\fad({fa},{fb}) fade-in over half "
+                              f"the cue (caption never fully opaque)")
+            for x1, y1, x2, y2 in re.findall(
+                    r"\\clip\((-?[\d.]+),(-?[\d.]+),(-?[\d.]+),(-?[\d.]+)\)",
+                    raw):
+                cw = (float(x2) - float(x1)) * _scale
+                ch = (float(y2) - float(y1)) * _scale
+                if ch < fs * 0.8 or cw < 200:
+                    _seen.add(f"inline \\clip {cw:.0f}x{ch:.0f}px cuts the "
+                              f"caption glyphs (font {fs:.0f}px)")
             pts = [(float(x), float(y)) for x, y in
                    re.findall(r"\\pos\((-?[\d.]+),(-?[\d.]+)\)", raw)]
             for mv in re.findall(r"\\move\((-?[\d.]+),(-?[\d.]+),"

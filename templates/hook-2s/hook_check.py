@@ -264,6 +264,24 @@ def hook_number_defects(sentences):
                 "hook is a promise -- pay it off or drop it")
     return defects, {"hook_numbers": len(hook_nums)}
 
+# Mid-script rehook metric (2026-12-26 hook cycle): rehook research
+# (mini-hook every 30-40s long-form; ~10-15s in Shorts) targets the
+# attention trough after the opening. A visual rehook is invisible to
+# text, so this is a METRIC, never a defect: turn markers (but/yet/
+# instead/however...) in the middle third of the script. Zero markers
+# + zero visual events (visual_events gate) is the real dead zone;
+# either channel alone can carry the trough.
+_TURN = re.compile(r"\b(but|yet|instead|however|wait|actually|then|"
+                   r"suddenly|watch|now)\b", re.I)
+
+def rehook_metrics(sentences):
+    texts = [s if isinstance(s, str) else s[0] for s in sentences]
+    if len(texts) < 6:
+        return {"mid_turn_markers": None}
+    lo, hi = len(texts) // 3, 2 * len(texts) // 3
+    hits = [i + 1 for i in range(lo, hi) if _TURN.search(texts[i])]
+    return {"mid_turn_markers": len(hits), "mid_turn_sentences": hits}
+
 def frame_gray(path, t=0.1, w=108, h=192):
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path,
                         "-frames:v", "1", "-vf", f"scale={w}:{h},format=gray",
@@ -636,6 +654,12 @@ if __name__ == "__main__":
         d, m = hook_payoff_defects(sents)
         r["defects"] += d
         r["metrics"].update(m)
+        # numeric-claim gate existed since 2026-12-26 10:44 but was
+        # never wired into the CLI: --script passed numeric bait blind
+        d, m = hook_number_defects(sents)
+        r["defects"] += d
+        r["metrics"].update(m)
+        r["metrics"].update(rehook_metrics(sents))
         r["ok"] = not r["defects"]
     print(json.dumps(r, ensure_ascii=False, indent=1))
     sys.exit(0 if r["ok"] else 1)

@@ -8826,7 +8826,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "Apache-2.0 code; SaaS plan exists but self-hosted is fully free - never activate paid plan",
    "output_rights": "Diffs/alerts are yours",
    "usage_limits": "self-hosted, no quotas; poll intervals must respect target sites",
@@ -8841,7 +8841,7 @@
    ],
    "installation_method": "pip/Docker pinned version in isolated env; not installed yet - audit deps first",
    "usage_examples": "watch a pricing/license page, alert on text diff",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "test_results": "EXPERIMENTAL unscored 2026-12-26: connector audit only, no code executed (36,662 stars, HEAD 6cda281 2026-12-25 dependabot regex bump, Apache-2.0, SaaS plan exists - self-hosted only, never activate paid). Long-running service holding notification credentials + outbound polling of third-party pages: install/deps/network unmeasured here; cron fetch + trafilatura text-diff stays primary. Retest pinned isolated against a local test page: detect planted change, verify no external calls beyond target, respect poll intervals. Excellent tool, kept not removed for non-use. Evidence benchmarks/RESULTS-2026-12-26-simulation-black-segment.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
@@ -8863,9 +8863,9 @@
     "high-frequency polling of third-party sites",
     "storing notification credentials in public files"
    ],
-   "maintenance_status": "active (updated 2026-12-23)",
+   "maintenance_status": "active (HEAD 6cda281 2026-12-25)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "research",
     "productivity",
@@ -8878,7 +8878,7 @@
    "description": "Self-hosted website change detection: watch pages (price, restock, policy, competitor, license/pricing pages) with diffs and notifications; optional headless browser fetch.",
    "official_url": "https://github.com/dgtlmoon/changedetection.io",
    "source_repository": "https://github.com/dgtlmoon/changedetection.io",
-   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 36,600 stars; updated 2026-12-23)",
+   "license": "Apache-2.0 (verified 2026-12-23; 36,662 stars 2026-12-26)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -8886,14 +8886,14 @@
    },
    "usage_stats": "",
    "license_layers": {
-    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 36,600 stars; updated 2026-12-23)",
+    "code": "Apache-2.0 (verified 2026-12-23; 36,662 stars 2026-12-26)",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
     "data": "UNKNOWN - not documented; verify before in-app/commercial use",
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-25",
    "domain_priority": {
     "bots": 85,
     "research": 70,
@@ -26767,7 +26767,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 37,
+  "under_review_cap": 36,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27300,6 +27300,15 @@
      "shlink EXPERIMENTAL (14:26 top-discovery cycle, connector audit 5499 stars HEAD 010f459 2026-12-20, MIT, no PHP in VM, unscored, no code executed)"
     ],
     "added": "none - daily_top gate now drops watermarked/credit-card/waitlist/closed-beta/proprietary/all-rights-reserved planted noise ours (4/4 passed before, 0 after, no-watermark control kept); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 37,
+    "to": 36,
+    "resolved": [
+     "changedetection-io EXPERIMENTAL (15:26 simulation cycle, connector audit 36662 stars HEAD 6cda281 2026-12-25, Apache-2.0, SaaS excluded self-hosted only, credential-holding polling service unmeasured, unscored, no code executed)"
+    ],
+    "added": "none - critique black-segment hard cap ours (3s black at 10s in honey-golden-v2 scored 65 uncapped before, 40 after, clean unchanged); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

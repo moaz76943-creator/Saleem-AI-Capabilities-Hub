@@ -169,7 +169,7 @@
 - z-image-turbo [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/z-image-turbo.md
 - figwright [MCP Server/UNDER_REVIEW/unscored] mcp,design,engineering -> catalog/cards/figwright.md
 - phonon-31m-en [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/phonon-31m-en.md
-- changedetection-io [Service/UNDER_REVIEW/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
+- changedetection-io [Service/EXPERIMENTAL/unscored] research,productivity,bots -> catalog/cards/changedetection-io.md
 - earshot [Tool/UNDER_REVIEW/unscored] sfx-clean,audio -> catalog/cards/earshot.md
 - losslesscut [Application/EXPERIMENTAL/unscored] editing,reels,video -> catalog/cards/losslesscut.md
 - postiz [Application/EXPERIMENTAL/unscored] marketing,reels,publishing-scheduling -> catalog/cards/postiz.md

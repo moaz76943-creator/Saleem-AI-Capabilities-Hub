@@ -225,6 +225,32 @@ def repeated_shot_verdict(hashes,means,step_s=0.5):
             "re-critique"))
         caps.append(("repeated shot",40))
     return {"repeats":kept,"defects":defects,"caps":caps}
+def black_segment_verdict(means,step_s=0.5):
+    """Mid-Reel black segment verdict from 0.5s sample means. Measured
+    2026-12-26: 3.0s of black spliced at 10s into honey-golden-v2 (85)
+    scored 65 with no cap -- only a generic freeze defect, so simulate
+    could rank a black-holed variant above a clean one with several
+    minor defects. A run of >=4 samples (2s) with mean <12 (the
+    first-frame black threshold) caps at 40, mirroring repeated-shot.
+    A run starting at sample 0 stays owned by the first-frame cap (20).
+    Pure for testing."""
+    segments=[]; run=0
+    for i in range(len(means)+1):
+        if i<len(means) and means[i]<12:
+            run+=1; continue
+        if run>=4 and i-run>0:
+            segments.append({"from_s":round((i-run)*step_s,2),
+                             "length_s":round(run*step_s,2)})
+        run=0
+    defects=[]; caps=[]
+    if segments:
+        s=segments[0]
+        defects.append((f"black segment: {s['length_s']}s of black from "
+            f"{s['from_s']}s (viewer sees a dead screen mid-Reel)",
+            "replace the black hole with the scene it replaced or cut it; "
+            "a fade through black over 2s is an exit point, then re-critique"))
+        caps.append(("black segment",40))
+    return {"segments":segments,"defects":defects,"caps":caps}
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -304,7 +330,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
-                  "repeated_shots":[],
+                  "repeated_shots":[],"black_segments":[],
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   # 2026-12-26: early return carried no score_caps, so
                   # simulate.rank_score (100-15/defect, caps applied)
@@ -427,6 +453,11 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _rv=repeated_shot_verdict(_hashes,means)
     m["repeated_shots"]=_rv["repeats"]
     defects.extend(_rv["defects"])
+    # Black segment (2026-12-26): 3s black at 10s scored 65 uncapped;
+    # see black_segment_verdict.
+    _bv=black_segment_verdict(means)
+    m["black_segments"]=_bv["segments"]
+    defects.extend(_bv["defects"])
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     score=max(0,100-15*len(defects)-5*len(freezes))
     # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
@@ -437,6 +468,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     if not m["has_audio"]: caps.append(("no audio stream",20))
     caps.extend(_sv["caps"])
     caps.extend(_rv["caps"])
+    caps.extend(_bv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

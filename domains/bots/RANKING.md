@@ -4,6 +4,6 @@
 
 1. **[aiogram](../../catalog/cards/aiogram.md)** (`aiogram`) [TESTED/70] ترخيص: MIT — وظيفته هنا: بوت Telegram رسمي Python، توكن سر وأقل صلاحيات
 2. **[Uptime Kuma](../../catalog/cards/uptime-kuma.md)** (`uptime-kuma`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مراقبة وتنبيه Telegram/Discord ذاتياً
-3. **[changedetection.io (website change monitoring)](../../catalog/cards/changedetection-io.md)** (`changedetection-io`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: بوت رصد تغير صفحات وتنبيه
+3. **[changedetection.io (website change monitoring)](../../catalog/cards/changedetection-io.md)** (`changedetection-io`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: بوت رصد تغير صفحات وتنبيه
 4. **[Langflow](../../catalog/cards/langflow.md)** (`langflow`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بناء وكلاء بلا كود كثير
 5. **[n8n](../../catalog/cards/n8n.md)** (`n8n`) [REJECTED/unscored] ترخيص: Sustainable Use License — وظيفته هنا: مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة — السبب: مجاني استضافة ذاتية داخلياً لكنه ليس مفتوح المصدر OSI وقيود تجارية/إعادة بيع؛ Langflow MIT أفضل ترخيصاً لنفس الفجوة

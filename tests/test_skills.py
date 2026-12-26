@@ -594,3 +594,17 @@ class CritiqueFormatVerdict(unittest.TestCase):
         # landscape: no aspect cap (not-vertical owns it); low-res
         # floor still fires on height<1280 as before
         self.assertEqual(rc.format_verdict(1920,1080,30)["caps"],[("low resolution",40)])
+class CritiqueBlackSegment(unittest.TestCase):
+    def test_black_segment_capped_clean_and_opening_pass(self):
+        # 2026-12-26: 3.0s black spliced at 10s into honey-golden-v2
+        # (85) scored 65 uncapped (generic freeze only); mid-Reel
+        # black run >=2s caps at 40, opening black stays first-frame's.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.black_segment_verdict([100.0]*20+[0.0]*6+[100.0]*20)
+        self.assertEqual(v["caps"],[("black segment",40)])
+        self.assertEqual(v["segments"][0]["from_s"],10.0)
+        self.assertEqual(v["segments"][0]["length_s"],3.0)
+        self.assertFalse(rc.black_segment_verdict([100.0]*40)["defects"])
+        self.assertFalse(rc.black_segment_verdict([0.0]*6+[100.0]*20)["defects"])
+        # brief 1s fade-through-black passes
+        self.assertFalse(rc.black_segment_verdict([100.0]*10+[0.0]*2+[100.0]*10)["defects"])
