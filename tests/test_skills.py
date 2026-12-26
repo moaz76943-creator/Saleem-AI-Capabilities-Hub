@@ -445,6 +445,25 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set())
         self.assertEqual([k["name"] for k in kept],["e/clean"])
         self.assertEqual(dropped["bad_keyword"],4)
+    def test_deepfake_clone_female_voice_filtered(self):
+        # 2026-12-26 planted: deepfake, voice-clone (singular),
+        # faceswap (no space) and female-voice tools passed as
+        # exceptional (4/4 noise); owner bans cloned voices/faces and
+        # women in image or voice. Clean control must pass.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        def repo(full,desc):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-26T00:00:00Z","license":{"spdx_id":"MIT"},
+              "description":desc,"topics":[]}
+        items=[("t",repo("a/deepfake-studio","create realistic deepfake videos")),
+               ("t",repo("b/voice-clone-pro","clone voices from 3 seconds")),
+               ("t",repo("c/female-voice-ai","natural female voice generator")),
+               ("t",repo("d/faceswapper","fast faceswap for reels")),
+               ("t",repo("e/clean","offline Arabic caption timing, no watermark"))]
+        kept,dropped=dt.filter_candidates(items,set(),set())
+        self.assertEqual([k["name"] for k in kept],["e/clean"])
+        self.assertEqual(dropped["bad_keyword"],4)
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis
@@ -636,3 +655,16 @@ class CritiqueFreezeSegment(unittest.TestCase):
         self.assertFalse(rc.freeze_segment_verdict([])["defects"])
         self.assertFalse(rc.freeze_segment_verdict([(0.0,3.0)])["defects"])
         self.assertFalse(rc.freeze_segment_verdict([(10.0,1.8)])["defects"])
+class CritiqueLoudnessFarOff(unittest.TestCase):
+    def test_far_off_loudness_capped_near_and_none_pass(self):
+        # 2026-12-26: honey-golden-v2 at -16dB (-30.54 LUFS) scored 70
+        # uncapped; deviation >6 LU from -14 caps at 40, small
+        # deviation stays a plain defect, None stays no-audio's cap.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.loudness_verdict(-30.54)
+        self.assertEqual(v["caps"],[("loudness far from -14 LUFS",40)])
+        self.assertEqual(rc.loudness_verdict(-6)["caps"],[("loudness far from -14 LUFS",40)])
+        self.assertFalse(rc.loudness_verdict(-14.5)["defects"])
+        self.assertTrue(rc.loudness_verdict(-17)["defects"])
+        self.assertFalse(rc.loudness_verdict(-17)["caps"])
+        self.assertFalse(rc.loudness_verdict(None)["defects"])

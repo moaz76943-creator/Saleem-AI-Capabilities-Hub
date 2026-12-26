@@ -29,7 +29,14 @@ BAD=["paid","premium","saas","api-key required","non-commercial","noncommercial"
      # passed as exceptional (owner: no watermark, no card, truly free
      # now). Phrases, not bare "watermark": "no watermark" still passes.
      "watermarked","a watermark","with watermark","credit card",
-     "waitlist","closed beta","proprietary","all rights reserved"]
+     "waitlist","closed beta","proprietary","all rights reserved",
+     # 2026-12-26 planted: deepfake, voice-clone (singular, not
+     # "voice cloning"), faceswap (no space) and female-voice tools
+     # passed as exceptional (owner: no cloned voices/faces, no women
+     # in image or voice). Bare "deepfake" also drops detectors —
+     # acceptable, a detector serves none of the five capabilities.
+     "deepfake","voice clone","clone voice","clone voices",
+     "clone any voice","faceswap","female voice","undress"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
 def _norm(s):
     # 2026-12-26 planted: desc hyphens were spaced but BAD phrases kept

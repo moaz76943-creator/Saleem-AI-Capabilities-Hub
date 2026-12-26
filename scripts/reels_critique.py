@@ -299,6 +299,23 @@ def freeze_segment_verdict(segments):
         caps.append(("frozen segment",40))
     return {"segments":segs,"defects":defects,"caps":caps}
 
+def loudness_verdict(loudness_lufs):
+    """Integrated-loudness verdict. Measured 2026-12-26: honey-golden-v2
+    attenuated -16dB (-30.54 LUFS, voice barely audible) scored 70 with
+    no cap -- only the generic loudness defect (-15) plus extra silence
+    defects, so simulate could rank a near-inaudible variant above a
+    clean one with several minor defects. Deviation >1.5 LU from -14 is
+    the existing defect; deviation >6 LU (viewer reaches for volume or
+    exits) caps at 40, mirroring black/white/freeze segments. None
+    (no audio) stays owned by the no-audio cap. Pure for testing."""
+    defects=[]; caps=[]
+    if loudness_lufs is not None and abs(loudness_lufs+14)>1.5:
+        defects.append((f"loudness {loudness_lufs} LUFS != -14",
+                        "ffmpeg-normalize to -14 LUFS, TP -1.5"))
+        if abs(loudness_lufs+14)>6:
+            caps.append(("loudness far from -14 LUFS",40))
+    return {"defects":defects,"caps":caps}
+
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -452,8 +469,10 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     r=run(["ffmpeg","-i",path,"-af","loudnorm=print_format=json","-f","null","-"])
     mm=re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["loudness_lufs"]=float(mm.group(1)) if mm else None
-    if m["loudness_lufs"] is not None and abs(m["loudness_lufs"]+14)>1.5:
-        defects.append((f"loudness {m['loudness_lufs']} LUFS != -14","ffmpeg-normalize to -14 LUFS, TP -1.5"))
+    # Far-off loudness (2026-12-26): -30.54 LUFS scored 70 uncapped;
+    # see loudness_verdict.
+    _lv=loudness_verdict(m["loudness_lufs"])
+    defects.extend(_lv["defects"])
     # Integrated loudness can pass while peaks clip on platform transcode.
     tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
@@ -532,6 +551,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_bv["caps"])
     caps.extend(_wv["caps"])
     caps.extend(_fv2["caps"])
+    caps.extend(_lv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

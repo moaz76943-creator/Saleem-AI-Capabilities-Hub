@@ -186,7 +186,7 @@
 - ltx-video [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/ltx-video.md
 - shotcut [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/shotcut.md
 - openwhispr [Application/UNDER_REVIEW/unscored] productivity,audio -> catalog/cards/openwhispr.md
-- deepfilternet [Model/UNDER_REVIEW/unscored] audio,arabic-voice,reels,ai-models -> catalog/cards/deepfilternet.md
+- deepfilternet [Model/EXPERIMENTAL/unscored] audio,arabic-voice,reels,ai-models -> catalog/cards/deepfilternet.md
 - detekt [Tool/EXPERIMENTAL/unscored] applications,android,productivity,quality-gates -> catalog/cards/detekt.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
@@ -197,7 +197,7 @@
 - miniflux [Service/EXPERIMENTAL/unscored] research,productivity -> catalog/cards/miniflux.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
 - roborazzi [Library/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
-- taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
+- taskwarrior [Tool/EXPERIMENTAL/unscored] productivity -> catalog/cards/taskwarrior.md
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
 - astryx [Library/UNDER_REVIEW/unscored] design,design-styles,agent-skills -> catalog/cards/astryx.md
 - cogvideox-2b [AI Model/EXPERIMENTAL/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md

@@ -9486,7 +9486,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "MIT, commercial use allowed",
    "output_rights": "Your task data yours (local DB, export JSON)",
    "usage_limits": "local, no quotas; sync server self-host only",
@@ -9506,8 +9506,9 @@
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "learning curve",
-    "sync setup complexity",
-    "hooks = code execution"
+    "sync setup complexity (TaskChampion backend)",
+    "hooks = code execution",
+    "no task binary in this VM - urgency/report behaviour unmeasured; cron+tracking stays primary"
    ],
    "primary_alternative": "Markdown checklists + cron (current)",
    "secondary_alternative": "none registered",
@@ -9521,9 +9522,9 @@
     "un-audited hooks",
     "replacing working cron/reminders without measured gain"
    ],
-   "maintenance_status": "active",
-   "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "maintenance_status": "active (stable 3.6.0, 2026-11-25)",
+   "next_review": "2027-01-09",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "productivity"
    ],
@@ -9534,7 +9535,7 @@
    "description": "CLI task manager with dependencies, recurrence, reports, sync (TaskChampion). 6,216 stars 2026-12-23.",
    "official_url": "https://github.com/GothenburgBitFactory/taskwarrior",
    "source_repository": "https://github.com/GothenburgBitFactory/taskwarrior",
-   "license": "MIT (LICENSE verified 2026-12-23)",
+   "license": "MIT (verified 2026-12-23; 6,222 stars 2026-12-26)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -9549,7 +9550,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "UNKNOWN",
+   "last_activity": "2026-12-21",
    "domain_notes": {
     "productivity": "CLI task manager with dependencies, recurrence, reports, sync (TaskChampion). 6,216 stars 2026-12-23."
    },
@@ -10820,7 +10821,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (weights license may restrict)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -10856,14 +10857,16 @@
    ],
    "installation_method": "UNKNOWN - pinned deepfilternet==0.5.6 isolated; audit deepfilterlib binary wheel",
    "usage_examples": "denoise owner-recorded voice before Reel mix (only with documented consent)",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: pinned install, synthetic speech+noise vs ffmpeg afftdn, SNR/artifact listening gate.",
+   "test_results": "AUDITED 2026-12-26, not executed, no score: 5,288 stars, code MIT OR Apache-2.0 dual; latest release 0.5.6 dated 2023-08-31, upstream dormant since (no releases/merged compat fixes), numpy<2 conflict stands, weights license UNKNOWN so no in-app/commercial use. Excellent and still used in production elsewhere, so kept per no-removal-for-non-use; ffmpeg afftdn stays primary. Retest only pinned+isolated vs afftdn on synthetic speech+noise with Arabic artifact listening gate.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "Arabic speech artifacts unmeasured",
-    "numpy<2 conflicts with newer stacks"
+    "numpy<2 conflicts with newer stacks",
+    "upstream dormant since 2023-08 release 0.5.6; own the upkeep",
+    "weights license UNKNOWN"
    ],
    "primary_alternative": "ffmpeg afftdn/anlmdn filters",
    "secondary_alternative": "sherpa-onnx enhancement candidate",
@@ -10893,7 +10896,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-26",
    "domain_priority": {
     "ai-models": 72,
     "audio": 70,
@@ -26769,7 +26772,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 34,
+  "under_review_cap": 32,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27321,6 +27324,24 @@
      "miniflux EXPERIMENTAL (16:26 viral-reels-makers cycle, live web audit 10074 stars Apache-2.0 release 2.3.7 2026-12-24, Go+PostgreSQL unmeasured here, hosted paid excluded, unscored, no code executed)"
     ],
     "added": "none - critique frozen-segment hard cap ours (3s held textured frame at 10s in honey-golden-v2 scored 65 uncapped before, 40 after, clean 85 unchanged); github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 34,
+    "to": 33,
+    "resolved": [
+     "taskwarrior EXPERIMENTAL (16:44 top-discovery cycle, live web audit 6222 stars MIT stable 3.6.0 2026-11-25 pushed ~2026-12-21, no task binary in VM, hooks=code execution, cron+tracking stays primary, unscored, no code executed)"
+    ],
+    "added": "none - daily_top gate now drops deepfake/voice-clone-singular/clone-voices/faceswap-no-space/female-voice/undress planted noise ours (4/4 passed before, 0 after, clean control kept); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 33,
+    "to": 32,
+    "resolved": [
+     "deepfilternet EXPERIMENTAL (17:26 simulation cycle, live web audit 5288 stars MIT/Apache-2.0 code, release 0.5.6 2023-08-31 dormant upstream, weights license UNKNOWN, numpy<2, ffmpeg afftdn stays primary, unscored, no code executed)"
+    ],
+    "added": "none - critique far-off loudness hard cap ours (-30.54 LUFS honey-golden-v2 scored 70 uncapped before, 40 after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },
