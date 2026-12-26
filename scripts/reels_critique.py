@@ -8,7 +8,7 @@ def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
     r=run(["ffprobe","-v","error","-show_entries",
-           "stream=codec_type,width,height,r_frame_rate,duration,channels,start_time:format=duration","-of","json",path])
+           "stream=codec_type,width,height,r_frame_rate,duration,channels,start_time,sample_rate:format=duration","-of","json",path])
     d=json.loads(r.stdout or "{}")
     streams=d.get("streams") or []
     s=next((x for x in streams if x.get("codec_type")=="video"),{})
@@ -26,6 +26,7 @@ def probe(path):
             "video_duration_s":_dur(s),"audio_duration_s":_dur(a),
             "video_start_s":_start(s),"audio_start_s":_start(a),
             "audio_channels":a.get("channels"),
+            "audio_sample_rate":int(a["sample_rate"]) if str(a.get("sample_rate","")).isdigit() else None,
             "has_audio":any(x.get("codec_type")=="audio" for x in streams),
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
 def _sample_hashes(path, step_s=0.5):
@@ -368,6 +369,21 @@ def av_sync_verdict(video_start_s,audio_start_s,has_audio):
             caps.append(("audio/video out of sync",40))
     return {"defects":defects,"caps":caps}
 
+def sample_rate_verdict(sample_rate,has_audio):
+    """Audio sample-rate verdict. Measured 2026-12-26: honey-golden-v2
+    (85, 96kHz) resampled to 8kHz telephone audio scored 85 = clean --
+    probe never read sample_rate, loudness/silence/channel checks all
+    hear the muffled voice fine, but consonants above 4kHz are gone and
+    the viewer hears a phone call. Floor 22050Hz caps at 40: Kokoro's
+    native 24kHz passes, 16kHz/8kHz do not; unknown/no-audio pass
+    (no-audio has its own cap). Pure for testing."""
+    defects=[]; caps=[]
+    if has_audio and sample_rate and sample_rate<22050:
+        defects.append((f"low audio sample rate {sample_rate}Hz (<22050 floor; muffled telephone voice)",
+            "re-export audio at 48kHz from the source voice; upsampling an 8/16kHz file does not restore consonants"))
+        caps.append(("low audio sample rate",40))
+    return {"defects":defects,"caps":caps}
+
 def channel_stats(path):
     """Per-channel RMS (dBFS) + L/R correlation from one stereo decode
     at 16kHz. Returns (rms_db list, correlation or None)."""
@@ -593,6 +609,10 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _cv=channel_verdict(m["channel_rms_db"],m["channel_correlation"],
                         m.get("audio_channels"))
     defects.extend(_cv["defects"])
+    # Telephone sample rate (2026-12-26): 8kHz scored 85 = clean; see
+    # sample_rate_verdict.
+    _srv=sample_rate_verdict(m.get("audio_sample_rate"),m["has_audio"])
+    defects.extend(_srv["defects"])
     # Integrated loudness can pass while peaks clip on platform transcode.
     tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
@@ -675,6 +695,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_sdv["caps"])
     caps.extend(_avv["caps"])
     caps.extend(_cv["caps"])
+    caps.extend(_srv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

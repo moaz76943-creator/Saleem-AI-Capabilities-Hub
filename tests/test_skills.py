@@ -730,3 +730,18 @@ class CritiqueAvSync(unittest.TestCase):
         self.assertFalse(rc.av_sync_verdict(0.5,0.5,True)["defects"])
         self.assertFalse(rc.av_sync_verdict(None,0.6,True)["defects"])
         self.assertFalse(rc.av_sync_verdict(0.0,0.6,False)["defects"])
+
+
+class CritiqueSampleRate(unittest.TestCase):
+    def test_telephone_capped_kokoro_native_passes(self):
+        # 2026-12-26: honey-golden-v2 (85) at 8kHz scored 85 = clean;
+        # <22050 caps at 40, Kokoro-native 24kHz and unknown pass.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertEqual(rc.sample_rate_verdict(8000,True)["caps"],
+                         [("low audio sample rate",40)])
+        self.assertEqual(rc.sample_rate_verdict(16000,True)["caps"],
+                         [("low audio sample rate",40)])
+        self.assertFalse(rc.sample_rate_verdict(24000,True)["defects"])
+        self.assertFalse(rc.sample_rate_verdict(48000,True)["defects"])
+        self.assertFalse(rc.sample_rate_verdict(None,True)["defects"])
+        self.assertFalse(rc.sample_rate_verdict(8000,False)["defects"])

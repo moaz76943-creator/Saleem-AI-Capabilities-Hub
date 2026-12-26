@@ -11658,7 +11658,7 @@
     "ai-models"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/Tongyi-MAI/Z-Image",
@@ -11669,13 +11669,13 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "last_release": "UNKNOWN",
    "next_review": "2026-12-30",
    "maintenance_status": "GitHub stars ~rising (documented 2026-12-23 search)",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
-   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "hardware_requirements": "GPU-class (16GB VRAM BF16, ~8GB FP8, ~6GB GGUF Q4); CPU-only here untested, download ~33GB FP32 / ~21GB BF16",
    "cpu_only_supported": false,
    "supported_platforms": [
     "Linux"
@@ -11688,10 +11688,11 @@
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "test_results": "2026-12-26 live web audit only, no weights downloaded/run: Apache-2.0 code+weights commercial, 6B 8-step, GPU-class above local hardware; Flow/Nano Banana stays primary; EXPERIMENTAL unscored, kept not removed for non-use",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "~12GB+ GPU class; CPU untested"
+    "6B S3-DiT, 8 steps; BF16 ~20.5GB in memory / 16GB VRAM class, FP8 ~8GB, GGUF Q4 ~6GB VRAM + quantized Qwen3-4B encoder; no GPU here so quality/speed vs Flow/Nano Banana unmeasured",
+    "HF weights declare apache-2.0 in card metadata, no LICENSE file in HF repo (GitHub LICENSE Apache-2.0); training-data rights UNKNOWN"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11730,7 +11731,7 @@
     "ai-models": "توليد صورة Apache أوزان، GPU-class",
     "reels": "Fast text-to-image, Apache-2.0"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-26"
   },
   {
    "id": "sdxl",
@@ -26873,7 +26874,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 28,
+  "under_review_cap": 27,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27479,6 +27480,15 @@
      "qwen-image EXPERIMENTAL (21:26 simulation cycle, connector+web audit QwenLM/Qwen-Image 8564 stars Apache-2.0 code+20B weights HEAD 6b5e1f5 2026-02-10, FP8 ~24GB VRAM, no GPU here, successor 2.1 research-license excluded, unscored, no code/weights executed)"
     ],
     "added": "none - critique A/V sync hard cap ours (audio start +0.589s honey-golden-v2 scored 85 before, 40 after; 8kHz/CRF45 planted gaps documented open); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 28,
+    "to": 27,
+    "resolved": [
+     "z-image-turbo EXPERIMENTAL (22:26 reels-critique-repair cycle, live web audit: Tongyi-MAI 6B 8-step Apache-2.0 code+weights commercial, BF16 16GB VRAM/FP8 ~8GB/GGUF Q4 ~6GB, no GPU here, unscored, no code/weights executed)"
+    ],
+    "added": "none - critique sample-rate hard cap ours (8kHz honey-golden-v2 scored 85 before, 40 after; CRF45 gap documented open); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

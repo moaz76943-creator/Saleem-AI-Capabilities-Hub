@@ -114,3 +114,5 @@
 {"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 dead-channel verdict: left-only stereo honey-golden-v2 85->40 capped"}
 {"date": "2026-12-26", "id": "flux1-schnell", "result": "partial", "note": "live web audit only: 12B Apache-2.0 weights commercial, HF-gated, no GPU here, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "gpt-code-video-skills", "result": "success", "note": "2026-12-26 daily_top gate personal/academic/research/eval/upgrade-Pro gate: planted noise 5/5 kept before, 0 after"}
+{"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 sample-rate verdict: 8kHz honey-golden-v2 85->40 capped"}
+{"date": "2026-12-26", "id": "z-image-turbo", "result": "partial", "note": "live web audit only: 6B Apache-2.0 weights commercial, GPU-class, no GPU here, EXPERIMENTAL unscored 2026-12-26"}
