@@ -8,7 +8,7 @@ def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
     r=run(["ffprobe","-v","error","-show_entries",
-           "stream=codec_type,width,height,r_frame_rate,duration,channels:format=duration","-of","json",path])
+           "stream=codec_type,width,height,r_frame_rate,duration,channels,start_time:format=duration","-of","json",path])
     d=json.loads(r.stdout or "{}")
     streams=d.get("streams") or []
     s=next((x for x in streams if x.get("codec_type")=="video"),{})
@@ -19,8 +19,12 @@ def probe(path):
     def _dur(x):
         try: return round(float(x.get("duration")),2)
         except (TypeError,ValueError): return None
+    def _start(x):
+        try: return round(float(x.get("start_time")),3)
+        except (TypeError,ValueError): return None
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
             "video_duration_s":_dur(s),"audio_duration_s":_dur(a),
+            "video_start_s":_start(s),"audio_start_s":_start(a),
             "audio_channels":a.get("channels"),
             "has_audio":any(x.get("codec_type")=="audio" for x in streams),
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
@@ -345,6 +349,25 @@ def stream_duration_verdict(video_duration_s,audio_duration_s,has_audio):
             caps.append(("audio stream longer than video",40))
     return {"defects":defects,"caps":caps}
 
+def av_sync_verdict(video_start_s,audio_start_s,has_audio):
+    """A/V start-offset verdict. Measured 2026-12-26: honey-golden-v2
+    (85) re-muxed with audio start_time +0.589s scored 85 = clean --
+    durations match, loudness matches, silencedetect timestamps shift
+    with the stream, so voice runs 0.6s behind every caption/scene
+    change and the loop tail is clipped. |offset| >0.25s caps at 40;
+    AAC priming/container offsets (~0.02s) and unknown starts pass.
+    Pure for testing."""
+    defects=[]; caps=[]
+    if has_audio and video_start_s is not None and audio_start_s is not None:
+        off=round(audio_start_s-video_start_s,3)
+        if abs(off)>0.25:
+            side="behind" if off>0 else "ahead of"
+            defects.append((f"audio starts {abs(off)}s {side} the video "
+                f"(voice out of sync with captions/scenes)",
+                "re-mux with aligned start times (aresample=async=1 / -shortest off, check itsoffset), then re-critique"))
+            caps.append(("audio/video out of sync",40))
+    return {"defects":defects,"caps":caps}
+
 def channel_stats(path):
     """Per-channel RMS (dBFS) + L/R correlation from one stereo decode
     at 16kHz. Returns (rms_db list, correlation or None)."""
@@ -553,6 +576,14 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _sdv=stream_duration_verdict(m.get("video_duration_s"),
                                  m.get("audio_duration_s"),m["has_audio"])
     defects.extend(_sdv["defects"])
+    # A/V sync offset (2026-12-26): +0.589s audio start scored 85 =
+    # clean; see av_sync_verdict.
+    _avv=av_sync_verdict(m.get("video_start_s"),m.get("audio_start_s"),
+                         m["has_audio"])
+    m["av_offset_s"]=(round(m["audio_start_s"]-m["video_start_s"],3)
+        if m.get("audio_start_s") is not None
+        and m.get("video_start_s") is not None else None)
+    defects.extend(_avv["defects"])
     # Dead channel / out of phase (2026-12-26): left-only stereo
     # scored 85 = clean; see channel_verdict.
     if m["has_audio"] and (m.get("audio_channels") or 0)>=2:
@@ -642,6 +673,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_fv2["caps"])
     caps.extend(_lv["caps"])
     caps.extend(_sdv["caps"])
+    caps.extend(_avv["caps"])
     caps.extend(_cv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:

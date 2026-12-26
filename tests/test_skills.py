@@ -715,3 +715,18 @@ class CritiqueDeadChannel(unittest.TestCase):
         self.assertFalse(rc.channel_verdict([-15.0,-16.5],0.9,2)["defects"])
         self.assertFalse(rc.channel_verdict([],None,1)["defects"])
         self.assertFalse(rc.channel_verdict([None,None],None,2)["defects"])
+
+class CritiqueAvSync(unittest.TestCase):
+    def test_offset_capped_priming_and_equal_shift_pass(self):
+        # 2026-12-26: honey-golden-v2 (85) re-muxed audio start +0.589s
+        # scored 85 = clean; |offset|>0.25s caps at 40, AAC priming
+        # (~0.023s), equal shift of both streams and unknown pass.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.av_sync_verdict(0.0,0.589,True)
+        self.assertEqual(v["caps"],[("audio/video out of sync",40)])
+        self.assertEqual(rc.av_sync_verdict(0.0,-0.4,True)["caps"],
+                         [("audio/video out of sync",40)])
+        self.assertFalse(rc.av_sync_verdict(0.0,0.023,True)["defects"])
+        self.assertFalse(rc.av_sync_verdict(0.5,0.5,True)["defects"])
+        self.assertFalse(rc.av_sync_verdict(None,0.6,True)["defects"])
+        self.assertFalse(rc.av_sync_verdict(0.0,0.6,False)["defects"])

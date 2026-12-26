@@ -11569,7 +11569,7 @@
     "ai-models"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/QwenLM/Qwen-Image",
@@ -11580,13 +11580,13 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "last_release": "UNKNOWN",
    "next_review": "2026-12-30",
-   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "maintenance_status": "QwenLM/Qwen-Image 8,564 stars; HEAD 6b5e1f5 2026-02-10 (repo quiet since; successor Qwen-Image-2.1 under separate research license, NOT this Apache entry) audited 2026-12-26",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
-   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "hardware_requirements": "20B MMDiT + Qwen2.5-VL encoder: bf16 ~41GB weights, FP8 ~24GB VRAM, GGUF Q4 ~14GB VRAM; this VM 4 vCPU/7GB RAM/no GPU, CPU unmeasured",
    "cpu_only_supported": false,
    "supported_platforms": [
     "Linux"
@@ -11598,11 +11598,14 @@
     "pinned weights + runtime (ComfyUI/diffusers)"
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "usage_examples": "UNKNOWN - retest on real GPU: hero scene + Arabic text-in-image A/B vs Flow/Nano Banana, pinned revision+checksum",
+   "test_results": "AUDIT ONLY 2026-12-26, no code/weights executed or downloaded, unscored: GitHub connector confirms QwenLM/Qwen-Image 8,564 stars, Apache-2.0 LICENSE file, HEAD 6b5e1f5 2026-02-10; web audit: 20B weights Apache-2.0 commercial, ~57.7GB download, FP8 needs ~24GB VRAM. No GPU/7GB RAM here so quality/time/Arabic-text unmeasured; Flow/Nano Banana stays primary. Excellent model kept EXPERIMENTAL, not removed for non-use; successor 2.1 research-license excluded from this entry.",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "heavy; Arabic text quality unmeasured"
+    "20B heavy; no GPU here, CPU untested",
+    "repo HEAD 2026-02-10, development moved to successors with different licenses",
+    "Arabic text quality unmeasured",
+    "training-data rights UNKNOWN"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11625,7 +11628,7 @@
    },
    "license_layers": {
     "code": "Apache-2.0",
-    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "weights": "Apache-2.0 (20B base weights; Qwen-Image-2.1 research license excluded)",
     "data": "UNKNOWN - training data rights not documented here",
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
@@ -11641,7 +11644,7 @@
     "ai-models": "توليد صورة Apache أوزان، GPU-class",
     "reels": "Text-to-image + editing, Apache-2.0"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-26"
   },
   {
    "id": "z-image-turbo",
@@ -26870,7 +26873,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 29,
+  "under_review_cap": 28,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27467,6 +27470,15 @@
      "flux1-schnell EXPERIMENTAL (20:26 top-discovery cycle, live web audit: 12B Apache-2.0 weights commercial, HF-gated download, no GPU/7GB RAM here vs 8-16GB VRAM quantized floor, unscored, no code/weights executed)"
     ],
     "added": "none - daily_top gate now drops personal/academic/research/evaluation-only + upgrade-to-Pro planted noise ours (5/5 passed before, 0 after, clean commercial control kept); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 29,
+    "to": 28,
+    "resolved": [
+     "qwen-image EXPERIMENTAL (21:26 simulation cycle, connector+web audit QwenLM/Qwen-Image 8564 stars Apache-2.0 code+20B weights HEAD 6b5e1f5 2026-02-10, FP8 ~24GB VRAM, no GPU here, successor 2.1 research-license excluded, unscored, no code/weights executed)"
+    ],
+    "added": "none - critique A/V sync hard cap ours (audio start +0.589s honey-golden-v2 scored 85 before, 40 after; 8kHz/CRF45 planted gaps documented open); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },
