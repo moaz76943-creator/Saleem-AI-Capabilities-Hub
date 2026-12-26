@@ -4,10 +4,10 @@
 
 1. **[Model Card Guard Checker (ours)](../../catalog/cards/model-guard-check.md)** (`model-guard-check`) [TESTED/80] ترخيص: MIT — وظيفته هنا: بوابة ترخيص أوزان وحجم قبل التنزيل
 2. **[Silero VAD (voice activity detection)](../../catalog/cards/silero-vad.md)** (`silero-vad`) [TESTED/80] ترخيص: MIT — وظيفته هنا: VAD كشف كلام خفيف MIT CPU
-3. **[Depth Anything V2 Small (ONNX depth parallax)](../../catalog/cards/depth-anything-v2-small.md)** (`depth-anything-v2-small`) [TESTED/78] ترخيص: Apache-2.0 Small code+weights ONLY — وظيفته هنا: 20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0
-4. **[Fairforth Align (20M CPU forced aligner)](../../catalog/cards/fairforth-align.md)** (`fairforth-align`) [TESTED/78] ترخيص: Apache-2.0 code and weights — وظيفته هنا: 20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0
-5. **[llmfit (local LLM hardware fit)](../../catalog/cards/llmfit.md)** (`llmfit`) [TESTED/76] ترخيص: MIT — وظيفته هنا: يرتب 16400 نموذج محلي حسب عتادك قبل التنزيل (مختبر 2.4ث).
-6. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [TESTED/76] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: OCR عربي/ألماني Apache CPU خفيف
+3. **[Fairforth Align (20M CPU forced aligner)](../../catalog/cards/fairforth-align.md)** (`fairforth-align`) [TESTED/78] ترخيص: Apache-2.0 code and weights — وظيفته هنا: 20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0
+4. **[llmfit (local LLM hardware fit)](../../catalog/cards/llmfit.md)** (`llmfit`) [TESTED/76] ترخيص: MIT — وظيفته هنا: يرتب 16400 نموذج محلي حسب عتادك قبل التنزيل (مختبر 2.4ث).
+5. **[Tesseract OCR (on-screen text extraction)](../../catalog/cards/tesseract-ocr.md)** (`tesseract-ocr`) [TESTED/76] ترخيص: Apache-2.0 code and tessdata models — وظيفته هنا: OCR عربي/ألماني Apache CPU خفيف
+6. **[Depth Anything V2 Small (ONNX depth parallax)](../../catalog/cards/depth-anything-v2-small.md)** (`depth-anything-v2-small`) [TESTED/74] ترخيص: Apache-2.0 Small code+weights ONLY — وظيفته هنا: 24.8M ViT-S monocular depth, fp32 ONNX 99MB Apache-2.0 (Small only)
 7. **[multilingual-e5-small](../../catalog/cards/multilingual-e5-small.md)** (`multilingual-e5-small`) [TESTED/74] ترخيص: MIT — وظيفته هنا: تضمين 118M عربي/ألماني 384d MIT أوزان؛ TESTED 74 ديدوب مواضيع AUC 0.833 مقابل 0.292 أساس، علم مراجعة لا رفض
 8. **[Pocket TTS (Kyutai 100M CPU English)](../../catalog/cards/pocket-tts.md)** (`pocket-tts`) [TESTED/74] ترخيص: Weights CC-BY-4.0 — وظيفته هنا: Kyutai Pocket TTS 100M CPU CC-BY
 9. **[Kokoro-82M](../../catalog/cards/kokoro-tts.md)** (`kokoro-tts`) [TESTED/73] ترخيص: Apache-2.0 — وظيفته هنا: TTS إنجليزي 82M Apache، لا عربي/ألماني

@@ -196,6 +196,19 @@ def analyze(text, duration=None, lang="auto", script=None):
                 continue  # top brand/badge style: not the caption
             if align in (1, 3):
                 warnings.append(f"style {name}: Alignment {align} != 2 (bottom-center)")
+            # v2.5 locked spec: transparent caption, NO black box.
+            # BorderStyle 3 = opaque box behind text (BackColour);
+            # ASS colour alpha 00=opaque .. FF=transparent, so a
+            # BorderStyle-3 style only escapes if fully transparent.
+            # Guard never read BorderStyle: a boxed caption passed.
+            if str(st.get("borderstyle", "1")).strip() == "3":
+                m = re.match(r"&H([0-9A-Fa-f]{2})", st.get("backcolour", ""))
+                alpha = int(m.group(1), 16) if m else 0
+                if alpha < 0xF0:
+                    defects.append(f"style {name}: BorderStyle 3 opaque box "
+                                   f"(BackColour alpha {alpha:02X}) — locked spec: transparent, no black box")
+                else:
+                    warnings.append(f"style {name}: BorderStyle 3 but BackColour fully transparent")
             try:
                 fs = float(st.get("fontsize", 0)) * scale
                 lo, warn = (64, 76) if lang == "en" else (44, 44)
@@ -263,6 +276,11 @@ def analyze(text, duration=None, lang="auto", script=None):
             defects.append(f"cue {i+1}: {len(lines)} lines > 2")
         if any(visible_len(l) > 30 for l in lines):
             defects.append(f"cue {i+1}: line > 30 chars")
+        # v2.5 locked factory spec: caption chunk <= 15 chars (94px
+        # auto-fit, width <= 860px). Guard allowed 30-char lines, so
+        # 18-19 char chunks (real honey v6) passed this check.
+        if lang == "en" and visible_len(plain) > 15:
+            defects.append(f"cue {i+1}: chunk {visible_len(plain)} chars > 15 (locked caption spec)")
         if any(ch in BIDI for ch in plain):
             defects.append(f"cue {i+1}: bidi control character")
         if "ــ" in plain:

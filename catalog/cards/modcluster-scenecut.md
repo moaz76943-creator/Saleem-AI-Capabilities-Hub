@@ -1,4 +1,4 @@
-# ModCluster scene-cut detector (int8 ONNX) — rank #292 overall
+# ModCluster scene-cut detector (int8 ONNX) — rank #294 overall
 
 - **ID:** `modcluster-scenecut` · **Type:** Model · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, quality-gates · **Evidence:** TESTED · **Last verified:** 2026-12-25

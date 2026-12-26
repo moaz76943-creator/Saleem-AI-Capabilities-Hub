@@ -6722,7 +6722,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -6769,8 +6769,8 @@
     "Robolectric"
    ],
    "installation_method": "UNKNOWN - pin version in Gradle version catalog after auditing release; never dynamic versions",
-   "test_results": "Not tested this cycle: no Java/Gradle in this VM. Next: isolated sample Compose screen (Arabic RTL text) screenshot vs Paparazzi, render time/RAM, diff sensitivity.",
-   "current_status": "UNDER_REVIEW",
+   "test_results": "Connector audit 2026-12-26 (README blob ecf8652, no code executed): Robolectric Native Graphics screenshot testing, Paparazzi-incompatible-with-Robolectric gap documented; Apache-2.0. No Java/Gradle in this VM, so render/RAM/Arabic-RTL unmeasured -> EXPERIMENTAL unscored; retest head-to-head vs Paparazzi on an Arabic RTL Compose sample when a JDK/Android project is available.",
+   "current_status": "EXPERIMENTAL",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
     "Robolectric rendering is not a real device (fonts/GPU may differ)",
@@ -25959,7 +25959,7 @@
   },
   {
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (depth maps of your own images)",
    "usage_limits": "unlimited local after pinned model download; cap input short side <=308 on this VM (518 OOM-killed)",
    "supported_platforms": [
@@ -25986,37 +25986,36 @@
    "license": "Apache-2.0 Small code+weights ONLY (Base/Large/Giant CC-BY-NC-4.0 - never use)",
    "commercial_rights": "allowed for Small checkpoint (Apache-2.0); larger checkpoints non-commercial",
    "required_permissions": "local process; network only for pinned model download",
-   "hardware_requirements": "CPU only, no torch/GPU; venv 201MB, model 27MB; load 4.1s warm, align ~2.7s per 25.8s voice (shared CPU)",
+   "hardware_requirements": "CPU only, no torch/GPU; fp32 ONNX 99MB; infer 5.5-6.2s/image warm at short-side 308 on this VM; 518 OOM-killed twice",
    "dependencies": [
     "onnxruntime",
     "numpy",
-    "soundfile",
-    "soxr",
-    "huggingface-hub"
+    "Pillow"
    ],
-   "installation_method": "Isolated venv pip fairforth-align==0.2.0, tested 2026-12-25; delete venv+HF cache to roll back",
-   "usage_examples": "Aligner()(voice.wav, script) -> 71/71 honey words; sentence starts MAE 19ms vs Kokoro segment boundaries",
-   "test_results": "benchmarks/RESULTS-2026-12-25-fairforth-align.md (kite 62w START MAE 47ms 100% within 100ms vs proportional 246ms/31%; honey karaoke lag max 280ms exposed)",
-   "quality_score": 78,
+   "installation_method": "Isolated /tmp venv onnxruntime 1.32.0 + pinned onnx-community/depth-anything-v2-small fp32 ONNX (sha256 afb6a5c2..df10c), tested 2026-12-25; delete venv+model to roll back",
+   "usage_examples": "depth=infer(honey still @308 short side) -> subject 0.918 vs background 0.455; 2s/60f parallax amp<=18px@1080",
+   "test_results": "benchmarks/RESULTS-2026-12-25-depth-parallax.md (intra-subject std 0.63px vs rembg 0.00; seam max grad 11.5 vs 19.6; 518 OOM) + benchmarks/RESULTS-2026-12-26-raymarch-steps-float.md (ray16 PSNR +0.7..0.9dB vs naive; float depth no gain; hybrid killed slower)",
+   "quality_score": 74,
    "evidence_level": "TESTED_NARROW",
    "current_status": "TESTED",
-   "security_status": "REVIEWED narrow: Apache wheel+ONNX data model, isolated venv, no repo code run, local audio only",
+   "security_status": "REVIEWED narrow: ONNX data model in isolated venv, no repo code run, local images only",
    "known_limitations": [
-    "English sample only; 60-language/Arabic claims untested (Arabic production paused)",
-    "reference was edge WordBoundary, not human marks; vendor 66%-within-20ms NOT reproduced (8% here)",
-    "201MB venv (onnxruntime stack) vs 27MB model",
-    "HF download needed once - pin/cache blob, never live-download mid-render"
+    "Small checkpoint ONLY is Apache-2.0; Base/Large/Giant CC-BY-NC-4.0 never use",
+    "input short side <=308 on this VM (518 OOM-killed twice)",
+    "subject depth saturates: intra-subject motion small (std 0.63px); keep parallax amp <=18px@1080 to avoid edge-sliver stretch",
+    "one still tested (honey); no full-Reel judged prototype yet"
    ],
-   "primary_alternative": "edge-tts WordBoundary when edge voice used (exact by construction)",
-   "secondary_alternative": "chunk-only captions (no word highlight) if aligner unavailable",
-   "offline_alternative": "itself after model download",
+   "primary_alternative": "rembg u2netp 2-layer 2.5D (locked GOLDEN factory method)",
+   "secondary_alternative": "flat pan / HUD motion when depth seam defects appear",
+   "offline_alternative": "itself after pinned model download",
    "recommended_uses": [
-    "Word-highlight karaoke timing for local-voice (Kokoro) English Reels: align script to final voice wav, chunk from measured starts, break at sentence gaps"
+    "Continuous depth parallax 2.5D from one Nano Banana/Flow still for post-GOLDEN candidate track",
+    "Softer seam than rembg 2-layer on hero stills"
    ],
    "when_not_to_use": [
-    "proportional/estimated timing substitute claims beyond measured sample",
-    "Arabic captions before an Arabic A/B test",
-    "live model download during render"
+    "locked GOLDEN factory renders (five tools only) until a judged >85 prototype adopts it",
+    "parallax amp >18px@1080",
+    "larger DA2 checkpoints (non-commercial)"
    ],
    "maintenance_status": "active (0.2.0 2026-12-20, model v2)",
    "compatibility_evidence": {
@@ -26031,9 +26030,9 @@
    },
    "license_layers": {
     "code": "Apache-2.0",
-    "weights": "Apache-2.0, commercial yes",
-    "data": "LibriSpeech MFA times + FLEURS, CC BY 4.0 per model card",
-    "audio": "none (your audio)",
+    "weights": "Apache-2.0 Small only, commercial yes; Base/Large/Giant CC-BY-NC-4.0",
+    "data": "UNKNOWN - not documented; verify before in-app/commercial use",
+    "audio": "none",
     "fonts": "none",
     "service": "local only"
    },
@@ -26044,12 +26043,11 @@
     "quality-gates": 76
    },
    "domain_notes": {
-    "captions-rtl": "مختبر ضيق 78: توقيت كلمات مقاس لصوت Kokoro المحلي، MAE 47ms؛ بديل التقدير النسبي المقتول.",
-    "reels": "Measured karaoke timing for local-voice English Reels; exposes current 280ms highlight lag.",
-    "ai-models": "20M wav2vec2 CTC aligner, int8 ONNX 27MB Apache-2.0",
-    "quality-gates": "Sentence-start MAE 19ms vs segment boundaries; feeds held-highlight gate"
+    "3d-motion": "TESTED_NARROW 74: continuous depth parallax beats rembg seam/motion metrics on honey still; ray16 +0.7..0.9dB vs naive, float/hybrid no gain (2026-12-26)",
+    "reels": "Candidate 2.5D motion from one still; not in locked factory",
+    "ai-models": "24.8M ViT-S monocular depth, fp32 ONNX 99MB Apache-2.0 (Small only)"
    },
-   "last_activity": "2026-12-25",
+   "last_activity": "2026-12-26",
    "score": 74,
    "status": "TESTED_NARROW"
   },
@@ -26395,11 +26393,185 @@
     "quality-gates": "بوابة ملف نهائي ببصمة منتصف اللقطة خارج الكابشن.",
     "reels": "صور نفس الـanchor لا تصنع لقطتين متتاليتين شبه متطابقتين."
    }
+  },
+  {
+   "version": "UNKNOWN",
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-26",
+   "commercial_rights": "CC0 commercial allowed, attribution optional",
+   "output_rights": "UNKNOWN",
+   "usage_limits": "UNKNOWN",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS",
+    "Android/Termux"
+   ],
+   "required_permissions": "UNKNOWN - verify least-privilege before install",
+   "hardware_requirements": "CPU trivial; 130 short ogg",
+   "dependencies": [],
+   "installation_method": "Selective single files only (raw.githubusercontent Mcamento8/open-game-sfx-index audio/impact-sounds/) or kenney.nl zip; verify CC0 at kenney.nl; never commit audio here",
+   "usage_examples": "gain -23dB before mix under -14 LUFS voice; max 1 per shot on physical contact only; wood/soft/footstep/generic only",
+   "test_results": "benchmarks/RESULTS-2026-12-26-kenney-impact-sfx.md: 6 files measured, onset 0ms, endpoints -39..-50dBrel clean, raw peak -0.9..-1.2dB hot; glass conc0.182/metal conc0.117 ringing excluded",
+   "quality_score": 73,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
+   "known_limitations": [
+    "OGG lossy, no sync metadata",
+    "raw peaks hot -1dB: gain -23dB before mixing",
+    "glass/metal/bell tonal ring excluded (music-like)",
+    "no whoosh/water/stretch"
+   ],
+   "primary_alternative": "sfx-kit",
+   "secondary_alternative": "kenney-ui-audio",
+   "offline_alternative": "ffmpeg",
+   "fallback_instructions": "Keep current ffmpeg/GSAP pipeline; candidate is optional.",
+   "rollback_instructions": "Remove isolated install; production pipeline unchanged.",
+   "recommended_uses": [
+    "ارتطام فيزيائي CC0 تجاري صريح: خشب/ناعم/خطوات فقط"
+   ],
+   "when_not_to_use": [
+    "glass/metal/bell ringing",
+    "whoosh/water (not in pack)",
+    "raw level without -23dB gain"
+   ],
+   "maintenance_status": "active (verified 2026-12-26)",
+   "next_review": "2027-01-02",
+   "current_status": "TESTED",
+   "domains": [
+    "sfx-clean",
+    "audio",
+    "arabic-assets"
+   ],
+   "id": "kenney-impact-sounds",
+   "name": "Kenney Impact Sounds",
+   "type": "Dataset",
+   "category": "video",
+   "description": "130 مؤثر ارتطام/foley فيزيائي CC0 (خشب/ناعم/خطوات)؛ زجاج/معدن/جرس مستبعد رنين نغمي",
+   "official_url": "https://kenney.nl/assets/impact-sounds",
+   "source_repository": "Mcamento8/open-game-sfx-index (selective single-file mirror); original kenney.nl",
+   "license": "CC0-1.0",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED",
+    "Android/Termux": "DOCUMENTED"
+   },
+   "usage_stats": "not used yet",
+   "domain_priority": {
+    "sfx-clean": 90,
+    "audio": 70,
+    "arabic-assets": 80
+   },
+   "domain_notes": {
+    "sfx-clean": "130 ارتطام فيزيائي CC0؛ خشب/ناعم/خطوات فقط، رنين مستبعد",
+    "audio": "physical impact CC0",
+    "arabic-assets": "مؤثرات CC0 تجارية صريحة"
+   },
+   "license_layers": {
+    "code": "n/a",
+    "weights": "n/a",
+    "data": "n/a",
+    "audio": "CC0-1.0 (kenney.nl pack page, commercial explicit, credit optional)",
+    "fonts": "n/a",
+    "service": "n/a - local"
+   },
+   "last_activity": "2026-12-26",
+   "cpu_only_supported": true
+  },
+  {
+   "version": "git depth-1 clone 2026-12-26 (no release pin; skill folder)",
+   "last_release": "repo created 2026-12-13, verified 2026-12-26",
+   "last_verified": "2026-12-26",
+   "commercial_rights": "MIT commercial allowed, no paid tier, no per-render fees",
+   "output_rights": "yours",
+   "usage_limits": "local only; Node>=22 + ffmpeg + Chromium-family; Remotion path excluded (license layer)",
+   "supported_platforms": [
+    "Linux",
+    "Windows",
+    "macOS"
+   ],
+   "required_permissions": "local files + headless Chrome; no account/API key",
+   "hardware_requirements": "Node 24 tested, ffmpeg 9.1, Playwright-cache Chromium headless shell",
+   "dependencies": [
+    "node",
+    "ffmpeg",
+    "chrome"
+   ],
+   "installation_method": "git clone --depth 1 (isolated); copy skills/motion-director; no npm install (zero deps)",
+   "usage_examples": "node scripts/doctor.mjs; node scripts/render.mjs stills film.html; node scripts/render.mjs video film.html --out out.mp4; node scripts/render.mjs energy out.mp4",
+   "test_results": "TESTED 2026-12-26 isolated own 2s 1080x1920 hook: stills+preflight 8.6s (safe-area warning caught headline y200), video 60f 16.0s bt709, re-render byte-identical sha256; energy graph overstates stillness (MAD 0.495 drift flagged hold) advisory only. Head-to-head seek2mp4 9.5s faster, givemotion 27.2-39.7s with caption blocks stays preferred. benchmarks/RESULTS-2026-12-26-motion-director.md",
+   "quality_score": 75,
+   "evidence_level": "TESTED_NARROW",
+   "security_status": "MIT source read before run: scripts spawn only ffmpeg/ffprobe/which/Chromium; no fetch/telemetry/analytics; no account/API key",
+   "known_limitations": [
+    "flat HTML look - not 3D film quality, banned as full-Reel style",
+    "no caption blocks (givemotion wider)",
+    "energy graph advisory: slow drift flagged as hold",
+    "young project (2026-12-13), no pinned release",
+    "render 16s/2s full-size: full Reel unmeasured"
+   ],
+   "primary_alternative": "givemotion (preferred HTML-template track)",
+   "secondary_alternative": "seek2mp4 (fastest render)",
+   "offline_alternative": "ffmpeg/Manim",
+   "fallback_instructions": "Keep givemotion/seek2mp4; motion-director complementary preflight/energy audit + deterministic iteration only. NOT in locked Muse-4 factory.",
+   "rollback_instructions": "Delete isolated clone; production unchanged.",
+   "recommended_uses": [
+    "preflight safe-area audit لنصوص غير الكابشن قبل الرندر",
+    "رندر حتمي قابل لإعادة الإنتاج byte-identical لتكرار القوالب/HUD"
+   ],
+   "when_not_to_use": [
+    "بديل عن مسار 3D animated-film أو محرك Muse 4 المقفل",
+    "بوابة energy كحكم سكون (استشاري فقط)"
+   ],
+   "maintenance_status": "active (verified 2026-12-26)",
+   "next_review": "2027-01-02",
+   "current_status": "TESTED",
+   "domains": [
+    "motion-graphics",
+    "ready-templates"
+   ],
+   "id": "motion-director",
+   "name": "Motion Director (agent skill)",
+   "type": "Tool",
+   "category": "video",
+   "description": "مهارة وكيل: فيلم HTML كدالة نقية للزمن، صفر تبعيات، رندر حتمي + preflight safe-area + energy graph",
+   "official_url": "https://github.com/LEVYJOHAN/motion-director",
+   "source_repository": "https://github.com/LEVYJOHAN/motion-director",
+   "license": "MIT",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "local_path": "",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED",
+    "Windows": "DOCUMENTED",
+    "macOS": "DOCUMENTED"
+   },
+   "usage_stats": "tested 2026-12-26, not in production",
+   "domain_priority": {
+    "motion-graphics": 78,
+    "ready-templates": 74
+   },
+   "domain_notes": {
+    "motion-graphics": "deterministic zero-dep render + preflight/energy audit, 16s/2s full-size",
+    "ready-templates": "stage.html + motion-kit.js + 15 reference files; no caption blocks"
+   },
+   "license_layers": {
+    "code": "MIT",
+    "weights": "n/a",
+    "data": "UNKNOWN",
+    "audio": "UNKNOWN",
+    "fonts": "UNKNOWN - system fonts in test, verify before shipping",
+    "service": "n/a local"
+   },
+   "last_activity": "2026-12-26",
+   "cpu_only_supported": true
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 45,
+  "under_review_cap": 44,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -26868,6 +27040,15 @@
      "habibi-tts EXPERIMENTAL (02:26 top-discovery cycle, connector audit HEAD 7ed86e1 v0.1.4 2026-12-20, MIT code, MSA-specialized weights Apache-2.0, unified/SAU/UAE CC-BY-NC-SA excluded, heavy torch CPU unmeasured, cloning-risk reference, human listening gate, unscored, no code executed)"
     ],
     "added": "none - daily_top gate now normalizes hyphen/underscore both sides + drops CC-BY-NC SPDX/LicenseRef (planted non-commercial noise 3/4 passed before, 0 after); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 45,
+    "to": 44,
+    "resolved": [
+     "roborazzi EXPERIMENTAL (03:26 simulation cycle, connector README blob ecf8652 audit, Apache-2.0, Robolectric RNG screenshot testing; no Java/Gradle in VM so Arabic-RTL/render unmeasured, unscored, no code executed)"
+    ],
+    "added": "none - simulate collect_results truthful retry bookkeeping ours (planted silence_s=-1 corrected retry crashed main KeyError before, mapped requested->corrected after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

@@ -8,5 +8,6 @@
 4. **[foleykit (rudqlsdla)](../../catalog/cards/foleykit.md)** (`foleykit`) [TESTED/77] ترخيص: MIT — وظيفته هنا: 1000 CC0 مع peak دقيق ≤5ms؛ خام ساخن وmp3، انتقائي بعد إصلاح
 5. **[Kenney UI Audio](../../catalog/cards/kenney-ui-audio.md)** (`kenney-ui-audio`) [TESTED/76] ترخيص: CC0-1.0 — وظيفته هنا: 50 مؤثر واجهة CC0 نظيف بلا موسيقى، تجاري صريح
 6. **[Sonniss #GameAudioGDC SFX Bundle](../../catalog/cards/sonniss-gdc-sfx.md)** (`sonniss-gdc-sfx`) [TESTED/74] ترخيص: Sonniss GDC Bundle License v2.0 — وظيفته هنا: مؤثرات احترافية نظيفة مرخصة تجارياً صراحة للريلز، أوسع من jsfxr الإجرائي؛ تنزيل انتقائي وفلترة خطوط حمراء
-7. **[jsfxr (procedural 8-bit SFX)](../../catalog/cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — وظيفته هنا: click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop
-8. **[earshot (procedural SFX by description)](../../catalog/cards/earshot.md)** (`earshot`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مرشح whoosh/foley بالوصف بعد تدقيق المصدر والأمان؛ استبعد حلقات الموسيقى
+7. **[Kenney Impact Sounds](../../catalog/cards/kenney-impact-sounds.md)** (`kenney-impact-sounds`) [TESTED/73] ترخيص: CC0-1.0 — وظيفته هنا: 130 ارتطام فيزيائي CC0؛ خشب/ناعم/خطوات فقط، رنين مستبعد
+8. **[jsfxr (procedural 8-bit SFX)](../../catalog/cards/jsfxr.md)** (`jsfxr`) [TESTED/66] ترخيص: Unlicense — وظيفته هنا: click/blip رجعي فقط بمعاملات مثبتة وتطبيع -12dB؛ لا whoosh/pop
+9. **[earshot (procedural SFX by description)](../../catalog/cards/earshot.md)** (`earshot`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: مرشح whoosh/foley بالوصف بعد تدقيق المصدر والأمان؛ استبعد حلقات الموسيقى

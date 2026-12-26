@@ -69,9 +69,25 @@ def trial(variant):
     except Exception as e:  # misuse check: retry once with corrected settings
         fixed=dict(variant,hook_delay_s=0,silence_s=0)
         try:
-            r=render(fixed,path); r["retry_after_failure"]=str(e)[:200]; return r
+            r=render(fixed,path); r["retry_after_failure"]=str(e)[:200]
+            r["requested_variant"]=variant; return r
         except Exception as e2:
             return {"variant":variant,"error":str(e2)[:300],"score":-1}
+def collect_results(variants,fresh_results,seen):
+    """Bookkeep one round truthfully. A misuse-retry renders CORRECTED
+    parameters, so its result is keyed by the corrected variant and mapped
+    back to the requested one; keying only by the rendered variant made
+    main() KeyError on the requested key (measured 2026-12-26, planted
+    silence_s=-1) and would credit the corrected score to bad parameters."""
+    for r in fresh_results: seen[variant_key(r["variant"])]=r
+    by_request={variant_key(r.get("requested_variant",r["variant"])):r
+                for r in fresh_results}
+    results=[]
+    for v in variants:
+        r=by_request.get(variant_key(v)) or seen[variant_key(v)]
+        results.append(dict(r,requested_variant=v,
+                            cached=variant_key(v) not in by_request))
+    return results
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--rounds",type=int,default=2)
     ap.add_argument("--workers",type=int,default=2); ap.add_argument("--budget-s",type=float,default=600)
@@ -85,10 +101,8 @@ def main():
         # used to be rendered again every round (~23s/proxy on shared CPU)
         fresh=[v for v in variants if variant_key(v) not in seen]
         with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(a.workers,4))) as ex:
-            for r in ex.map(trial,fresh): seen[variant_key(r["variant"])]=r
-        results=[dict(seen[variant_key(v)],variant=v,
-                      cached=variant_key(v) not in {variant_key(f) for f in fresh})
-                 for v in variants]
+            fresh_results=list(ex.map(trial,fresh))
+        results=collect_results(variants,fresh_results,seen)
         results.sort(key=lambda r:-r["score"])
         with open(os.path.join(OUT,"results.jsonl"),"a",encoding="utf-8") as f:
             for r in results: f.write(json.dumps({"round":rnd,**r},ensure_ascii=False)+"\n")

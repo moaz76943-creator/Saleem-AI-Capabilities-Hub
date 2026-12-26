@@ -1,4 +1,4 @@
-# OpenSRE (Tracer-Cloud) — rank #264 overall
+# OpenSRE (Tracer-Cloud) — rank #266 overall
 
 - **ID:** `opensre` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** engineering, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

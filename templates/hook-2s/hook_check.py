@@ -158,6 +158,49 @@ def opening_script_defects(sentences, wpm=160):
                      "words_2_5_est": round(words_2_5, 1),
                      "opening_sentences_checked": len(sentences)}
 
+# Hook-payoff closure (2026-12-26 hook cycle): every gate above saw
+# the opening only. A hook can pass all of them while the script
+# abandons its subject (bait: promise never closed -- viewers who
+# stayed for the answer feel cheated and do not loop/share) or while
+# sentence 2 merely restates the hook (the 2-5s value window spent
+# saying the same thing twice). Defect-only, deliberately narrow so
+# synonyms/pronouns cannot false-fire: closure fails only when ZERO
+# hook content stems reappear in the second half of the script;
+# restatement fails only at >=80% content overlap in sentence 2.
+def _stems(text):
+    out = set()
+    for t in re.findall(r"[a-z']+", text.lower()):
+        if t in _EN_STOP or t in _EN_GENERIC or t == "like" or len(t) < 3:
+            continue
+        out.add(t[:5] if len(t) > 5 else t.rstrip("s"))
+    return out
+
+def hook_payoff_defects(sentences):
+    """(defects, metrics); sentences = [str] full script, hook first."""
+    texts = [s if isinstance(s, str) else s[0] for s in sentences]
+    if len(texts) < 4:
+        return [], {"hook_payoff_closure": None}
+    hook = _stems(texts[0])
+    if len(hook) < 2:  # vague-hook gate already owns this case
+        return [], {"hook_payoff_closure": None}
+    defects = []
+    second = _stems(texts[1])
+    overlap2 = len(hook & second) / len(hook)
+    if overlap2 >= 0.8:
+        defects.append(
+            f"sentence 2 restates the hook ({overlap2:.0%} content "
+            f"overlap {sorted(hook & second)}): the 2-5s window must "
+            "add proof/value, not repeat the promise")
+    half = texts[len(texts) // 2:]
+    closed = hook & set().union(*(_stems(s) for s in half))
+    if not closed:
+        defects.append(
+            f"hook promise never closed: none of {sorted(hook)} "
+            "reappears in the second half -- the payoff must name the "
+            "hook's subject/result again, or the hook is bait")
+    return defects, {"hook_payoff_closure": round(len(closed) / len(hook), 2),
+                     "hook_sentence2_overlap": round(overlap2, 2)}
+
 def frame_gray(path, t=0.1, w=108, h=192):
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path,
                         "-frames:v", "1", "-vf", f"scale={w}:{h},format=gray",
@@ -525,6 +568,9 @@ if __name__ == "__main__":
         text = open(a.script, encoding="utf-8").read()
         sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
         d, m = opening_script_defects(sents)
+        r["defects"] += d
+        r["metrics"].update(m)
+        d, m = hook_payoff_defects(sents)
         r["defects"] += d
         r["metrics"].update(m)
         r["ok"] = not r["defects"]

@@ -1,4 +1,4 @@
-# Saleor (headless commerce API) — rank #230 overall
+# Saleor (headless commerce API) — rank #232 overall
 
 - **ID:** `saleor` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# GenOffice — rank #175 overall
+# GenOffice — rank #177 overall
 
 - **ID:** `genoffice` · **Type:** Application · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** productivity, monetization, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

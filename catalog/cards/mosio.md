@@ -1,4 +1,4 @@
-# Mosio — rank #89 overall
+# Mosio — rank #88 overall
 
 - **ID:** `mosio` · **Type:** Tool · **Status:** TESTED · **Score:** 75
 - **Domains:** motion-graphics, ready-templates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

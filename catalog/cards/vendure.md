@@ -1,4 +1,4 @@
-# Vendure (headless commerce) — rank #236 overall
+# Vendure (headless commerce) — rank #238 overall
 
 - **ID:** `vendure` · **Type:** Application · **Status:** DEPRECATED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** monetization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

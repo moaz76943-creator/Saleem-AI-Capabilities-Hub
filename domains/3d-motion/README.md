@@ -6,7 +6,7 @@
 
 ## أفضل 3
 
-1. **[Depth Anything V2 Small (ONNX depth parallax)](../../catalog/cards/depth-anything-v2-small.md)** [TESTED/78] — عمق أحادي من صورة واحدة لبارالاكس 2.5D مستمر: على صورة عسل GOLDEN فصل نظيف (موضوع 0.918 مقابل خلفية 0.455)، حركة داخل الموضوع std 0.63px مقابل 0 لطبقتَي rembg، وخ seam أنعم (max grad 11.5 مقابل 19.6)؛ كلفة 99MB و6-7s/صورة CPU وسقف إدخال 308 (518 OOM).
+1. **[Depth Anything V2 Small (ONNX depth parallax)](../../catalog/cards/depth-anything-v2-small.md)** [TESTED/74] — TESTED_NARROW 74: continuous depth parallax beats rembg seam/motion metrics on honey still; ray16 +0.7..0.9dB vs naive, float/hybrid no gain (2026-12-26)
 
 ## كيف تختار
 

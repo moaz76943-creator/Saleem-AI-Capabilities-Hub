@@ -1,4 +1,4 @@
-# givemotion — rank #75 overall
+# givemotion — rank #74 overall
 
 - **ID:** `givemotion` · **Type:** Tool · **Status:** TESTED · **Score:** 76
 - **Domains:** motion-graphics, ready-templates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

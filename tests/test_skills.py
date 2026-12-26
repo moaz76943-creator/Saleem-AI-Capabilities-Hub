@@ -485,3 +485,23 @@ class CritiqueSilentTrackLateVoice(unittest.TestCase):
         self.assertEqual(clean["leading_silence_s"],0.0)
         # no-audio-stream case stays owned by its own cap, not doubled
         self.assertFalse(rc.silence_verdict([],25.81,False,None)["caps"])
+class SimulateRetryBookkeeping(unittest.TestCase):
+    def test_corrected_retry_maps_back_without_crash_or_false_credit(self):
+        # 2026-12-26: planted silence_s=-1 failed render, misuse-retry
+        # rendered corrected silence_s=0 scoring 100, but main keyed seen
+        # by the corrected variant and KeyError'd on the requested key
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import simulate as sim
+        bad={"motion":True,"scene_change":True,"hook_delay_s":0,
+             "silence_s":-1,"id":"r1-0"}
+        fixed=dict(bad,silence_s=0)
+        fresh=[{"variant":fixed,"requested_variant":bad,"score":100,
+                "retry_after_failure":"planted"}]
+        seen={}
+        results=sim.collect_results([bad],fresh,seen)
+        self.assertEqual(results[0]["variant"]["silence_s"],0)
+        self.assertEqual(results[0]["requested_variant"]["silence_s"],-1)
+        self.assertFalse(results[0]["cached"])
+        self.assertIn(sim.variant_key(fixed),seen)
+        # cached path: same requested variant next round, no re-render
+        again=sim.collect_results([dict(fixed,id="r2-0")],[],seen)
+        self.assertTrue(again[0]["cached"]); self.assertEqual(again[0]["score"],100)

@@ -1,4 +1,4 @@
-# Microsoft Skill Recorder — rank #301 overall
+# Microsoft Skill Recorder — rank #303 overall
 
 - **ID:** `skill-recorder` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** agent-skills, automation · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

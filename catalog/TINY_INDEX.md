@@ -57,7 +57,6 @@
 - youtube-transcript-api [Tool/TESTED/80] video-reverse-engineering,research,hooks -> catalog/cards/youtube-transcript-api.md
 - video-qa-mcp [CLI/TESTED/79] reels,quality-gates,reels-critique-repair -> catalog/cards/video-qa-mcp.md
 - ab-decision-guard [Template/TESTED/78] audience-analytics,reels,simulation -> catalog/cards/ab-decision-guard.md
-- depth-anything-v2-small [AI Model/TESTED/78] 3d-motion,reels,ai-models -> catalog/cards/depth-anything-v2-small.md
 - fairforth-align [AI Model/TESTED/78] captions-rtl,reels,ai-models,quality-gates -> catalog/cards/fairforth-align.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
@@ -88,6 +87,8 @@
 - youtube-agent-skill [Skill pack/TESTED/76] audience-analytics,hooks,reels-critique-repair,top-discovery,marketing -> catalog/cards/youtube-agent-skill.md
 - gl-transitions [Library/TESTED/75] transitions,editing,reels,animation,simulation,viral-reels-makers -> catalog/cards/gl-transitions.md
 - mosio [Tool/TESTED/75] motion-graphics,ready-templates -> catalog/cards/mosio.md
+- motion-director [Tool/TESTED/75] motion-graphics,ready-templates -> catalog/cards/motion-director.md
+- depth-anything-v2-small [AI Model/TESTED/74] 3d-motion,reels,ai-models -> catalog/cards/depth-anything-v2-small.md
 - ffmpeg-normalize [Tool/TESTED/74] reels,video,audio,editing -> catalog/cards/ffmpeg-normalize.md
 - ichkil [AI Model/TESTED/74] reels,arabic-voice,audio -> catalog/cards/ichkil.md
 - librosa [Tool/TESTED/74] video-reverse-engineering,audio,reels -> catalog/cards/librosa.md
@@ -102,6 +103,7 @@
 - takecheck [CLI/TESTED/74] reels,quality-gates,reels-critique-repair -> catalog/cards/takecheck.md
 - tatoeba-corpus [Dataset/TESTED/74] language-learning,localization -> catalog/cards/tatoeba-corpus.md
 - vawe [Tool/TESTED/74] motion-graphics,ready-templates -> catalog/cards/vawe.md
+- kenney-impact-sounds [Dataset/TESTED/73] sfx-clean,audio,arabic-assets -> catalog/cards/kenney-impact-sounds.md
 - kokoro-tts [AI Model/TESTED/73] voice-generation,audio,reels,ai-models -> catalog/cards/kokoro-tts.md
 - faster-whisper [Library/TESTED/72] reels,video,audio,language,video-reverse-engineering,ai-models,reels-critique-repair -> catalog/cards/faster-whisper.md
 - gitdiagram [Service/TESTED/72] engineering,research -> catalog/cards/gitdiagram.md
@@ -194,7 +196,7 @@
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
 - miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
-- roborazzi [Library/UNDER_REVIEW/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
+- roborazzi [Library/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
 - astryx [Library/UNDER_REVIEW/unscored] design,design-styles,agent-skills -> catalog/cards/astryx.md

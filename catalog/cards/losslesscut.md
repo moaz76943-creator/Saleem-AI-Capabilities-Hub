@@ -1,4 +1,4 @@
-# LosslessCut (lossless trim/merge) — rank #170 overall
+# LosslessCut (lossless trim/merge) — rank #172 overall
 
 - **ID:** `losslesscut` · **Type:** Application · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** editing, reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-26

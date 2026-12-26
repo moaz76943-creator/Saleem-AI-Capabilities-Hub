@@ -1,4 +1,4 @@
-# Pro Video Compressor — rank #277 overall
+# Pro Video Compressor — rank #279 overall
 
 - **ID:** `pro-video-compressor` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video, editing · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24
