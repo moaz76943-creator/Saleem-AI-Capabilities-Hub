@@ -8,7 +8,7 @@ def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 def probe(path):
     r=run(["ffprobe","-v","error","-show_entries",
-           "stream=codec_type,width,height,r_frame_rate,duration:format=duration","-of","json",path])
+           "stream=codec_type,width,height,r_frame_rate,duration,channels:format=duration","-of","json",path])
     d=json.loads(r.stdout or "{}")
     streams=d.get("streams") or []
     s=next((x for x in streams if x.get("codec_type")=="video"),{})
@@ -21,6 +21,7 @@ def probe(path):
         except (TypeError,ValueError): return None
     return {"width":s.get("width"),"height":s.get("height"),"fps":fps,
             "video_duration_s":_dur(s),"audio_duration_s":_dur(a),
+            "audio_channels":a.get("channels"),
             "has_audio":any(x.get("codec_type")=="audio" for x in streams),
             "duration_s":round(float(d.get("format",{}).get("duration",0)),2)}
 def _sample_hashes(path, step_s=0.5):
@@ -344,6 +345,51 @@ def stream_duration_verdict(video_duration_s,audio_duration_s,has_audio):
             caps.append(("audio stream longer than video",40))
     return {"defects":defects,"caps":caps}
 
+def channel_stats(path):
+    """Per-channel RMS (dBFS) + L/R correlation from one stereo decode
+    at 16kHz. Returns (rms_db list, correlation or None)."""
+    r=subprocess.run(["ffmpeg","-v","error","-i",path,"-vn","-ac","2",
+                      "-ar","16000","-f","s16le","-"],capture_output=True)
+    if r.returncode or len(r.stdout)<4: return [],None
+    x=array.array("h"); x.frombytes(r.stdout[:len(r.stdout)//4*4])
+    left,right=x[0::2],x[1::2]
+    def _rms_db(ch):
+        ms=sum(v*v for v in ch)/max(len(ch),1)
+        return round(10*math.log10(ms/32768.0**2),2) if ms else None
+    rms=[_rms_db(left),_rms_db(right)]
+    denom=math.sqrt(sum(v*v for v in left)*sum(v*v for v in right))
+    corr=(round(sum(a*b for a,b in zip(left,right))/denom,3)
+          if denom else None)
+    return rms,corr
+
+def channel_verdict(rms_db,correlation,channels):
+    """Dead-channel / out-of-phase verdict. Measured 2026-12-26:
+    honey-golden-v2 (85, mono) re-muxed left-only stereo (R=-inf,
+    L=-14.6 dBFS RMS) scored 85 = clean, loudness -14.5 LUFS --
+    silencedetect/loudnorm/segment checks all hear the live channel,
+    so a viewer on the dead earbud hears nothing and no gate fired.
+    A channel >20dB below its voiced partner (or silent) caps at 40;
+    correlation <-0.5 (channels inverted, mono phone speaker cancels
+    the voice) caps at 40. Mono and balanced stereo pass. Pure."""
+    defects=[]; caps=[]
+    if channels and channels>=2 and len(rms_db)==2:
+        live=[v for v in rms_db if v is not None]
+        if live and max(live)>-45:
+            dead=[i for i,v in enumerate(rms_db)
+                  if v is None or v<max(live)-20]
+            if dead:
+                side="left" if dead[0]==0 else "right"
+                defects.append((f"dead {side} audio channel "
+                    f"(channel RMS {rms_db} dBFS; one earbud hears nothing)",
+                    "re-mux voice to both channels (dual-mono or true stereo), then re-critique"))
+                caps.append(("dead audio channel",40))
+        if correlation is not None and correlation<-0.5:
+            defects.append((f"audio channels out of phase "
+                f"(correlation {correlation}; mono playback cancels the voice)",
+                "fix channel polarity/pan in the mux, then re-critique"))
+            caps.append(("audio out of phase",40))
+    return {"defects":defects,"caps":caps}
+
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -424,6 +470,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
                   "repeated_shots":[],"black_segments":[],"white_segments":[],"freeze_segments":[],
+                  "channel_rms_db":[],"channel_correlation":None,
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   # 2026-12-26: early return carried no score_caps, so
                   # simulate.rank_score (100-15/defect, caps applied)
@@ -506,6 +553,15 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _sdv=stream_duration_verdict(m.get("video_duration_s"),
                                  m.get("audio_duration_s"),m["has_audio"])
     defects.extend(_sdv["defects"])
+    # Dead channel / out of phase (2026-12-26): left-only stereo
+    # scored 85 = clean; see channel_verdict.
+    if m["has_audio"] and (m.get("audio_channels") or 0)>=2:
+        m["channel_rms_db"],m["channel_correlation"]=channel_stats(path)
+    else:
+        m["channel_rms_db"],m["channel_correlation"]=[],None
+    _cv=channel_verdict(m["channel_rms_db"],m["channel_correlation"],
+                        m.get("audio_channels"))
+    defects.extend(_cv["defects"])
     # Integrated loudness can pass while peaks clip on platform transcode.
     tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
@@ -586,6 +642,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_fv2["caps"])
     caps.extend(_lv["caps"])
     caps.extend(_sdv["caps"])
+    caps.extend(_cv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

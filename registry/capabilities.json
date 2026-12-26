@@ -11098,7 +11098,7 @@
    "last_release": "26.12.0 2026-12-15"
   },
   {
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours (edited media keeps its own rights; no music/assets bundled by us)",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -11115,7 +11115,7 @@
    "category": "video-editing",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "security_status": "UNDER_REVIEW",
    "compatibility_evidence": {
     "Linux": "DOCUMENTED"
@@ -11150,7 +11150,7 @@
    ],
    "installation_method": "UNKNOWN - pinned official build with checksum, isolated; never curl-pipe-shell",
    "usage_examples": "Trim/reorder Reel scenes, audio level repair, caption burn-in check, vertical export",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score. Next: Arabic caption shaping, export time 1080x1920, loudness workflow vs ffmpeg-normalize.",
+   "test_results": "AUDIT ONLY 2026-12-26, no code executed, unscored: live web audit confirms 26.11.15 (2026-11-15), GPL-3.0-or-later external tool only, no paid tier/watermark/account (optional paid Microsoft Store edition excluded; official shotcut.org build is the free route), ~16k stars. No shotcut/melt binary in this VM, so Arabic RTL caption shaping, headless/vertical 1080x1920 export time and loudness workflow vs the ffmpeg pipeline are unmeasured; ffmpeg line stays primary. Excellent tool kept, not removed for non-use. Retest: isolated pinned official build with checksum, Arabic caption + export A/B vs ffmpeg.",
    "known_limitations": [
     "GUI-first automation limits",
     "bundled Elements asset licenses must be checked per asset",
@@ -26773,7 +26773,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 31,
+  "under_review_cap": 30,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {

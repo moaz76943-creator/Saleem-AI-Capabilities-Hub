@@ -110,3 +110,5 @@
 {"date": "2026-12-26", "id": "changedetection-io", "result": "partial", "note": "connector audit only: 36662 stars, HEAD 6cda281 2026-12-25, Apache-2.0, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "kdenlive", "result": "partial", "note": "live web audit only: 26.12.0 released 2026-12-15, GPL-3.0 external, no binary in VM, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 stream-duration verdict: audio truncated 20s/25.8s honey-golden-v2 85->40 capped"}
+{"date": "2026-12-26", "id": "shotcut", "result": "partial", "note": "live web audit only: 26.11.15 released 2026-11-15, GPL-3.0-or-later external, no binary in VM, EXPERIMENTAL unscored 2026-12-26"}
+{"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 dead-channel verdict: left-only stereo honey-golden-v2 85->40 capped"}

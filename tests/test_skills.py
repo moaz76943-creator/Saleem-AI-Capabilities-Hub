@@ -682,3 +682,17 @@ class CritiqueStreamDuration(unittest.TestCase):
         self.assertFalse(rc.stream_duration_verdict(25.8,25.81,True)["defects"])
         self.assertFalse(rc.stream_duration_verdict(25.8,None,True)["defects"])
         self.assertFalse(rc.stream_duration_verdict(25.8,20.0,False)["defects"])
+class CritiqueDeadChannel(unittest.TestCase):
+    def test_dead_and_out_of_phase_capped_mono_balanced_pass(self):
+        # 2026-12-26: honey-golden-v2 (85) re-muxed left-only stereo
+        # scored 85 = clean at -14.5 LUFS (every audio check hears the
+        # live channel); dead channel and inverted phase cap at 40,
+        # mono and balanced stereo pass.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.channel_verdict([-14.69,None],None,2)
+        self.assertEqual(v["caps"],[("dead audio channel",40)])
+        self.assertEqual(rc.channel_verdict([-14.72,-14.72],-1.0,2)["caps"],
+                         [("audio out of phase",40)])
+        self.assertFalse(rc.channel_verdict([-15.0,-16.5],0.9,2)["defects"])
+        self.assertFalse(rc.channel_verdict([],None,1)["defects"])
+        self.assertFalse(rc.channel_verdict([None,None],None,2)["defects"])
