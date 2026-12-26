@@ -102,3 +102,4 @@
 {"date": "2026-12-26", "id": "openreel-video", "result": "partial", "note": "connector audit @23ae196 only: MIT active 6869 stars, browser WebGPU editor no Chrome here, assets UNKNOWN, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "bundletool", "result": "partial", "note": "connector audit only: Apache-2.0, HEAD 586a43a 2025-12-15, 4062 stars, no Java in VM, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "detekt", "result": "partial", "note": "connector audit only: Apache-2.0 blob d227837, HEAD d8ea649 2026-12-24, 7152 stars, no Java in VM, EXPERIMENTAL unscored 2026-12-26"}
+{"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 format_verdict: 360x640 and 12fps honey exports 85->40 capped, spec passes"}

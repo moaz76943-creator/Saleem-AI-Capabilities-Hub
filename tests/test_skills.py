@@ -558,3 +558,13 @@ class CritiqueRepeatedShot(unittest.TestCase):
         # static scene matching itself: freeze/dead-zone own it
         static=[12345]*40
         self.assertFalse(rc.repeated_shot_verdict(static,[100.0]*40)["defects"])
+class CritiqueFormatVerdict(unittest.TestCase):
+    def test_lowres_and_lowfps_capped_spec_passes(self):
+        # 2026-12-26: honey-golden-v2 at 360x640 and at 12fps both
+        # scored 85 = the 1080x1920/30 original; probe read the
+        # format but only verticality was judged.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertEqual(rc.format_verdict(360,640,30)["caps"],[("low resolution",40)])
+        self.assertEqual(rc.format_verdict(1080,1920,12)["caps"],[("low frame rate",40)])
+        self.assertFalse(rc.format_verdict(1080,1920,30)["defects"])
+        self.assertFalse(rc.format_verdict(720,1280,24)["defects"])

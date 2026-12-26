@@ -266,6 +266,24 @@ def stepped_animation(path,fps):
     diffs=[sum(abs(x-y) for x,y in zip(a,b))/size
            for a,b in zip(frames,frames[1:])]
     return stepped_from_diffs(diffs,fps)
+def format_verdict(width,height,fps):
+    """Delivery-format verdict. Measured 2026-12-26: honey-golden-v2
+    downscaled to 360x640 and re-timed to 12fps both scored 85 = the
+    1080x1920/30 original -- probe read width/height/fps but only
+    verticality was ever judged, so a blurry or choppy export passed
+    every gate. Production spec is 1080x1920 30fps; floor 720x1280
+    and 24fps, cap 40 each. Pure for testing."""
+    defects=[]; caps=[]
+    if width and height and (width<720 or height<1280):
+        defects.append((f"low resolution {width}x{height} (<720x1280 floor, spec 1080x1920)",
+            "re-render/export at 1080x1920; upscaling a low-res export does not restore detail"))
+        caps.append(("low resolution",40))
+    if fps and fps<24:
+        defects.append((f"low frame rate {fps:g} fps (<24 floor, spec 30)",
+            "re-render at 30fps from source; frame duplication of a 12fps export stays choppy"))
+        caps.append(("low frame rate",40))
+    return {"defects":defects,"caps":caps}
+
 def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m=probe(path); defects=[]
     if not m["duration_s"] or not m["width"]:
@@ -290,6 +308,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
         return m
     if m["duration_s"] and m["duration_s"]<25: defects.append(("duration<25s (sample/proxy only)","extend to 30-40s for production"))
     if m["width"] and m["height"] and m["width"]>=m["height"]: defects.append(("not vertical","render 1080x1920"))
+    _fv=format_verdict(m["width"],m["height"],m["fps"]); defects.extend(_fv["defects"])
     # 2026-12-25: a Reel once reached the owner with no sound; a missing
     # audio stream produced loudness=None and no defect at all.
     if not m["has_audio"]: defects.append(("no audio stream (silent Reel)","mux the voice track and re-critique; never schedule a silent file"))
@@ -407,6 +426,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     if not m["has_audio"]: caps.append(("no audio stream",20))
     caps.extend(_sv["caps"])
     caps.extend(_rv["caps"])
+    caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))
     elif m.get("first_frame_std") is not None and m["first_frame_std"]<=2.0:

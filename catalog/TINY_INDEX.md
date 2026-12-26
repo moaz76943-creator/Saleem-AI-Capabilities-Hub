@@ -162,7 +162,7 @@
 - concat-editor [Tool/EXPERIMENTAL/unscored] viral-reels-makers,editing,top-discovery -> catalog/cards/concat-editor.md
 - higgsfield-film-take-check [Agent Skill/EXPERIMENTAL/unscored] agent-skills,reels-critique-repair,simulation -> catalog/cards/higgsfield-film-take-check.md
 - higgsfield-previz-to-film [Agent Skill/EXPERIMENTAL/unscored] agent-skills,simulation,ready-templates -> catalog/cards/higgsfield-previz-to-film.md
-- languagetool [Application/UNDER_REVIEW/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
+- languagetool [Application/EXPERIMENTAL/unscored] language-learning,productivity,localization -> catalog/cards/languagetool.md
 - moss-tts-nano [AI Model/UNDER_REVIEW/unscored] arabic-voice,voice-generation,ai-models,reels -> catalog/cards/moss-tts-nano.md
 - presenton [Application/UNDER_REVIEW/unscored] productivity,design,mcp,ready-templates -> catalog/cards/presenton.md
 - qwen3-tts [AI Model/UNDER_REVIEW/unscored] voice-generation,audio,reels,ai-models -> catalog/cards/qwen3-tts.md

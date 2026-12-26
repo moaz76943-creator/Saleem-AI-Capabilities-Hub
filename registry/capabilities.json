@@ -7342,7 +7342,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "LGPL: use as separate service/library with LGPL obligations; do not bundle modified core into closed app without compliance review",
    "output_rights": "Corrections are user content",
    "usage_limits": "self-hosted; public API has rate limits and is not for production reliance",
@@ -7357,7 +7357,7 @@
    ],
    "installation_method": "UNKNOWN - no Java in this environment; standalone zip pinned + checksum only",
    "usage_examples": "POST /v2/check with language=de-DE",
-   "test_results": "Not tested (no Java here). Next: isolated JVM, German case/article error sample, RAM/latency measure.",
+   "test_results": "Connector audit only, no execution (2026-12-26): 15,408 stars, HEAD 78f091f 2026-12-26, Java core LGPL-2.1-or-later, premium/cloud paid and excluded. No Java on this machine, so German case/article accuracy and RAM/latency unmeasured; excellent tool kept, not removed for non-use. Retest with isolated JDK on planted German error sample vs current method.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
@@ -7381,7 +7381,7 @@
    ],
    "maintenance_status": "very active",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "language-learning",
     "productivity",
@@ -7418,14 +7418,14 @@
     "productivity": "Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone."
    },
    "license_layers": {
-    "code": "LGPL 2.1 or later for core (README verified 2026-12-23; 15,388 stars, updated 2026-12-22). Premium/cloud features are paid and excluded.",
+    "code": "LGPL-2.1-or-later (core); premium/cloud paid, excluded",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
     "data": "UNKNOWN - not documented; verify before in-app/commercial use",
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
-    "service": "UNKNOWN - not documented; verify before in-app/commercial use"
+    "service": "Premium/cloud = paid, NOT approved; self-hosted core only"
    },
-   "last_activity": "UNKNOWN"
+   "last_activity": "2026-12-26"
   },
   {
    "version": "UNKNOWN",
@@ -26666,7 +26666,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 40,
+  "under_review_cap": 39,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27172,6 +27172,15 @@
      "detekt EXPERIMENTAL (10:26 simulation cycle, connector audit HEAD d8ea649 2026-12-24, LICENSE Apache-2.0 blob d227837, 7152 stars, no Java in VM, unscored, no code executed)"
     ],
     "added": "none - critique unreadable-input hard cap 0 ours (failed/missing render ranked 85 in simulate before, 0 after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 40,
+    "to": 39,
+    "resolved": [
+     "languagetool EXPERIMENTAL (12:26 reels-critique-repair cycle, connector audit HEAD 78f091f 2026-12-26, 15408 stars, LGPL-2.1-or-later core, premium/cloud paid excluded, no Java in VM, unscored, no code executed)"
+    ],
+    "added": "none - critique format_verdict ours (360x640 and 12fps honey exports scored 85 before, 40 capped after); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

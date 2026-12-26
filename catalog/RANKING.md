@@ -165,7 +165,7 @@
 161. **[Concat](cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — Open-source CapCut alternative with MCP; maturity/Arabic RTL unmeasured.
 162. **[Higgsfield Film Take Check](cards/higgsfield-film-take-check.md)** (`higgsfield-film-take-check`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — تشخيص عيب لقطة وفصل الظاهر عن السبب واقتراح أقل تغيير
 163. **[Higgsfield Previz to Film](cards/higgsfield-previz-to-film.md)** (`higgsfield-previz-to-film`) [EXPERIMENTAL/unscored] ترخيص: UNKNOWN — معاينة رمادية تحفظ الحركة والكاميرا والقطع قبل اللقطة النهائية
-164. **[LanguageTool (open-source core)](cards/languagetool.md)** (`languagetool`) [UNDER_REVIEW/unscored] ترخيص: LGPL 2.1 or later for core — Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.
+164. **[LanguageTool (open-source core)](cards/languagetool.md)** (`languagetool`) [EXPERIMENTAL/unscored] ترخيص: LGPL 2.1 or later for core — Open-source grammar/style checker for 25+ languages incl. German and Arabic; self-hostable server or standalone.
 165. **[MOSS-TTS-Nano (OpenMOSS)](cards/moss-tts-nano.md)** (`moss-tts-nano`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 code — صوت متعدد اللغات صغير 0.1B (عربي/إنجليزي/ألماني ضمن 20 لغة) Apache-2.0 كوداً وأوزاناً، نسخة ONNX تعمل CPU بلا PyTorch؛ مرشح صوت عربي تجاري محلي بعد اختبار معزول وسماع بشري.
 166. **[Presenton](cards/presenton.md)** (`presenton`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — مولد عروض تقديمية مفتوح بديل Gamma/Canva، API وMCP، يعمل محلياً بنموذج مرخص منفصل
 167. **[Qwen3-TTS](cards/qwen3-tts.md)** (`qwen3-tts`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Multilingual TTS with cloning, Apache-2.0
