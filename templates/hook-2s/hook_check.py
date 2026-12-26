@@ -201,6 +201,69 @@ def hook_payoff_defects(sentences):
     return defects, {"hook_payoff_closure": round(len(closed) / len(hook), 2),
                      "hook_sentence2_overlap": round(overlap2, 2)}
 
+# Numeric-claim closure (2026-12-26 hook cycle): hook-analyzer-class
+# tools reward "concrete numbers" in the hook, but nothing checked
+# that the number is ever paid off. A hook number absent from the
+# rest of the script is bait; a different number with the same unit
+# later is a contradiction viewers catch in comments. Digits and
+# number-words both count, normalised ("30" == "thirty").
+_NUM_WORDS = {"zero":0,"one":1,"two":2,"three":3,"four":4,"five":5,
+ "six":6,"seven":7,"eight":8,"nine":9,"ten":10,"eleven":11,"twelve":12,
+ "thirteen":13,"fourteen":14,"fifteen":15,"sixteen":16,"seventeen":17,
+ "eighteen":18,"nineteen":19,"twenty":20,"thirty":30,"forty":40,
+ "fifty":50,"sixty":60,"seventy":70,"eighty":80,"ninety":90,
+ "hundred":100,"thousand":1000,"million":1000000,"billion":1000000000}
+_UNITS = {"degree","degrees","percent","%","second","seconds","minute",
+ "minutes","hour","hours","day","days","year","years","meter","meters",
+ "metre","metres","gram","grams","kilogram","kilograms","kg","cm","mm",
+ "km","times","x"}
+
+def _numbers(text):
+    """[(value, unit_or_None)] from digits and number-words."""
+    toks = re.findall(r"\d[\d,]*(?:\.\d+)?%?|[a-z]+|%", text.lower())
+    out = []
+    for i, t in enumerate(toks):
+        v = None
+        if t[0].isdigit():
+            v = float(t.rstrip("%").replace(",", ""))
+        elif t in _NUM_WORDS:
+            v = float(_NUM_WORDS[t])
+        if v is None:
+            continue
+        unit = None
+        if t.endswith("%"):
+            unit = "percent"
+        elif i + 1 < len(toks) and toks[i + 1] in _UNITS:
+            unit = toks[i + 1].rstrip("s")
+        out.append((v, unit))
+    return out
+
+def hook_number_defects(sentences):
+    """(defects, metrics); sentences = [str] full script, hook first."""
+    texts = [s if isinstance(s, str) else s[0] for s in sentences]
+    if len(texts) < 3:
+        return [], {"hook_numbers": None}
+    hook_nums = _numbers(texts[0])
+    if not hook_nums:
+        return [], {"hook_numbers": 0}
+    body = [n for s in texts[1:] for n in _numbers(s)]
+    body_vals = {v for v, _ in body}
+    defects = []
+    for v, unit in hook_nums:
+        if v in body_vals:
+            continue
+        clash = [bv for bv, bu in body if unit and bu == unit]
+        if clash:
+            defects.append(
+                f"hook number {v:g} {unit} contradicted later by "
+                f"{clash[0]:g} {unit}: one number, one truth")
+        else:
+            defects.append(
+                f"hook number {v:g}{' ' + unit if unit else ''} never "
+                "reappears in the script: a specific number in the "
+                "hook is a promise -- pay it off or drop it")
+    return defects, {"hook_numbers": len(hook_nums)}
+
 def frame_gray(path, t=0.1, w=108, h=192):
     r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", path,
                         "-frames:v", "1", "-vf", f"scale={w}:{h},format=gray",

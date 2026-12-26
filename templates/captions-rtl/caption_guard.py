@@ -414,6 +414,71 @@ def analyze(text, duration=None, lang="auto", script=None):
             if fb:
                 defects.append(f"inline \\fn{fn.strip()} not installed "
                                f"(libass silently falls back to {fb!r})")
+        # v2.7 inline overrides bypass every style check above: a
+        # dominant-style event can \pos itself under the platform UI,
+        # \fs30 shrink to unreadable, or \alpha&HFF& turn invisible
+        # while its style stays a perfect 94px/MarginV580. Measured
+        # 2026-12-26: 5838 \pos in our own ASS files, median y=1560
+        # (alignment-5 centre, fs96 -> bottom edge ~1608, inside the
+        # 380px bottom UI zone) — all passed. Dominant style only;
+        # title/badge overlays legitimately position themselves.
+        from collections import Counter
+        _dom = Counter(c.get("style", "") for c in cues).most_common(1)
+        _dom = _dom[0][0] if _dom else None
+        _scale = 1920 / meta["PlayResY"] if meta.get("PlayResY") else 1.0
+        _st = next((s for s in meta.get("styles", [])
+                    if s.get("name") == _dom), {})
+        try:
+            _align0 = int(_st.get("alignment", 2))
+        except ValueError:
+            _align0 = 2
+        try:
+            _fs0 = float(_st.get("fontsize", 94)) * _scale
+        except ValueError:
+            _fs0 = 94.0
+        _seen = set()
+        for c in cues:
+            if c.get("style", "") != _dom:
+                continue
+            raw = c.get("raw", "")
+            m = re.search(r"\\an([1-9])", raw)
+            align = int(m.group(1)) if m else _align0
+            fs_m = re.search(r"\\fs([\d.]+)", raw)
+            fs = float(fs_m.group(1)) * _scale if fs_m else _fs0
+            lo = 64 if lang == "en" else 44
+            if fs_m and fs < lo:
+                _seen.add(f"inline \\fs{fs_m.group(1)} scaled {fs:.0f}px < {lo} "
+                          f"(unreadable on phone; style Fontsize check bypassed)")
+            for axis in ("fscx", "fscy"):
+                m = re.search(r"\\" + axis + r"([\d.]+)", raw)
+                if m and float(m.group(1)) < 70:
+                    _seen.add(f"inline \\{axis}{m.group(1)} shrinks caption "
+                              f"below 70% (unreadable/distorted)")
+            for tag in ("alpha", "1a"):
+                m = re.search(r"\\" + tag + r"&H([0-9A-Fa-f]{1,2})&?", raw)
+                if m and int(m.group(1), 16) >= 0xC0:
+                    _seen.add(f"inline \\{tag}&H{m.group(1).upper()}& makes "
+                              f"caption near-invisible (alpha >= C0)")
+            pts = [(float(x), float(y)) for x, y in
+                   re.findall(r"\\pos\((-?[\d.]+),(-?[\d.]+)\)", raw)]
+            for mv in re.findall(r"\\move\((-?[\d.]+),(-?[\d.]+),"
+                                 r"(-?[\d.]+),(-?[\d.]+)", raw):
+                pts += [(float(mv[0]), float(mv[1])),
+                        (float(mv[2]), float(mv[3]))]
+            for x, y in pts:
+                y *= _scale
+                # anchor row: 1-3 bottom edge at y, 4-6 centre,
+                # 7-9 top edge at y (Aegisub ASS tag spec)
+                bottom = y if align in (1, 2, 3) else \
+                    y + fs / 2 if align in (4, 5, 6) else y + fs
+                top = bottom - fs
+                if bottom > 1540:
+                    _seen.add(f"inline \\pos/\\move bottom edge {bottom:.0f}px "
+                              f"> 1540 (under platform UI; MarginV check bypassed)")
+                if top < 190:
+                    _seen.add(f"inline \\pos/\\move top edge {top:.0f}px "
+                              f"< 190 (under top platform UI)")
+        defects.extend(sorted(_seen))
     if duration is not None and duration - chunks[-1]["end"] > 0.6:
         defects.append(f"last cue ends {duration-chunks[-1]['end']:.2f}s before video end")
     if script is not None:

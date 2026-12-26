@@ -1,4 +1,4 @@
-# Motion Director (agent skill) — rank #89 overall
+# Motion Director (agent skill) — rank #90 overall
 
 - **ID:** `motion-director` · **Type:** Tool · **Status:** TESTED · **Score:** 75
 - **Domains:** motion-graphics, ready-templates · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-26

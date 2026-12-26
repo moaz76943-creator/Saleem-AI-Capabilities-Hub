@@ -1,4 +1,4 @@
-# GL Transitions — rank #87 overall
+# GL Transitions — rank #88 overall
 
 - **ID:** `gl-transitions` · **Type:** Library · **Status:** TESTED · **Score:** 75
 - **Domains:** transitions, editing, reels, animation, simulation, viral-reels-makers · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

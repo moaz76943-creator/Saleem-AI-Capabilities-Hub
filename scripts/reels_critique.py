@@ -277,6 +277,12 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
                   "repeated_shots":[],
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
+                  # 2026-12-26: early return carried no score_caps, so
+                  # simulate.rank_score (100-15/defect, caps applied)
+                  # ranked a missing/failed render 85, above a clean
+                  # variant with 3 minor defects (55) - the learner
+                  # could mutate toward failed renders. Cap hard at 0.
+                  "score_caps":[{"reason":"unreadable or missing input","cap":0}],
                   "stepped_animation":{"defects":[],"cycles":0,"coverage":0,
                                        "median_hold_frames":0,"effective_fps":None},
                   "defects":[{"defect":"unreadable or missing input (no video stream/duration)",

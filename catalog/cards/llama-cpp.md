@@ -1,4 +1,4 @@
-# llama.cpp — rank #143 overall
+# llama.cpp — rank #144 overall
 
 - **ID:** `llama-cpp` · **Type:** Tool · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

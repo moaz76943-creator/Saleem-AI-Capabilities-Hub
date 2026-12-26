@@ -60,6 +60,7 @@
 - fairforth-align [AI Model/TESTED/78] captions-rtl,reels,ai-models,quality-gates -> catalog/cards/fairforth-align.md
 - fastmcp [Library/TESTED/78] mcp,engineering -> catalog/cards/fastmcp.md
 - genanki [Library/TESTED/78] language-learning,applications -> catalog/cards/genanki.md
+- gplfree-g2p-homograph [AI Model/TESTED/78] voice-generation,audio,reels,quality-gates,ai-models -> catalog/cards/gplfree-g2p-homograph.md
 - imagehash [Library/TESTED/78] hooks,quality-gates,video-reverse-engineering -> catalog/cards/imagehash.md
 - lucide-icons [Dataset/TESTED/78] images,design,applications,marketing,arabic-assets -> catalog/cards/lucide-icons.md
 - retention-exit-analyzer [Template/TESTED/78] audience-analytics,reels,simulation,reels-critique-repair -> catalog/cards/retention-exit-analyzer.md
@@ -186,7 +187,7 @@
 - shotcut [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/shotcut.md
 - openwhispr [Application/UNDER_REVIEW/unscored] productivity,audio -> catalog/cards/openwhispr.md
 - deepfilternet [Model/UNDER_REVIEW/unscored] audio,arabic-voice,reels,ai-models -> catalog/cards/deepfilternet.md
-- detekt [Tool/UNDER_REVIEW/unscored] applications,android,productivity,quality-gates -> catalog/cards/detekt.md
+- detekt [Tool/EXPERIMENTAL/unscored] applications,android,productivity,quality-gates -> catalog/cards/detekt.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md

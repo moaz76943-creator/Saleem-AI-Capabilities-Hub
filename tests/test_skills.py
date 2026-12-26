@@ -147,6 +147,12 @@ class CritiqueMissingInput(unittest.TestCase):
         sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
         r=rc.critique("/nonexistent/definitely-missing.mp4")
         self.assertEqual(r["score_proxy"],0); self.assertTrue(r["defects"])
+        # 2026-12-26: no score_caps on this early return, so simulate
+        # ranked the failed render 85 > clean-with-3-minor 55
+        self.assertEqual(r["score_caps"],
+                         [{"reason":"unreadable or missing input","cap":0}])
+        import simulate as sim
+        self.assertEqual(sim.rank_score(r),0)
 class CritiqueSilentClipBlackHook(unittest.TestCase):
     def test_planted_defects_caught_no_false_fire(self):
         # 2026-12-25: no-audio Reel, +2.3dBTP clipping and black first

@@ -1,4 +1,4 @@
-# shortform-qc (pre-publish short-form QC gate) — rank #66 overall
+# shortform-qc (pre-publish short-form QC gate) — rank #67 overall
 
 - **ID:** `shortform-qc` · **Type:** CLI · **Status:** TESTED · **Score:** 78
 - **Domains:** reels, quality-gates, reels-critique-repair · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

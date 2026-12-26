@@ -1,4 +1,4 @@
-# Depth Anything V2 Small (ONNX depth parallax) — rank #90 overall
+# Depth Anything V2 Small (ONNX depth parallax) — rank #91 overall
 
 - **ID:** `depth-anything-v2-small` · **Type:** AI Model · **Status:** TESTED · **Score:** 74
 - **Domains:** 3d-motion, reels, ai-models · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-26

@@ -6992,7 +6992,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -7029,7 +7029,7 @@
    "description": "Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.",
    "official_url": "https://github.com/detekt/detekt",
    "source_repository": "https://github.com/detekt/detekt",
-   "license": "Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars)",
+   "license": "Apache-2.0 (LICENSE blob d227837 verified 2026-12-26; 7,152 stars)",
    "commercial_rights": "allowed (Apache-2.0)",
    "required_permissions": "reads Kotlin source you point it at; no network/account needed for CLI analysis",
    "hardware_requirements": "JDK; unmeasured here (no Java in this VM)",
@@ -7037,13 +7037,14 @@
     "JDK"
    ],
    "installation_method": "UNKNOWN - pinned release/Gradle plugin version after audit; never dynamic versions",
-   "test_results": "Not tested this cycle: no Java in this VM. Next: pinned CLI on a synthetic Kotlin file with known smells, check findings/false positives and runtime.",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "test_results": "benchmarks/RESULTS-2026-12-26-simulation-unreadable-rank.md: connector audit only (7,152 stars, LICENSE Apache-2.0 blob d227837, HEAD d8ea649 2026-12-24), no code executed, no Java in VM. Retest with JDK: pinned CLI/Gradle plugin on synthetic Kotlin with known smells vs Android Lint, findings/false positives/runtime. Excellent tool kept, not removed for non-use.",
+   "current_status": "EXPERIMENTAL",
+   "security_status": "DOCUMENTED - review before install",
    "known_limitations": [
-    "155 open issues at check",
+    "159 open issues at check",
     "rule tuning needed to avoid noise",
-    "does not replace Android Lint for Android-specific checks"
+    "does not replace Android Lint for Android-specific checks",
+    "needs JDK/Gradle - unmeasured here (no Java in VM)"
    ],
    "primary_alternative": "Android Lint (bundled with Android Gradle Plugin)",
    "secondary_alternative": "UNKNOWN",
@@ -7055,7 +7056,7 @@
     "auto-fixing production code without review",
     "unpinned plugin versions"
    ],
-   "maintenance_status": "active (repo updated 2026-12-22)",
+   "maintenance_status": "active (HEAD d8ea649 2026-12-24, renovate dependency updates)",
    "domain_priority": {
     "quality-gates": 72,
     "applications": 70,
@@ -7063,20 +7064,20 @@
     "productivity": 70
    },
    "domain_notes": {
-    "quality-gates": "تحليل ساكن لكود Kotlin؛ بوابة جودة تطبيقات أندرويد.",
-    "applications": "Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.",
-    "android": "Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.",
-    "productivity": "Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local."
+    "quality-gates": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 نشط HEAD d8ea649، لا Java هنا فالقياس غير منجز وAndroid Lint يبقى الأساسي؛ إعادة اختبار بـJDK مثبّت على Kotlin مزروع.",
+    "applications": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 نشط HEAD d8ea649، لا Java هنا فالقياس غير منجز وAndroid Lint يبقى الأساسي؛ إعادة اختبار بـJDK مثبّت على Kotlin مزروع.",
+    "android": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 نشط HEAD d8ea649، لا Java هنا فالقياس غير منجز وAndroid Lint يبقى الأساسي؛ إعادة اختبار بـJDK مثبّت على Kotlin مزروع.",
+    "productivity": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 نشط HEAD d8ea649، لا Java هنا فالقياس غير منجز وAndroid Lint يبقى الأساسي؛ إعادة اختبار بـJDK مثبّت على Kotlin مزروع."
    },
    "license_layers": {
-    "code": "Apache-2.0 (LICENSE verified 2026-12-23; 7,142 stars)",
+    "code": "Apache-2.0 (LICENSE blob d227837 verified 2026-12-26; 7,152 stars)",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
     "data": "UNKNOWN - not documented; verify before in-app/commercial use",
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-22"
+   "last_activity": "2026-12-24"
   },
   {
    "version": "UNKNOWN",
@@ -26665,7 +26666,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 41,
+  "under_review_cap": 40,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27162,6 +27163,15 @@
      "bundletool EXPERIMENTAL (09:26 top-discovery cycle, connector audit HEAD 586a43a 2025-12-15, Apache-2.0, no Java in VM, unscored, no code executed)"
     ],
     "added": "none - daily_top gate now drops source-available BUSL/SSPL/Elastic/PolyForm + CC-BY-ND + research/personal-use-only + free-trial/subscription planted noise ours (5/5 passed before, 0 after); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 41,
+    "to": 40,
+    "resolved": [
+     "detekt EXPERIMENTAL (10:26 simulation cycle, connector audit HEAD d8ea649 2026-12-24, LICENSE Apache-2.0 blob d227837, 7152 stars, no Java in VM, unscored, no code executed)"
+    ],
+    "added": "none - critique unreadable-input hard cap 0 ours (failed/missing render ranked 85 in simulate before, 0 after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

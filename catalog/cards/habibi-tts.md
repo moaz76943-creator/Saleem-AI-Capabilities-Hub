@@ -1,4 +1,4 @@
-# Habibi-TTS (Arabic dialectal TTS, MSA specialized model) — rank #142 overall
+# Habibi-TTS (Arabic dialectal TTS, MSA specialized model) — rank #143 overall
 
 - **ID:** `habibi-tts` · **Type:** Model · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** audio, reels, language-learning, voice-generation, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-26

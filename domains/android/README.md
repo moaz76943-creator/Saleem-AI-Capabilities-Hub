@@ -7,7 +7,7 @@
 ## أفضل 3
 
 1. **[Mobile MCP (mobile-next)](../../catalog/cards/mobile-mcp.md)** [TESTED/72] — MCP server letting AI agents drive iOS/Android apps on simulators, emulators and real devices via accessibility tree + screenshots; npm @mobilenext/mobile-mcp.
-2. **[detekt (Kotlin static analysis)](../../catalog/cards/detekt.md)** [UNDER_REVIEW/unscored] — Static code analysis for Kotlin: code smells, complexity and style rules via CLI or Gradle plugin, fully local.
+2. **[detekt (Kotlin static analysis)](../../catalog/cards/detekt.md)** [EXPERIMENTAL/unscored] — EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 نشط HEAD d8ea649، لا Java هنا فالقياس غير منجز وAndroid Lint يبقى الأساسي؛ إعادة اختبار بـJDK مثبّت على Kotlin مزروع.
 3. **[Maestro](../../catalog/cards/maestro.md)** [EXPERIMENTAL/unscored] — Open-source UI/E2E testing for Android/iOS/web: readable YAML flows via accessibility layer, CLI + bundled MCP server for coding agents.
 
 ## كيف تختار
