@@ -1,4 +1,4 @@
-# LanguageTool (open-source core) — rank #164 overall
+# LanguageTool (open-source core) — rank #163 overall
 
 - **ID:** `languagetool` · **Type:** Application · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** language-learning, productivity, localization · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-26

@@ -568,3 +568,11 @@ class CritiqueFormatVerdict(unittest.TestCase):
         self.assertEqual(rc.format_verdict(1080,1920,12)["caps"],[("low frame rate",40)])
         self.assertFalse(rc.format_verdict(1080,1920,30)["defects"])
         self.assertFalse(rc.format_verdict(720,1280,24)["defects"])
+        # 2026-12-26: 3:4 vertical 1080x1440 cleared the res floor
+        # and verticality, passing uncapped; feed letterboxes it.
+        self.assertEqual(rc.format_verdict(1080,1440,30)["caps"],[("aspect ratio",40)])
+        self.assertEqual(rc.format_verdict(1080,1350,30)["caps"],[("aspect ratio",40)])
+        self.assertFalse(rc.format_verdict(1080,1900,30)["defects"])  # within 3%
+        # landscape: no aspect cap (not-vertical owns it); low-res
+        # floor still fires on height<1280 as before
+        self.assertEqual(rc.format_verdict(1920,1080,30)["caps"],[("low resolution",40)])

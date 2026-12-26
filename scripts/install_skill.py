@@ -21,6 +21,13 @@ if cap and cap[0]["current_status"] in ("REJECTED","QUARANTINED"):
 if cap and cap[0]["current_status"] not in ("APPROVED","RECOMMENDED","TESTED"):
     print(f"WARNING: {a.skill} status={cap[0]['current_status']} (not approved/tested) - install only for isolated trial")
 src=os.path.join(ROOT,match[0]["path"]); dst=os.path.join(TARGETS[a.platform],a.skill)
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from skill_intake_guard import scan
+intake=scan(src)
+for w in intake["warnings"]: print(f"INTAKE WARNING: {w}")
+if intake["defects"]:
+    for d in intake["defects"]: print(f"INTAKE DEFECT: {d}")
+    sys.exit("REFUSED: skill intake guard FAIL - nothing copied. Fix or quarantine the skill first.")
 print(f"{'COPY' if a.apply else 'DRY-RUN'} {src} -> {dst}")
 if a.apply:
     if os.path.exists(dst): sys.exit("target exists; review/rename manually, nothing overwritten")

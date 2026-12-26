@@ -2,9 +2,10 @@
 
 مولّد آلياً. الخاملة ⏳ تنزل آخر طبقتها في كل RANKING. UNKNOWN لا يعني خاملة؛ يعني نشاطاً يحتاج تحققاً بالدورة.
 
-## خاملة (3)
+## خاملة (4)
 
 - bundletool [EXPERIMENTAL] آخر نشاط 2025-12-15
+- cogvideox-2b [EXPERIMENTAL] آخر نشاط 2025-11-04
 - transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 - gitingest [TESTED] آخر نشاط 2025-08-16
 

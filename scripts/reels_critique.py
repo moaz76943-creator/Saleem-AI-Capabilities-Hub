@@ -282,6 +282,17 @@ def format_verdict(width,height,fps):
         defects.append((f"low frame rate {fps:g} fps (<24 floor, spec 30)",
             "re-render at 30fps from source; frame duplication of a 12fps export stays choppy"))
         caps.append(("low frame rate",40))
+    # 2026-12-26: a 3:4 vertical export (1080x1440) cleared the
+    # 720x1280 floor and verticality, so it passed uncapped -- the
+    # feed letterboxes/crops it and the hook frame is not the frame
+    # composed. Spec ratio 9:16; >3% deviation (vertical only --
+    # landscape already defects as not-vertical) caps at 40.
+    if width and height and width<height:
+        ratio=width/height; spec=9/16
+        if abs(ratio-spec)/spec>0.03:
+            defects.append((f"aspect ratio {width}x{height} ({ratio:.3f}) is not 9:16 ({spec:.3f})",
+                "re-render at 1080x1920 9:16; a 3:4/4:5 export gets letterboxed/cropped in feed"))
+            caps.append(("aspect ratio",40))
     return {"defects":defects,"caps":caps}
 
 def critique(path,expect_caption=None,caption_at=None,tessdata=None):

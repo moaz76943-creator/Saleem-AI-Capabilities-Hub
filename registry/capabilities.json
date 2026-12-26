@@ -11909,7 +11909,7 @@
     "ai-models"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/zai-org/CogVideo",
@@ -11920,9 +11920,9 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "last_release": "UNKNOWN",
-   "next_review": "2026-12-30",
+   "next_review": "2027-01-26",
    "maintenance_status": "GitHub stars ~13,403 repo (documented 2026-12-23 search)",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
@@ -11939,10 +11939,13 @@
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "test_results": "Connector audit only, no execution (2026-12-26): zai-org/CogVideo 13,435 stars, HEAD 7a1af71 2025-11-04 (readme-only; code older), 2B weights Apache-2.0, 5B custom license excluded. No GPU on this machine (4 vCPU, 7GB RAM) and ~4GB VRAM class, so CPU render time/quality unmeasured; excellent tool kept, not removed for non-use. Retest on real GPU A/B vs Wan successor on same hook sample; 720x480 clips still need 9:16 upscale/crop judged by format_verdict.",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "CPU untested; quality below Wan"
+    "CPU untested; quality below Wan",
+    "no GPU here; ~4GB VRAM class",
+    "720x480 native, not 9:16 delivery",
+    "repo code stale since 2025-11 (readme-only HEAD)"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11981,7 +11984,7 @@
     "ai-models": "توليد فيديو 2B Apache فقط، GPU-class",
     "reels": "6s clips 720x480, ~4GB VRAM class"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2025-11-04"
   },
   {
    "id": "mochi1",
@@ -26666,7 +26669,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 39,
+  "under_review_cap": 38,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27181,6 +27184,15 @@
      "languagetool EXPERIMENTAL (12:26 reels-critique-repair cycle, connector audit HEAD 78f091f 2026-12-26, 15408 stars, LGPL-2.1-or-later core, premium/cloud paid excluded, no Java in VM, unscored, no code executed)"
     ],
     "added": "none - critique format_verdict ours (360x640 and 12fps honey exports scored 85 before, 40 capped after); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 39,
+    "to": 38,
+    "resolved": [
+     "cogvideox-2b EXPERIMENTAL (13:26 viral-reels-makers cycle, connector audit 13435 stars HEAD 7a1af71 2025-11-04 readme-only, 2B Apache-2.0, 5B custom excluded, no GPU in VM vs ~4GB VRAM, unscored, no code executed)"
+    ],
+    "added": "none - critique aspect-ratio verdict ours (3:4 1080x1440 honey crop scored 85 before, 40 capped after); github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

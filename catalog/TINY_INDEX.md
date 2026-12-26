@@ -154,7 +154,6 @@
 - audar-tts [AI Model/UNDER_REVIEW/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/audar-tts.md
 - claude-mem [Plugin/UNDER_REVIEW/unscored] productivity,agent-skills,quota-tokens -> catalog/cards/claude-mem.md
 - cli-anything [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,automation -> catalog/cards/cli-anything.md
-- cogvideox-2b [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
 - hallmark [Agent Skill/UNDER_REVIEW/unscored] agent-skills,design,design-styles -> catalog/cards/hallmark.md
 - microsoft-skillopt [Framework/EXPERIMENTAL/unscored] agent-skills,simulation,quality-gates -> catalog/cards/microsoft-skillopt.md
 - qwen-image [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/qwen-image.md
@@ -200,6 +199,7 @@
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
 - astryx [Library/UNDER_REVIEW/unscored] design,design-styles,agent-skills -> catalog/cards/astryx.md
+- cogvideox-2b [AI Model/EXPERIMENTAL/unscored] video-generation,reels,ai-models -> catalog/cards/cogvideox-2b.md
 - bundletool [Tool/EXPERIMENTAL/unscored] applications,android -> catalog/cards/bundletool.md
 - transnetv2 [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,video,editing -> catalog/cards/transnetv2.md
 - opencut [Application/DEPRECATED/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
