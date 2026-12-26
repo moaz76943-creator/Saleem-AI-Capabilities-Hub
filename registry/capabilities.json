@@ -11480,7 +11480,7 @@
     "ai-models"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/black-forest-labs/flux",
@@ -11491,13 +11491,13 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "last_release": "UNKNOWN",
    "next_review": "2026-12-30",
-   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "maintenance_status": "active upstream; Apache-2.0 schnell weights, HF-gated download (free account/token) documented 2026-12-26",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
-   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "hardware_requirements": "12B GPU-class: bf16 ~24GB VRAM, quantized FP8/NF4/GGUF ~8-16GB VRAM + 16-32GB RAM; this VM 4 vCPU/7GB RAM/no GPU, CPU unmeasured",
    "cpu_only_supported": false,
    "supported_platforms": [
     "Linux"
@@ -11509,12 +11509,14 @@
     "pinned weights + runtime (ComfyUI/diffusers)"
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
-   "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "usage_examples": "UNKNOWN - retest on real GPU: hero scene image A/B vs Flow/Nano Banana, pinned revision+checksum",
+   "test_results": "AUDIT ONLY 2026-12-26, no code/weights executed or downloaded, unscored: live web audit confirms FLUX.1 schnell 12B, Apache-2.0 code+weights, commercial use allowed, 1-4 steps; dev weights non-commercial excluded. Weights now HF-gated (free account/token) despite Apache-2.0. No GPU and 7GB RAM here vs 8-16GB VRAM quantized floor, so hero-image quality/time vs current Flow/Nano Banana route are unmeasured; Flow route stays primary. Excellent model kept, not removed for non-use. Retest: real GPU, pinned revision+checksum, same hero prompt A/B vs Flow, no faces/people/women per owner rules.",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "12B heavy; CPU untested",
-    "no Arabic text rendering guarantee"
+    "12B heavy; no GPU here, CPU untested",
+    "HF-gated weights download (account/token) despite Apache-2.0",
+    "no Arabic text rendering guarantee",
+    "training-data rights UNKNOWN"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11537,7 +11539,7 @@
    },
    "license_layers": {
     "code": "Apache-2.0",
-    "weights": "Apache-2.0 weights (documented 2026-12-23)",
+    "weights": "Apache-2.0 (schnell only; dev non-commercial excluded)",
     "data": "UNKNOWN - training data rights not documented here",
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
@@ -11553,7 +11555,7 @@
     "ai-models": "توليد صورة Apache أوزان، GPU-class",
     "reels": "Fast distilled text-to-image, Apache-2.0 weights"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-26"
   },
   {
    "id": "qwen-image",
@@ -26729,7 +26731,7 @@
    "secondary_alternative": "pocket-tts TESTED_NARROW 74 (head-silence zero, CC-BY+198MB)",
    "offline_alternative": "itself after model download",
    "recommended_uses": [
-    "strongest measured Kokoro challenger/backup English male narration after human listening A/B + head-trim"
+    "second Kokoro challenger English male narration after human listening A/B + head-trim (demoted 2026-12-26: VAC 77 beats it on size/speed/provenance, ASR tie)"
    ],
    "when_not_to_use": [
     "Arabic narration",
@@ -26769,11 +26771,106 @@
     "reels": "English male voice challenger, listening pending"
    },
    "last_activity": "2026-12-26"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-26",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-09",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "vac-tts",
+   "name": "VAC (9.91M English 4-voice TTS ONNX)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "Seedyai/Vac vac_int8.onnx 10.81MB sha256-verified vs model card (tested 2026-12-26)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "ai-models"
+   ],
+   "description": "صوت إنجليزي 9.91M بأربعة أصوات منها ذكريان am_echo/bm_george على CPU؛ Whisper-tiny دقيق 3/3 على جمل الهوك الموحدة، 10.8MB int8 وسرعة 2.6-3.2x ومصدر تدريب معلن (Kokoro-synthetic)، لكن صمت رأس 0.26s وذيل حتى 0.62s وواجهة misaki ثقيلة التثبيت.",
+   "official_url": "https://huggingface.co/Seedyai/Vac",
+   "source_repository": "https://huggingface.co/Seedyai/Vac",
+   "license": "Weights+code Apache-2.0 (LICENSE+NOTICE read 2026-12-26); frontend misaki Apache-2.0, espeak-ng optional GPL-3.0 external seam",
+   "commercial_rights": "allowed (Apache-2.0 weights); training = Kokoro-82M synthetic speech from WikiText-103 CC BY-SA text prompts, not redistributed - provenance disclosed",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU ONNX int8 10.81MB; measured 2.6-3.2x realtime vs Inflect 0.86-1.07x, Kokoro 0.5-0.9x",
+   "dependencies": [
+    "onnxruntime",
+    "numpy",
+    "soundfile",
+    "misaki[en] G2P (Apache-2.0, heavy install measured)"
+   ],
+   "installation_method": "Isolated venv + sha256-verified vac_int8.onnx, manual misaki-convention phonemes (misaki install incomplete), tested 2026-12-26; venv+model deleted after test",
+   "usage_examples": "same 3 hook sentences am_echo -> 3.58-3.73s audio, head 0.26-0.32s trim required, WPM 129-151 @1.0, speed control measured 145->124 WPM @0.85",
+   "test_results": "benchmarks/RESULTS-2026-12-26-vac-voice.md (Whisper-tiny 3/3 EXACT, ties Inflect; human listening pending)",
+   "quality_score": 77,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: model card+LICENSE+NOTICE+config read, graph sha256 vs card, isolated venv, no demo code run",
+   "known_limitations": [
+    "head silence 0.26-0.32s + tail up to 0.62s need trim (Pocket head 0.000 best)",
+    "misaki[en] frontend heavy: install incomplete in ~14min + tmpfs failure measured; manual phonemes used",
+    "repo 1 day old at test (2026-12-25), single publisher, no track record",
+    "English only; names/homographs may mispronounce",
+    "does NOT replace Saleem-locked Kokoro factory voice without human listening A/B + his decision"
+   ],
+   "primary_alternative": "kokoro-tts TESTED 73 (factory-locked, Apache clean chain)",
+   "secondary_alternative": "inflect-micro-v2 TESTED_NARROW 76 (3/3 exact too, 37.8MB, provenance undisclosed)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "strongest measured Kokoro challenger/backup English male narration (am_echo) after human listening A/B + head/tail trim; replaces Inflect as first challenger on size/speed/provenance"
+   ],
+   "when_not_to_use": [
+    "Arabic narration",
+    "production before human listening",
+    "replacing locked factory voice without Saleem decision"
+   ],
+   "maintenance_status": "new (Seedyai, released 2026-12-25); roadmap more voices/languages",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 4,
+    "successes": 4,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium-low (synthesis+ASR only, manual phonemes, no human listening)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (misaki frontend Apache-2.0, espeak optional GPL external)",
+    "weights": "Apache-2.0, commercial yes",
+    "data": "Kokoro-82M synthetic audio (Apache-2.0) from WikiText-103 CC BY-SA 3.0 text prompts, not redistributed",
+    "audio": "Apache-2.0 weights, synthetic voices",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 88,
+    "ai-models": 80,
+    "audio": 74,
+    "reels": 76
+   },
+   "domain_notes": {
+    "voice-generation": "مختبر ضيق 77: أقوى منافس مقاس لـKokoro (ASR 3/3 دقيق، 10.8MB، 2.6-3.2x، مصدر معلن) يستبدل Inflect كمنافس أول؛ صمت رأس/ذيل يحتاج قصاً وسماعاً بشرياً وقرار Saleem قبل أي استبدال.",
+    "ai-models": "VAC 9.91M Apache-2.0 ONNX 4 voices",
+    "audio": "10.8MB int8 English TTS am_echo/bm_george male",
+    "reels": "English male voice challenger #1, listening pending"
+   },
+   "last_activity": "2026-12-26"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 30,
+  "under_review_cap": 29,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27352,6 +27449,24 @@
      "kdenlive EXPERIMENTAL (18:26 reels-critique-repair cycle, live web audit: 26.12.0 released 2026-12-15 per kdenlive.org, GPL-3.0 external only, no kdenlive/melt binary in VM so RTL shaping/headless export unmeasured, ffmpeg stays primary, unscored, no code executed)"
     ],
     "added": "none - critique stream-duration hard cap ours (audio truncated at 20s of 25.8s honey-golden-v2 scored 85 before, 40 after); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 31,
+    "to": 30,
+    "resolved": [
+     "shotcut EXPERIMENTAL (19:26 viral-reels-makers cycle, history gap closed)"
+    ],
+    "added": "none - critique dead-channel/anti-phase hard caps ours"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 30,
+    "to": 29,
+    "resolved": [
+     "flux1-schnell EXPERIMENTAL (20:26 top-discovery cycle, live web audit: 12B Apache-2.0 weights commercial, HF-gated download, no GPU/7GB RAM here vs 8-16GB VRAM quantized floor, unscored, no code/weights executed)"
+    ],
+    "added": "none - daily_top gate now drops personal/academic/research/evaluation-only + upgrade-to-Pro planted noise ours (5/5 passed before, 0 after, clean commercial control kept); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

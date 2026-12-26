@@ -464,6 +464,25 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set())
         self.assertEqual([k["name"] for k in kept],["e/clean"])
         self.assertEqual(dropped["bad_keyword"],4)
+    def test_personal_academic_eval_upgrade_filtered(self):
+        # 2026-12-26 planted: personal/academic/research/evaluation-only
+        # and upgrade-to-Pro descriptions passed as exceptional despite
+        # MIT SPDX (5/5 noise); clean commercial control must pass
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        def repo(full,desc):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-26T00:00:00Z","license":{"spdx_id":"MIT"},
+              "description":desc,"topics":[]}
+        items=[("t",repo("a/personal","free for personal use, commercial license available")),
+               ("t",repo("b/academic","for academic use only")),
+               ("t",repo("c/eval","evaluation only build, free download")),
+               ("t",repo("d/pro","free editor, upgrade to Pro for export")),
+               ("t",repo("e/research","for research purposes only")),
+               ("t",repo("f/clean","local editor, no watermark, commercial use allowed"))]
+        kept,dropped=dt.filter_candidates(items,set(),set())
+        self.assertEqual([k["name"] for k in kept],["f/clean"])
+        self.assertEqual(dropped["bad_keyword"],5)
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis

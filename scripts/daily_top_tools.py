@@ -36,7 +36,12 @@ BAD=["paid","premium","saas","api-key required","non-commercial","noncommercial"
      # in image or voice). Bare "deepfake" also drops detectors —
      # acceptable, a detector serves none of the five capabilities.
      "deepfake","voice clone","clone voice","clone voices",
-     "clone any voice","faceswap","female voice","undress"]
+     "clone any voice","faceswap","female voice","undress",
+     # 2026-12-26 planted: personal/academic/research/evaluation-only
+     # and upgrade-to-Pro funnels passed as exceptional despite MIT
+     # SPDX (5/5 noise). Phrases, so a clean commercial tool passes.
+     "free for personal use","academic use only","research purposes",
+     "evaluation only","upgrade to pro"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
 def _norm(s):
     # 2026-12-26 planted: desc hyphens were spaced but BAD phrases kept
