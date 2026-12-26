@@ -14647,7 +14647,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-25",
+   "last_verified": "2026-12-26",
    "commercial_rights": "Apache-2.0 commercial allowed, no per-render fees",
    "output_rights": "UNKNOWN",
    "usage_limits": "UNKNOWN",
@@ -14662,7 +14662,7 @@
    "dependencies": [],
    "installation_method": "UNKNOWN - audit official source, isolated pinned install + checksum before any run (copy-paste wrong-tool command removed 2026-12-25)",
    "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "Discovered 2026-12-23 daily_top_tools (GitHub stars signal only); simulation test before any score/adoption.",
+   "test_results": "2026-12-26 cycle audit (no code executed): GitHub live search 21,897 stars, Apache-2.0, pushed 2026-12-25; local gate Node v24.22.1 present but no Chrome/Chromium in VM, and the 2026-12-25 source audit found ~55 Python modules + shell installer + vision-LLM modules (vlm/gemini/claude_reader), so the deterministic free-local path without a VLM/paid API is unproven and CPU cost unmeasured. -> EXPERIMENTAL unscored (excellent, not removed for non-use); retest only after pinned audit of the installer/deps and a head-to-head vs scripts/reels_critique.py on the same Reel sample with no paid/VLM call.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "Source/license documented 2026-12-23; audit scripts/deps before running.",
@@ -14671,7 +14671,7 @@
     "قوالب/نماذج Pro مدفوعة خارج الاستخدام؛ الأساسي فقط",
     "2026-12-23: not installed/run in this CPU env during critique test; no intelligence score claimed",
     "Agent skill+CLI (ffmpeg+Python3.10), needs vision-capable agent to judge shots; not standalone deterministic; untested here.",
-    "2026-12-25 connector audit @f5226ae: ~55 Python modules in rea_video/ (cli.py 78KB, generation.py 96KB, packaging.py 115KB) + scripts/install_skill.sh shell installer + vlm.py/gemini.py/claude_reader.py vision-LLM modules; not executed (unaudited code volume + VLM dependence), stays UNDER_REVIEW unscored"
+    "2026-12-26: no Chrome/Chromium in this VM; vision-LLM dependence means free-local deterministic critique unproven; EXPERIMENTAL unscored until pinned audit + same-sample A/B vs reels_critique.py"
    ],
    "primary_alternative": "ffmpeg",
    "secondary_alternative": "UNKNOWN",
@@ -14687,7 +14687,7 @@
    ],
    "maintenance_status": "active (verified 2026-12-23)",
    "next_review": "2026-12-29",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "reels-critique-repair",
     "video-reverse-engineering",
@@ -14734,7 +14734,7 @@
     "fonts": "UNKNOWN",
     "service": "local; paid APIs excluded"
    },
-   "last_activity": "2026-12-24",
+   "last_activity": "2026-12-25",
    "cpu_only_supported": true
   },
   {
@@ -26571,7 +26571,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 44,
+  "under_review_cap": 43,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27049,6 +27049,15 @@
      "roborazzi EXPERIMENTAL (03:26 simulation cycle, connector README blob ecf8652 audit, Apache-2.0, Robolectric RNG screenshot testing; no Java/Gradle in VM so Arabic-RTL/render unmeasured, unscored, no code executed)"
     ],
     "added": "none - simulate collect_results truthful retry bookkeeping ours (planted silence_s=-1 corrected retry crashed main KeyError before, mapped requested->corrected after); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 44,
+    "to": 43,
+    "resolved": [
+     "rea-video EXPERIMENTAL (07:26 reels-critique-repair cycle, live GitHub 21,897 stars Apache-2.0 pushed 2026-12-25; Node24 present, no Chrome in VM, ~55-module + shell-installer + vision-LLM audit from 2026-12-25, free-local deterministic path unproven, unscored, no code executed)"
+    ],
+    "added": "none - critique trailing-silence hard cap ours (muted last 3s of honey-golden-v2 scored 85 before, 40 after, clean 85 unchanged); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

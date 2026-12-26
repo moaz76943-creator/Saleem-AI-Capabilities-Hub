@@ -10,5 +10,5 @@
 6. **[GPT-code-video-skills (catalog + reverse probe)](../../catalog/cards/gpt-code-video-skills.md)** (`gpt-code-video-skills`) [TESTED/68] ترخيص: MIT — وظيفته هنا: كتالوج 662 للاكتشاف، لقطة تتقادم.
 7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: اكتشاف يومي عالي النجوم
 8. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: اكتشاف يومي
-9. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: اكتشاف يومي
+9. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: اكتشاف يومي
 10. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: اكتشاف يومي

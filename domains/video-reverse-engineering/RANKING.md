@@ -16,7 +16,7 @@
 12. **[faster-whisper (CTranslate2 Whisper ASR)](../../catalog/cards/faster-whisper.md)** (`faster-whisper`) [TESTED/72] ترخيص: MIT code — وظيفته هنا: تفريغ كلام الريلز الناجح بتوقيت كلمات على CPU؛ تحليل الهوك والنص.
 13. **[GPT-code-video-skills (catalog + reverse probe)](../../catalog/cards/gpt-code-video-skills.md)** (`gpt-code-video-skills`) [TESTED/68] ترخيص: MIT — وظيفته هنا: مختبر ضيق 68: مسبار أولي، منهج V2 يبقى الأساس.
 14. **[whisper.cpp (local Whisper ASR, C/C++)](../../catalog/cards/whisper-cpp.md)** (`whisper-cpp`) [TESTED/58] ترخيص: MIT code — وظيفته هنا: تفريغ محلي خفيف C++ بتوقيتات؛ بديل أخف من whisperx على CPU.
-15. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك فيديو ناجح بنيوياً
+15. **[rea-video](../../catalog/cards/rea-video.md)** (`rea-video`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: تفكيك فيديو ناجح بنيوياً
 16. **[RapidOCR (light OCR, ONNX)](../../catalog/cards/rapidocr.md)** (`rapidocr`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 code and derived PaddleOCR weights — وظيفته هنا: قراءة نص الهوك/الكابشن المحروق من الإطارات بخفة CPU
 17. **[REA: Reverse Engineer Anything (morluto/rea)](../../catalog/cards/rea-reverse-engineer-anything.md)** (`rea-reverse-engineer-anything`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: تحليل بنية برامج لا فيديو؛ تعلم بنيوي قانوني فقط.
 18. **[TransNetV2 (neural shot boundary detection)](../../catalog/cards/transnetv2.md)** (`transnetv2`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: كشف حدود مشاهد عصبي أدق للانتقالات الناعمة من العتبات ⏳خاملة (لا تحديث >12 شهراً)

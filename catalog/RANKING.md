@@ -146,7 +146,7 @@
 142. **[Habibi-TTS (Arabic dialectal TTS, MSA specialized model)](cards/habibi-tts.md)** (`habibi-tts`) [EXPERIMENTAL/unscored] ترخيص: MIT code — F5-TTS-based Arabic speech synthesis with dialect IDs (MSA/EGY/LEV etc.) and reference-prompt voice conditioning; candidate local Arabic voice when cloud TTS fails.
 143. **[llama.cpp](cards/llama-cpp.md)** (`llama-cpp`) [UNDER_REVIEW/unscored] ترخيص: MIT — محرك استدلال LLM/VLM محلي C++ ~140k نجمة، MIT، CPU أولاً
 144. **[Ponytail (DietrichGebert)](cards/ponytail.md)** (`ponytail`) [UNDER_REVIEW/unscored] ترخيص: MIT — مهارة تجبر الوكيل على أقل كود: إعادة استخدام قبل كتابة، بلا قطع أمان/تحقق
-145. **[rea-video](cards/rea-video.md)** (`rea-video`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
+145. **[rea-video](cards/rea-video.md)** (`rea-video`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — Reverse-engineer any video shot-by-shot in open VIDEO.md; structural learning only, no copying protected content.
 146. **[Uptime Kuma](cards/uptime-kuma.md)** (`uptime-kuma`) [UNDER_REVIEW/unscored] ترخيص: MIT — مراقبة وتنبيه Telegram/Discord ذاتياً
 147. **[Wan 2.1](cards/wan21.md)** (`wan21`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — Text/image-to-video, 1.3B variant ~8GB VRAM
 148. **[FLUX.1 schnell](cards/flux1-schnell.md)** (`flux1-schnell`) [UNDER_REVIEW/unscored] ترخيص: Apache-2.0 — Fast distilled text-to-image, Apache-2.0 weights

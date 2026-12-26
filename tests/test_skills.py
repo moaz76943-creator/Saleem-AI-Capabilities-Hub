@@ -485,6 +485,17 @@ class CritiqueSilentTrackLateVoice(unittest.TestCase):
         self.assertEqual(clean["leading_silence_s"],0.0)
         # no-audio-stream case stays owned by its own cap, not doubled
         self.assertFalse(rc.silence_verdict([],25.81,False,None)["caps"])
+        # 2026-12-26: last 3.0s muted (voice ends early, scenes move in
+        # silence) scored 85 = clean original; gated loudness ignores
+        # the tail. Safe loop tail ~0.4s passes, >1.0s caps at 40.
+        tail=rc.silence_verdict([(1.93,2.16),(22.81,25.81)],25.81,True,-14.54)
+        self.assertEqual(tail["caps"],[("trailing silence over 1s",40)])
+        self.assertEqual(tail["trailing_silence_s"],3.0)
+        safe=rc.silence_verdict([(25.41,25.81)],25.81,True,-14.48)
+        self.assertFalse(safe["defects"]); self.assertFalse(safe["caps"])
+        # late voice + dead tail: both defects, neither masks the other
+        both=rc.silence_verdict([(0,2.09),(22.81,25.81)],25.81,True,-14.54)
+        self.assertEqual(len(both["caps"]),2)
 class SimulateRetryBookkeeping(unittest.TestCase):
     def test_corrected_retry_maps_back_without_crash_or_false_credit(self):
         # 2026-12-26: planted silence_s=-1 failed render, misuse-retry

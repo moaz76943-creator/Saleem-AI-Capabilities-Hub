@@ -146,6 +146,15 @@ def silence_verdict(segments,duration_s,has_audio,loudness_lufs):
     1.0s wastes half the 0-2s hook window (cap 40). Pure for testing."""
     total=sum(max(0.0,e-s) for s,e in segments)
     leading=segments[0][1] if segments and segments[0][0]<=0.05 else 0.0
+    # Trailing silence (2026-12-26): muting the last 3.0s of
+    # honey-golden-v2 (voice ends, scenes keep moving in silence)
+    # scored 85 = the clean original -- gated loudness ignores the
+    # tail and the extra silence only raised a count inside an
+    # existing generic defect. A safe loop tail is ~0.3-0.5s; >1.0s
+    # of dead air at the loop point is the mirror of late voice.
+    trailing=(segments[-1][1]-segments[-1][0]
+              if segments and duration_s
+              and segments[-1][1]>=duration_s-0.10 else 0.0)
     ratio=(total/duration_s) if duration_s else 0.0
     defects=[]; caps=[]
     if has_audio and duration_s and (loudness_lufs is None or ratio>=0.90):
@@ -154,12 +163,20 @@ def silence_verdict(segments,duration_s,has_audio,loudness_lufs):
             "mux the real voice track and re-critique; a silent track "
             "with a stream present is still a silent Reel"))
         caps.append(("silent/near-silent audio track",20))
-    elif has_audio and leading>1.0:
-        defects.append((f"voice starts late: {leading:.2f}s leading silence",
-            "trim leading silence so the hook word lands inside 0-1s, "
-            "then re-critique"))
-        caps.append(("voice starts after 1s",40))
+    else:
+        if has_audio and leading>1.0:
+            defects.append((f"voice starts late: {leading:.2f}s leading silence",
+                "trim leading silence so the hook word lands inside 0-1s, "
+                "then re-critique"))
+            caps.append(("voice starts after 1s",40))
+        if has_audio and trailing>1.0:
+            defects.append((f"voice ends early: {trailing:.2f}s trailing "
+                "silence at the loop point",
+                "trim the dead tail to a safe ~0.3-0.5s loop tail or "
+                "extend voice/SFX to the end, then re-critique"))
+            caps.append(("trailing silence over 1s",40))
     return {"leading_silence_s":round(leading,2),
+            "trailing_silence_s":round(trailing,2),
             "silence_ratio":round(ratio,3),"defects":defects,"caps":caps}
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
@@ -210,7 +227,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "scene_changes_s":[],"semantic_changes_s":[],"ahash_max_distance_2s":0,
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
-                  "leading_silence_s":None,"silence_ratio":None,
+                  "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   "stepped_animation":{"defects":[],"cycles":0,"coverage":0,
                                        "median_hold_frames":0,"effective_fps":None},
@@ -287,6 +304,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _sv=silence_verdict(_sil_segments,m["duration_s"],m["has_audio"],
                         m["loudness_lufs"])
     m["leading_silence_s"]=_sv["leading_silence_s"]
+    m["trailing_silence_s"]=_sv["trailing_silence_s"]
     m["silence_ratio"]=_sv["silence_ratio"]
     defects.extend(_sv["defects"])
     # Integrated loudness passes while one segment is far quieter/louder

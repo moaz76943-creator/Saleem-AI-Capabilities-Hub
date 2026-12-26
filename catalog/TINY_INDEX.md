@@ -143,7 +143,7 @@
 - habibi-tts [Model/EXPERIMENTAL/unscored] audio,reels,language-learning,voice-generation,ai-models -> catalog/cards/habibi-tts.md
 - llama-cpp [Tool/UNDER_REVIEW/unscored] ai-models -> catalog/cards/llama-cpp.md
 - ponytail [Agent Skill/UNDER_REVIEW/unscored] agent-skills,engineering,quota-tokens -> catalog/cards/ponytail.md
-- rea-video [Tool/UNDER_REVIEW/unscored] reels-critique-repair,video-reverse-engineering,top-discovery -> catalog/cards/rea-video.md
+- rea-video [Tool/EXPERIMENTAL/unscored] reels-critique-repair,video-reverse-engineering,top-discovery -> catalog/cards/rea-video.md
 - uptime-kuma [Tool/UNDER_REVIEW/unscored] bots -> catalog/cards/uptime-kuma.md
 - wan21 [AI Model/EXPERIMENTAL/unscored] video-generation,reels,ai-models,viral-reels-makers -> catalog/cards/wan21.md
 - flux1-schnell [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/flux1-schnell.md
