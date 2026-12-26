@@ -190,11 +190,11 @@
 - detekt [Tool/EXPERIMENTAL/unscored] applications,android,productivity,quality-gates -> catalog/cards/detekt.md
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
-- archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
+- archivebox [Service/EXPERIMENTAL/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
 - llmlingua [Library/EXPERIMENTAL/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
-- miniflux [Service/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/miniflux.md
+- miniflux [Service/EXPERIMENTAL/unscored] research,productivity -> catalog/cards/miniflux.md
 - rapidocr [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,reels,quality-gates -> catalog/cards/rapidocr.md
 - roborazzi [Library/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/roborazzi.md
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md

@@ -608,3 +608,31 @@ class CritiqueBlackSegment(unittest.TestCase):
         self.assertFalse(rc.black_segment_verdict([0.0]*6+[100.0]*20)["defects"])
         # brief 1s fade-through-black passes
         self.assertFalse(rc.black_segment_verdict([100.0]*10+[0.0]*2+[100.0]*10)["defects"])
+class CritiqueWhiteSegment(unittest.TestCase):
+    def test_white_segment_capped_clean_and_opening_pass(self):
+        # 2026-12-26: 3.0s white spliced at 10s into honey-golden-v2
+        # (85) scored 65 uncapped (generic freeze only); mid-Reel
+        # white run >=2s caps at 40, opening white stays uniform's.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.white_segment_verdict([100.0]*20+[255.0]*6+[100.0]*20)
+        self.assertEqual(v["caps"],[("white segment",40)])
+        self.assertEqual(v["segments"][0]["from_s"],10.0)
+        self.assertEqual(v["segments"][0]["length_s"],3.0)
+        self.assertFalse(rc.white_segment_verdict([100.0]*40)["defects"])
+        self.assertFalse(rc.white_segment_verdict([255.0]*6+[100.0]*20)["defects"])
+        # brief 1s fade-through-white passes; bright scene 240 passes
+        self.assertFalse(rc.white_segment_verdict([100.0]*10+[255.0]*2+[100.0]*10)["defects"])
+        self.assertFalse(rc.white_segment_verdict([240.0]*20)["defects"])
+class CritiqueFreezeSegment(unittest.TestCase):
+    def test_frozen_segment_capped_clean_opening_and_brief_pass(self):
+        # 2026-12-26: 3.0s held textured frame at 10s in
+        # honey-golden-v2 (85) scored 65 uncapped (generic freeze
+        # only); mid-Reel freeze >=2s caps at 40, opening freeze
+        # stays freeze-from-0's, brief hold passes.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        v=rc.freeze_segment_verdict([(10.0,3.0)])
+        self.assertEqual(v["caps"],[("frozen segment",40)])
+        self.assertEqual(v["segments"][0]["from_s"],10.0)
+        self.assertFalse(rc.freeze_segment_verdict([])["defects"])
+        self.assertFalse(rc.freeze_segment_verdict([(0.0,3.0)])["defects"])
+        self.assertFalse(rc.freeze_segment_verdict([(10.0,1.8)])["defects"])

@@ -8908,7 +8908,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "MIT code; archived content keeps its copyright - private evidence use",
    "output_rights": "Snapshots for private reference; do not republish archived content",
    "usage_limits": "self-hosted, no quotas; disk grows with snapshots",
@@ -8925,7 +8925,7 @@
    ],
    "installation_method": "Docker/pip pinned; not installed - heavy, audit first",
    "usage_examples": "archive a source page before citing it; snapshot competitor page",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "test_results": "EXPERIMENTAL unscored 2026-12-26: live web audit only, no code executed (29,261 stars, MIT, pushed 2026-12-26, latest release v0.9.77 2026-10-27). Heavy browser-driven archiving stack unmeasured here; snapshots are also sent to archive.org by default (public archiving) so local-only mode must be proven before any private page; logged-in capture risks session data in snapshots. Manual save + trafilatura text stays primary. Retest pinned isolated on a local test page with public archiving off, verify formats + no external calls. Excellent tool, kept not removed for non-use. Evidence benchmarks/RESULTS-2026-12-26-critique-white-segment.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
@@ -8949,7 +8949,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "research",
     "productivity",
@@ -8962,7 +8962,7 @@
    "description": "Self-hosted web archiving: save URLs as HTML/PDF/screenshot/WARC/media snapshots for evidence and offline reference.",
    "official_url": "https://github.com/ArchiveBox/ArchiveBox",
    "source_repository": "https://github.com/ArchiveBox/ArchiveBox",
-   "license": "MIT (LICENSE verified 2026-12-23; 29,245 stars; updated 2026-12-22)",
+   "license": "MIT (verified 2026-12-23; 29,261 stars 2026-12-26)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -8987,7 +8987,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-22"
+   "last_activity": "2026-12-26"
   },
   {
    "version": "1.21.0",
@@ -9072,7 +9072,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "Apache-2.0 code; hosted service exists - self-host only",
    "output_rights": "Feed data yours",
    "usage_limits": "self-hosted, no quotas; poll politely",
@@ -9086,13 +9086,15 @@
    ],
    "installation_method": "pinned binary + local Postgres; not installed",
    "usage_examples": "follow tool release feeds, Arabic/German learning blogs, competitor blogs",
-   "test_results": "NOT TESTED 2026-12-23: documented only, no score.",
+   "test_results": "EXPERIMENTAL unscored 2026-12-26: live web audit only, no code executed (10,074 stars, Apache-2.0, latest release 2.3.7 2026-12-24, Go single binary + PostgreSQL). No PostgreSQL/Go runtime measured here, so feed fetch/refresh cost unmeasured; hosted miniflux.app service excluded (paid), self-hosted only. Cron + trafilatura feed checks stay primary; retest with isolated PostgreSQL on real release/channel feeds before any score. Excellent tool not removed for non-use.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
    "known_limitations": [
-    "needs PostgreSQL",
-    "many platforms killed RSS (YouTube channels still expose feeds)"
+    "needs PostgreSQL (no SQLite mode)",
+    "hosted service is paid - self-hosted only",
+    "many platforms killed RSS (YouTube channels still expose feeds)",
+    "credential-holding service: admin password + feed URLs, keep local-only"
    ],
    "primary_alternative": "manual checks (current)",
    "secondary_alternative": "changedetection-io (registered)",
@@ -9107,8 +9109,8 @@
     "storing credentials publicly"
    ],
    "maintenance_status": "active (v2 repo)",
-   "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "next_review": "2027-01-09",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "research",
     "productivity"
@@ -9120,7 +9122,7 @@
    "description": "Minimalist self-hosted RSS/Atom reader (Go + PostgreSQL): follow blogs, releases, channels as feeds instead of manual checking.",
    "official_url": "https://github.com/miniflux/v2",
    "source_repository": "https://github.com/miniflux/v2",
-   "license": "Apache-2.0 (LICENSE verified 2026-12-23)",
+   "license": "Apache-2.0 (verified 2026-12-23; 10,074 stars 2026-12-26)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -9135,7 +9137,7 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "UNKNOWN",
+   "last_activity": "2026-12-24",
    "domain_notes": {
     "research": "Minimalist self-hosted RSS/Atom reader (Go + PostgreSQL): follow blogs, releases, channels as feeds instead of manual checking.",
     "productivity": "Minimalist self-hosted RSS/Atom reader (Go + PostgreSQL): follow blogs, releases, channels as feeds instead of manual checking."
@@ -26767,7 +26769,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 36,
+  "under_review_cap": 34,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27309,6 +27311,16 @@
      "changedetection-io EXPERIMENTAL (15:26 simulation cycle, connector audit 36662 stars HEAD 6cda281 2026-12-25, Apache-2.0, SaaS excluded self-hosted only, credential-holding polling service unmeasured, unscored, no code executed)"
     ],
     "added": "none - critique black-segment hard cap ours (3s black at 10s in honey-golden-v2 scored 65 uncapped before, 40 after, clean unchanged); github_stars simulation top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 36,
+    "to": 34,
+    "resolved": [
+     "archivebox EXPERIMENTAL (15:44 reels-critique-repair cycle, history gap closed)",
+     "miniflux EXPERIMENTAL (16:26 viral-reels-makers cycle, live web audit 10074 stars Apache-2.0 release 2.3.7 2026-12-24, Go+PostgreSQL unmeasured here, hosted paid excluded, unscored, no code executed)"
+    ],
+    "added": "none - critique frozen-segment hard cap ours (3s held textured frame at 10s in honey-golden-v2 scored 65 uncapped before, 40 after, clean 85 unchanged); github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

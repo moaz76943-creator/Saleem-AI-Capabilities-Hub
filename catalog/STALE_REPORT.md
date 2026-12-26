@@ -9,7 +9,7 @@
 - transnetv2 [EXPERIMENTAL] آخر نشاط 2023-12-04
 - gitingest [TESTED] آخر نشاط 2025-08-16
 
-## نشاط غير موثق UNKNOWN (68)
+## نشاط غير موثق UNKNOWN (67)
 
 - reels-visual-critic [APPROVED]
 - language-data-audit [APPROVED]
@@ -64,7 +64,6 @@
 - wan22-ti2v-5b [DISCOVERED]
 - genanki [TESTED]
 - wordfreq [TESTED]
-- miniflux [UNDER_REVIEW]
 - sqlite-utils [TESTED]
 - taskwarrior [UNDER_REVIEW]
 - retention-exit-analyzer [TESTED]

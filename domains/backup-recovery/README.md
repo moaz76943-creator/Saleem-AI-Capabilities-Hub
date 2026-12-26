@@ -7,7 +7,7 @@
 ## أفضل 3
 
 1. **[Agent Handoff & Resume](../../catalog/cards/agent-handoff-resume.md)** [APPROVED/86] — ملف استئناف مضغوط ومدقق بين النماذج والحسابات؛ استرداد سياق عند الانقطاع.
-2. **[ArchiveBox (self-hosted web archiving)](../../catalog/cards/archivebox.md)** [UNDER_REVIEW/unscored] — أرشفة صفحات ويب (HTML/PDF/WARC) كدليل مرجعي دون اتصال؛ ليس نسخاً احتياطياً لملفاتنا.
+2. **[ArchiveBox (self-hosted web archiving)](../../catalog/cards/archivebox.md)** [EXPERIMENTAL/unscored] — أرشفة صفحات ويب (HTML/PDF/WARC) كدليل مرجعي دون اتصال؛ ليس نسخاً احتياطياً لملفاتنا.
 
 ## كيف تختار
 

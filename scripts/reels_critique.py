@@ -251,6 +251,54 @@ def black_segment_verdict(means,step_s=0.5):
             "a fade through black over 2s is an exit point, then re-critique"))
         caps.append(("black segment",40))
     return {"segments":segments,"defects":defects,"caps":caps}
+def white_segment_verdict(means,step_s=0.5):
+    """Mid-Reel white segment verdict, mirror of black_segment_verdict.
+    Measured 2026-12-26: 3.0s of white spliced at 10s into
+    honey-golden-v2 (85) scored 65 with no cap -- only a generic
+    freeze defect, exactly the black hole's pre-fix score. A run of
+    >=4 samples (2s) with mean >243 caps at 40; a run starting at
+    sample 0 stays owned by the uniform-first-frame cap (20). Clean
+    v2 max sample mean 98.9, planted run 255. Pure for testing."""
+    segments=[]; run=0
+    for i in range(len(means)+1):
+        if i<len(means) and means[i]>243:
+            run+=1; continue
+        if run>=4 and i-run>0:
+            segments.append({"from_s":round((i-run)*step_s,2),
+                             "length_s":round(run*step_s,2)})
+        run=0
+    defects=[]; caps=[]
+    if segments:
+        s=segments[0]
+        defects.append((f"white segment: {s['length_s']}s of white from "
+            f"{s['from_s']}s (viewer sees a blank flash-card mid-Reel)",
+            "replace the white hole with the scene it replaced or cut it; "
+            "a fade through white over 2s is an exit point, then re-critique"))
+        caps.append(("white segment",40))
+    return {"segments":segments,"defects":defects,"caps":caps}
+def freeze_segment_verdict(segments):
+    """Mid-Reel frozen-frame verdict from freezedetect (start,duration)
+    pairs. Measured 2026-12-26: 3.0s of a held textured frame spliced
+    at 10s into honey-golden-v2 (85) scored 65 with no cap -- the same
+    uncapped hole black/white segments had, but with a real picture,
+    so neither colour verdict fires and only a generic freeze defect
+    (-20) applied. A freeze >=2.0s starting after the hook caps at
+    40, mirroring black/white/repeated-shot; a freeze from ~0s stays
+    owned by the freeze-from-0 cap (20) and holds under 2s (a beat
+    pause) pass. Pure for testing."""
+    segs=[{"from_s":round(a,2),"length_s":round(d,2)}
+          for a,d in segments if a>=0.5 and d>=2.0]
+    defects=[]; caps=[]
+    if segs:
+        s0=segs[0]
+        defects.append((f"frozen segment: {s0['length_s']}s held frame from "
+            f"{s0['from_s']}s (viewer sees a still photo mid-Reel)",
+            "animate or replace the held frame with a meaning change tied "
+            "to the spoken word; a still photo is a predicted exit, then "
+            "re-critique"))
+        caps.append(("frozen segment",40))
+    return {"segments":segs,"defects":defects,"caps":caps}
+
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -330,7 +378,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
-                  "repeated_shots":[],"black_segments":[],
+                  "repeated_shots":[],"black_segments":[],"white_segments":[],"freeze_segments":[],
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   # 2026-12-26: early return carried no score_caps, so
                   # simulate.rank_score (100-15/defect, caps applied)
@@ -374,6 +422,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
            "-map","[fa]","-map","[fb]","-f","null","-"])
     freezes=re.findall(r"freeze_start: ([\d.]+)",r.stderr)
     m["freeze_starts_s"]=[float(x) for x in freezes]
+    _fdurs=[float(x) for x in re.findall(r"freeze_duration: ([\d.]+)",r.stderr)]
+    _fsegs=list(zip(m["freeze_starts_s"],_fdurs))
     if freezes: defects.append((f"freeze/static from {freezes[0]}s","semantic scene change every ~2s: transform/reveal/zoom, not background particles"))
     times=[float(x) for x in re.findall(r"pts_time:([\d.]+)",r.stderr)]
     m["scene_changes_s"]=times
@@ -458,6 +508,17 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     _bv=black_segment_verdict(means)
     m["black_segments"]=_bv["segments"]
     defects.extend(_bv["defects"])
+    # White segment (2026-12-26): 3s white at 10s scored 65 uncapped;
+    # see white_segment_verdict.
+    _wv=white_segment_verdict(means)
+    m["white_segments"]=_wv["segments"]
+    defects.extend(_wv["defects"])
+    # Frozen segment (2026-12-26): 3s held textured frame at 10s
+    # scored 65 uncapped; see freeze_segment_verdict. The generic
+    # freeze defect above stays; this adds the hard cap.
+    _fv2=freeze_segment_verdict(_fsegs)
+    m["freeze_segments"]=_fv2["segments"]
+    defects.extend(_fv2["defects"])
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     score=max(0,100-15*len(defects)-5*len(freezes))
     # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
@@ -469,6 +530,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_sv["caps"])
     caps.extend(_rv["caps"])
     caps.extend(_bv["caps"])
+    caps.extend(_wv["caps"])
+    caps.extend(_fv2["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))
