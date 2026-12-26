@@ -19969,7 +19969,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-24",
+   "last_verified": "2026-12-26",
    "commercial_rights": "verify license_layers",
    "output_rights": "yours",
    "usage_limits": "UNKNOWN",
@@ -19984,14 +19984,16 @@
    "dependencies": [],
    "installation_method": "UNKNOWN - isolated test first, pinned version",
    "usage_examples": "UNKNOWN - not tested yet",
-   "test_results": "UNKNOWN - comparison documented in daily-log 2026-12-24",
+   "test_results": "benchmarks/RESULTS-2026-12-26-viral-makers-repeated-shot.md: connector audit @23ae196 (2026-12-26, 6869 stars) MIT LICENSE read, no execution: browser WebCodecs/WebGPU editor, no Chrome/Chromium on this machine, asset licenses UNKNOWN, AI layer BYOK optional; Arabic RTL and 1080x1920 export unmeasured. Retest in a real browser vs ffmpeg line on same sample.",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "DOCUMENTED - review before install",
    "known_limitations": [
     "beta",
     "asset licenses UNKNOWN",
-    "AI layer BYOK optional - off by default"
+    "AI layer BYOK optional - off by default",
+    "needs Chrome/WebGPU browser; not runnable headless here",
+    "Arabic RTL + 1080x1920 export unmeasured"
    ],
    "primary_alternative": "ffmpeg TESTED 90 / hyperframes TESTED 70",
    "secondary_alternative": "UNKNOWN",
@@ -20007,7 +20009,7 @@
    ],
    "maintenance_status": "active",
    "next_review": "2026-12-31",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "editing",
     "reels",
@@ -20042,9 +20044,9 @@
     "viral-reels-makers": 80
    },
    "domain_notes": {
-    "editing": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.",
-    "reels": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.",
-    "viral-reels-makers": "بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد."
+    "editing": "EXPERIMENTAL بلا درجة (2026-12-26): MIT نشط 6869 نجمة، محرر متصفح WebCodecs/WebGPU بلا Chrome هنا، أصول UNKNOWN وAI اختياري BYOK؛ إعادة اختبار بمتصفح حقيقي ضد خط ffmpeg على نفس العينة. ممتاز لا يُزال لعدم الاستخدام.",
+    "reels": "EXPERIMENTAL بلا درجة (2026-12-26): MIT نشط 6869 نجمة، محرر متصفح WebCodecs/WebGPU بلا Chrome هنا، أصول UNKNOWN وAI اختياري BYOK؛ إعادة اختبار بمتصفح حقيقي ضد خط ffmpeg على نفس العينة. ممتاز لا يُزال لعدم الاستخدام.",
+    "viral-reels-makers": "EXPERIMENTAL بلا درجة (2026-12-26): MIT نشط 6869 نجمة، محرر متصفح WebCodecs/WebGPU بلا Chrome هنا، أصول UNKNOWN وAI اختياري BYOK؛ إعادة اختبار بمتصفح حقيقي ضد خط ffmpeg على نفس العينة. ممتاز لا يُزال لعدم الاستخدام."
    },
    "license_layers": {
     "code": "MIT (assets UNKNOWN)",
@@ -20054,7 +20056,7 @@
     "fonts": "UNKNOWN - verify",
     "service": "UNKNOWN - verify"
    },
-   "last_activity": "2026-12-23",
+   "last_activity": "2026-12-26",
    "cpu_only_supported": true
   },
   {
@@ -26571,7 +26573,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 43,
+  "under_review_cap": 42,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {

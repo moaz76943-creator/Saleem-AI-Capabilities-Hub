@@ -11,7 +11,7 @@
 7. **[MoneyPrinterTurbo](../../catalog/cards/moneyprinterturbo.md)** (`moneyprinterturbo`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: موضوع إلى فيديو قصير شبه تلقائي
 8. **[OpenMontage](../../catalog/cards/openmontage.md)** (`openmontage`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: إنتاج فيديو بوكلاء AI
 9. **[Concat](../../catalog/cards/concat-editor.md)** (`concat-editor`) [EXPERIMENTAL/unscored] ترخيص: AGPL-3.0 — وظيفته هنا: بديل CapCut مفتوح مع MCP
-10. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [UNDER_REVIEW/unscored] ترخيص: MIT — وظيفته هنا: بديل OpenCut: عامل ومصان + كاراوكي كلمة-كلمة + MCP؛ عربي RTL وتصدير 1080x1920 غير مقاسين بعد.
+10. **[OpenReel Video](../../catalog/cards/openreel-video.md)** (`openreel-video`) [EXPERIMENTAL/unscored] ترخيص: MIT — وظيفته هنا: EXPERIMENTAL بلا درجة (2026-12-26): MIT نشط 6869 نجمة، محرر متصفح WebCodecs/WebGPU بلا Chrome هنا، أصول UNKNOWN وAI اختياري BYOK؛ إعادة اختبار بمتصفح حقيقي ضد خط ffmpeg على نفس العينة. ممتاز لا يُزال لعدم الاستخدام.
 11. **[ComfyUI](../../catalog/cards/comfyui.md)** (`comfyui`) [EXPERIMENTAL/unscored] ترخيص: GPL-3.0 code — وظيفته هنا: توليد صور GPU
 12. **[Wan 2.1](../../catalog/cards/wan21.md)** (`wan21`) [EXPERIMENTAL/unscored] ترخيص: Apache-2.0 — وظيفته هنا: توليد فيديو Apache GPU
 13. **[OpenCut](../../catalog/cards/opencut.md)** (`opencut`) [DEPRECATED/unscored] ترخيص: MIT — وظيفته هنا: محرر مفتوح بديل CapCut — السبب: إعادة كتابة جارية؛ classic هو القابل للاستخدام; ثقيل متصفح/ملفات كبيرة؛ غير مختبر عندنا; Deprecated 2026-12-24: classic archived/unmaintained, rewrite stalled; openreel-video wider/maintained candidate (comparison in daily-log).

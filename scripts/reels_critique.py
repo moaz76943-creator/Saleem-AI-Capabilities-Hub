@@ -178,6 +178,53 @@ def silence_verdict(segments,duration_s,has_audio,loudness_lufs):
     return {"leading_silence_s":round(leading,2),
             "trailing_silence_s":round(trailing,2),
             "silence_ratio":round(ratio,3),"defects":defects,"caps":caps}
+def repeated_shot_verdict(hashes,means,step_s=0.5):
+    """Repeated-shot verdict from 0.5s sample hashes. Measured
+    2026-12-26: replacing 12-17s of honey-golden-v2 (85) with a copy
+    of its own 2-7s scored 85 = clean -- every cut still counted as a
+    semantic change, so dead-zone/semantic checks passed a Reel that
+    shows the viewer the same 5s twice. A repeat = >=4 consecutive
+    samples (2s) matching samples >=4s earlier at distance <=6, with
+    real variation inside the segment (a static scene matching itself
+    stays owned by freeze/dead-zone). Clean v2 longest such run <3
+    samples; planted run 10 samples at distance 0. Pure for testing."""
+    repeats=[]
+    n=len(hashes); min_off=max(1,int(4.0/step_s))
+    for off in range(min_off,n):
+        run=0
+        for i in range(off,n+1):
+            match=(i<n and _dist(hashes[i],means[i],
+                                 hashes[i-off],means[i-off])<=6)
+            if match:
+                run+=1; continue
+            if run>=4:
+                seg=list(range(i-run-off,i-off))
+                variation=max((_dist(hashes[j],means[j],
+                                     hashes[seg[0]],means[seg[0]])
+                               for j in seg),default=0)
+                if variation>6:
+                    repeats.append({
+                        "first_at_s":round(seg[0]*step_s,2),
+                        "repeat_at_s":round((i-run)*step_s,2),
+                        "length_s":round(run*step_s,2)})
+            run=0
+    # neighbouring offsets describe the same repeat; keep the longest
+    repeats.sort(key=lambda r:-r["length_s"])
+    kept=[]
+    for r in repeats:
+        if not any(abs(r["repeat_at_s"]-k["repeat_at_s"])<=1.0
+                   for k in kept):
+            kept.append(r)
+    defects=[]; caps=[]
+    if kept:
+        r=kept[0]
+        defects.append((f"repeated shot: {r['length_s']}s at "
+            f"{r['repeat_at_s']}s repeats the shot at {r['first_at_s']}s",
+            "replace the repeat with a new meaning change tied to the "
+            "spoken word; a recycled shot is a predicted exit, then "
+            "re-critique"))
+        caps.append(("repeated shot",40))
+    return {"repeats":kept,"defects":defects,"caps":caps}
 def stepped_from_diffs(diffs,fps=30.0):
     """Stepped-animation verdict from per-frame mean-abs diffs (ported
     from templates/animation/step_guard.py, 2026-12-25: the guard existed
@@ -228,6 +275,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "hook_motion_0_2s":0,"dead_zones_s":[],
                   "loudness_lufs":None,"true_peak_dbtp":None,"segment_loudness_jumps":[],
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
+                  "repeated_shots":[],
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   "stepped_animation":{"defects":[],"cycles":0,"coverage":0,
                                        "median_hold_frames":0,"effective_fps":None},
@@ -241,7 +289,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     if not m["has_audio"]: defects.append(("no audio stream (silent Reel)","mux the voice track and re-critique; never schedule a silent file"))
     # Black first frame passes hook_motion (black->scene is a huge distance)
     # yet the feed shows a black thumbnail and the hook second is wasted.
-    _,means=_sample_hashes(path)
+    _hashes,means=_sample_hashes(path)
     m["first_frame_mean"]=round(means[0],1) if means else None
     # Uniform first frame (white/blue/gray card, fade-from-white) games
     # hook_motion exactly like black did: measured 2026-12-25 white-first
@@ -337,6 +385,12 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     m["stepped_animation"]=stepped_animation(path,m["fps"])
     for d in m["stepped_animation"]["defects"]:
         defects.append((d,"re-render at full frame rate; do not duplicate frames or hold stills"))
+    # Repeated shot (2026-12-26): 12-17s replaced by a copy of 2-7s
+    # scored 85 = clean; cuts counted as semantic changes. See
+    # repeated_shot_verdict.
+    _rv=repeated_shot_verdict(_hashes,means)
+    m["repeated_shots"]=_rv["repeats"]
+    defects.extend(_rv["defects"])
     m["defects"]=[{"defect":d,"repair":r} for d,r in defects]
     score=max(0,100-15*len(defects)-5*len(freezes))
     # Hard-fail caps (2026-12-25, real-reel A/B): a planted black first
@@ -346,6 +400,7 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps=[]
     if not m["has_audio"]: caps.append(("no audio stream",20))
     caps.extend(_sv["caps"])
+    caps.extend(_rv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))
     elif m.get("first_frame_std") is not None and m["first_frame_std"]<=2.0:

@@ -516,3 +516,20 @@ class SimulateRetryBookkeeping(unittest.TestCase):
         # cached path: same requested variant next round, no re-render
         again=sim.collect_results([dict(fixed,id="r2-0")],[],seen)
         self.assertTrue(again[0]["cached"]); self.assertEqual(again[0]["score"],100)
+class CritiqueRepeatedShot(unittest.TestCase):
+    def test_repeated_shot_capped_clean_and_static_pass(self):
+        # 2026-12-26: honey-golden-v2 (85) with 12-17s replaced by a
+        # copy of its own 2-7s scored 85 = clean; every cut counted
+        # as a semantic change. Planted run: 10 samples distance 0;
+        # clean longest matching run <3 samples.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        seg=[(1<<i)-1 for i in range(4,14)]  # varying hashes
+        hashes=seg+[((1<<i)-1) for i in range(20,30)]+seg
+        means=[100.0]*len(hashes)
+        v=rc.repeated_shot_verdict(hashes,means)
+        self.assertEqual(v["caps"],[("repeated shot",40)])
+        self.assertEqual(v["repeats"][0]["length_s"],5.0)
+        self.assertFalse(rc.repeated_shot_verdict(seg,means[:len(seg)])["defects"])
+        # static scene matching itself: freeze/dead-zone own it
+        static=[12345]*40
+        self.assertFalse(rc.repeated_shot_verdict(static,[100.0]*40)["defects"])

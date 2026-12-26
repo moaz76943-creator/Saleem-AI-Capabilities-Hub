@@ -178,7 +178,7 @@
 - genoffice [Application/UNDER_REVIEW/unscored] productivity,monetization,automation -> catalog/cards/genoffice.md
 - kdenlive [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/kdenlive.md
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md
-- openreel-video [Application/UNDER_REVIEW/unscored] editing,reels,viral-reels-makers -> catalog/cards/openreel-video.md
+- openreel-video [Application/EXPERIMENTAL/unscored] editing,reels,viral-reels-makers -> catalog/cards/openreel-video.md
 - sdxl [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/sdxl.md
 - shlink [Application/UNDER_REVIEW/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
 - wiktextract [Tool/EXPERIMENTAL/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md

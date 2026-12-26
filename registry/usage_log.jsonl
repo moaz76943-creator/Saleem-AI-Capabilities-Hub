@@ -98,3 +98,5 @@
 {"date": "2026-12-26", "id": "habibi-tts", "result": "partial", "note": "connector audit HEAD 7ed86e1 only: MIT code, MSA-specialized weights Apache-2.0, unified/SAU/UAE CC-BY-NC-SA excluded, CPU/human-listening unmeasured, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "roborazzi", "result": "partial", "note": "connector README audit blob ecf8652 only: Apache-2.0 Robolectric RNG screenshot testing, no Java/Gradle in VM, Arabic-RTL unmeasured, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 critique trailing-silence cap: muted-tail honey 85->40, clean 85 unchanged"}
+{"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 critique repeated-shot cap: planted 5s repeat honey 85->40, clean 85 unchanged"}
+{"date": "2026-12-26", "id": "openreel-video", "result": "partial", "note": "connector audit @23ae196 only: MIT active 6869 stars, browser WebGPU editor no Chrome here, assets UNKNOWN, EXPERIMENTAL unscored 2026-12-26"}
