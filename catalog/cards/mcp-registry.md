@@ -1,4 +1,4 @@
-# MCP Registry (official community registry) — rank #131 overall
+# MCP Registry (official community registry) — rank #132 overall
 
 - **ID:** `mcp-registry` · **Type:** Service · **Status:** TESTED · **Score:** 64
 - **Domains:** mcp, research · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-24

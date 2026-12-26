@@ -105,3 +105,4 @@
 {"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 format_verdict: 360x640 and 12fps honey exports 85->40 capped, spec passes"}
 {"date": "2026-12-26", "id": "cogvideox-2b", "result": "partial", "note": "connector audit only: 13435 stars, HEAD 7a1af71 2025-11-04, 2B Apache-2.0, no GPU in VM, EXPERIMENTAL unscored 2026-12-26"}
 {"date": "2026-12-26", "id": "reels-visual-critic", "result": "success", "note": "2026-12-26 aspect-ratio verdict: 3:4 1080x1440 honey crop 85->40 capped, 9:16 spec passes"}
+{"date": "2026-12-26", "id": "shlink", "result": "partial", "note": "connector audit only: 5499 stars, HEAD 010f459 2026-12-20, MIT, no PHP in VM, EXPERIMENTAL unscored 2026-12-26"}

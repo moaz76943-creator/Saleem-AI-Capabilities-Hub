@@ -427,6 +427,24 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,26))
         self.assertEqual([k["name"] for k in kept],["f/clean"])
         self.assertEqual(dropped["bad_keyword"],5)
+    def test_watermark_card_waitlist_proprietary_filtered(self):
+        # 2026-12-26 planted: watermarked export, credit-card-required,
+        # waitlist/closed-beta and proprietary descriptions all passed
+        # as exceptional (4/4 noise); "no watermark" control must pass
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        def repo(full,desc):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-26T00:00:00Z","license":{"spdx_id":"MIT"},
+              "description":desc,"topics":[]}
+        items=[("t",repo("a/wm","free editor, exports include a watermark")),
+               ("t",repo("b/card","free editor, credit card required to start")),
+               ("t",repo("c/wait","join the waitlist for closed beta access")),
+               ("t",repo("d/prop","proprietary editor, all rights reserved")),
+               ("t",repo("e/clean","fast local editor, no watermark"))]
+        kept,dropped=dt.filter_candidates(items,set(),set())
+        self.assertEqual([k["name"] for k in kept],["e/clean"])
+        self.assertEqual(dropped["bad_keyword"],4)
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis

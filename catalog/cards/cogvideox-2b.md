@@ -1,4 +1,4 @@
-# CogVideoX-2B — rank #201 overall
+# CogVideoX-2B — rank #202 overall
 
 - **ID:** `cogvideox-2b` · **Type:** AI Model · **Status:** EXPERIMENTAL · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** video-generation, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-26

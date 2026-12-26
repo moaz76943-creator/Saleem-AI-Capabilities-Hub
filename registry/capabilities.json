@@ -8046,7 +8046,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "commercial_rights": "MIT allows commercial use with notice",
    "output_rights": "Links/stats are yours",
    "usage_limits": "self-hosted, no quotas; needs own domain + HTTPS to be trustworthy",
@@ -8061,7 +8061,7 @@
    ],
    "installation_method": "UNKNOWN - audit release/docker image and pin version+checksum first; private instance, registration closed",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not tested 2026-12-23: no PHP stack here. Next: isolated pinned install, create link, verify redirect + stats + no external calls.",
+   "test_results": "EXPERIMENTAL unscored 2026-12-26: connector audit only, no code executed (5,499 stars, HEAD 010f459 'Drop support for PHP 8.4' 2026-12-20, MIT). No PHP in this VM, so redirect/stats/external-calls unmeasured; plain full URLs with UTM stay primary. Retest with pinned PHP 8.5+ stack isolated: create link, verify redirect + stats + no external calls; short links in outreach risk spam flags, visitor stats are personal data. Excellent tool, kept not removed for non-use. Evidence benchmarks/RESULTS-2026-12-26-top-discovery-watermark-card-gate.md",
    "quality_score": null,
    "evidence_level": "DOCUMENTED",
    "security_status": "UNDER_REVIEW",
@@ -8084,7 +8084,7 @@
    ],
    "maintenance_status": "active (updated 2026-12-22)",
    "next_review": "2026-12-30",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "domains": [
     "marketing",
     "monetization",
@@ -8097,7 +8097,7 @@
    "description": "Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners.",
    "official_url": "https://github.com/getshlink/shlink",
    "source_repository": "https://github.com/getshlink/shlink",
-   "license": "MIT (LICENSE verified 2026-12-23; 5,492 stars; updated 2026-12-22)",
+   "license": "MIT (verified 2026-12-23; re-checked 2026-12-26: 5,499 stars, HEAD 010f459 2026-12-20)",
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "local_path": "",
    "compatibility_evidence": {
@@ -8121,14 +8121,14 @@
     "monetization": "Self-hosted URL shortener with REST API and visit statistics; own domain short links for campaigns/outreach instead of third-party shorteners."
    },
    "license_layers": {
-    "code": "MIT (LICENSE verified 2026-12-23; 5,492 stars; updated 2026-12-22)",
+    "code": "MIT (verified 2026-12-23; HEAD 010f459 2026-12-20)",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
     "data": "UNKNOWN - not documented; verify before in-app/commercial use",
     "audio": "UNKNOWN - not documented; verify before in-app/commercial use",
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-22"
+   "last_activity": "2026-12-20"
   },
   {
    "version": "UNKNOWN",
@@ -26665,11 +26665,109 @@
     "ai-models": "ONNX int8 24MB Apache-2.0، ناشر جديد معزول"
    },
    "last_activity": "2026-12-25"
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-26",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-09",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "inflect-micro-v2",
+   "name": "Inflect-Micro-v2 (9.36M English male TTS ONNX)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "owensong/Inflect-Micro-v2-ONNX official FP32 graphs 37.8MB sha256-verified (tested 2026-12-26)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "ai-models"
+   ],
+   "description": "صوت إنجليزي ذكري ثابت 9.36M على CPU؛ أول مرشح يجتاز بوابة Whisper-tiny بدقة 3/3 على جمل الهوك الموحدة، 37.8MB وتحكم سرعة مقاس، لكن صمت رأس 0.18-0.32s ومصدر بيانات تدريب غير معلن وواجهة espeak GPL خارجية فقط.",
+   "official_url": "https://huggingface.co/owensong/Inflect-Micro-v2",
+   "source_repository": "https://huggingface.co/owensong/Inflect-Micro-v2-ONNX",
+   "license": "Code+weights Apache-2.0 (HF card+LICENSE read 2026-12-26); frontend phonemizer/espeak-ng GPL-3.0 external-only seam",
+   "commercial_rights": "allowed (Apache-2.0 weights); training corpus private/undisclosed per DATA_AND_VOICE.md - provenance taint note",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU ONNX 37.8MB graphs; measured 0.86-1.07x realtime incl per-process startup vs Kokoro 0.5-0.9x, Pocket 0.72-1.01x",
+   "dependencies": [
+    "onnxruntime>=1.18",
+    "numpy",
+    "soundfile",
+    "phonemizer+espeakng-loader (GPL, external only)",
+    "num2words",
+    "Unidecode"
+   ],
+   "installation_method": "Isolated venv + sha256-verified official ONNX graphs, tested 2026-12-26; venv+model deleted after test",
+   "usage_examples": "same 3 hook sentences as Kokoro/Pocket -> 2.74-3.58s audio, head 0.18-0.32s (trim required), WPM 151-194, speed 0.85 -> 169 WPM measured",
+   "test_results": "benchmarks/RESULTS-2026-12-26-inflect-voice.md (Whisper-tiny 3/3 EXACT, first candidate; human listening pending)",
+   "quality_score": 76,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED narrow: runner+frontend source read (no network/subprocess/eval), graphs sha256 vs official checksums, isolated venv",
+   "known_limitations": [
+    "head silence 0.18-0.32s needs trim before hook use (Pocket 0.000, Kokoro 0.42)",
+    "training-data provenance undisclosed - weaker chain than Kokoro Apache-clean",
+    "espeak-ng GPL frontend: external tool only, never ship in app",
+    "single fixed synthetic male voice, English only, names/homographs may mispronounce",
+    "does NOT replace Saleem-locked Kokoro factory voice without human listening A/B + his decision"
+   ],
+   "primary_alternative": "kokoro-tts TESTED 73 (factory-locked, Apache clean chain)",
+   "secondary_alternative": "pocket-tts TESTED_NARROW 74 (head-silence zero, CC-BY+198MB)",
+   "offline_alternative": "itself after model download",
+   "recommended_uses": [
+    "strongest measured Kokoro challenger/backup English male narration after human listening A/B + head-trim"
+   ],
+   "when_not_to_use": [
+    "Arabic narration",
+    "production before human listening",
+    "replacing locked factory voice without Saleem decision",
+    "shipping espeak frontend inside an app"
+   ],
+   "maintenance_status": "active (Owen Song); official ONNX repo maintained",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 4,
+    "successes": 4,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium-low (synthesis+ASR only, no human listening)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0 (frontend espeak GPL-3.0 external)",
+    "weights": "Apache-2.0, commercial yes",
+    "data": "private corpus undisclosed - taint note",
+    "audio": "Apache-2.0 weights, synthetic fixed voice",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 88,
+    "ai-models": 80,
+    "audio": 74,
+    "reels": 76
+   },
+   "domain_notes": {
+    "voice-generation": "مختبر ضيق 76: أوضح مرشح مقاس (ASR 3/3 دقيق) وأصغر من Kokoro/Pocket مع تحكم سرعة، لكن صمت رأس وبيانات غير معلنة؛ سماع بشري وقرار Saleem قبل أي استبدال.",
+    "ai-models": "Inflect-Micro-v2 9.36M Apache-2.0 ONNX",
+    "audio": "37.8MB English male TTS",
+    "reels": "English male voice challenger, listening pending"
+   },
+   "last_activity": "2026-12-26"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 38,
+  "under_review_cap": 37,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27193,6 +27291,15 @@
      "cogvideox-2b EXPERIMENTAL (13:26 viral-reels-makers cycle, connector audit 13435 stars HEAD 7a1af71 2025-11-04 readme-only, 2B Apache-2.0, 5B custom excluded, no GPU in VM vs ~4GB VRAM, unscored, no code executed)"
     ],
     "added": "none - critique aspect-ratio verdict ours (3:4 1080x1440 honey crop scored 85 before, 40 capped after); github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 38,
+    "to": 37,
+    "resolved": [
+     "shlink EXPERIMENTAL (14:26 top-discovery cycle, connector audit 5499 stars HEAD 010f459 2026-12-20, MIT, no PHP in VM, unscored, no code executed)"
+    ],
+    "added": "none - daily_top gate now drops watermarked/credit-card/waitlist/closed-beta/proprietary/all-rights-reserved planted noise ours (4/4 passed before, 0 after, no-watermark control kept); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

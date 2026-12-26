@@ -74,6 +74,7 @@
 - agnix [Tool/TESTED/76] mcp,engineering,quality-gates -> catalog/cards/agnix.md
 - gifenc [Programming Library/TESTED/76] animation,reels,video -> catalog/cards/gifenc.md
 - givemotion [Tool/TESTED/76] motion-graphics,ready-templates -> catalog/cards/givemotion.md
+- inflect-micro-v2 [AI Model/TESTED/76] voice-generation,audio,reels,ai-models -> catalog/cards/inflect-micro-v2.md
 - kenney-ui-audio [Dataset/TESTED/76] sfx-clean,audio,arabic-assets -> catalog/cards/kenney-ui-audio.md
 - llmfit [Tool/TESTED/76] ai-models,quota-tokens -> catalog/cards/llmfit.md
 - mcp-python-sdk [Library/TESTED/76] mcp,engineering -> catalog/cards/mcp-python-sdk.md
@@ -180,7 +181,7 @@
 - open-sora [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/open-sora.md
 - openreel-video [Application/EXPERIMENTAL/unscored] editing,reels,viral-reels-makers -> catalog/cards/openreel-video.md
 - sdxl [AI Model/UNDER_REVIEW/unscored] image-generation,reels,ai-models -> catalog/cards/sdxl.md
-- shlink [Application/UNDER_REVIEW/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
+- shlink [Application/EXPERIMENTAL/unscored] marketing,monetization,audience-analytics -> catalog/cards/shlink.md
 - wiktextract [Tool/EXPERIMENTAL/unscored] language-learning,research,localization -> catalog/cards/wiktextract.md
 - ltx-video [AI Model/UNDER_REVIEW/unscored] video-generation,reels,ai-models -> catalog/cards/ltx-video.md
 - shotcut [Application/UNDER_REVIEW/unscored] editing,reels,video,transitions -> catalog/cards/shotcut.md

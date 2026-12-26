@@ -1,4 +1,4 @@
-# Qwen3-4B — rank #152 overall
+# Qwen3-4B — rank #153 overall
 
 - **ID:** `qwen3-4b` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-23

@@ -1,4 +1,4 @@
-# cpp-motion-guide — rank #242 overall
+# cpp-motion-guide — rank #243 overall
 
 - **ID:** `cpp-motion-guide` · **Type:** Tool · **Status:** REJECTED · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** reels, video · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-24

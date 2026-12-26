@@ -1,4 +1,4 @@
-# Pocket TTS (Kyutai 100M CPU English) — rank #99 overall
+# Pocket TTS (Kyutai 100M CPU English) — rank #100 overall
 
 - **ID:** `pocket-tts` · **Type:** AI Model · **Status:** TESTED · **Score:** 74
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

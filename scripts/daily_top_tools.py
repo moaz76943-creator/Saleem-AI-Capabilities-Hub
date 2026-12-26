@@ -23,7 +23,13 @@ BAD=["paid","premium","saas","api-key required","non-commercial","noncommercial"
      # subscription funnels passed as exceptional (owner: truly free in
      # our use, no trial/subscription ever).
      "research only","personal use only","free trial","subscription",
-     "freemium"]
+     "freemium",
+     # 2026-12-26 planted: watermarked-export, credit-card-required,
+     # waitlist/closed-beta and proprietary/all-rights-reserved tools
+     # passed as exceptional (owner: no watermark, no card, truly free
+     # now). Phrases, not bare "watermark": "no watermark" still passes.
+     "watermarked","a watermark","with watermark","credit card",
+     "waitlist","closed beta","proprietary","all rights reserved"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
 def _norm(s):
     # 2026-12-26 planted: desc hyphens were spaced but BAD phrases kept

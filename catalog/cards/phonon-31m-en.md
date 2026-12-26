@@ -1,4 +1,4 @@
-# Phonon 31m English (Gradium) — rank #169 overall
+# Phonon 31m English (Gradium) — rank #170 overall
 
 - **ID:** `phonon-31m-en` · **Type:** AI Model · **Status:** UNDER_REVIEW · **Score:** unscored (not tested yet - no invented score)
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** DOCUMENTED · **Last verified:** 2026-12-25

@@ -1,4 +1,4 @@
-# Kokoro-82M — rank #107 overall
+# Kokoro-82M — rank #108 overall
 
 - **ID:** `kokoro-tts` · **Type:** AI Model · **Status:** TESTED · **Score:** 73
 - **Domains:** voice-generation, audio, reels, ai-models · **Evidence:** TESTED_NARROW · **Last verified:** 2026-12-25

@@ -1,4 +1,4 @@
-# CAMeL Tools (Arabic NLP suite) — rank #125 overall
+# CAMeL Tools (Arabic NLP suite) — rank #126 overall
 
 - **ID:** `camel-tools` · **Type:** Library · **Status:** TESTED · **Score:** 68
 - **Domains:** audio, arabic-voice, reels · **Evidence:** TESTED · **Last verified:** 2026-12-23
