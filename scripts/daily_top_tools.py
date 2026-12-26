@@ -18,7 +18,12 @@ BAD=["paid","premium","saas","api-key required","non-commercial","noncommercial"
      # funnel is not truly free in our use). Phrases, not bare "music":
      # music *analysis* (detect-and-reject) still passes.
      "background music","music generator","music generation","soundtrack",
-     "bgm","byok","bring your own","api key"]
+     "bgm","byok","bring your own","api key",
+     # 2026-12-26 planted: research/personal-use-only and free-trial/
+     # subscription funnels passed as exceptional (owner: truly free in
+     # our use, no trial/subscription ever).
+     "research only","personal use only","free trial","subscription",
+     "freemium"]
 UNCLEAR_LICENSE={"NOASSERTION","UNKNOWN",""}
 def _norm(s):
     # 2026-12-26 planted: desc hyphens were spaced but BAD phrases kept
@@ -67,6 +72,11 @@ def filter_candidates(items_by_topic, known_urls, known_ids, documented_no_add=f
         # SPDX non-commercial is clear, just banned by owner gate; a
         # LicenseRef-* is unclear. Neither is "exceptional new".
         if "-NC" in lic.upper(): dropped["bad_keyword"]+=1; continue
+        # 2026-12-26 planted: source-available licenses (BUSL/SSPL/
+        # Elastic/PolyForm) and CC-BY-ND passed as exceptional — clear
+        # licenses, but not free/commercial/derivative in our use.
+        if lic.upper().startswith(("BUSL","SSPL","ELASTIC","POLYFORM")) or "-ND" in lic.upper():
+            dropped["bad_keyword"]+=1; continue
         if lic in UNCLEAR_LICENSE or lic.startswith("LicenseRef"):
             dropped["unclear_license"]+=1; continue
         kept.append({"topic":topic,"name":name,"stars":r["stargazers_count"],

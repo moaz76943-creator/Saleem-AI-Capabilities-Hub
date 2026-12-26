@@ -51,7 +51,7 @@ ASS only:
 It cannot judge sync against the actual voice or visual beauty:
 cut_guard.py timing + human viewing stay final.
 """
-import argparse, json, re, sys, unicodedata
+import argparse, json, re, shutil, subprocess, sys, unicodedata
 
 TS = re.compile(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)")
 BIDI = set("‪‫‬‭‮⁦⁧⁨⁩‎‏")
@@ -137,6 +137,30 @@ def parse_ass(text):
     return cues, errors, meta
 
 
+
+def _font_fallback(requested, bold=False):
+    """Resolved family list if `requested` is NOT installed (libass will
+    silently substitute another font: different width/look than the
+    design, legendaai preset lesson 2026-12-26; measured fallback
+    29% wider than intended ExtraCondensed at 94px, and 31 of our own
+    ASS files request Cairo, which is not installed here). Returns
+    None when installed or when fc-match is unavailable (unverified,
+    caller warns instead of failing on other platforms)."""
+    if not requested or not shutil.which("fc-match"):
+        return None
+    q = requested + (":bold" if bold else "")
+    try:
+        out = subprocess.run(["fc-match", "-f", "%{family}", q],
+                             capture_output=True, text=True, timeout=5)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    fams = [f.strip() for f in out.stdout.split(",") if f.strip()]
+    norm = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())
+    if any(norm(f) == norm(requested) for f in fams):
+        return None
+    return fams[0] if fams else "?"
+
+
 def _norm_words(s):
     """Word sequence for script comparison: case/punctuation/diacritic
     differences are display choices, a dropped/duplicated/reordered word
@@ -196,6 +220,17 @@ def analyze(text, duration=None, lang="auto", script=None):
                 continue  # top brand/badge style: not the caption
             if align in (1, 3):
                 warnings.append(f"style {name}: Alignment {align} != 2 (bottom-center)")
+            # v2.6 silent font substitution: libass/fontconfig replaces a
+            # missing Fontname without any error, so the burned caption
+            # is a different font (width/look) than designed and every
+            # width estimate in this guard is for the wrong metrics.
+            font = st.get("fontname", "").strip()
+            bold = str(st.get("bold", "0")).strip() in ("-1", "1")
+            fb = _font_fallback(font, bold)
+            if fb:
+                defects.append(f"style {name}: font {font!r} not installed "
+                               f"(libass silently falls back to {fb!r}; "
+                               f"install it or rename style to an installed font)")
             # v2.5 locked spec: transparent caption, NO black box.
             # BorderStyle 3 = opaque box behind text (BackColour);
             # ASS colour alpha 00=opaque .. FF=transparent, so a
@@ -372,6 +407,13 @@ def analyze(text, duration=None, lang="auto", script=None):
                 defects.append(f"cue {i+1}: flicker gap {gap:.3f}s < 0.08s (caption blinks; extend previous chunk)")
             if plain and plain == prev["text"].replace("\n", " "):
                 defects.append(f"cue {i+1}: identical to previous (stuck)")
+    if is_ass:
+        for fn in sorted(set(re.findall(r"\\fn([^\\}]+)", " ".join(
+                c.get("raw", "") for c in cues)))):
+            fb = _font_fallback(fn.strip())
+            if fb:
+                defects.append(f"inline \\fn{fn.strip()} not installed "
+                               f"(libass silently falls back to {fb!r})")
     if duration is not None and duration - chunks[-1]["end"] > 0.6:
         defects.append(f"last cue ends {duration-chunks[-1]['end']:.2f}s before video end")
     if script is not None:

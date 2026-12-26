@@ -190,7 +190,6 @@
 - rea-reverse-engineer-anything [MCP Server/UNDER_REVIEW/unscored] engineering,mcp,video-reverse-engineering -> catalog/cards/rea-reverse-engineer-anything.md
 - rembg [Tool/EXPERIMENTAL/unscored] images,design,reels,ai-models -> catalog/cards/rembg.md
 - archivebox [Service/UNDER_REVIEW/unscored] research,productivity,backup-recovery -> catalog/cards/archivebox.md
-- bundletool [Tool/UNDER_REVIEW/unscored] applications,android -> catalog/cards/bundletool.md
 - llmlingua [Library/EXPERIMENTAL/unscored] productivity,research,quota-tokens -> catalog/cards/llmlingua.md
 - maestro [Tool/EXPERIMENTAL/unscored] applications,android,automation,quality-gates -> catalog/cards/maestro.md
 - mcp-inspector [CLI Tool/EXPERIMENTAL/unscored] mcp,engineering -> catalog/cards/mcp-inspector.md
@@ -200,6 +199,7 @@
 - taskwarrior [Tool/UNDER_REVIEW/unscored] productivity -> catalog/cards/taskwarrior.md
 - weknora [Application/UNDER_REVIEW/unscored] research,productivity -> catalog/cards/weknora.md
 - astryx [Library/UNDER_REVIEW/unscored] design,design-styles,agent-skills -> catalog/cards/astryx.md
+- bundletool [Tool/EXPERIMENTAL/unscored] applications,android -> catalog/cards/bundletool.md
 - transnetv2 [Tool/EXPERIMENTAL/unscored] video-reverse-engineering,video,editing -> catalog/cards/transnetv2.md
 - opencut [Application/DEPRECATED/unscored] ready-templates,editing,reels,viral-reels-makers -> catalog/cards/opencut.md
 - repomix [CLI Tool/DEPRECATED/unscored] productivity,research,quota-tokens -> catalog/cards/repomix.md

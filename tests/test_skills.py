@@ -402,6 +402,25 @@ class DailyTopGate(unittest.TestCase):
         kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,26))
         self.assertEqual([k["name"] for k in kept],["e/clean"])
         self.assertEqual((dropped["bad_keyword"],dropped["unclear_license"]),(3,1))
+    def test_source_available_and_trial_funnel_filtered(self):
+        # 2026-12-26 planted: BUSL/SSPL/Elastic licenses and research-only/
+        # free-trial descriptions all passed as exceptional (5/5 noise)
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import daily_top_tools as dt
+        import datetime
+        def repo(full,lic="MIT",desc="fast local tool"):
+            return {"full_name":full,"name":full.split("/")[1],
+              "html_url":f"https://github.com/{full}","stargazers_count":9000,
+              "pushed_at":"2026-12-26T00:00:00Z","license":{"spdx_id":lic},
+              "description":desc,"topics":[]}
+        items=[("t",repo("a/busl",lic="BUSL-1.1")),
+               ("t",repo("b/sspl",lic="SSPL-1.0")),
+               ("t",repo("c/elastic",lic="Elastic-2.0")),
+               ("t",repo("d/research",desc="for research only, personal use only")),
+               ("t",repo("e/trial",desc="free trial, subscription required")),
+               ("t",repo("f/clean"))]
+        kept,dropped=dt.filter_candidates(items,set(),set(),today=datetime.date(2026,12,26))
+        self.assertEqual([k["name"] for k in kept],["f/clean"])
+        self.assertEqual(dropped["bad_keyword"],5)
 class TashkeelGate(unittest.TestCase):
     def test_pass_and_defects(self):
         # 2026-12-23: undiacritized script = mispronunciation before synthesis

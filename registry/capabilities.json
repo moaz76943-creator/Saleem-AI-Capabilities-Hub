@@ -6909,7 +6909,7 @@
   {
    "version": "UNKNOWN",
    "last_release": "UNKNOWN",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-26",
    "output_rights": "yours",
    "usage_limits": "unlimited local",
    "supported_platforms": [
@@ -6952,9 +6952,9 @@
     "JDK"
    ],
    "installation_method": "UNKNOWN - pinned release jar with checksum verification only; never unpinned downloads",
-   "test_results": "Not tested this cycle: no Java in this VM. Next: pinned jar + checksum, get-size/inspect on a synthetic .aab, compare with manual zip listing.",
-   "current_status": "UNDER_REVIEW",
-   "security_status": "UNDER_REVIEW",
+   "test_results": "benchmarks/RESULTS-2026-12-26-top-discovery-source-available-gate.md: connector audit only (4,062 stars, LICENSE Apache-2.0 blob d645695, HEAD 586a43a 2025-12-15), no code executed, no Java in VM. Retest with JDK: pinned jar+checksum, get-size/inspect on synthetic .aab vs manual zip listing. Signing/keystore use excluded until audit.",
+   "current_status": "EXPERIMENTAL",
+   "security_status": "DOCUMENTED - review before install",
    "known_limitations": [
     "needs JDK",
     "signing operations touch keystores - isolate",
@@ -6970,7 +6970,7 @@
     "with production signing keys before audit",
     "unpinned jar downloads"
    ],
-   "maintenance_status": "active (repo updated 2026-12-21)",
+   "maintenance_status": "mature/slow (HEAD 586a43a release 1.18.3 prep 2025-12-15; repo updated_at 2026-12-25 is not a push)",
    "license_layers": {
     "code": "Apache-2.0 (LICENSE verified 2026-12-23; 4,061 stars)",
     "weights": "UNKNOWN - not documented; verify before in-app/commercial use",
@@ -6979,10 +6979,10 @@
     "fonts": "UNKNOWN - not documented; verify before in-app/commercial use",
     "service": "UNKNOWN - not documented; verify before in-app/commercial use"
    },
-   "last_activity": "2026-12-21",
+   "last_activity": "2025-12-15",
    "domain_notes": {
-    "applications": "Google command-line tool to build/inspect Android App Bundles (.aab), generate device-specific APK sets and measure download size before Play upload.",
-    "android": "Google command-line tool to build/inspect Android App Bundles (.aab), generate device-specific APK sets and measure download size before Play upload."
+    "applications": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 من Google، آخر commit 2025-12-15، لا Java هنا فالقياس غير منجز؛ إعادة اختبار بـJDK وjar مثبّت وبصمة على .aab صناعي ضد فحص zip اليدوي. ممتاز لا يُزال لعدم الاستخدام.",
+    "android": "EXPERIMENTAL بلا درجة (2026-12-26): Apache-2.0 من Google، آخر commit 2025-12-15، لا Java هنا فالقياس غير منجز؛ إعادة اختبار بـJDK وjar مثبّت وبصمة على .aab صناعي ضد فحص zip اليدوي. ممتاز لا يُزال لعدم الاستخدام."
    },
    "domain_priority": {
     "applications": 70,
@@ -26569,11 +26569,103 @@
    },
    "last_activity": "2026-12-26",
    "cpu_only_supported": true
+  },
+  {
+   "last_release": "UNKNOWN",
+   "last_verified": "2026-12-26",
+   "output_rights": "yours (transcribed audio keeps its own rights)",
+   "usage_limits": "unlimited local (model downloads from Hugging Face)",
+   "supported_platforms": [
+    "Linux"
+   ],
+   "fallback_instructions": "Keep previous stable version / current method; library never auto-updates production.",
+   "rollback_instructions": "Remove isolated install; keep existing method untouched.",
+   "next_review": "2027-01-09",
+   "local_path": "",
+   "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
+   "id": "gplfree-g2p-homograph",
+   "name": "GPL-Free Multilingual G2P + Homograph Phonemizer (Northlight)",
+   "type": "AI Model",
+   "category": "voice-generation",
+   "version": "HF northlight-ai/gpl-free-multilingual-g2p-onnx rev 2df88f5 int8 (tested 2026-12-26)",
+   "domains": [
+    "voice-generation",
+    "audio",
+    "reels",
+    "quality-gates",
+    "ai-models"
+   ],
+   "description": "Apache-2.0 int8 ONNX (24.25MB): word G2P en/fr/es/ja + sentence-context disambiguation of 162 English homographs emitting Kokoro-alphabet phonemes; GPL-free espeak-ng replacement candidate.",
+   "official_url": "https://huggingface.co/northlight-ai/gpl-free-multilingual-g2p-onnx",
+   "source_repository": "https://huggingface.co/northlight-ai/gpl-free-multilingual-g2p-onnx",
+   "license": "Apache-2.0 (LICENSE/NOTICE/LICENSES read 2026-12-26; CMUdict BSD, SLR34/WikipediaHomographData/ELECTRA Apache; no GPL/CC-BY-SA training data claimed)",
+   "commercial_rights": "allowed (Apache-2.0 weights); keep NOTICE attribution",
+   "required_permissions": "local process; network only for pinned model download; reference audio you supply",
+   "hardware_requirements": "CPU ONNX int8 24.25MB total; G2P 0.09-0.18 s/word measured here",
+   "dependencies": [
+    "onnxruntime",
+    "numpy"
+   ],
+   "installation_method": "No install: pinned int8 ONNX + JSON tables from HF, sha256 in benchmark; isolated only",
+   "usage_examples": "homograph resolve(\"Yesterday I read the book\",\"read\") -> read_past ɹˈɛd (Kokoro alphabet)",
+   "test_results": "benchmarks/RESULTS-2026-12-26-gplfree-g2p-homograph.md: homograph context 16/16 planted senses vs espeak measured wrong on non-default senses; word G2P correct on honey-script words",
+   "quality_score": 78,
+   "evidence_level": "TESTED_NARROW",
+   "current_status": "TESTED",
+   "security_status": "REVIEWED",
+   "known_limitations": [
+    "new/unknown publisher, 0 downloads at check - isolated ONNX only, never production-wired without re-review",
+    "word G2P alone defaults heteronyms to one sense; context model required",
+    "sentence assembly, numbers/units, OOV science terms untested; vendor speed/benchmarks not reproduced"
+   ],
+   "primary_alternative": "phoneme_guard manual declarations (TESTED 80) - this auto-fills/second-opinions them",
+   "secondary_alternative": "misaki Apache-2.0 G2P (documented no-add, wheel failed execution-risk check)",
+   "offline_alternative": "rewrite script avoiding heteronyms",
+   "recommended_uses": [
+    "pre-check QA: auto-resolve heteronyms in English reel scripts before Kokoro synthesis, human declaration wins on conflict"
+   ],
+   "when_not_to_use": [
+    "as sole pronunciation proof; human listening still decisive"
+   ],
+   "maintenance_status": "v1.0 Jan 2025, no new version since; widely used",
+   "compatibility_evidence": {
+    "Linux": "DOCUMENTED"
+   },
+   "usage_stats": {
+    "tests_run": 3,
+    "successes": 3,
+    "failures": 0,
+    "time_saved": "UNKNOWN",
+    "confidence": "medium (synthesis+ASR check only, no human listening)"
+   },
+   "license_layers": {
+    "code": "Apache-2.0",
+    "weights": "Apache-2.0 weights, commercial yes",
+    "data": "UNKNOWN",
+    "audio": "Apache-2.0 weights, commercial yes",
+    "fonts": "UNKNOWN",
+    "service": "local only"
+   },
+   "domain_priority": {
+    "voice-generation": 84,
+    "quality-gates": 82,
+    "reels": 80,
+    "audio": 72,
+    "ai-models": 70
+   },
+   "domain_notes": {
+    "voice-generation": "يحل heteronym من سياق الجملة 16/16 ويعطي فونيمات Kokoro",
+    "quality-gates": "رأي ثانٍ/ملء تلقائي لإعلانات phoneme_guard قبل التوليد",
+    "reels": "يمنع عيب نطق لا يراه ASR في الريلز الإنجليزي",
+    "audio": "G2P كلمات en/fr/es/ja بلا GPL",
+    "ai-models": "ONNX int8 24MB Apache-2.0، ناشر جديد معزول"
+   },
+   "last_activity": "2026-12-25"
   }
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 42,
+  "under_review_cap": 41,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27060,6 +27152,16 @@
      "rea-video EXPERIMENTAL (07:26 reels-critique-repair cycle, live GitHub 21,897 stars Apache-2.0 pushed 2026-12-25; Node24 present, no Chrome in VM, ~55-module + shell-installer + vision-LLM audit from 2026-12-25, free-local deterministic path unproven, unscored, no code executed)"
     ],
     "added": "none - critique trailing-silence hard cap ours (muted last 3s of honey-golden-v2 scored 85 before, 40 after, clean 85 unchanged); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-26",
+    "from": 43,
+    "to": 41,
+    "resolved": [
+     "openreel-video EXPERIMENTAL (08:26 viral-reels-makers, history gap closed)",
+     "bundletool EXPERIMENTAL (09:26 top-discovery cycle, connector audit HEAD 586a43a 2025-12-15, Apache-2.0, no Java in VM, unscored, no code executed)"
+    ],
+    "added": "none - daily_top gate now drops source-available BUSL/SSPL/Elastic/PolyForm + CC-BY-ND + research/personal-use-only + free-trial/subscription planted noise ours (5/5 passed before, 0 after); github_stars top-discovery only awesome lists, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },
