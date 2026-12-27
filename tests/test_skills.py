@@ -745,3 +745,30 @@ class CritiqueSampleRate(unittest.TestCase):
         self.assertFalse(rc.sample_rate_verdict(48000,True)["defects"])
         self.assertFalse(rc.sample_rate_verdict(None,True)["defects"])
         self.assertFalse(rc.sample_rate_verdict(8000,False)["defects"])
+
+class CritiqueBlurVerdict(unittest.TestCase):
+    def test_crf45_capped_sharp_honey_passes(self):
+        # 2026-12-27: honey v2 CRF45 (0.26Mbps) scored 85 = clean 3.28Mbps;
+        # blurdetect median 7.97/88%>7 vs clean 5.65/10%, v6 5.52/0%.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertEqual(rc.blur_verdict([7.97]*88+[6.0]*12)["caps"],
+                         [("soft/over-compressed frames",40)])
+        self.assertFalse(rc.blur_verdict([5.65]*90+[8.0]*10)["defects"])
+        self.assertFalse(rc.blur_verdict([5.52]*55)["defects"])
+        self.assertFalse(rc.blur_verdict([])["defects"])
+        self.assertFalse(rc.blur_verdict([float("nan")]*5)["defects"])
+
+class CritiqueSaturationVerdict(unittest.TestCase):
+    def test_monochrome_capped_colour_honey_passes(self):
+        # 2026-12-27: honey-golden-v2 hue=s=0 keeps luma identical;
+        # SATAVG median 0.0 planted vs 33.4 clean v2, 24.1 v6, 19.4 v7.
+        sys.path.insert(0,os.path.join(ROOT,"scripts")); import reels_critique as rc
+        self.assertEqual(rc.saturation_verdict([0.0]*52)["caps"],
+                         [("monochrome/desaturated frames",40)])
+        self.assertEqual(rc.saturation_verdict([2.9]*10)["caps"],
+                         [("monochrome/desaturated frames",40)])
+        self.assertFalse(rc.saturation_verdict([33.42]*52)["defects"])
+        self.assertFalse(rc.saturation_verdict([19.44]*55)["defects"])
+        self.assertFalse(rc.saturation_verdict([3.0]*10)["defects"])
+        self.assertFalse(rc.saturation_verdict([])["defects"])
+        self.assertFalse(rc.saturation_verdict([float("nan")]*5)["defects"])

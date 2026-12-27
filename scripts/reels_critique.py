@@ -384,6 +384,70 @@ def sample_rate_verdict(sample_rate,has_audio):
         caps.append(("low audio sample rate",40))
     return {"defects":defects,"caps":caps}
 
+def blur_verdict(blur_values):
+    """Soft/over-compressed verdict. Measured 2026-12-27: honey-golden-v2
+    re-encoded CRF45 (0.26Mbps) scored 85 = the 3.28Mbps clean original --
+    critique never measured sharpness, and blockdetect stayed blind on
+    this flat content (1.27 clean vs 2.21 CRF45, defect line >40), while
+    blurdetect separated cleanly (median 5.65, 10% frames >7 clean;
+    5.52/0% v6, 5.54/0% v7; CRF45 median 7.97, 88% >7). Same line as
+    frame_guard: median >7 or >30% sampled frames >7 caps at 40.
+    No values (unreadable) pass here; missing input has its own cap.
+    Pure for testing."""
+    defects=[]; caps=[]
+    finite=[b for b in (blur_values or []) if b==b and abs(b)!=float("inf")]
+    if finite:
+        med=statistics.median(finite)
+        soft=sum(1 for b in finite if b>7)/len(finite)
+        if med>7 or soft>0.30:
+            defects.append((f"soft/over-compressed frames (blurdetect median {med:.2f}, {soft:.0%} >7; sharp honey reads 5.5-5.7)",
+                "re-encode from source at sane CRF/bitrate (master >=1.3Mbps at 1080x1920); upscaling/sharpening a CRF45 file does not restore detail"))
+            caps.append(("soft/over-compressed frames",40))
+    return {"defects":defects,"caps":caps}
+
+def blur_values(path,fps=2):
+    """blurdetect at native resolution (scale-dependent; never downscale)."""
+    r=subprocess.run(["ffmpeg","-v","info","-i",path,"-vf",
+        f"fps={fps},blurdetect,metadata=print","-an","-f","null","-"],
+        capture_output=True,text=True)
+    out=[]
+    for line in r.stderr.splitlines():
+        if "lavfi.blur=" in line:
+            try: out.append(float(line.rsplit("=",1)[-1]))
+            except ValueError: pass
+    return out
+
+def saturation_verdict(sat_values):
+    """Monochrome/desaturated verdict. Measured 2026-12-27: honey-golden-v2
+    (85) re-encoded hue=s=0 keeps identical luma, so every mean/hash/blur/
+    audio check passes while the colour that carries the hook (golden
+    honey) is gone -- signalstats SATAVG median 0.0 planted vs 33.4 clean
+    v2, 24.1 v6, 19.4 v7 (fps=2, 270x480). Median <3 caps at 40: only a
+    near-total desaturation fires, muted-but-colour scenes pass. No
+    values pass here; missing input has its own cap. Pure for testing."""
+    defects=[]; caps=[]
+    finite=[b for b in (sat_values or []) if b==b and abs(b)!=float("inf")]
+    if finite:
+        med=statistics.median(finite)
+        if med<3:
+            defects.append((f"monochrome/desaturated frames (SATAVG median {med:.1f}; colour honey reads 19-33)",
+                "re-export in colour from source; check hue/saturation filters and colour-space conversion in the render chain"))
+            caps.append(("monochrome/desaturated frames",40))
+    return {"defects":defects,"caps":caps}
+
+def saturation_values(path,fps=2):
+    """signalstats SATAVG at fps=2, 270x480 (calibration scale above)."""
+    r=subprocess.run(["ffmpeg","-v","info","-i",path,"-vf",
+        f"fps={fps},scale=270:480,signalstats,"
+        "metadata=print:key=lavfi.signalstats.SATAVG",
+        "-an","-f","null","-"],capture_output=True,text=True)
+    out=[]
+    for line in r.stderr.splitlines():
+        if "SATAVG=" in line:
+            try: out.append(float(line.rsplit("=",1)[-1]))
+            except ValueError: pass
+    return out
+
 def channel_stats(path):
     """Per-channel RMS (dBFS) + L/R correlation from one stereo decode
     at 16kHz. Returns (rms_db list, correlation or None)."""
@@ -510,6 +574,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
                   "leading_silence_s":None,"trailing_silence_s":None,"silence_ratio":None,
                   "repeated_shots":[],"black_segments":[],"white_segments":[],"freeze_segments":[],
                   "channel_rms_db":[],"channel_correlation":None,
+                  "blur_median":None,"blur_soft_frac":None,
+                  "saturation_median":None,
                   "first_frame_mean":None,"first_frame_std":None,"score_proxy":0,
                   # 2026-12-26: early return carried no score_caps, so
                   # simulate.rank_score (100-15/defect, caps applied)
@@ -613,6 +679,21 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     # sample_rate_verdict.
     _srv=sample_rate_verdict(m.get("audio_sample_rate"),m["has_audio"])
     defects.extend(_srv["defects"])
+    # Soft/over-compressed (2026-12-27): CRF45 scored 85 = clean; see
+    # blur_verdict. Metrics recorded for the maker/simulate path.
+    _blur=blur_values(path)
+    _finite=[b for b in _blur if b==b and abs(b)!=float("inf")]
+    m["blur_median"]=round(statistics.median(_finite),2) if _finite else None
+    m["blur_soft_frac"]=round(sum(1 for b in _finite if b>7)/len(_finite),2) if _finite else None
+    _blv=blur_verdict(_blur)
+    defects.extend(_blv["defects"])
+    # Monochrome export (2026-12-27): hue=s=0 keeps luma identical, so
+    # no luma/hash check fires; see saturation_verdict.
+    _sat=saturation_values(path)
+    _sat_finite=[b for b in _sat if b==b and abs(b)!=float("inf")]
+    m["saturation_median"]=round(statistics.median(_sat_finite),2) if _sat_finite else None
+    _stv=saturation_verdict(_sat)
+    defects.extend(_stv["defects"])
     # Integrated loudness can pass while peaks clip on platform transcode.
     tp=re.search(r'"input_tp"\s*:\s*"(-?[\d.]+)"',r.stderr)
     m["true_peak_dbtp"]=float(tp.group(1)) if tp else None
@@ -696,6 +777,8 @@ def critique(path,expect_caption=None,caption_at=None,tessdata=None):
     caps.extend(_avv["caps"])
     caps.extend(_cv["caps"])
     caps.extend(_srv["caps"])
+    caps.extend(_blv["caps"])
+    caps.extend(_stv["caps"])
     caps.extend(_fv["caps"])
     if m["first_frame_mean"] is not None and m["first_frame_mean"]<12:
         caps.append(("black/near-black first frame",20))

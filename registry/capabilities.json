@@ -1,7 +1,7 @@
 {
  "library": "Saleem-AI-Capabilities-Hub",
  "version": "0.4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "scoring": "documentation/SCORING.md",
  "capabilities": [
   {
@@ -11745,7 +11745,7 @@
     "ai-models"
    ],
    "type": "AI Model",
-   "current_status": "UNDER_REVIEW",
+   "current_status": "EXPERIMENTAL",
    "quality_score": null,
    "score_breakdown": [],
    "official_url": "https://github.com/Stability-AI/generative-models",
@@ -11756,13 +11756,13 @@
    "cost_classification": "FREE_OPEN_SOURCE_LOCAL",
    "security_status": "No independent security audit; pin revision + checksum weights",
    "local_path": "",
-   "last_verified": "2026-12-23",
+   "last_verified": "2026-12-27",
    "last_release": "UNKNOWN",
    "next_review": "2026-12-30",
-   "maintenance_status": "GitHub stars ~high (documented 2026-12-23 search)",
+   "maintenance_status": "Mature 2023 model, wide ecosystem; superseded on quality by newer Apache models (FLUX schnell/Qwen-Image/Z-Image in registry)",
    "usage_limits": "Local hardware; GPU-class model, CPU-only untested",
    "required_permissions": "Read trusted inputs and write new local output",
-   "hardware_requirements": "GPU-class; CPU-only 4vCPU/8GB untested, likely very slow/OOM",
+   "hardware_requirements": "GPU-class: 8GB VRAM practical minimum (12GB comfortable), base FP16 weights ~6.94GB, 16GB system RAM; no GPU here, CPU-only untested and not attempted",
    "cpu_only_supported": false,
    "supported_platforms": [
     "Linux"
@@ -11775,10 +11775,12 @@
    ],
    "installation_method": "Do not install yet: isolated CPU test first, pinned revision + checksum",
    "usage_examples": "UNKNOWN",
-   "test_results": "Not run; UNDER_REVIEW unscored until CPU test",
+   "test_results": "2026-12-27 live web audit only, no weights downloaded/run: CreativeML OpenRAIL++-M permits commercial use and hosting with Attachment A use restrictions passed downstream, no revenue cap (unlike SD3.5/Turbo Community License); 2.6B UNet native 1024px, 8GB VRAM class, no GPU here so quality/speed vs Flow/Nano Banana unmeasured; Flow stays primary; EXPERIMENTAL unscored, kept not removed for non-use",
    "evidence_level": "DOCUMENTED",
    "known_limitations": [
-    "older quality; restrictions pass downstream"
+    "older 2023 quality vs newer Apache-2.0 image models in registry",
+    "OpenRAIL++-M Attachment A use restrictions must pass downstream; fine-tunes may layer extra publisher terms - check exact checkpoint",
+    "8GB VRAM class; no GPU here, CPU path unmeasured"
    ],
    "primary_alternative": "programmatic scenes (ffmpeg/manim/gsap)",
    "secondary_alternative": "UNKNOWN",
@@ -11801,7 +11803,7 @@
    },
    "license_layers": {
     "code": "CreativeML OpenRAIL++-M",
-    "weights": "OpenRAIL++-M weights: commercial with use restrictions to pass on",
+    "weights": "OpenRAIL++-M weights: commercial allowed, no revenue cap, Attachment A use restrictions pass downstream (verified 2026-12-27)",
     "data": "UNKNOWN - training data rights not documented here",
     "audio": "UNKNOWN",
     "fonts": "UNKNOWN",
@@ -11817,7 +11819,7 @@
     "ai-models": "توليد صورة OpenRAIL بقيود، GPU-class",
     "reels": "Mature text-to-image ecosystem"
    },
-   "last_activity": "2026-12-23"
+   "last_activity": "2026-12-27"
   },
   {
    "id": "wan21",
@@ -26874,7 +26876,7 @@
  ],
  "single_source_of_truth": "registry/capabilities.json (skills.json and all indexes/cards/rankings are generated)",
  "wip_policy": {
-  "under_review_cap": 27,
+  "under_review_cap": 26,
   "rule": "resolve-before-add: each hourly cycle resolves oldest UNDER_REVIEW (test/approve/quarantine/reject/archive with evidence) before adding new; cap only decreases; discovery never cancelled (owner order)",
   "cap_history": [
    {
@@ -27489,6 +27491,15 @@
      "z-image-turbo EXPERIMENTAL (22:26 reels-critique-repair cycle, live web audit: Tongyi-MAI 6B 8-step Apache-2.0 code+weights commercial, BF16 16GB VRAM/FP8 ~8GB/GGUF Q4 ~6GB, no GPU here, unscored, no code/weights executed)"
     ],
     "added": "none - critique sample-rate hard cap ours (8kHz honey-golden-v2 scored 85 before, 40 after; CRF45 gap documented open); github_stars reels-critique-repair top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
+   },
+   {
+    "date": "2026-12-27",
+    "from": 27,
+    "to": 26,
+    "resolved": [
+     "sdxl EXPERIMENTAL (07:26 viral-reels-makers cycle, live web audit: OpenRAIL++-M commercial no revenue cap with Attachment A restrictions, 2.6B native 1024px, 8GB VRAM class, no GPU here, unscored, no code/weights executed)"
+    ],
+    "added": "none - critique monochrome/desaturated hard cap ours (hue=s=0 honey-golden-v2 scored 85 before, 40 after, SATAVG median 0.0 vs clean 33.4/v6 24.1/v7 19.4; 24kbps audio planted already capped via true peak); github_stars viral-reels-makers top registered/documented, daily_top no exceptional, no new UNDER_REVIEW"
    }
   ]
  },

@@ -1,4 +1,4 @@
-# Daily Top Tools — 2026-12-26
+# Daily Top Tools — 2026-12-27
 
 Exceptional new candidates only; stars=discovery signal, no score/adoption without simulation test + license/security gates.
 
